@@ -4,7 +4,7 @@
 
 [Interactive syllabus](index.html) · [Canonical JSON](syllabus.json)
 
-All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 through CH-125 have authored lessons; other chapters remain authoring blueprints. IDs are permanent and unpadded.
+All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 through CH-126 have authored lessons; other chapters remain authoring blueprints. IDs are permanent and unpadded.
 
 ## SEC-16 — Neural Network Foundations
 
@@ -17,7 +17,7 @@ All 1,208 individual card titles and permanent IDs are assigned. Expand any chap
 | CH-123 | [Perceptron and Linear Separability](chapters/CH-123/index.html) | 9 | IC-2071–IC-2079 |
 | CH-124 | [Activation Functions](chapters/CH-124/index.html) | 14 | IC-2080–IC-2093 |
 | CH-125 | [Multilayer Perceptrons](chapters/CH-125/index.html) | 13 | IC-2094–IC-2106 |
-| CH-126 | Tensors and Neural Network Shapes | 10 | IC-2107–IC-2116 |
+| CH-126 | [Tensors and Neural Network Shapes](chapters/CH-126/index.html) | 10 | IC-2107–IC-2116 |
 | CH-127 | Computation Graphs | 10 | IC-2117–IC-2126 |
 | CH-128 | Forward Propagation | 11 | IC-2127–IC-2137 |
 
