@@ -1,0 +1,379 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-66",
+  "order": 8,
+  "title": "Music Information Retrieval and Generative Audio",
+  "chapters": [
+    {
+      "chapterId": "CH-437",
+      "order": 1,
+      "title": "Music Signal Representations",
+      "cards": [
+        {
+          "id": "IC-5836",
+          "order": 1,
+          "title": "Musical notes correspond to pitched acoustic structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5837",
+          "order": 2,
+          "title": "A fundamental frequency relates to perceived note pitch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5838",
+          "order": 3,
+          "title": "Convert frequencies into a logarithmic musical pitch scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5839",
+          "order": 4,
+          "title": "The constant-Q transform allocates resolution by frequency ratio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5840",
+          "order": 5,
+          "title": "Chroma features summarize pitch-class energy across octaves",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5841",
+          "order": 6,
+          "title": "Onset strength tracks new acoustic attacks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5842",
+          "order": 7,
+          "title": "A tempogram describes periodic rhythmic evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5843",
+          "order": 8,
+          "title": "Beat and meter represent different levels of rhythmic organization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5844",
+          "order": 9,
+          "title": "Polyphonic audio contains overlapping notes and instruments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5845",
+          "order": 10,
+          "title": "MIDI encodes musical events rather than recorded sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5846",
+          "order": 11,
+          "title": "Choose a representation based on musical structure and task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-438",
+      "order": 2,
+      "title": "Music Analysis and Transcription",
+      "cards": [
+        {
+          "id": "IC-5847",
+          "order": 1,
+          "title": "Onset detection estimates when a musical event begins",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5848",
+          "order": 2,
+          "title": "Pitch tracking estimates a dominant fundamental frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5849",
+          "order": 3,
+          "title": "Multipitch estimation finds concurrent note candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5850",
+          "order": 4,
+          "title": "Beat tracking follows recurring rhythmic pulses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5851",
+          "order": 5,
+          "title": "Tempo estimation summarizes the pace of beats",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5852",
+          "order": 6,
+          "title": "Chord recognition maps harmonic patterns to chord labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5853",
+          "order": 7,
+          "title": "Instrument recognition relies on timbre and temporal behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5854",
+          "order": 8,
+          "title": "Automatic music transcription predicts note pitches and durations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5855",
+          "order": 9,
+          "title": "Align estimated notes against reference event annotations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5856",
+          "order": 10,
+          "title": "Evaluate timing and pitch accuracy with stated tolerances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5857",
+          "order": 11,
+          "title": "Inspect errors in dense arrangements and expressive performances",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-439",
+      "order": 3,
+      "title": "Music Retrieval and Similarity",
+      "cards": [
+        {
+          "id": "IC-5858",
+          "order": 1,
+          "title": "Music similarity may concern mood, timbre, melody or rhythm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5859",
+          "order": 2,
+          "title": "Audio fingerprints represent distinctive local signal patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5860",
+          "order": 3,
+          "title": "Fingerprint matching can identify matching recordings despite selected distortions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5861",
+          "order": 4,
+          "title": "Semantic embeddings support broader music similarity search",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5862",
+          "order": 5,
+          "title": "Segment a long track to represent changing content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5863",
+          "order": 6,
+          "title": "Aggregate segment matches into track-level retrieval scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5864",
+          "order": 7,
+          "title": "Cover-song retrieval requires invariance to selected performance changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5865",
+          "order": 8,
+          "title": "Music metadata can complement acoustic evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5866",
+          "order": 9,
+          "title": "Avoid leaking duplicate recordings across evaluation partitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5867",
+          "order": 10,
+          "title": "Evaluate retrieval using task-specific relevance judgments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5868",
+          "order": 11,
+          "title": "Respect licensing when collecting and returning music examples",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-440",
+      "order": 4,
+      "title": "Generative Audio and Neural Audio Codecs",
+      "cards": [
+        {
+          "id": "IC-5869",
+          "order": 1,
+          "title": "Direct waveform generation requires many output samples per second",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5870",
+          "order": 2,
+          "title": "A neural codec compresses waveforms into learned latent representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5871",
+          "order": 3,
+          "title": "Vector quantization maps latent vectors to discrete codebook entries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5872",
+          "order": 4,
+          "title": "Residual quantization uses multiple codebooks to refine reconstruction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5873",
+          "order": 5,
+          "title": "Codec bitrate controls compression and reconstruction quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5874",
+          "order": 6,
+          "title": "Autoregressive models predict sequences of audio tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5875",
+          "order": 7,
+          "title": "Diffusion models can generate waveforms or latent audio features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5876",
+          "order": 8,
+          "title": "Flow matching learns transport toward an audio distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5877",
+          "order": 9,
+          "title": "Text conditioning guides generation toward described acoustic events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5878",
+          "order": 10,
+          "title": "Audio continuation uses earlier sound as context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5879",
+          "order": 11,
+          "title": "Distinguish reconstruction quality from generated sample novelty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5880",
+          "order": 12,
+          "title": "Evaluate generated audio with perceptual tests and provenance checks",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-441",
+      "order": 5,
+      "title": "Music Generation and Audio Editing",
+      "cards": [
+        {
+          "id": "IC-5881",
+          "order": 1,
+          "title": "Musical structure extends over longer horizons than local waveform texture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5882",
+          "order": 2,
+          "title": "Symbolic generation predicts musical events rather than samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5883",
+          "order": 3,
+          "title": "Audio generation predicts acoustic content directly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5884",
+          "order": 4,
+          "title": "Condition generation on rhythm, instrumentation or a description",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5885",
+          "order": 5,
+          "title": "Hierarchical representations can separate local sound from long-range structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5886",
+          "order": 6,
+          "title": "Audio inpainting reconstructs a selected missing interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5887",
+          "order": 7,
+          "title": "Crossfades and boundary constraints reduce editing discontinuities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5888",
+          "order": 8,
+          "title": "Style conditioning does not establish ownership or permission",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5889",
+          "order": 9,
+          "title": "Generated audio can resemble training recordings unexpectedly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5890",
+          "order": 10,
+          "title": "Evaluate musical coherence, diversity and requested constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5891",
+          "order": 11,
+          "title": "Use appropriately licensed source materials and disclose synthetic outputs",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
