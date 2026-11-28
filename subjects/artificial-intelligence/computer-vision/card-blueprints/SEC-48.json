@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-48",
+  "order": 1,
+  "title": "Visual Computing Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-335",
+      "order": 1,
+      "title": "Introduction to Computer Vision",
+      "cards": [
+        {
+          "id": "IC-4654",
+          "order": 1,
+          "title": "Why a camera does not understand what it sees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4655",
+          "order": 2,
+          "title": "From visual measurements to useful decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4656",
+          "order": 3,
+          "title": "Recognizing objects despite changes in appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4657",
+          "order": 4,
+          "title": "The difference between image processing and visual understanding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4658",
+          "order": 5,
+          "title": "Classification answers what is present",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4659",
+          "order": 6,
+          "title": "Detection adds spatial location",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4660",
+          "order": 7,
+          "title": "Segmentation assigns meaning to individual pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4661",
+          "order": 8,
+          "title": "Tracking connects objects across time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4662",
+          "order": 9,
+          "title": "Reconstruction estimates three-dimensional structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4663",
+          "order": 10,
+          "title": "Classical vision uses designed measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4664",
+          "order": 11,
+          "title": "Neural vision learns representations from data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4665",
+          "order": 12,
+          "title": "Choose a vision task from its required output",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-336",
+      "order": 2,
+      "title": "Image Formation and Cameras",
+      "cards": [
+        {
+          "id": "IC-4666",
+          "order": 1,
+          "title": "Light carries information from surfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4667",
+          "order": 2,
+          "title": "Reflectance and illumination jointly determine appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4668",
+          "order": 3,
+          "title": "A pinhole projects three-dimensional points onto a plane",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4669",
+          "order": 4,
+          "title": "Focal length changes field of view",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4670",
+          "order": 5,
+          "title": "Perspective makes distant objects appear smaller",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4671",
+          "order": 6,
+          "title": "Aperture controls light and depth of field",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4672",
+          "order": 7,
+          "title": "Exposure time affects motion blur",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4673",
+          "order": 8,
+          "title": "Sensor gain changes brightness and noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4674",
+          "order": 9,
+          "title": "Camera response can be nonlinear",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4675",
+          "order": 10,
+          "title": "Lens distortion changes projected geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4676",
+          "order": 11,
+          "title": "Distinguish scene radiance from recorded pixel values",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-337",
+      "order": 3,
+      "title": "Digital Images and Color",
+      "cards": [
+        {
+          "id": "IC-4677",
+          "order": 1,
+          "title": "Sample a continuous image onto a pixel grid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4678",
+          "order": 2,
+          "title": "Quantization maps brightness to discrete levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4679",
+          "order": 3,
+          "title": "Grayscale represents intensity with one channel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4680",
+          "order": 4,
+          "title": "RGB represents additive color components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4681",
+          "order": 5,
+          "title": "Color spaces encode different useful properties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4682",
+          "order": 6,
+          "title": "HSV separates hue from saturation and value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4683",
+          "order": 7,
+          "title": "YCbCr separates luminance from chrominance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4684",
+          "order": 8,
+          "title": "Gamma encoding changes intensity relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4685",
+          "order": 9,
+          "title": "Bit depth limits representable tonal differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4686",
+          "order": 10,
+          "title": "Alpha channels encode transparency rather than color",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4687",
+          "order": 11,
+          "title": "Lossy compression introduces visual artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4688",
+          "order": 12,
+          "title": "Inspect image dimensions, channels and data types",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-338",
+      "order": 4,
+      "title": "Spatial Coordinates and Image Geometry",
+      "cards": [
+        {
+          "id": "IC-4689",
+          "order": 1,
+          "title": "Pixels have positions as well as values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4690",
+          "order": 2,
+          "title": "Row-column indexing differs from Cartesian coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4691",
+          "order": 3,
+          "title": "Homogeneous coordinates represent projective mappings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4692",
+          "order": 4,
+          "title": "Translate an image coordinate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4693",
+          "order": 5,
+          "title": "Rotate points around a chosen center",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4694",
+          "order": 6,
+          "title": "Scaling changes image size and coordinate spacing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4695",
+          "order": 7,
+          "title": "Affine transformations preserve parallel lines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4696",
+          "order": 8,
+          "title": "Projective transformations preserve straight lines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4697",
+          "order": 9,
+          "title": "Forward warping can leave holes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4698",
+          "order": 10,
+          "title": "Inverse warping samples source coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4699",
+          "order": 11,
+          "title": "Interpolation estimates values between pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4700",
+          "order": 12,
+          "title": "Transform bounding boxes and masks consistently",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-339",
+      "order": 5,
+      "title": "Vision Datasets and Annotation",
+      "cards": [
+        {
+          "id": "IC-4701",
+          "order": 1,
+          "title": "Select images that represent the intended environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4702",
+          "order": 2,
+          "title": "Define labels at the appropriate visual granularity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4703",
+          "order": 3,
+          "title": "Image-level labels describe global content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4704",
+          "order": 4,
+          "title": "Bounding boxes approximate object extent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4705",
+          "order": 5,
+          "title": "Polygon masks trace object boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4706",
+          "order": 6,
+          "title": "Keypoints encode landmarks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4707",
+          "order": 7,
+          "title": "Track IDs associate objects across frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4708",
+          "order": 8,
+          "title": "Occlusion and truncation require annotation conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4709",
+          "order": 9,
+          "title": "Annotator disagreement reveals unclear boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4710",
+          "order": 10,
+          "title": "Group related images before dataset splitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4711",
+          "order": 11,
+          "title": "Record consent, usage rights and acquisition conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4712",
+          "order": 12,
+          "title": "Audit class, scale and viewpoint coverage",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-340",
+      "order": 6,
+      "title": "Visual Task Design and Baselines",
+      "cards": [
+        {
+          "id": "IC-4713",
+          "order": 1,
+          "title": "Translate a visual need into an output contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4714",
+          "order": 2,
+          "title": "Choose between recognition, localization and measurement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4715",
+          "order": 3,
+          "title": "Specify image resolution and acquisition constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4716",
+          "order": 4,
+          "title": "Identify which appearance changes should preserve predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4717",
+          "order": 5,
+          "title": "Define tolerance for localization errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4718",
+          "order": 6,
+          "title": "Separate closed-set recognition from unfamiliar objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4719",
+          "order": 7,
+          "title": "Build a simple image-statistics baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4720",
+          "order": 8,
+          "title": "Use deterministic geometry when learning is unnecessary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4721",
+          "order": 9,
+          "title": "Measure error by operating condition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4722",
+          "order": 10,
+          "title": "Define success criteria before selecting a model",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
