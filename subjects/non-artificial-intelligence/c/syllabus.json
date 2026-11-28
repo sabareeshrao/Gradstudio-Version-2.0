@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-35",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "c",
+  "title": "C",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-535",
+      "order": 1,
+      "title": "C Language Foundations and Compilation Pipeline",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-536",
+      "order": 2,
+      "title": "Variables, Primitive Types and Numeric Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-537",
+      "order": 3,
+      "title": "Operators, Expressions and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-538",
+      "order": 4,
+      "title": "Functions, Scope, Storage Duration and Linkage",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-539",
+      "order": 5,
+      "title": "Arrays, Strings and Character Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-540",
+      "order": 6,
+      "title": "Pointers, Addresses and Pointer Arithmetic",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-541",
+      "order": 7,
+      "title": "Stack, Heap and Dynamic Memory Allocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-542",
+      "order": 8,
+      "title": "Structures, Unions, Enumerations and Typedefs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-543",
+      "order": 9,
+      "title": "Preprocessor, Macros and Header Files",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-544",
+      "order": 10,
+      "title": "Translation Units, Libraries and Linking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-545",
+      "order": 11,
+      "title": "Standard I/O, Files and Binary Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-546",
+      "order": 12,
+      "title": "Standard Library and Error Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-547",
+      "order": 13,
+      "title": "Bitwise Operations and Low-Level Data Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-548",
+      "order": 14,
+      "title": "Function Pointers, Callbacks and Generic Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-549",
+      "order": 15,
+      "title": "Data Structures and Algorithms in C",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-550",
+      "order": 16,
+      "title": "Undefined Behavior, Portability and the C Abstract Machine",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-551",
+      "order": 17,
+      "title": "Operating System Interfaces and Systems Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-552",
+      "order": 18,
+      "title": "Concurrency, Atomics and Memory Ordering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-553",
+      "order": 19,
+      "title": "Build Systems, Debugging, Sanitizers and Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-554",
+      "order": 20,
+      "title": "Secure C Programming and Memory Safety",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-555",
+      "order": 21,
+      "title": "End-to-End C Systems Programming Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
