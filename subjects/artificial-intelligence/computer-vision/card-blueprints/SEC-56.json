@@ -1,0 +1,470 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-56",
+  "order": 9,
+  "title": "Image Restoration, Generation and Multimodal Vision",
+  "chapters": [
+    {
+      "chapterId": "CH-383",
+      "order": 1,
+      "title": "Image Super-Resolution",
+      "cards": [
+        {
+          "id": "IC-5215",
+          "order": 1,
+          "title": "Upscaling pixels cannot uniquely recover missing high-frequency information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5216",
+          "order": 2,
+          "title": "Nearest and bicubic interpolation establish simple baselines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5217",
+          "order": 3,
+          "title": "Synthetic downsampling creates paired training examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5218",
+          "order": 4,
+          "title": "A learned upsampling network predicts high-resolution details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5219",
+          "order": 5,
+          "title": "Subpixel convolution rearranges channels into spatial positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5220",
+          "order": 6,
+          "title": "Pixel losses reward agreement with reference measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5221",
+          "order": 7,
+          "title": "Perceptual losses compare feature representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5222",
+          "order": 8,
+          "title": "Adversarial objectives may generate plausible but unsupported details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5223",
+          "order": 9,
+          "title": "Real degradation can differ from synthetic bicubic downsampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5224",
+          "order": 10,
+          "title": "Evaluate reconstruction fidelity and perceptual quality separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5225",
+          "order": 11,
+          "title": "Avoid treating generated details as factual visual evidence",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-384",
+      "order": 2,
+      "title": "Denoising, Deblurring and Inpainting",
+      "cards": [
+        {
+          "id": "IC-5226",
+          "order": 1,
+          "title": "Different noise mechanisms require different restoration assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5227",
+          "order": 2,
+          "title": "Estimate clean images from noisy paired observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5228",
+          "order": 3,
+          "title": "Noise2Noise learns from independent noisy targets under suitable conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5229",
+          "order": 4,
+          "title": "Blind-spot methods exploit surrounding pixels without observing the target pixel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5230",
+          "order": 5,
+          "title": "Motion blur integrates appearance along a motion path",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5231",
+          "order": 6,
+          "title": "Blind deblurring must infer both latent image and degradation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5232",
+          "order": 7,
+          "title": "Inpainting fills missing regions from surrounding context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5233",
+          "order": 8,
+          "title": "A mask distinguishes observed and unobserved pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5234",
+          "order": 9,
+          "title": "Restoration can introduce plausible visual fabrications",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5235",
+          "order": 10,
+          "title": "Test restoration across degradation types and strengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5236",
+          "order": 11,
+          "title": "Preserve originals and label reconstructed regions when accuracy matters",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-385",
+      "order": 3,
+      "title": "Image Generation and Editing for Vision",
+      "cards": [
+        {
+          "id": "IC-5237",
+          "order": 1,
+          "title": "A generative model learns patterns of image appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5238",
+          "order": 2,
+          "title": "A latent representation compresses visual variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5239",
+          "order": 3,
+          "title": "Conditional generation specifies desired content or structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5240",
+          "order": 4,
+          "title": "Image-to-image translation changes appearance while retaining selected content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5241",
+          "order": 5,
+          "title": "Spatial masks restrict editing to selected regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5242",
+          "order": 6,
+          "title": "Pose or edge conditioning guides geometric layout",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5243",
+          "order": 7,
+          "title": "Diffusion-based editing uses denoising conditioned on source information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5244",
+          "order": 8,
+          "title": "Generation may change details outside the intended edit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5245",
+          "order": 9,
+          "title": "Synthetic images can supplement but not automatically replace real training observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5246",
+          "order": 10,
+          "title": "Check consistency with requested visual attributes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5247",
+          "order": 11,
+          "title": "Evaluate diversity and detect near-duplicates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5248",
+          "order": 12,
+          "title": "Document provenance and limitations of generated imagery",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-386",
+      "order": 4,
+      "title": "Vision-Language Models",
+      "cards": [
+        {
+          "id": "IC-5249",
+          "order": 1,
+          "title": "An image and a description can refer to the same content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5250",
+          "order": 2,
+          "title": "A visual encoder converts image regions to representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5251",
+          "order": 3,
+          "title": "A text encoder converts descriptions to language representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5252",
+          "order": 4,
+          "title": "Contrastive alignment associates paired images and descriptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5253",
+          "order": 5,
+          "title": "A projection layer maps visual features into language-model space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5254",
+          "order": 6,
+          "title": "Cross-attention retrieves visual evidence for generated text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5255",
+          "order": 7,
+          "title": "Image captioning describes visible content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5256",
+          "order": 8,
+          "title": "Visual question answering conditions responses on image evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5257",
+          "order": 9,
+          "title": "Grounding connects a phrase with a spatial region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5258",
+          "order": 10,
+          "title": "Open-vocabulary detection uses text-defined categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5259",
+          "order": 11,
+          "title": "Language fluency can conceal unsupported visual claims",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5260",
+          "order": 12,
+          "title": "Evaluate visual grounding and factual description separately",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-387",
+      "order": 5,
+      "title": "Visual Anomaly Detection and Inspection",
+      "cards": [
+        {
+          "id": "IC-5261",
+          "order": 1,
+          "title": "A defect is defined relative to an acceptable visual condition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5262",
+          "order": 2,
+          "title": "Normal examples may be easier to obtain than defective examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5263",
+          "order": 3,
+          "title": "Template comparison requires stable alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5264",
+          "order": 4,
+          "title": "Feature distances detect unusual image regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5265",
+          "order": 5,
+          "title": "Patch-level memory banks compare against normal visual features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5266",
+          "order": 6,
+          "title": "Reconstruction models can assign errors to unusual regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5267",
+          "order": 7,
+          "title": "Synthetic defects provide imperfect training signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5268",
+          "order": 8,
+          "title": "Thresholds trade missed defects against false alarms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5269",
+          "order": 9,
+          "title": "Local anomaly maps identify candidate inspection regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5270",
+          "order": 10,
+          "title": "Changes in lighting or camera position can resemble defects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5271",
+          "order": 11,
+          "title": "Validate detection using representative real defects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5272",
+          "order": 12,
+          "title": "Route uncertain inspections to qualified reviewers",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-388",
+      "order": 6,
+      "title": "Robustness and Domain Generalization in Vision",
+      "cards": [
+        {
+          "id": "IC-5273",
+          "order": 1,
+          "title": "A vision model can exploit incidental backgrounds or textures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5274",
+          "order": 2,
+          "title": "Lighting changes alter recorded intensities without changing object identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5275",
+          "order": 3,
+          "title": "Camera changes alter resolution, color and noise statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5276",
+          "order": 4,
+          "title": "Weather and visibility can shift the observation distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5277",
+          "order": 5,
+          "title": "Occlusion removes evidence rather than creating a new object class",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5278",
+          "order": 6,
+          "title": "Domain randomization expands variation during training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5279",
+          "order": 7,
+          "title": "Style adaptation may alter task-relevant visual information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5280",
+          "order": 8,
+          "title": "Test-time adaptation risks learning from unreliable predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5281",
+          "order": 9,
+          "title": "Open-set scenes require explicit uncertainty handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5282",
+          "order": 10,
+          "title": "Evaluate performance across acquisition conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5283",
+          "order": 11,
+          "title": "Compare robustness interventions against an unchanged baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5284",
+          "order": 12,
+          "title": "Document environments where the model should not be trusted",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
