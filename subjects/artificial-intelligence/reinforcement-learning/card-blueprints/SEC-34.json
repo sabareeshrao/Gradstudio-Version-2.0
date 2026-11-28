@@ -1,0 +1,458 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-34",
+  "order": 7,
+  "title": "Model-Based Reinforcement Learning",
+  "chapters": [
+    {
+      "chapterId": "CH-253",
+      "order": 1,
+      "title": "Learning Environment Models",
+      "cards": [
+        {
+          "id": "IC-3673",
+          "order": 1,
+          "title": "A learned transition model predicts what actions will cause",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3674",
+          "order": 2,
+          "title": "Separate known dynamics from unknown parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3675",
+          "order": 3,
+          "title": "Predict next states using supervised experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3676",
+          "order": 4,
+          "title": "Predict rewards independently or jointly with transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3677",
+          "order": 5,
+          "title": "Deterministic models predict a single next state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3678",
+          "order": 6,
+          "title": "Probabilistic models represent stochastic outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3679",
+          "order": 7,
+          "title": "Train ensembles to express model disagreement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3680",
+          "order": 8,
+          "title": "Evaluate one-step prediction error on held-out transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3681",
+          "order": 9,
+          "title": "Repeated predictions compound model error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3682",
+          "order": 10,
+          "title": "Distinguish uncertainty in the world from uncertainty in the model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3683",
+          "order": 11,
+          "title": "Choose when planning with a learned model is reliable",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-254",
+      "order": 2,
+      "title": "Dyna and Integrated Planning",
+      "cards": [
+        {
+          "id": "IC-3684",
+          "order": 1,
+          "title": "Direct learning improves values from real transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3685",
+          "order": 2,
+          "title": "Model learning improves a simulated environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3686",
+          "order": 3,
+          "title": "Planning updates values from imagined transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3687",
+          "order": 4,
+          "title": "Dyna-Q interleaves all three processes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3688",
+          "order": 5,
+          "title": "Store observed transitions as a simple tabular model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3689",
+          "order": 6,
+          "title": "Sample simulated state-action pairs for planning updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3690",
+          "order": 7,
+          "title": "Increase planning steps per real interaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3691",
+          "order": 8,
+          "title": "Prioritized sweeping targets influential predecessor states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3692",
+          "order": 9,
+          "title": "Stale models can reinforce outdated assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3693",
+          "order": 10,
+          "title": "Compare Dyna with model-free Q-learning under equal interaction budgets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3694",
+          "order": 11,
+          "title": "Measure real experience savings against extra compute",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-255",
+      "order": 3,
+      "title": "Monte Carlo Tree Search",
+      "cards": [
+        {
+          "id": "IC-3695",
+          "order": 1,
+          "title": "A decision tree branches into possible futures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3696",
+          "order": 2,
+          "title": "Select a promising node using current statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3697",
+          "order": 3,
+          "title": "Expand a previously unexplored action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3698",
+          "order": 4,
+          "title": "Simulate an outcome from the new node",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3699",
+          "order": 5,
+          "title": "Backpropagate the simulated return through visited nodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3700",
+          "order": 6,
+          "title": "UCT balances high estimated return with unexplored branches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3701",
+          "order": 7,
+          "title": "Visit counts can determine the final action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3702",
+          "order": 8,
+          "title": "A learned value function can replace long rollouts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3703",
+          "order": 9,
+          "title": "A policy prior guides branching toward useful actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3704",
+          "order": 10,
+          "title": "Progressive widening handles large action spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3705",
+          "order": 11,
+          "title": "Compare search quality at different simulation budgets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3706",
+          "order": 12,
+          "title": "Distinguish MCTS planning from Monte Carlo value prediction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-256",
+      "order": 4,
+      "title": "Model Predictive Control",
+      "cards": [
+        {
+          "id": "IC-3707",
+          "order": 1,
+          "title": "Plan a finite sequence of future actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3708",
+          "order": 2,
+          "title": "Predict the resulting state trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3709",
+          "order": 3,
+          "title": "Score the trajectory against an objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3710",
+          "order": 4,
+          "title": "Optimize candidate action sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3711",
+          "order": 5,
+          "title": "Execute only the first planned action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3712",
+          "order": 6,
+          "title": "Observe the new state and plan again",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3713",
+          "order": 7,
+          "title": "Receding horizons correct earlier prediction errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3714",
+          "order": 8,
+          "title": "Random shooting samples candidate sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3715",
+          "order": 9,
+          "title": "Cross-entropy optimization refines a sampling distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3716",
+          "order": 10,
+          "title": "Constraints limit feasible actions and states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3717",
+          "order": 11,
+          "title": "Balance planning horizon against model accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3718",
+          "order": 12,
+          "title": "Compare online planning with a learned reactive policy",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-257",
+      "order": 5,
+      "title": "Latent Dynamics and World Models",
+      "cards": [
+        {
+          "id": "IC-3719",
+          "order": 1,
+          "title": "High-dimensional observations make direct prediction costly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3720",
+          "order": 2,
+          "title": "Encode observations into compact latent states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3721",
+          "order": 3,
+          "title": "Learn latent transitions conditioned on actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3722",
+          "order": 4,
+          "title": "Predict rewards and continuation from latent features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3723",
+          "order": 5,
+          "title": "Reconstruct observations to preserve relevant information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3724",
+          "order": 6,
+          "title": "Recurrent latent states summarize observation history",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3725",
+          "order": 7,
+          "title": "Imagine trajectories without rendering every observation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3726",
+          "order": 8,
+          "title": "Train a policy on imagined experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3727",
+          "order": 9,
+          "title": "Dreamer-style agents optimize behavior in latent dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3728",
+          "order": 10,
+          "title": "MuZero-style models predict planning-relevant quantities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3729",
+          "order": 11,
+          "title": "Model uncertainty limits trustworthy imagination",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3730",
+          "order": 12,
+          "title": "Compare latent rollouts against real environment trajectories",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-258",
+      "order": 6,
+      "title": "Model-Based Evaluation and Hybrid Methods",
+      "cards": [
+        {
+          "id": "IC-3731",
+          "order": 1,
+          "title": "Separate model accuracy from policy performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3732",
+          "order": 2,
+          "title": "One-step error may conceal poor long-horizon behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3733",
+          "order": 3,
+          "title": "Use real rollouts to verify imagined improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3734",
+          "order": 4,
+          "title": "Limit imagined rollout length when errors compound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3735",
+          "order": 5,
+          "title": "Mix real and synthetic transitions in replay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3736",
+          "order": 6,
+          "title": "Uncertainty penalties discourage unreliable model regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3737",
+          "order": 7,
+          "title": "Model-based policy optimization combines learning with short imagined rollouts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3738",
+          "order": 8,
+          "title": "Planning latency matters for real-time action selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3739",
+          "order": 9,
+          "title": "Compare real interaction count and total computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3740",
+          "order": 10,
+          "title": "Choose a hybrid strategy for the available simulator and data",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
