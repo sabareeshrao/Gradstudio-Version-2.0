@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 18,
-    "section": 230,
+    "subject": 23,
+    "section": 314,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -171,6 +171,46 @@
       "slug": "multimodal-ai",
       "title": "Multimodal AI",
       "syllabus": "artificial-intelligence/multimodal-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-18",
+      "domainId": "DOM-AI",
+      "slug": "agentic-ai",
+      "title": "Agentic AI",
+      "syllabus": "artificial-intelligence/agentic-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-19",
+      "domainId": "DOM-AI",
+      "slug": "multi-agent-systems",
+      "title": "Multi-Agent Systems",
+      "syllabus": "artificial-intelligence/multi-agent-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-20",
+      "domainId": "DOM-AI",
+      "slug": "retrieval-augmented-generation",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "syllabus": "artificial-intelligence/retrieval-augmented-generation/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-21",
+      "domainId": "DOM-AI",
+      "slug": "explainable-ai",
+      "title": "Explainable AI (XAI)",
+      "syllabus": "artificial-intelligence/explainable-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-22",
+      "domainId": "DOM-AI",
+      "slug": "neuro-symbolic-ai",
+      "title": "Neuro-Symbolic AI",
+      "syllabus": "artificial-intelligence/neuro-symbolic-ai/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
