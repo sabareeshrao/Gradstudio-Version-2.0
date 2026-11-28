@@ -1,0 +1,688 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-23",
+  "order": 8,
+  "title": "Generative Deep Learning",
+  "chapters": [
+    {
+      "chapterId": "CH-177",
+      "order": 1,
+      "title": "Generative Modeling Foundations",
+      "cards": [
+        {
+          "id": "IC-2704",
+          "order": 1,
+          "title": "A discriminative model predicts labels given inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2705",
+          "order": 2,
+          "title": "A generative model learns a data distribution or sampling process",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2706",
+          "order": 3,
+          "title": "Explicit density models assign likelihoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2707",
+          "order": 4,
+          "title": "Implicit models generate without tractable likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2708",
+          "order": 5,
+          "title": "Latent variables describe hidden factors of variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2709",
+          "order": 6,
+          "title": "Sample randomness to produce diverse outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2710",
+          "order": 7,
+          "title": "Conditional generation uses additional information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2711",
+          "order": 8,
+          "title": "Likelihood and sample quality can disagree",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2712",
+          "order": 9,
+          "title": "Mode coverage versus sharp individual samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2713",
+          "order": 10,
+          "title": "Evaluate generation without relying on one metric",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-178",
+      "order": 2,
+      "title": "Variational Autoencoders",
+      "cards": [
+        {
+          "id": "IC-2714",
+          "order": 1,
+          "title": "A deterministic latent space need not support smooth sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2715",
+          "order": 2,
+          "title": "Encode each input as a latent distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2716",
+          "order": 3,
+          "title": "A Gaussian encoder predicts mean and variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2717",
+          "order": 4,
+          "title": "Sample latent noise from the approximate posterior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2718",
+          "order": 5,
+          "title": "Reparameterization separates randomness from learned parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2719",
+          "order": 6,
+          "title": "A decoder models observations given latent variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2720",
+          "order": 7,
+          "title": "Reconstruction likelihood rewards faithful decoding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2721",
+          "order": 8,
+          "title": "KL divergence regularizes the posterior toward a prior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2722",
+          "order": 9,
+          "title": "The evidence lower bound combines both terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2723",
+          "order": 10,
+          "title": "Beta-VAE changes the regularization tradeoff",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2724",
+          "order": 11,
+          "title": "Posterior collapse makes the decoder ignore latent variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2725",
+          "order": 12,
+          "title": "Visualize interpolation in a regularized latent space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2726",
+          "order": 13,
+          "title": "Generate new examples from the prior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2727",
+          "order": 14,
+          "title": "Compare VAE reconstructions with deterministic autoencoders",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-179",
+      "order": 3,
+      "title": "Generative Adversarial Networks",
+      "cards": [
+        {
+          "id": "IC-2728",
+          "order": 1,
+          "title": "A generator transforms random vectors into samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2729",
+          "order": 2,
+          "title": "A discriminator distinguishes real from generated samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2730",
+          "order": 3,
+          "title": "Both networks learn through opposing objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2731",
+          "order": 4,
+          "title": "Train a discriminator on real and synthetic batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2732",
+          "order": 5,
+          "title": "Use discriminator feedback to update the generator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2733",
+          "order": 6,
+          "title": "The original minimax objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2734",
+          "order": 7,
+          "title": "Non-saturating generator loss improves early gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2735",
+          "order": 8,
+          "title": "A generator can exploit a weak discriminator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2736",
+          "order": 9,
+          "title": "Mode collapse reduces sample diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2737",
+          "order": 10,
+          "title": "Conditional GANs incorporate class or other context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2738",
+          "order": 11,
+          "title": "DCGAN introduces convolutional inductive biases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2739",
+          "order": 12,
+          "title": "Inspect samples across fixed latent vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2740",
+          "order": 13,
+          "title": "Evaluate fidelity and distribution coverage separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2741",
+          "order": 14,
+          "title": "Balance generator and discriminator learning",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-180",
+      "order": 4,
+      "title": "Stable Adversarial Training",
+      "cards": [
+        {
+          "id": "IC-2742",
+          "order": 1,
+          "title": "A discriminator can become too confident to teach the generator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2743",
+          "order": 2,
+          "title": "Jensen-Shannon divergence intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2744",
+          "order": 3,
+          "title": "Wasserstein distance measures distribution transport",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2745",
+          "order": 4,
+          "title": "WGAN replaces probability discrimination with a critic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2746",
+          "order": 5,
+          "title": "Lipschitz constraints bound critic sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2747",
+          "order": 6,
+          "title": "Gradient penalty enforces a soft constraint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2748",
+          "order": 7,
+          "title": "Spectral normalization controls layer amplification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2749",
+          "order": 8,
+          "title": "Hinge loss for adversarial objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2750",
+          "order": 9,
+          "title": "Feature matching stabilizes generator targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2751",
+          "order": 10,
+          "title": "Exponential moving averages smooth generator weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2752",
+          "order": 11,
+          "title": "Evaluate instability using loss and sample trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2753",
+          "order": 12,
+          "title": "Compare GAN training interventions through ablation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-181",
+      "order": 5,
+      "title": "Autoregressive Generative Models",
+      "cards": [
+        {
+          "id": "IC-2754",
+          "order": 1,
+          "title": "Factor a joint distribution into conditional probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2755",
+          "order": 2,
+          "title": "Choose an order over data components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2756",
+          "order": 3,
+          "title": "Train using known preceding observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2757",
+          "order": 4,
+          "title": "Generate one component at a time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2758",
+          "order": 5,
+          "title": "Causal masking implements conditional factorization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2759",
+          "order": 6,
+          "title": "PixelCNN predicts pixels from earlier pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2760",
+          "order": 7,
+          "title": "WaveNet predicts waveform samples with dilated convolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2761",
+          "order": 8,
+          "title": "Discrete token likelihood as a training objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2762",
+          "order": 9,
+          "title": "Temperature changes sample diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2763",
+          "order": 10,
+          "title": "Top-k and nucleus sampling truncate candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2764",
+          "order": 11,
+          "title": "Generation errors propagate through context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2765",
+          "order": 12,
+          "title": "Parallel training contrasts with sequential generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2766",
+          "order": 13,
+          "title": "Evaluate likelihood and free-running sample quality",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-182",
+      "order": 6,
+      "title": "Diffusion Models",
+      "cards": [
+        {
+          "id": "IC-2767",
+          "order": 1,
+          "title": "Learn generation by reversing a gradual corruption process",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2768",
+          "order": 2,
+          "title": "A forward process adds Gaussian noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2769",
+          "order": 3,
+          "title": "A noise schedule controls corruption strength",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2770",
+          "order": 4,
+          "title": "Closed-form noising reaches arbitrary training timesteps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2771",
+          "order": 5,
+          "title": "A denoising network receives a noisy sample and timestep",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2772",
+          "order": 6,
+          "title": "Predict the added noise as a supervised target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2773",
+          "order": 7,
+          "title": "Relate noise prediction to clean-sample estimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2774",
+          "order": 8,
+          "title": "The reverse process removes noise gradually",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2775",
+          "order": 9,
+          "title": "Start generation from random noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2776",
+          "order": 10,
+          "title": "Visualize successive denoising states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2777",
+          "order": 11,
+          "title": "A U-Net preserves multi-scale spatial information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2778",
+          "order": 12,
+          "title": "Timestep embeddings condition denoising blocks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2779",
+          "order": 13,
+          "title": "DDIM provides an alternative sampling trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2780",
+          "order": 14,
+          "title": "Fewer sampling steps trade compute for fidelity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2781",
+          "order": 15,
+          "title": "Evaluate denoising loss and generated sample quality",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-183",
+      "order": 7,
+      "title": "Conditional and Latent Diffusion",
+      "cards": [
+        {
+          "id": "IC-2782",
+          "order": 1,
+          "title": "Condition denoising on a desired class or representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2783",
+          "order": 2,
+          "title": "Cross-attention retrieves conditioning features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2784",
+          "order": 3,
+          "title": "Classifier guidance modifies sampling directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2785",
+          "order": 4,
+          "title": "Classifier-free guidance combines conditional and unconditional predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2786",
+          "order": 5,
+          "title": "Guidance strength trades adherence against diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2787",
+          "order": 6,
+          "title": "A pretrained autoencoder compresses image space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2788",
+          "order": 7,
+          "title": "Latent diffusion denoises compressed representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2789",
+          "order": 8,
+          "title": "Decode final latent features into image space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2790",
+          "order": 9,
+          "title": "Image-to-image generation begins from a noised input",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2791",
+          "order": 10,
+          "title": "Inpainting constrains known regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2792",
+          "order": 11,
+          "title": "Control networks inject structural conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2793",
+          "order": 12,
+          "title": "Compare pixel-space and latent-space compute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2794",
+          "order": 13,
+          "title": "Evaluate adherence, reconstruction and diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2795",
+          "order": 14,
+          "title": "Respect provenance and licensing of training examples",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-184",
+      "order": 8,
+      "title": "Flow-Based and Flow-Matching Models",
+      "cards": [
+        {
+          "id": "IC-2796",
+          "order": 1,
+          "title": "An invertible transformation maps simple noise to complex data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2797",
+          "order": 2,
+          "title": "Change of variables adjusts density by volume change",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2798",
+          "order": 3,
+          "title": "Jacobian determinants account for local scaling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2799",
+          "order": 4,
+          "title": "Coupling layers make inversion tractable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2800",
+          "order": 5,
+          "title": "Normalizing flows compose invertible transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2801",
+          "order": 6,
+          "title": "Exact likelihood supports density evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2802",
+          "order": 7,
+          "title": "Continuous flows evolve data through a velocity field",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2803",
+          "order": 8,
+          "title": "Flow matching learns a velocity along probability paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2804",
+          "order": 9,
+          "title": "Rectified flows encourage straighter transport paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2805",
+          "order": 10,
+          "title": "Integrate a learned velocity field for generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2806",
+          "order": 11,
+          "title": "Solver steps control numerical accuracy and cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2807",
+          "order": 12,
+          "title": "Compare flow matching, diffusion and autoregressive generation",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
