@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-49",
+  "order": 2,
+  "title": "Image Processing and Signal Analysis",
+  "chapters": [
+    {
+      "chapterId": "CH-341",
+      "order": 1,
+      "title": "Intensity and Histogram Transformations",
+      "cards": [
+        {
+          "id": "IC-4723",
+          "order": 1,
+          "title": "An intensity histogram summarizes brightness frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4724",
+          "order": 2,
+          "title": "Contrast stretching expands a narrow dynamic range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4725",
+          "order": 3,
+          "title": "Clipping discards values outside a range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4726",
+          "order": 4,
+          "title": "Gamma correction changes midtone brightness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4727",
+          "order": 5,
+          "title": "Thresholding separates intensity regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4728",
+          "order": 6,
+          "title": "Global histogram equalization redistributes intensity levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4729",
+          "order": 7,
+          "title": "Adaptive equalization adjusts local contrast",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4730",
+          "order": 8,
+          "title": "CLAHE limits excessive local amplification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4731",
+          "order": 9,
+          "title": "Histogram matching aligns intensity distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4732",
+          "order": 10,
+          "title": "Preserve color relationships during intensity changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4733",
+          "order": 11,
+          "title": "Compare transformations on underexposed and overexposed images",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-342",
+      "order": 2,
+      "title": "Spatial Filtering and Noise Reduction",
+      "cards": [
+        {
+          "id": "IC-4734",
+          "order": 1,
+          "title": "Noise disturbs individual image measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4735",
+          "order": 2,
+          "title": "A local neighborhood provides redundant evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4736",
+          "order": 3,
+          "title": "A box filter averages neighboring pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4737",
+          "order": 4,
+          "title": "A Gaussian filter weights closer samples more strongly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4738",
+          "order": 5,
+          "title": "Kernel size controls smoothing scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4739",
+          "order": 6,
+          "title": "Median filtering removes isolated impulse noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4740",
+          "order": 7,
+          "title": "Bilateral filtering balances spatial and intensity similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4741",
+          "order": 8,
+          "title": "Nonlocal means uses similar patches beyond nearby pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4742",
+          "order": 9,
+          "title": "Boundary padding affects filtered results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4743",
+          "order": 10,
+          "title": "Smoothing sacrifices fine spatial detail",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4744",
+          "order": 11,
+          "title": "Compare denoising using signal fidelity and edge preservation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-343",
+      "order": 3,
+      "title": "Edges and Gradient Operators",
+      "cards": [
+        {
+          "id": "IC-4745",
+          "order": 1,
+          "title": "Object boundaries often produce intensity changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4746",
+          "order": 2,
+          "title": "Finite differences estimate horizontal and vertical derivatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4747",
+          "order": 3,
+          "title": "Gradient magnitude measures local change strength",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4748",
+          "order": 4,
+          "title": "Gradient direction describes the direction of increasing intensity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4749",
+          "order": 5,
+          "title": "Sobel combines derivative and smoothing weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4750",
+          "order": 6,
+          "title": "Prewitt estimates changes with uniform smoothing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4751",
+          "order": 7,
+          "title": "Laplacian responds to second-order intensity changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4752",
+          "order": 8,
+          "title": "Gaussian smoothing reduces false responses before differentiation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4753",
+          "order": 9,
+          "title": "Canny combines gradient detection and suppression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4754",
+          "order": 10,
+          "title": "Nonmaximum suppression thins edge responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4755",
+          "order": 11,
+          "title": "Hysteresis links weak edges to strong ones",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4756",
+          "order": 12,
+          "title": "Test edge detectors under noise and illumination variation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-344",
+      "order": 4,
+      "title": "Frequency-Domain Image Processing",
+      "cards": [
+        {
+          "id": "IC-4757",
+          "order": 1,
+          "title": "An image can be represented as spatial frequency components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4758",
+          "order": 2,
+          "title": "Slow changes correspond to low frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4759",
+          "order": 3,
+          "title": "Fine detail and sharp boundaries contain higher frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4760",
+          "order": 4,
+          "title": "A two-dimensional Fourier transform decomposes image patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4761",
+          "order": 5,
+          "title": "Magnitude describes component strengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4762",
+          "order": 6,
+          "title": "Phase retains important spatial arrangement information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4763",
+          "order": 7,
+          "title": "Shift the zero-frequency component for visualization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4764",
+          "order": 8,
+          "title": "Low-pass filtering suppresses fine variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4765",
+          "order": 9,
+          "title": "High-pass filtering emphasizes rapid changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4766",
+          "order": 10,
+          "title": "Notch filters suppress periodic interference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4767",
+          "order": 11,
+          "title": "Convolution corresponds to multiplication in frequency space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4768",
+          "order": 12,
+          "title": "Windowing reduces boundary discontinuities",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-345",
+      "order": 5,
+      "title": "Morphological Image Processing",
+      "cards": [
+        {
+          "id": "IC-4769",
+          "order": 1,
+          "title": "A structuring element defines a local shape probe",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4770",
+          "order": 2,
+          "title": "Erosion shrinks foreground regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4771",
+          "order": 3,
+          "title": "Dilation expands foreground regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4772",
+          "order": 4,
+          "title": "Opening removes selected small foreground structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4773",
+          "order": 5,
+          "title": "Closing fills selected narrow gaps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4774",
+          "order": 6,
+          "title": "Morphological gradients reveal region boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4775",
+          "order": 7,
+          "title": "Top-hat transforms isolate small bright structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4776",
+          "order": 8,
+          "title": "Connected-component labeling separates touching or disconnected regions according to connectivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4777",
+          "order": 9,
+          "title": "Four-connectivity differs from eight-connectivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4778",
+          "order": 10,
+          "title": "Measure component area and shape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4779",
+          "order": 11,
+          "title": "Choose structuring-element size based on actual object scale",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-346",
+      "order": 6,
+      "title": "Image Resizing, Restoration and Quality",
+      "cards": [
+        {
+          "id": "IC-4780",
+          "order": 1,
+          "title": "Downsampling reduces the number of spatial samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4781",
+          "order": 2,
+          "title": "Aliasing occurs when high frequencies survive undersampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4782",
+          "order": 3,
+          "title": "Antialias filtering precedes spatial reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4783",
+          "order": 4,
+          "title": "Nearest-neighbor interpolation preserves discrete labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4784",
+          "order": 5,
+          "title": "Bilinear interpolation blends adjacent samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4785",
+          "order": 6,
+          "title": "Bicubic interpolation uses a wider neighborhood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4786",
+          "order": 7,
+          "title": "Blur can be described by a point-spread function",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4787",
+          "order": 8,
+          "title": "Deconvolution attempts to reverse known blur",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4788",
+          "order": 9,
+          "title": "Regularization limits noise amplification in restoration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4789",
+          "order": 10,
+          "title": "PSNR measures pixel reconstruction fidelity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4790",
+          "order": 11,
+          "title": "SSIM compares local structural similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4791",
+          "order": 12,
+          "title": "Visual quality and downstream task quality can differ",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
