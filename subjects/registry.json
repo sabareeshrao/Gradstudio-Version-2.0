@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 23,
-    "section": 314,
+    "subject": 31,
+    "section": 453,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -211,6 +211,70 @@
       "slug": "neuro-symbolic-ai",
       "title": "Neuro-Symbolic AI",
       "syllabus": "artificial-intelligence/neuro-symbolic-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-23",
+      "domainId": "DOM-AI",
+      "slug": "embodied-ai",
+      "title": "Embodied AI",
+      "syllabus": "artificial-intelligence/embodied-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-24",
+      "domainId": "DOM-AI",
+      "slug": "artificial-general-intelligence",
+      "title": "Artificial General Intelligence (AGI)",
+      "syllabus": "artificial-intelligence/artificial-general-intelligence/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-25",
+      "domainId": "DOM-AI",
+      "slug": "ai-engineering",
+      "title": "AI Engineering",
+      "syllabus": "artificial-intelligence/ai-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-26",
+      "domainId": "DOM-AI",
+      "slug": "mlops",
+      "title": "MLOps",
+      "syllabus": "artificial-intelligence/mlops/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-27",
+      "domainId": "DOM-AI",
+      "slug": "llmops",
+      "title": "LLMOps",
+      "syllabus": "artificial-intelligence/llmops/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-28",
+      "domainId": "DOM-AI",
+      "slug": "edge-ai",
+      "title": "Edge AI",
+      "syllabus": "artificial-intelligence/edge-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-29",
+      "domainId": "DOM-AI",
+      "slug": "ai-infrastructure-and-accelerated-computing",
+      "title": "AI Infrastructure and Accelerated Computing",
+      "syllabus": "artificial-intelligence/ai-infrastructure-and-accelerated-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-30",
+      "domainId": "DOM-AI",
+      "slug": "ai-safety-security-and-alignment",
+      "title": "AI Safety, Security and Alignment",
+      "syllabus": "artificial-intelligence/ai-safety-security-and-alignment/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
