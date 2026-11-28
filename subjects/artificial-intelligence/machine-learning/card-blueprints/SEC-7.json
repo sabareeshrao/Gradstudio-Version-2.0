@@ -1,0 +1,1242 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-7",
+  "chapters": [
+    {
+      "chapterId": "CH-53",
+      "title": "Decision Tree Algorithms",
+      "cards": [
+        {
+          "id": "IC-778",
+          "order": 1,
+          "title": "A sequence of simple questions produces a prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-779",
+          "order": 2,
+          "title": "Represent questions as internal nodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-780",
+          "order": 3,
+          "title": "Branches partition observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-781",
+          "order": 4,
+          "title": "Leaves contain predicted outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-782",
+          "order": 5,
+          "title": "Candidate splits on numeric features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-783",
+          "order": 6,
+          "title": "Candidate splits on categorical features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-784",
+          "order": 7,
+          "title": "Greedy recursive partitioning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-785",
+          "order": 8,
+          "title": "Selecting a split by impurity reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-786",
+          "order": 9,
+          "title": "Regression splits minimize within-node variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-787",
+          "order": 10,
+          "title": "A decision stump as the simplest tree",
+          "status": "planned"
+        },
+        {
+          "id": "IC-788",
+          "order": 11,
+          "title": "Grow a two-level tree by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-789",
+          "order": 12,
+          "title": "Class probabilities from leaf counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-790",
+          "order": 13,
+          "title": "Regression predictions from leaf averages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-791",
+          "order": 14,
+          "title": "Axis-aligned partitions in feature space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-792",
+          "order": 15,
+          "title": "Stopping when leaves become pure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-793",
+          "order": 16,
+          "title": "Minimum leaf size limits noisy splits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-794",
+          "order": 17,
+          "title": "Maximum depth constrains interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-795",
+          "order": 18,
+          "title": "Missing feature values at split time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-796",
+          "order": 19,
+          "title": "Unseen categorical values at prediction time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-797",
+          "order": 20,
+          "title": "Trace a prediction through a fitted tree",
+          "status": "planned"
+        },
+        {
+          "id": "IC-798",
+          "order": 21,
+          "title": "Tree instability under small data changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-799",
+          "order": 22,
+          "title": "Compare a tree to a linear model",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-54",
+      "title": "Entropy, Information Gain and Gini Impurity",
+      "cards": [
+        {
+          "id": "IC-800",
+          "order": 1,
+          "title": "Uncertainty in a mixed class group",
+          "status": "planned"
+        },
+        {
+          "id": "IC-801",
+          "order": 2,
+          "title": "Entropy of a pure group",
+          "status": "planned"
+        },
+        {
+          "id": "IC-802",
+          "order": 3,
+          "title": "Entropy peaks for equally likely binary classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-803",
+          "order": 4,
+          "title": "Calculate entropy from class frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-804",
+          "order": 5,
+          "title": "Entropy in multiclass groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-805",
+          "order": 6,
+          "title": "Weighted entropy after a split",
+          "status": "planned"
+        },
+        {
+          "id": "IC-806",
+          "order": 7,
+          "title": "Information gain as uncertainty reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-807",
+          "order": 8,
+          "title": "Compare two splits by information gain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-808",
+          "order": 9,
+          "title": "Information gain favors high-cardinality attributes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-809",
+          "order": 10,
+          "title": "Split information and gain ratio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-810",
+          "order": 11,
+          "title": "Gini impurity from misclassification probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-811",
+          "order": 12,
+          "title": "Calculate Gini for a small node",
+          "status": "planned"
+        },
+        {
+          "id": "IC-812",
+          "order": 13,
+          "title": "Weighted Gini after partitioning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-813",
+          "order": 14,
+          "title": "Compare entropy and Gini rankings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-814",
+          "order": 15,
+          "title": "Misclassification error as a simpler impurity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-815",
+          "order": 16,
+          "title": "Variance reduction for numeric targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-816",
+          "order": 17,
+          "title": "Efficient threshold search over sorted values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-817",
+          "order": 18,
+          "title": "Select an impurity criterion for the prediction task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-55",
+      "title": "Tree Pruning",
+      "cards": [
+        {
+          "id": "IC-818",
+          "order": 1,
+          "title": "A fully grown tree can memorize noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-819",
+          "order": 2,
+          "title": "Visualize redundant branches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-820",
+          "order": 3,
+          "title": "Pre-pruning prevents excessive growth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-821",
+          "order": 4,
+          "title": "Maximum depth as a pre-pruning rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-822",
+          "order": 5,
+          "title": "Minimum samples per leaf",
+          "status": "planned"
+        },
+        {
+          "id": "IC-823",
+          "order": 6,
+          "title": "Minimum impurity improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-824",
+          "order": 7,
+          "title": "Post-pruning removes already grown subtrees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-825",
+          "order": 8,
+          "title": "Cost-complexity objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-826",
+          "order": 9,
+          "title": "Weakest-link pruning intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-827",
+          "order": 10,
+          "title": "Generate a pruning path",
+          "status": "planned"
+        },
+        {
+          "id": "IC-828",
+          "order": 11,
+          "title": "Select pruning strength on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-829",
+          "order": 12,
+          "title": "Compare generalization and tree readability",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-56",
+      "title": "Ensemble Learning",
+      "cards": [
+        {
+          "id": "IC-830",
+          "order": 1,
+          "title": "Many imperfect predictors can complement each other",
+          "status": "planned"
+        },
+        {
+          "id": "IC-831",
+          "order": 2,
+          "title": "Prediction diversity matters more than model count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-832",
+          "order": 3,
+          "title": "Average numeric estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-833",
+          "order": 4,
+          "title": "Majority voting combines labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-834",
+          "order": 5,
+          "title": "Correlated errors limit ensemble benefits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-835",
+          "order": 6,
+          "title": "Independent training produces diverse models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-836",
+          "order": 7,
+          "title": "Sequential correction produces complementary models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-837",
+          "order": 8,
+          "title": "Combine different model families",
+          "status": "planned"
+        },
+        {
+          "id": "IC-838",
+          "order": 9,
+          "title": "Ensemble accuracy versus serving cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-839",
+          "order": 10,
+          "title": "Choose parallel or sequential ensemble construction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-57",
+      "title": "Bagging and Random Forest",
+      "cards": [
+        {
+          "id": "IC-840",
+          "order": 1,
+          "title": "Resampling data generates varied training sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-841",
+          "order": 2,
+          "title": "Bootstrap sampling with replacement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-842",
+          "order": 3,
+          "title": "Duplicate and omitted observations in a bootstrap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-843",
+          "order": 4,
+          "title": "Fit independent trees on bootstrap samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-844",
+          "order": 5,
+          "title": "Aggregate regression predictions by averaging",
+          "status": "planned"
+        },
+        {
+          "id": "IC-845",
+          "order": 6,
+          "title": "Aggregate classification votes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-846",
+          "order": 7,
+          "title": "Out-of-bag examples estimate performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-847",
+          "order": 8,
+          "title": "Why bagging reduces variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-848",
+          "order": 9,
+          "title": "Correlated trees limit variance reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-849",
+          "order": 10,
+          "title": "Random feature selection at each split",
+          "status": "planned"
+        },
+        {
+          "id": "IC-850",
+          "order": 11,
+          "title": "Random forests decorrelate constituent trees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-851",
+          "order": 12,
+          "title": "Number of trees controls ensemble stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-852",
+          "order": 13,
+          "title": "Maximum features controls diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-853",
+          "order": 14,
+          "title": "Tree depth in a random forest",
+          "status": "planned"
+        },
+        {
+          "id": "IC-854",
+          "order": 15,
+          "title": "Out-of-bag scores versus held-out metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-855",
+          "order": 16,
+          "title": "Feature importance from split improvements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-856",
+          "order": 17,
+          "title": "Bias of impurity-based importance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-857",
+          "order": 18,
+          "title": "Permutation importance on held-out data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-858",
+          "order": 19,
+          "title": "Parallel forest training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-859",
+          "order": 20,
+          "title": "Prediction latency grows with tree count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-860",
+          "order": 21,
+          "title": "Fit a forest on a noisy dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-861",
+          "order": 22,
+          "title": "Compare bagging with random feature selection",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-58",
+      "title": "AdaBoost",
+      "cards": [
+        {
+          "id": "IC-862",
+          "order": 1,
+          "title": "Weak learners perform slightly better than chance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-863",
+          "order": 2,
+          "title": "Assign equal initial example weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-864",
+          "order": 3,
+          "title": "Fit the first decision stump",
+          "status": "planned"
+        },
+        {
+          "id": "IC-865",
+          "order": 4,
+          "title": "Compute weighted classification error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-866",
+          "order": 5,
+          "title": "Convert weighted error into learner strength",
+          "status": "planned"
+        },
+        {
+          "id": "IC-867",
+          "order": 6,
+          "title": "Increase weights of misclassified examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-868",
+          "order": 7,
+          "title": "Normalize updated sample weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-869",
+          "order": 8,
+          "title": "Fit the next learner on weighted data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-870",
+          "order": 9,
+          "title": "Repeat the reweighting process",
+          "status": "planned"
+        },
+        {
+          "id": "IC-871",
+          "order": 10,
+          "title": "Weighted voting at inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-872",
+          "order": 11,
+          "title": "Walk through one AdaBoost round numerically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-873",
+          "order": 12,
+          "title": "Exponential loss interpretation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-874",
+          "order": 13,
+          "title": "Learners with error near random guessing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-875",
+          "order": 14,
+          "title": "Learning rate shrinks learner contributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-876",
+          "order": 15,
+          "title": "Number of rounds controls ensemble size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-877",
+          "order": 16,
+          "title": "Label noise receives disproportionate attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-878",
+          "order": 17,
+          "title": "Compare boosting with bootstrap aggregation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-879",
+          "order": 18,
+          "title": "Diagnose an AdaBoost validation curve",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-59",
+      "title": "Gradient Boosting",
+      "cards": [
+        {
+          "id": "IC-880",
+          "order": 1,
+          "title": "Start from a constant prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-881",
+          "order": 2,
+          "title": "Residuals reveal what the model still misses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-882",
+          "order": 3,
+          "title": "Fit a weak learner to residuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-883",
+          "order": 4,
+          "title": "Add its output to the current prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-884",
+          "order": 5,
+          "title": "Repeat residual correction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-885",
+          "order": 6,
+          "title": "Shrink each correction by a learning rate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-886",
+          "order": 7,
+          "title": "Build a small regression ensemble by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-887",
+          "order": 8,
+          "title": "Additive functions accumulate tree outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-888",
+          "order": 9,
+          "title": "Generalize residuals using negative loss gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-889",
+          "order": 10,
+          "title": "Pseudo-residuals for nonquadratic objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-890",
+          "order": 11,
+          "title": "Binary classification starts from log odds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-891",
+          "order": 12,
+          "title": "Compute negative gradients for log loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-892",
+          "order": 13,
+          "title": "Leaf values optimize the local loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-893",
+          "order": 14,
+          "title": "Tree depth controls interaction complexity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-894",
+          "order": 15,
+          "title": "Number of stages controls capacity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-895",
+          "order": 16,
+          "title": "Learning rate and stage count trade off",
+          "status": "planned"
+        },
+        {
+          "id": "IC-896",
+          "order": 17,
+          "title": "Subsampling introduces stochastic boosting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-897",
+          "order": 18,
+          "title": "Column sampling can add diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-898",
+          "order": 19,
+          "title": "Early stopping on validation loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-899",
+          "order": 20,
+          "title": "Regularization of weak learners",
+          "status": "planned"
+        },
+        {
+          "id": "IC-900",
+          "order": 21,
+          "title": "Compare training and validation trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-901",
+          "order": 22,
+          "title": "Inspect the effect of outliers on squared loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-902",
+          "order": 23,
+          "title": "Use robust loss for noisy regression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-903",
+          "order": 24,
+          "title": "Boosting versus random forest behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-904",
+          "order": 25,
+          "title": "Implement a small gradient boosting loop",
+          "status": "planned"
+        },
+        {
+          "id": "IC-905",
+          "order": 26,
+          "title": "Select boosting settings for a tabular task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-60",
+      "title": "XGBoost",
+      "cards": [
+        {
+          "id": "IC-906",
+          "order": 1,
+          "title": "Why standard gradient boosting can be improved",
+          "status": "planned"
+        },
+        {
+          "id": "IC-907",
+          "order": 2,
+          "title": "Regularized additive tree objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-908",
+          "order": 3,
+          "title": "First-order gradient statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-909",
+          "order": 4,
+          "title": "Second-order Hessian statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-910",
+          "order": 5,
+          "title": "Second-order Taylor approximation intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-911",
+          "order": 6,
+          "title": "Optimal leaf weights from gradient sums",
+          "status": "planned"
+        },
+        {
+          "id": "IC-912",
+          "order": 7,
+          "title": "Leaf weight shrinkage with L2 penalty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-913",
+          "order": 8,
+          "title": "L1 penalty on leaf weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-914",
+          "order": 9,
+          "title": "Score a candidate split by loss reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-915",
+          "order": 10,
+          "title": "Gamma sets a minimum split gain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-916",
+          "order": 11,
+          "title": "Minimum child weight constrains weak leaves",
+          "status": "planned"
+        },
+        {
+          "id": "IC-917",
+          "order": 12,
+          "title": "Maximum depth limits tree complexity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-918",
+          "order": 13,
+          "title": "Eta shrinks tree contributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-919",
+          "order": 14,
+          "title": "Row subsampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-920",
+          "order": 15,
+          "title": "Column subsampling at different levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-921",
+          "order": 16,
+          "title": "Default directions for missing values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-922",
+          "order": 17,
+          "title": "Sparsity-aware split search",
+          "status": "planned"
+        },
+        {
+          "id": "IC-923",
+          "order": 18,
+          "title": "Exact versus approximate tree construction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-924",
+          "order": 19,
+          "title": "Histogram binning reduces split cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-925",
+          "order": 20,
+          "title": "Quantile sketches for candidate thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-926",
+          "order": 21,
+          "title": "Parallel split computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-927",
+          "order": 22,
+          "title": "CPU versus GPU training tradeoffs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-928",
+          "order": 23,
+          "title": "Early stopping with evaluation sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-929",
+          "order": 24,
+          "title": "Imbalance weighting and calibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-930",
+          "order": 25,
+          "title": "Interpret predictions with tree explanations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-931",
+          "order": 26,
+          "title": "Tune interacting XGBoost parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-932",
+          "order": 27,
+          "title": "Compare with ordinary gradient boosting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-933",
+          "order": 28,
+          "title": "Benchmark accuracy, memory and prediction latency",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-61",
+      "title": "LightGBM and CatBoost",
+      "cards": [
+        {
+          "id": "IC-934",
+          "order": 1,
+          "title": "Histogram-based boosting reduces split candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-935",
+          "order": 2,
+          "title": "LightGBM grows leaves by maximal gain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-936",
+          "order": 3,
+          "title": "Leaf-wise versus level-wise growth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-937",
+          "order": 4,
+          "title": "Number of leaves as a capacity control",
+          "status": "planned"
+        },
+        {
+          "id": "IC-938",
+          "order": 5,
+          "title": "Depth limits protect small datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-939",
+          "order": 6,
+          "title": "Minimum samples per leaf in LightGBM",
+          "status": "planned"
+        },
+        {
+          "id": "IC-940",
+          "order": 7,
+          "title": "Gradient-based one-side sampling intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-941",
+          "order": 8,
+          "title": "Exclusive feature bundling intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-942",
+          "order": 9,
+          "title": "Native categorical splits in LightGBM",
+          "status": "planned"
+        },
+        {
+          "id": "IC-943",
+          "order": 10,
+          "title": "LightGBM memory and speed tradeoffs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-944",
+          "order": 11,
+          "title": "Categorical target statistics can leak labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-945",
+          "order": 12,
+          "title": "CatBoost ordered target statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-946",
+          "order": 13,
+          "title": "Permutations prevent future-label leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-947",
+          "order": 14,
+          "title": "Ordered boosting reduces prediction shift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-948",
+          "order": 15,
+          "title": "Symmetric trees apply the same split per level",
+          "status": "planned"
+        },
+        {
+          "id": "IC-949",
+          "order": 16,
+          "title": "One-hot thresholds for low-cardinality features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-950",
+          "order": 17,
+          "title": "Handling unseen categories in CatBoost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-951",
+          "order": 18,
+          "title": "Numerical feature quantization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-952",
+          "order": 19,
+          "title": "CatBoost regularization and depth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-953",
+          "order": 20,
+          "title": "Compare categorical handling across libraries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-954",
+          "order": 21,
+          "title": "Compare leaf-wise and symmetric tree structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-955",
+          "order": 22,
+          "title": "Tune each library under equal validation budgets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-956",
+          "order": 23,
+          "title": "Measure training and serving resource use",
+          "status": "planned"
+        },
+        {
+          "id": "IC-957",
+          "order": 24,
+          "title": "Choose a booster based on data constraints",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-62",
+      "title": "Voting, Stacking and Blending",
+      "cards": [
+        {
+          "id": "IC-958",
+          "order": 1,
+          "title": "Hard voting combines class decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-959",
+          "order": 2,
+          "title": "Soft voting averages probability estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-960",
+          "order": 3,
+          "title": "Weighted voting favors stronger predictors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-961",
+          "order": 4,
+          "title": "Probability calibration before soft voting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-962",
+          "order": 5,
+          "title": "Average regression models with weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-963",
+          "order": 6,
+          "title": "Why correlated model errors matter",
+          "status": "planned"
+        },
+        {
+          "id": "IC-964",
+          "order": 7,
+          "title": "Stacking uses predictions as features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-965",
+          "order": 8,
+          "title": "Train base learners on folds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-966",
+          "order": 9,
+          "title": "Construct out-of-fold meta-features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-967",
+          "order": 10,
+          "title": "Prevent leakage in meta-model training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-968",
+          "order": 11,
+          "title": "Fit the meta-learner",
+          "status": "planned"
+        },
+        {
+          "id": "IC-969",
+          "order": 12,
+          "title": "Refit base models for deployment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-970",
+          "order": 13,
+          "title": "Blending uses a reserved holdout set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-971",
+          "order": 14,
+          "title": "Stacking versus blending data efficiency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-972",
+          "order": 15,
+          "title": "Evaluate an ensemble against its strongest member",
+          "status": "planned"
+        },
+        {
+          "id": "IC-973",
+          "order": 16,
+          "title": "Track complexity and operational cost",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
