@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 13,
-    "section": 147,
+    "subject": 18,
+    "section": 230,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -131,6 +131,46 @@
       "slug": "probabilistic-ai",
       "title": "Probabilistic AI",
       "syllabus": "artificial-intelligence/probabilistic-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-13",
+      "domainId": "DOM-AI",
+      "slug": "automated-planning-and-scheduling",
+      "title": "Automated Planning and Scheduling",
+      "syllabus": "artificial-intelligence/automated-planning-and-scheduling/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-14",
+      "domainId": "DOM-AI",
+      "slug": "computational-intelligence",
+      "title": "Computational Intelligence",
+      "syllabus": "artificial-intelligence/computational-intelligence/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-15",
+      "domainId": "DOM-AI",
+      "slug": "generative-ai",
+      "title": "Generative AI",
+      "syllabus": "artificial-intelligence/generative-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-16",
+      "domainId": "DOM-AI",
+      "slug": "large-language-models",
+      "title": "Large Language Models",
+      "syllabus": "artificial-intelligence/large-language-models/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-17",
+      "domainId": "DOM-AI",
+      "slug": "multimodal-ai",
+      "title": "Multimodal AI",
+      "syllabus": "artificial-intelligence/multimodal-ai/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
