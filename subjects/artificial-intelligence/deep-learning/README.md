@@ -4,7 +4,7 @@
 
 [Interactive syllabus](index.html) · [Canonical JSON](syllabus.json)
 
-All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 has an authored lesson; other chapters remain authoring blueprints. IDs are permanent and unpadded.
+All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 and CH-122 have authored lessons; other chapters remain authoring blueprints. IDs are permanent and unpadded.
 
 ## SEC-16 — Neural Network Foundations
 
@@ -13,7 +13,7 @@ All 1,208 individual card titles and permanent IDs are assigned. Expand any chap
 | Chapter ID | Chapter | Planned cards | Card IDs |
 |---|---|---:|---|
 | CH-121 | [Introduction to Deep Learning](chapters/CH-121/index.html) | 12 | IC-2050–IC-2061 |
-| CH-122 | Artificial Neuron | 9 | IC-2062–IC-2070 |
+| CH-122 | [Artificial Neuron](chapters/CH-122/index.html) | 9 | IC-2062–IC-2070 |
 | CH-123 | Perceptron and Linear Separability | 9 | IC-2071–IC-2079 |
 | CH-124 | Activation Functions | 14 | IC-2080–IC-2093 |
 | CH-125 | Multilayer Perceptrons | 13 | IC-2094–IC-2106 |
