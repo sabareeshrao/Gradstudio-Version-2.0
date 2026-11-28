@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-14",
+  "domainId": "DOM-AI",
+  "slug": "computational-intelligence",
+  "title": "Computational Intelligence",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 14,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-161",
+      "order": 1,
+      "title": "Foundations of Computational Intelligence",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-162",
+      "order": 2,
+      "title": "Adaptive Systems and Emergent Behavior",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-163",
+      "order": 3,
+      "title": "Soft Computing and Approximate Reasoning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-164",
+      "order": 4,
+      "title": "Neural, Fuzzy and Evolutionary Hybrid Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-165",
+      "order": 5,
+      "title": "Swarm Intelligence and Collective Behavior",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-166",
+      "order": 6,
+      "title": "Particle Swarm Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-167",
+      "order": 7,
+      "title": "Ant Colony Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-168",
+      "order": 8,
+      "title": "Artificial Bee Colony and Other Swarm Methods",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-169",
+      "order": 9,
+      "title": "Artificial Immune Systems and Bio-Inspired Learning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-170",
+      "order": 10,
+      "title": "Differentiable and Gradient-Free Optimization Hybrids",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-171",
+      "order": 11,
+      "title": "Multiobjective and Many-Objective Intelligent Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-172",
+      "order": 12,
+      "title": "Adaptive Search in Dynamic and Uncertain Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-173",
+      "order": 13,
+      "title": "Benchmarking, Robustness and Algorithm Selection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-174",
+      "order": 14,
+      "title": "End-to-End Computational Intelligence Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
