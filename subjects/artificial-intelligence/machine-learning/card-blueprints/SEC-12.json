@@ -1,0 +1,1026 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-12",
+  "chapters": [
+    {
+      "chapterId": "CH-93",
+      "title": "Time Series Analysis",
+      "cards": [
+        {
+          "id": "IC-1454",
+          "order": 1,
+          "title": "Time order changes the meaning of observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1455",
+          "order": 2,
+          "title": "A timestamp and sampling interval define a series",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1456",
+          "order": 3,
+          "title": "Regular versus irregular observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1457",
+          "order": 4,
+          "title": "Trend describes long-run movement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1458",
+          "order": 5,
+          "title": "Seasonality repeats at fixed periods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1459",
+          "order": 6,
+          "title": "Cycles need not have fixed periods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1460",
+          "order": 7,
+          "title": "Residual variation after decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1461",
+          "order": 8,
+          "title": "Additive versus multiplicative components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1462",
+          "order": 9,
+          "title": "Lagged values expose dependence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1463",
+          "order": 10,
+          "title": "Autocorrelation measures repeated dependence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1464",
+          "order": 11,
+          "title": "Partial autocorrelation isolates lag effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1465",
+          "order": 12,
+          "title": "Stationarity as stable statistical behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1466",
+          "order": 13,
+          "title": "Differencing removes changing levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1467",
+          "order": 14,
+          "title": "Seasonal differencing removes recurring effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1468",
+          "order": 15,
+          "title": "Rolling mean and variance summarize recent behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1469",
+          "order": 16,
+          "title": "Missing time periods require explicit handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1470",
+          "order": 17,
+          "title": "Resampling and aggregation alter frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1471",
+          "order": 18,
+          "title": "Change points reveal regime shifts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1472",
+          "order": 19,
+          "title": "Avoid using future information in temporal features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1473",
+          "order": 20,
+          "title": "Explore a series before choosing a forecast model",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-94",
+      "title": "Time Series Forecasting",
+      "cards": [
+        {
+          "id": "IC-1474",
+          "order": 1,
+          "title": "Forecast future values from historical information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1475",
+          "order": 2,
+          "title": "Define forecast origin and horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1476",
+          "order": 3,
+          "title": "Naive last-value baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1477",
+          "order": 4,
+          "title": "Seasonal naive baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1478",
+          "order": 5,
+          "title": "Moving average forecasts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1479",
+          "order": 6,
+          "title": "Simple exponential smoothing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1480",
+          "order": 7,
+          "title": "Holt trend smoothing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1481",
+          "order": 8,
+          "title": "Holt-Winters seasonal smoothing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1482",
+          "order": 9,
+          "title": "Autoregressive models use past values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1483",
+          "order": 10,
+          "title": "Moving-average models use past errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1484",
+          "order": 11,
+          "title": "ARMA combines lagged values and errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1485",
+          "order": 12,
+          "title": "ARIMA incorporates differencing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1486",
+          "order": 13,
+          "title": "Seasonal ARIMA adds recurring dependence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1487",
+          "order": 14,
+          "title": "Exogenous regressors add external signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1488",
+          "order": 15,
+          "title": "Direct versus recursive multi-step forecasts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1489",
+          "order": 16,
+          "title": "Construct lag features for tabular models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1490",
+          "order": 17,
+          "title": "Rolling statistics as forecast inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1491",
+          "order": 18,
+          "title": "Calendar and holiday effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1492",
+          "order": 19,
+          "title": "Train a tree-based forecasting model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1493",
+          "order": 20,
+          "title": "Walk-forward backtesting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1494",
+          "order": 21,
+          "title": "Forecast error by horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1495",
+          "order": 22,
+          "title": "Prediction intervals represent uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1496",
+          "order": 23,
+          "title": "Forecasting multiple related series",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1497",
+          "order": 24,
+          "title": "Detect breaks in learned temporal patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1498",
+          "order": 25,
+          "title": "Compare forecasts with seasonal baselines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1499",
+          "order": 26,
+          "title": "Choose a forecasting strategy under operational constraints",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-95",
+      "title": "Recommendation Systems",
+      "cards": [
+        {
+          "id": "IC-1500",
+          "order": 1,
+          "title": "A catalog is too large for manual discovery",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1501",
+          "order": 2,
+          "title": "Define users, items and interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1502",
+          "order": 3,
+          "title": "Explicit ratings versus implicit feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1503",
+          "order": 4,
+          "title": "Represent a user-item interaction matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1504",
+          "order": 5,
+          "title": "Sparsity makes preference estimation difficult",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1505",
+          "order": 6,
+          "title": "Popularity as a recommendation baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1506",
+          "order": 7,
+          "title": "Personalized versus contextual recommendations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1507",
+          "order": 8,
+          "title": "Candidate retrieval narrows the item set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1508",
+          "order": 9,
+          "title": "Ranking orders retrieved candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1509",
+          "order": 10,
+          "title": "Top-k recommendations as a product output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1510",
+          "order": 11,
+          "title": "Cold-start users and items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1511",
+          "order": 12,
+          "title": "Feedback loops amplify exposure bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1512",
+          "order": 13,
+          "title": "Precision and recall at k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1513",
+          "order": 14,
+          "title": "Ranking quality with NDCG",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1514",
+          "order": 15,
+          "title": "Diversity and novelty complement relevance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1515",
+          "order": 16,
+          "title": "Evaluate recommendations online as well as offline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-96",
+      "title": "Collaborative and Content-Based Filtering",
+      "cards": [
+        {
+          "id": "IC-1516",
+          "order": 1,
+          "title": "Similar items can be recommended using their attributes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1517",
+          "order": 2,
+          "title": "Represent item content as feature vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1518",
+          "order": 3,
+          "title": "Build a user profile from consumed items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1519",
+          "order": 4,
+          "title": "Score unseen items by profile similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1520",
+          "order": 5,
+          "title": "Content filtering struggles with narrow preferences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1521",
+          "order": 6,
+          "title": "Collaborative filtering uses interaction patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1522",
+          "order": 7,
+          "title": "User-user nearest-neighbor recommendations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1523",
+          "order": 8,
+          "title": "Item-item nearest-neighbor recommendations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1524",
+          "order": 9,
+          "title": "Normalize ratings before comparing users",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1525",
+          "order": 10,
+          "title": "Sparse overlap makes similarity unreliable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1526",
+          "order": 11,
+          "title": "Matrix factorization learns latent factors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1527",
+          "order": 12,
+          "title": "Predict interactions with latent dot products",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1528",
+          "order": 13,
+          "title": "User and item bias terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1529",
+          "order": 14,
+          "title": "Explicit rating reconstruction objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1530",
+          "order": 15,
+          "title": "Implicit feedback confidence weighting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1531",
+          "order": 16,
+          "title": "Alternating least squares intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1532",
+          "order": 17,
+          "title": "Negative sampling for implicit interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1533",
+          "order": 18,
+          "title": "Cold-start fallback based on content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1534",
+          "order": 19,
+          "title": "Hybrid content and collaborative models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1535",
+          "order": 20,
+          "title": "Filter already consumed items before ranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1536",
+          "order": 21,
+          "title": "Chronological evaluation avoids future interaction leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1537",
+          "order": 22,
+          "title": "Compare candidate retrieval quality and final ranking",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-97",
+      "title": "Anomaly Detection",
+      "cards": [
+        {
+          "id": "IC-1538",
+          "order": 1,
+          "title": "An anomaly is defined relative to expected behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1539",
+          "order": 2,
+          "title": "Point anomalies versus contextual anomalies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1540",
+          "order": 3,
+          "title": "Collective anomalies across sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1541",
+          "order": 4,
+          "title": "Statistical tails as an anomaly rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1542",
+          "order": 5,
+          "title": "Robust z-scores for unusual magnitudes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1543",
+          "order": 6,
+          "title": "Distance-based anomaly scoring",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1544",
+          "order": 7,
+          "title": "Density-based local outlier factor",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1545",
+          "order": 8,
+          "title": "Isolation trees partition unusual points quickly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1546",
+          "order": 9,
+          "title": "Isolation Forest path length as anomaly evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1547",
+          "order": 10,
+          "title": "One-class SVM learns a normal-region boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1548",
+          "order": 11,
+          "title": "Reconstruction error as an anomaly score",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1549",
+          "order": 12,
+          "title": "Train only on mostly normal examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1550",
+          "order": 13,
+          "title": "Contamination settings affect threshold selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1551",
+          "order": 14,
+          "title": "Rare anomalies complicate labeled evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1552",
+          "order": 15,
+          "title": "Precision at a fixed alert budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1553",
+          "order": 16,
+          "title": "False alert volume under high normal traffic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1554",
+          "order": 17,
+          "title": "Temporal context reduces irrelevant alerts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1555",
+          "order": 18,
+          "title": "Human review provides delayed labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1556",
+          "order": 19,
+          "title": "Anomaly drift changes normal behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1557",
+          "order": 20,
+          "title": "Evaluate an anomaly detector against an actionable baseline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-98",
+      "title": "Imbalanced Learning and Resampling",
+      "cards": [
+        {
+          "id": "IC-1558",
+          "order": 1,
+          "title": "Rare positive examples change the learning objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1559",
+          "order": 2,
+          "title": "A majority baseline can score misleadingly high",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1560",
+          "order": 3,
+          "title": "Inspect imbalance in each validation partition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1561",
+          "order": 4,
+          "title": "Random undersampling reduces majority examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1562",
+          "order": 5,
+          "title": "Random oversampling repeats minority examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1563",
+          "order": 6,
+          "title": "SMOTE interpolates minority feature vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1564",
+          "order": 7,
+          "title": "SMOTE can create implausible samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1565",
+          "order": 8,
+          "title": "Resample only within training partitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1566",
+          "order": 9,
+          "title": "Class weights increase minority loss contributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1567",
+          "order": 10,
+          "title": "Cost-sensitive learning reflects asymmetric mistakes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1568",
+          "order": 11,
+          "title": "Threshold adjustment changes detection coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1569",
+          "order": 12,
+          "title": "Balanced ensemble sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1570",
+          "order": 13,
+          "title": "Rare categories and noisy minority labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1571",
+          "order": 14,
+          "title": "Precision-recall metrics reveal rare-event performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1572",
+          "order": 15,
+          "title": "Calibration can change after resampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1573",
+          "order": 16,
+          "title": "Evaluate under original class prevalence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1574",
+          "order": 17,
+          "title": "Compare weighting, sampling and threshold strategies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1575",
+          "order": 18,
+          "title": "Choose an intervention based on operational costs",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-99",
+      "title": "Text Classification with Classical ML",
+      "cards": [
+        {
+          "id": "IC-1576",
+          "order": 1,
+          "title": "A document needs a numeric representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1577",
+          "order": 2,
+          "title": "Define labels and text classification scope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1578",
+          "order": 3,
+          "title": "Normalize text without removing useful distinctions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1579",
+          "order": 4,
+          "title": "Tokenize documents into word units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1580",
+          "order": 5,
+          "title": "Build a vocabulary from training data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1581",
+          "order": 6,
+          "title": "Bag-of-words counts ignore order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1582",
+          "order": 7,
+          "title": "Binary token occurrence features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1583",
+          "order": 8,
+          "title": "N-grams capture short local patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1584",
+          "order": 9,
+          "title": "Term frequency measures within-document occurrence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1585",
+          "order": 10,
+          "title": "Inverse document frequency downweights common terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1586",
+          "order": 11,
+          "title": "TF-IDF vectors combine both signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1587",
+          "order": 12,
+          "title": "Sparse matrices represent large vocabularies efficiently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1588",
+          "order": 13,
+          "title": "Character n-grams handle misspellings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1589",
+          "order": 14,
+          "title": "Hashing vectorizers avoid fixed vocabulary storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1590",
+          "order": 15,
+          "title": "Multinomial Naive Bayes on counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1591",
+          "order": 16,
+          "title": "Linear classifiers on sparse text vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1592",
+          "order": 17,
+          "title": "Handle unknown words at inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1593",
+          "order": 18,
+          "title": "Split documents by source to prevent duplicates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1594",
+          "order": 19,
+          "title": "Inspect influential tokens and failure examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1595",
+          "order": 20,
+          "title": "Compare text representations under realistic evaluation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-100",
+      "title": "Image Classification with Classical ML",
+      "cards": [
+        {
+          "id": "IC-1596",
+          "order": 1,
+          "title": "Represent an image as a pixel array",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1597",
+          "order": 2,
+          "title": "Grayscale versus color channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1598",
+          "order": 3,
+          "title": "Resize images to a common input shape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1599",
+          "order": 4,
+          "title": "Flattening pixels loses spatial organization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1600",
+          "order": 5,
+          "title": "Intensity normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1601",
+          "order": 6,
+          "title": "Color histograms summarize appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1602",
+          "order": 7,
+          "title": "Edge gradients reveal local boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1603",
+          "order": 8,
+          "title": "Histogram of oriented gradients represents shape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1604",
+          "order": 9,
+          "title": "Local binary patterns describe texture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1605",
+          "order": 10,
+          "title": "Keypoints identify distinctive image regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1606",
+          "order": 11,
+          "title": "Local descriptors summarize keypoint neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1607",
+          "order": 12,
+          "title": "Visual vocabularies aggregate local descriptors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1608",
+          "order": 13,
+          "title": "Spatial pooling retains coarse location",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1609",
+          "order": 14,
+          "title": "Train a linear classifier on image descriptors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1610",
+          "order": 15,
+          "title": "Use an SVM for nonlinear visual boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1611",
+          "order": 16,
+          "title": "Image augmentations reflect plausible variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1612",
+          "order": 17,
+          "title": "Avoid source duplicates across validation splits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1613",
+          "order": 18,
+          "title": "Classify a small collection using classical features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1614",
+          "order": 19,
+          "title": "Inspect failures under lighting and viewpoint changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1615",
+          "order": 20,
+          "title": "Compare handcrafted features with learned representations",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
