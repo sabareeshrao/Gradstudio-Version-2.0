@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-73",
+  "order": 4,
+  "title": "Robot Perception and State Estimation",
+  "chapters": [
+    {
+      "chapterId": "CH-473",
+      "order": 1,
+      "title": "Sensor Models and Calibration",
+      "cards": [
+        {
+          "id": "IC-6248",
+          "order": 1,
+          "title": "A measurement is a noisy observation of a physical state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6249",
+          "order": 2,
+          "title": "Distinguish systematic bias from random measurement noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6250",
+          "order": 3,
+          "title": "A likelihood describes measurements given a candidate state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6251",
+          "order": 4,
+          "title": "Calibrate encoder scale and zero position",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6252",
+          "order": 5,
+          "title": "Calibrate inertial sensor bias in a stationary setup",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6253",
+          "order": 6,
+          "title": "Estimate camera-to-robot extrinsic transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6254",
+          "order": 7,
+          "title": "Align sensor clocks before combining measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6255",
+          "order": 8,
+          "title": "Compensate known measurement delay in estimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6256",
+          "order": 9,
+          "title": "Detect inconsistent measurements using residuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6257",
+          "order": 10,
+          "title": "Represent measurement uncertainty with covariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6258",
+          "order": 11,
+          "title": "Validate calibration using independent reference motions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-474",
+      "order": 2,
+      "title": "Bayesian State Estimation",
+      "cards": [
+        {
+          "id": "IC-6259",
+          "order": 1,
+          "title": "A robot cannot directly observe its entire state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6260",
+          "order": 2,
+          "title": "Maintain a belief over possible states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6261",
+          "order": 3,
+          "title": "Prediction propagates belief through a motion model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6262",
+          "order": 4,
+          "title": "Correction incorporates new sensor evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6263",
+          "order": 5,
+          "title": "A Gaussian belief summarizes mean and covariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6264",
+          "order": 6,
+          "title": "Process noise accounts for uncertain dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6265",
+          "order": 7,
+          "title": "Measurement noise accounts for uncertain observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6266",
+          "order": 8,
+          "title": "The Kalman gain balances prediction and measurement uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6267",
+          "order": 9,
+          "title": "Walk through a scalar Kalman update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6268",
+          "order": 10,
+          "title": "Track uncertainty when measurements become unavailable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6269",
+          "order": 11,
+          "title": "Check estimator consistency against known reference states",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-475",
+      "order": 3,
+      "title": "Kalman Filters and Sensor Fusion",
+      "cards": [
+        {
+          "id": "IC-6270",
+          "order": 1,
+          "title": "A linear Kalman filter alternates prediction and correction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6271",
+          "order": 2,
+          "title": "State transition matrices propagate estimated motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6272",
+          "order": 3,
+          "title": "Covariance propagation accounts for uncertainty growth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6273",
+          "order": 4,
+          "title": "An observation matrix maps state estimates to sensor quantities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6274",
+          "order": 5,
+          "title": "Extended Kalman filtering linearizes nonlinear models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6275",
+          "order": 6,
+          "title": "Unscented filtering propagates selected representative points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6276",
+          "order": 7,
+          "title": "Fuse wheel odometry with angular-rate observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6277",
+          "order": 8,
+          "title": "Fuse position observations with inertial estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6278",
+          "order": 9,
+          "title": "Innovation gating can reject inconsistent measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6279",
+          "order": 10,
+          "title": "Sensor correlations can make naive fusion overconfident",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6280",
+          "order": 11,
+          "title": "Evaluate fusion against individual-sensor baselines",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-476",
+      "order": 4,
+      "title": "Robot Vision and Range Perception",
+      "cards": [
+        {
+          "id": "IC-6281",
+          "order": 1,
+          "title": "Project image observations into robot-relevant coordinate frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6282",
+          "order": 2,
+          "title": "Estimate the pose of a known fiducial target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6283",
+          "order": 3,
+          "title": "Use calibrated depth images to recover spatial points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6284",
+          "order": 4,
+          "title": "Convert range scans into obstacle observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6285",
+          "order": 5,
+          "title": "Remove invalid and out-of-range measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6286",
+          "order": 6,
+          "title": "Cluster point measurements into candidate objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6287",
+          "order": 7,
+          "title": "Estimate surface normals for geometric interaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6288",
+          "order": 8,
+          "title": "Use learned detectors to recognize task-relevant objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6289",
+          "order": 9,
+          "title": "Map detections into a shared spatial reference frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6290",
+          "order": 10,
+          "title": "Propagate localization uncertainty from noisy sensor inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6291",
+          "order": 11,
+          "title": "Evaluate perception under occlusion, reflection and changing light",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-477",
+      "order": 5,
+      "title": "Occupancy Mapping and Environment Representation",
+      "cards": [
+        {
+          "id": "IC-6292",
+          "order": 1,
+          "title": "A spatial map supports queries about free and occupied space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6293",
+          "order": 2,
+          "title": "An occupancy grid discretizes an environment into cells",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6294",
+          "order": 3,
+          "title": "A range ray supplies evidence of free space before its endpoint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6295",
+          "order": 4,
+          "title": "Sensor uncertainty makes cell occupancy probabilistic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6296",
+          "order": 5,
+          "title": "Log odds support efficient sequential occupancy updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6297",
+          "order": 6,
+          "title": "Unknown cells differ from observed free cells",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6298",
+          "order": 7,
+          "title": "Inflation accounts for the robot footprint and clearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6299",
+          "order": 8,
+          "title": "Voxel grids extend occupancy to three-dimensional space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6300",
+          "order": 9,
+          "title": "Cost maps represent preferences beyond binary obstacles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6301",
+          "order": 10,
+          "title": "Map resolution trades precision against memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6302",
+          "order": 11,
+          "title": "Evaluate map accuracy against known simulated geometry",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
