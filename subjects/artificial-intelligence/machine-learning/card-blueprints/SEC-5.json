@@ -1,0 +1,738 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-5",
+  "chapters": [
+    {
+      "chapterId": "CH-37",
+      "title": "Introduction to Regression",
+      "cards": [
+        {
+          "id": "IC-526",
+          "order": 1,
+          "title": "A continuous target defines a regression task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-527",
+          "order": 2,
+          "title": "Predictions as estimates rather than exact answers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-528",
+          "order": 3,
+          "title": "Conditional mean as a target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-529",
+          "order": 4,
+          "title": "Continuous versus count-valued outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-530",
+          "order": 5,
+          "title": "One feature versus many predictors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-531",
+          "order": 6,
+          "title": "Residuals reveal unexplained variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-532",
+          "order": 7,
+          "title": "A constant baseline for regression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-533",
+          "order": 8,
+          "title": "Match regression assumptions to the problem",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-38",
+      "title": "Simple Linear Regression",
+      "cards": [
+        {
+          "id": "IC-534",
+          "order": 1,
+          "title": "Plot paired input and output measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-535",
+          "order": 2,
+          "title": "A line approximates a continuous relationship",
+          "status": "planned"
+        },
+        {
+          "id": "IC-536",
+          "order": 3,
+          "title": "Slope describes change per unit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-537",
+          "order": 4,
+          "title": "Intercept describes the baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-538",
+          "order": 5,
+          "title": "Predict an unseen input using the line",
+          "status": "planned"
+        },
+        {
+          "id": "IC-539",
+          "order": 6,
+          "title": "Residuals as vertical distances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-540",
+          "order": 7,
+          "title": "Why signed residuals cancel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-541",
+          "order": 8,
+          "title": "Build a squared residual objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-542",
+          "order": 9,
+          "title": "Search possible slopes visually",
+          "status": "planned"
+        },
+        {
+          "id": "IC-543",
+          "order": 10,
+          "title": "Fit slope and intercept together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-544",
+          "order": 11,
+          "title": "Derive the least-squares slope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-545",
+          "order": 12,
+          "title": "Center data to interpret the intercept",
+          "status": "planned"
+        },
+        {
+          "id": "IC-546",
+          "order": 13,
+          "title": "Covariance connects slope to correlation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-547",
+          "order": 14,
+          "title": "Residuals sum to zero with an intercept",
+          "status": "planned"
+        },
+        {
+          "id": "IC-548",
+          "order": 15,
+          "title": "Gradient descent versus closed-form fitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-549",
+          "order": 16,
+          "title": "Inspect linearity in a residual plot",
+          "status": "planned"
+        },
+        {
+          "id": "IC-550",
+          "order": 17,
+          "title": "Heteroscedastic errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-551",
+          "order": 18,
+          "title": "Independent observations and correlated residuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-552",
+          "order": 19,
+          "title": "Outliers and leverage points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-553",
+          "order": 20,
+          "title": "Extrapolation beyond observed inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-554",
+          "order": 21,
+          "title": "Fit and evaluate a line in code",
+          "status": "planned"
+        },
+        {
+          "id": "IC-555",
+          "order": 22,
+          "title": "Distinguish prediction from causal explanation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-39",
+      "title": "Multiple Linear Regression",
+      "cards": [
+        {
+          "id": "IC-556",
+          "order": 1,
+          "title": "One predictor cannot capture all influences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-557",
+          "order": 2,
+          "title": "Represent each observation as a feature vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-558",
+          "order": 3,
+          "title": "Linear combination of multiple inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-559",
+          "order": 4,
+          "title": "A coefficient holds other inputs fixed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-560",
+          "order": 5,
+          "title": "A plane replaces a line in two dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-561",
+          "order": 6,
+          "title": "The design matrix organizes examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-562",
+          "order": 7,
+          "title": "Add an intercept column",
+          "status": "planned"
+        },
+        {
+          "id": "IC-563",
+          "order": 8,
+          "title": "Least squares in matrix form",
+          "status": "planned"
+        },
+        {
+          "id": "IC-564",
+          "order": 9,
+          "title": "Normal equations intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-565",
+          "order": 10,
+          "title": "Solve via QR or SVD",
+          "status": "planned"
+        },
+        {
+          "id": "IC-566",
+          "order": 11,
+          "title": "Perfect multicollinearity prevents unique coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-567",
+          "order": 12,
+          "title": "Correlated predictors destabilize estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-568",
+          "order": 13,
+          "title": "Feature scaling and coefficient comparability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-569",
+          "order": 14,
+          "title": "Categorical predictors with reference levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-570",
+          "order": 15,
+          "title": "Interaction terms change conditional slopes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-571",
+          "order": 16,
+          "title": "Residual diagnostics across features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-572",
+          "order": 17,
+          "title": "Compare nested predictor sets on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-573",
+          "order": 18,
+          "title": "Explain a multivariable prediction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-40",
+      "title": "Polynomial Regression",
+      "cards": [
+        {
+          "id": "IC-574",
+          "order": 1,
+          "title": "A straight line misses curved patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-575",
+          "order": 2,
+          "title": "Generate squared input features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-576",
+          "order": 3,
+          "title": "Higher powers add curvature",
+          "status": "planned"
+        },
+        {
+          "id": "IC-577",
+          "order": 4,
+          "title": "Polynomial regression remains linear in coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-578",
+          "order": 5,
+          "title": "Build a polynomial design matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-579",
+          "order": 6,
+          "title": "Intercept and coefficients of polynomial terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-580",
+          "order": 7,
+          "title": "Degree controls flexibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-581",
+          "order": 8,
+          "title": "Fit a quadratic to simulated data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-582",
+          "order": 9,
+          "title": "Center or scale powers for stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-583",
+          "order": 10,
+          "title": "Oscillation at high polynomial degrees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-584",
+          "order": 11,
+          "title": "Extrapolation becomes unstable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-585",
+          "order": 12,
+          "title": "Interactions between multiple features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-586",
+          "order": 13,
+          "title": "Choose degree with validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-587",
+          "order": 14,
+          "title": "Compare polynomial features against alternative nonlinear models",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-41",
+      "title": "Ridge Regression",
+      "cards": [
+        {
+          "id": "IC-588",
+          "order": 1,
+          "title": "Correlated predictors destabilize ordinary least squares",
+          "status": "planned"
+        },
+        {
+          "id": "IC-589",
+          "order": 2,
+          "title": "Add an L2 penalty to regression loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-590",
+          "order": 3,
+          "title": "The penalty constrains coefficient magnitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-591",
+          "order": 4,
+          "title": "Ridge objective in matrix form",
+          "status": "planned"
+        },
+        {
+          "id": "IC-592",
+          "order": 5,
+          "title": "Geometric circular constraint intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-593",
+          "order": 6,
+          "title": "Ridge makes the system invertible under positive penalty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-594",
+          "order": 7,
+          "title": "Shrinkage depends on eigen-directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-595",
+          "order": 8,
+          "title": "Standardize features before penalizing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-596",
+          "order": 9,
+          "title": "Trace coefficient paths as alpha increases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-597",
+          "order": 10,
+          "title": "Bias increases as variance decreases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-598",
+          "order": 11,
+          "title": "Fit ridge under multicollinearity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-599",
+          "order": 12,
+          "title": "Tune alpha with cross-validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-600",
+          "order": 13,
+          "title": "Ridge typically retains all predictors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-601",
+          "order": 14,
+          "title": "Compare ridge and ordinary least squares on test data",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-42",
+      "title": "Lasso Regression",
+      "cards": [
+        {
+          "id": "IC-602",
+          "order": 1,
+          "title": "Many candidate predictors may be unnecessary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-603",
+          "order": 2,
+          "title": "Add an L1 penalty to regression loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-604",
+          "order": 3,
+          "title": "Diamond-shaped constraint intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-605",
+          "order": 4,
+          "title": "Why corners produce exact zero coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-606",
+          "order": 5,
+          "title": "Soft thresholding in an orthogonal case",
+          "status": "planned"
+        },
+        {
+          "id": "IC-607",
+          "order": 6,
+          "title": "Coordinate descent intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-608",
+          "order": 7,
+          "title": "Lasso coefficient paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-609",
+          "order": 8,
+          "title": "Scale predictors for fair penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-610",
+          "order": 9,
+          "title": "Select penalty strength by validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-611",
+          "order": 10,
+          "title": "Correlated predictors compete for selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-612",
+          "order": 11,
+          "title": "Sparse models can be unstable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-613",
+          "order": 12,
+          "title": "Refit after selection with caution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-614",
+          "order": 13,
+          "title": "Evaluate sparsity versus prediction accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-615",
+          "order": 14,
+          "title": "Compare lasso and ridge under noisy features",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-43",
+      "title": "Elastic Net Regression",
+      "cards": [
+        {
+          "id": "IC-616",
+          "order": 1,
+          "title": "Lasso struggles with correlated groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-617",
+          "order": 2,
+          "title": "Ridge shrinks without selecting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-618",
+          "order": 3,
+          "title": "Combine L1 and L2 penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-619",
+          "order": 4,
+          "title": "Two settings control overall strength and mixing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-620",
+          "order": 5,
+          "title": "Elastic net constraint geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-621",
+          "order": 6,
+          "title": "Grouped predictor behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-622",
+          "order": 7,
+          "title": "Fit elastic net on correlated features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-623",
+          "order": 8,
+          "title": "Tune both settings within validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-624",
+          "order": 9,
+          "title": "Compare coefficient paths across penalty families",
+          "status": "planned"
+        },
+        {
+          "id": "IC-625",
+          "order": 10,
+          "title": "Decide when mixed regularization is useful",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-44",
+      "title": "Regression Evaluation Metrics",
+      "cards": [
+        {
+          "id": "IC-626",
+          "order": 1,
+          "title": "Absolute residual size as a metric",
+          "status": "planned"
+        },
+        {
+          "id": "IC-627",
+          "order": 2,
+          "title": "MAE in target units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-628",
+          "order": 3,
+          "title": "MSE emphasizes large errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-629",
+          "order": 4,
+          "title": "RMSE returns to target units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-630",
+          "order": 5,
+          "title": "Median absolute error resists extremes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-631",
+          "order": 6,
+          "title": "Percentage errors and near-zero targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-632",
+          "order": 7,
+          "title": "Symmetric percentage error limitations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-633",
+          "order": 8,
+          "title": "Relative errors against a baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-634",
+          "order": 9,
+          "title": "R-squared as improvement over a mean baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-635",
+          "order": 10,
+          "title": "Negative test R-squared",
+          "status": "planned"
+        },
+        {
+          "id": "IC-636",
+          "order": 11,
+          "title": "Adjusted R-squared and model size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-637",
+          "order": 12,
+          "title": "Residual distributions complement a single metric",
+          "status": "planned"
+        },
+        {
+          "id": "IC-638",
+          "order": 13,
+          "title": "Evaluate errors across target ranges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-639",
+          "order": 14,
+          "title": "Choose metrics by real prediction cost",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
