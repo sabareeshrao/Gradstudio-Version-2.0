@@ -1,0 +1,494 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-42",
+  "order": 5,
+  "title": "Language Understanding and Structured Prediction",
+  "chapters": [
+    {
+      "chapterId": "CH-301",
+      "order": 1,
+      "title": "Text Classification and Sentiment Analysis",
+      "cards": [
+        {
+          "id": "IC-4243",
+          "order": 1,
+          "title": "Turn document meaning into a defined label taxonomy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4244",
+          "order": 2,
+          "title": "Distinguish single-label and multilabel text classification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4245",
+          "order": 3,
+          "title": "Sentiment polarity differs from emotional intensity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4246",
+          "order": 4,
+          "title": "Aspect-based sentiment attaches opinions to particular targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4247",
+          "order": 5,
+          "title": "Negation reverses or modifies sentiment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4248",
+          "order": 6,
+          "title": "Sarcasm and irony undermine literal sentiment cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4249",
+          "order": 7,
+          "title": "Train a sparse lexical classification baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4250",
+          "order": 8,
+          "title": "Fine-tune a contextual encoder for sentence labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4251",
+          "order": 9,
+          "title": "Choose thresholds for rare multilabel categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4252",
+          "order": 10,
+          "title": "Calibrate probabilities for uncertain documents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4253",
+          "order": 11,
+          "title": "Evaluate classwise errors and domain shifts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4254",
+          "order": 12,
+          "title": "Inspect examples where context changes the prediction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-302",
+      "order": 2,
+      "title": "Part-of-Speech Tagging",
+      "cards": [
+        {
+          "id": "IC-4255",
+          "order": 1,
+          "title": "Assign a grammatical category to each word",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4256",
+          "order": 2,
+          "title": "Choose a tagset appropriate to the target language",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4257",
+          "order": 3,
+          "title": "A word can have different tags in different contexts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4258",
+          "order": 4,
+          "title": "Build training pairs from a tagged corpus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4259",
+          "order": 5,
+          "title": "Use lexical and neighboring-token features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4260",
+          "order": 6,
+          "title": "Compare HMM and CRF tagging with neural tagging",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4261",
+          "order": 7,
+          "title": "Align word-level labels to subword tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4262",
+          "order": 8,
+          "title": "Ignore nonlabel positions during training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4263",
+          "order": 9,
+          "title": "Recover word-level predictions from subword outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4264",
+          "order": 10,
+          "title": "Inspect confusion between related grammatical classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4265",
+          "order": 11,
+          "title": "Evaluate tagging accuracy on unfamiliar text",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-303",
+      "order": 3,
+      "title": "Named Entity Recognition",
+      "cards": [
+        {
+          "id": "IC-4266",
+          "order": 1,
+          "title": "Identify spans that refer to named entities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4267",
+          "order": 2,
+          "title": "An entity type differs from a unique entity identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4268",
+          "order": 3,
+          "title": "BIO tags represent boundaries and entity categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4269",
+          "order": 4,
+          "title": "Invalid tag transitions can create malformed spans",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4270",
+          "order": 5,
+          "title": "BIOES offers explicit single-token and end boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4271",
+          "order": 6,
+          "title": "Align character-offset annotations with tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4272",
+          "order": 7,
+          "title": "Resolve multiple subword predictions into one span",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4273",
+          "order": 8,
+          "title": "A CRF can enforce selected transition constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4274",
+          "order": 9,
+          "title": "Span-based models support alternative extraction formulations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4275",
+          "order": 10,
+          "title": "Nested entities challenge flat tagging schemes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4276",
+          "order": 11,
+          "title": "Evaluate exact span and entity-type precision and recall",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4277",
+          "order": 12,
+          "title": "Separate partial-boundary errors from type errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4278",
+          "order": 13,
+          "title": "Handle unknown entity types and out-of-domain terminology",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-304",
+      "order": 4,
+      "title": "Constituency and Dependency Parsing",
+      "cards": [
+        {
+          "id": "IC-4279",
+          "order": 1,
+          "title": "A constituency tree groups words into nested phrases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4280",
+          "order": 2,
+          "title": "A dependency tree links heads and dependents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4281",
+          "order": 3,
+          "title": "Grammar rules describe valid phrase expansions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4282",
+          "order": 4,
+          "title": "Chart parsing reuses intermediate span analyses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4283",
+          "order": 5,
+          "title": "CKY finds parses under a compatible context-free grammar",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4284",
+          "order": 6,
+          "title": "Probabilistic grammars score alternative trees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4285",
+          "order": 7,
+          "title": "Transition-based dependency parsers build arcs incrementally",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4286",
+          "order": 8,
+          "title": "Graph-based parsers score candidate head-dependent relations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4287",
+          "order": 9,
+          "title": "A valid dependency tree needs structural constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4288",
+          "order": 10,
+          "title": "Neural contextual features improve arc scoring",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4289",
+          "order": 11,
+          "title": "Unlabeled attachment evaluates predicted heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4290",
+          "order": 12,
+          "title": "Labeled attachment additionally evaluates relation types",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4291",
+          "order": 13,
+          "title": "Compare parse errors across sentence lengths",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-305",
+      "order": 5,
+      "title": "Semantic Role Labeling and Relation Extraction",
+      "cards": [
+        {
+          "id": "IC-4292",
+          "order": 1,
+          "title": "A predicate describes an event or relation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4293",
+          "order": 2,
+          "title": "Semantic roles identify participants in an event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4294",
+          "order": 3,
+          "title": "The same participant role can appear in different syntactic positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4295",
+          "order": 4,
+          "title": "Identify predicates and their argument spans",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4296",
+          "order": 5,
+          "title": "Distinguish core arguments from modifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4297",
+          "order": 6,
+          "title": "Relation extraction links two recognized entities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4298",
+          "order": 7,
+          "title": "Define relation direction and label semantics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4299",
+          "order": 8,
+          "title": "Classify candidate entity pairs from context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4300",
+          "order": 9,
+          "title": "Joint extraction predicts entities and relations together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4301",
+          "order": 10,
+          "title": "Distant supervision introduces noisy relation labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4302",
+          "order": 11,
+          "title": "Cross-sentence relations need broader context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4303",
+          "order": 12,
+          "title": "Evaluate exact entity-relation tuples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4304",
+          "order": 13,
+          "title": "Inspect role and relation errors caused by ambiguous references",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-306",
+      "order": 6,
+      "title": "Coreference, Entity Linking and Discourse",
+      "cards": [
+        {
+          "id": "IC-4305",
+          "order": 1,
+          "title": "Different expressions may refer to the same entity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4306",
+          "order": 2,
+          "title": "Detect candidate mentions in a document",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4307",
+          "order": 3,
+          "title": "Pronouns require antecedent resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4308",
+          "order": 4,
+          "title": "Cluster mentions that share a referent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4309",
+          "order": 5,
+          "title": "Agreement and context constrain coreference candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4310",
+          "order": 6,
+          "title": "Entity linking maps mentions to knowledge-base entries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4311",
+          "order": 7,
+          "title": "Candidate generation narrows possible entity identities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4312",
+          "order": 8,
+          "title": "Contextual ranking distinguishes ambiguous entity names",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4313",
+          "order": 9,
+          "title": "NIL entities lack a supported knowledge-base match",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4314",
+          "order": 10,
+          "title": "Discourse relations connect propositions across sentences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4315",
+          "order": 11,
+          "title": "Evaluate mention clustering and entity linking separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4316",
+          "order": 12,
+          "title": "Avoid forcing uncertain references into confident identities",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
