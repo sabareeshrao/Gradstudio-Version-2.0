@@ -1,0 +1,540 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-1",
+  "chapters": [
+    {
+      "chapterId": "CH-1",
+      "title": "Introduction to Machine Learning",
+      "cards": [
+        {
+          "id": "IC-1",
+          "order": 1,
+          "title": "The limitation of traditional programming",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2",
+          "order": 2,
+          "title": "Learning from experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3",
+          "order": 3,
+          "title": "Discovering patterns in data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4",
+          "order": 4,
+          "title": "Reversing traditional programming",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5",
+          "order": 5,
+          "title": "Where ML fits inside AI",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6",
+          "order": 6,
+          "title": "Converting the real world into data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-7",
+          "order": 7,
+          "title": "Features and labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-8",
+          "order": 8,
+          "title": "Discovering relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-9",
+          "order": 9,
+          "title": "The invention of a model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-10",
+          "order": 10,
+          "title": "Making predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-11",
+          "order": 11,
+          "title": "Learning from mistakes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-12",
+          "order": 12,
+          "title": "Training vs inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-13",
+          "order": 13,
+          "title": "Supervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-14",
+          "order": 14,
+          "title": "Unsupervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-15",
+          "order": 15,
+          "title": "Semi-supervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-16",
+          "order": 16,
+          "title": "Self-supervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-17",
+          "order": 17,
+          "title": "Reinforcement learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-18",
+          "order": 18,
+          "title": "Memorization vs generalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-19",
+          "order": 19,
+          "title": "Underfitting and overfitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-20",
+          "order": 20,
+          "title": "The complete machine learning lifecycle",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-2",
+      "title": "History and Evolution of Machine Learning",
+      "cards": [
+        {
+          "id": "IC-21",
+          "order": 1,
+          "title": "From statistical estimation to machine learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-22",
+          "order": 2,
+          "title": "Early neural models and the perceptron",
+          "status": "planned"
+        },
+        {
+          "id": "IC-23",
+          "order": 3,
+          "title": "Pattern recognition and nearest neighbors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-24",
+          "order": 4,
+          "title": "Decision trees and statistical learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-25",
+          "order": 5,
+          "title": "The kernel-method era",
+          "status": "planned"
+        },
+        {
+          "id": "IC-26",
+          "order": 6,
+          "title": "The ensemble revolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-27",
+          "order": 7,
+          "title": "Data and compute enable deep learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-28",
+          "order": 8,
+          "title": "Modern learning systems and their lineage",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-3",
+      "title": "Artificial Intelligence vs ML vs Deep Learning",
+      "cards": [
+        {
+          "id": "IC-29",
+          "order": 1,
+          "title": "AI beyond learned models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-30",
+          "order": 2,
+          "title": "Search and rules versus statistical learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-31",
+          "order": 3,
+          "title": "ML as a subset of AI",
+          "status": "planned"
+        },
+        {
+          "id": "IC-32",
+          "order": 4,
+          "title": "Deep architectures within ML",
+          "status": "planned"
+        },
+        {
+          "id": "IC-33",
+          "order": 5,
+          "title": "Choosing a paradigm for a task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-4",
+      "title": "Traditional Programming vs Machine Learning",
+      "cards": [
+        {
+          "id": "IC-34",
+          "order": 1,
+          "title": "When fixed rules are sufficient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-35",
+          "order": 2,
+          "title": "Rule explosion in spam filtering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-36",
+          "order": 3,
+          "title": "Rules versus learned decision boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-37",
+          "order": 4,
+          "title": "Human specification versus learned parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-38",
+          "order": 5,
+          "title": "Hybrid rule and model systems",
+          "status": "planned"
+        },
+        {
+          "id": "IC-39",
+          "order": 6,
+          "title": "Choosing rules or learning under changing data",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-5",
+      "title": "Types of Machine Learning",
+      "cards": [
+        {
+          "id": "IC-40",
+          "order": 1,
+          "title": "A taxonomy based on feedback signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-41",
+          "order": 2,
+          "title": "Labeled examples and prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-42",
+          "order": 3,
+          "title": "Numeric versus categorical targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-43",
+          "order": 4,
+          "title": "Learning structure without labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-44",
+          "order": 5,
+          "title": "Learning with scarce labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-45",
+          "order": 6,
+          "title": "Creating targets from raw data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-46",
+          "order": 7,
+          "title": "Rewards and delayed feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-47",
+          "order": 8,
+          "title": "Learning as new data arrives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-48",
+          "order": 9,
+          "title": "Combining learning paradigms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-49",
+          "order": 10,
+          "title": "Match the learning signal to the problem",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-6",
+      "title": "Anatomy of a Machine Learning Model",
+      "cards": [
+        {
+          "id": "IC-50",
+          "order": 1,
+          "title": "Input representation as a model contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-51",
+          "order": 2,
+          "title": "A model family defines possible functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-52",
+          "order": 3,
+          "title": "Parameters encode a learned relationship",
+          "status": "planned"
+        },
+        {
+          "id": "IC-53",
+          "order": 4,
+          "title": "Hyperparameters constrain the learning process",
+          "status": "planned"
+        },
+        {
+          "id": "IC-54",
+          "order": 5,
+          "title": "Forward computation produces predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-55",
+          "order": 6,
+          "title": "Scores versus probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-56",
+          "order": 7,
+          "title": "The objective defines desired behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-57",
+          "order": 8,
+          "title": "Optimization changes parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-58",
+          "order": 9,
+          "title": "Inductive bias restricts possible explanations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-59",
+          "order": 10,
+          "title": "Model capacity and expressiveness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-60",
+          "order": 11,
+          "title": "A fitted model as a reusable artifact",
+          "status": "planned"
+        },
+        {
+          "id": "IC-61",
+          "order": 12,
+          "title": "What a model cannot know from its inputs",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-7",
+      "title": "Training, Validation and Inference",
+      "cards": [
+        {
+          "id": "IC-62",
+          "order": 1,
+          "title": "From raw examples to training batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-63",
+          "order": 2,
+          "title": "Fitting parameters versus selecting settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-64",
+          "order": 3,
+          "title": "Validation as a feedback channel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-65",
+          "order": 4,
+          "title": "Keeping an untouched test set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-66",
+          "order": 5,
+          "title": "Data preprocessing at inference time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-67",
+          "order": 6,
+          "title": "Frozen parameter inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-68",
+          "order": 7,
+          "title": "Batch versus single-example inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-69",
+          "order": 8,
+          "title": "Training and serving resource asymmetry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-70",
+          "order": 9,
+          "title": "Train-serving skew",
+          "status": "planned"
+        },
+        {
+          "id": "IC-71",
+          "order": 10,
+          "title": "When to retrain rather than infer",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-8",
+      "title": "Machine Learning Lifecycle",
+      "cards": [
+        {
+          "id": "IC-72",
+          "order": 1,
+          "title": "Translate a business need into a target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-73",
+          "order": 2,
+          "title": "Set a measurable success criterion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-74",
+          "order": 3,
+          "title": "Establish a data contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-75",
+          "order": 4,
+          "title": "Audit data and labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-76",
+          "order": 5,
+          "title": "Build a simple baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-77",
+          "order": 6,
+          "title": "Evaluate on realistic unseen data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-78",
+          "order": 7,
+          "title": "Package the preprocessing and model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-79",
+          "order": 8,
+          "title": "Deploy with a fallback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-80",
+          "order": 9,
+          "title": "Monitor feedback and drift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-81",
+          "order": 10,
+          "title": "Decide whether iteration improved the system",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
