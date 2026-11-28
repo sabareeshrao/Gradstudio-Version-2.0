@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-74",
+  "order": 5,
+  "title": "Mobile Robotics and Localization",
+  "chapters": [
+    {
+      "chapterId": "CH-478",
+      "order": 1,
+      "title": "Wheeled Robot Kinematics",
+      "cards": [
+        {
+          "id": "IC-6303",
+          "order": 1,
+          "title": "A mobile robot pose describes position and orientation on a plane",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6304",
+          "order": 2,
+          "title": "Differential drive uses two independently driven wheels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6305",
+          "order": 3,
+          "title": "Equal wheel velocities produce straight movement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6306",
+          "order": 4,
+          "title": "Opposite wheel velocities produce in-place rotation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6307",
+          "order": 5,
+          "title": "Wheel speed difference determines angular velocity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6308",
+          "order": 6,
+          "title": "Integrate body-frame velocities to estimate planar motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6309",
+          "order": 7,
+          "title": "Ackermann steering imposes a turning-radius constraint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6310",
+          "order": 8,
+          "title": "Omnidirectional wheels enable selected lateral motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6311",
+          "order": 9,
+          "title": "Nonholonomic constraints restrict instantaneous motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6312",
+          "order": 10,
+          "title": "Wheel slip violates ideal rolling assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6313",
+          "order": 11,
+          "title": "Validate motion models using simulated reference trajectories",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-479",
+      "order": 2,
+      "title": "Odometry and Dead Reckoning",
+      "cards": [
+        {
+          "id": "IC-6314",
+          "order": 1,
+          "title": "Estimate motion from successive actuator or sensor measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6315",
+          "order": 2,
+          "title": "Convert encoder counts into wheel travel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6316",
+          "order": 3,
+          "title": "Integrate differential-drive increments into pose changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6317",
+          "order": 4,
+          "title": "Express local displacement in a global frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6318",
+          "order": 5,
+          "title": "Small wheel-radius errors accumulate over distance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6319",
+          "order": 6,
+          "title": "Heading error creates increasing lateral position error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6320",
+          "order": 7,
+          "title": "Inertial integration accumulates bias over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6321",
+          "order": 8,
+          "title": "Visual odometry estimates motion from image correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6322",
+          "order": 9,
+          "title": "Wheel and visual odometry fail under different conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6323",
+          "order": 10,
+          "title": "Compare accumulated drift against an external reference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6324",
+          "order": 11,
+          "title": "Recognize when absolute or loop-closure corrections are required",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-480",
+      "order": 3,
+      "title": "Localization in a Known Map",
+      "cards": [
+        {
+          "id": "IC-6325",
+          "order": 1,
+          "title": "A map provides a reference against which observations can be compared",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6326",
+          "order": 2,
+          "title": "A motion model predicts a new pose distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6327",
+          "order": 3,
+          "title": "A sensor model scores observations at a candidate pose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6328",
+          "order": 4,
+          "title": "Grid localization distributes belief across discrete poses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6329",
+          "order": 5,
+          "title": "Particle filtering represents a belief with weighted samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6330",
+          "order": 6,
+          "title": "Resampling concentrates particles around supported hypotheses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6331",
+          "order": 7,
+          "title": "Particle diversity can collapse under repeated resampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6332",
+          "order": 8,
+          "title": "Monte Carlo localization handles multiple pose hypotheses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6333",
+          "order": 9,
+          "title": "Global localization begins without a reliable initial pose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6334",
+          "order": 10,
+          "title": "Kidnapped-robot scenarios test recovery from incorrect pose estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6335",
+          "order": 11,
+          "title": "Evaluate pose error and recovery time in controlled simulations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-481",
+      "order": 4,
+      "title": "Simultaneous Localization and Mapping",
+      "cards": [
+        {
+          "id": "IC-6336",
+          "order": 1,
+          "title": "A robot may need to estimate its pose while building its map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6337",
+          "order": 2,
+          "title": "Pose errors can distort newly mapped observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6338",
+          "order": 3,
+          "title": "A landmark observation constrains both map and robot state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6339",
+          "order": 4,
+          "title": "EKF SLAM jointly estimates poses and landmark uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6340",
+          "order": 5,
+          "title": "Particle-based SLAM represents alternative trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6341",
+          "order": 6,
+          "title": "Graph SLAM stores pose and observation constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6342",
+          "order": 7,
+          "title": "Scan matching estimates relative motion from range observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6343",
+          "order": 8,
+          "title": "Loop closure connects observations of previously visited regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6344",
+          "order": 9,
+          "title": "Incorrect loop closures can corrupt an entire map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6345",
+          "order": 10,
+          "title": "Optimize a pose graph to distribute accumulated error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6346",
+          "order": 11,
+          "title": "Assess trajectory accuracy and map consistency independently",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-482",
+      "order": 5,
+      "title": "Navigation Architecture and Recovery",
+      "cards": [
+        {
+          "id": "IC-6347",
+          "order": 1,
+          "title": "Navigation turns a destination into feasible motion commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6348",
+          "order": 2,
+          "title": "A localization component maintains the current pose estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6349",
+          "order": 3,
+          "title": "A global planner proposes a route across a map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6350",
+          "order": 4,
+          "title": "A local controller follows a route using current obstacles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6351",
+          "order": 5,
+          "title": "Cost maps combine geometry and traversability information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6352",
+          "order": 6,
+          "title": "A recovery behavior addresses selected navigation failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6353",
+          "order": 7,
+          "title": "Replanning responds to changed environmental observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6354",
+          "order": 8,
+          "title": "Localization loss should suspend ordinary autonomous motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6355",
+          "order": 9,
+          "title": "Progress monitoring detects a robot that is not approaching its goal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6356",
+          "order": 10,
+          "title": "Use conservative speed and clearance limits in shared spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6357",
+          "order": 11,
+          "title": "Test navigation recovery without exposing people to uncontrolled motion",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
