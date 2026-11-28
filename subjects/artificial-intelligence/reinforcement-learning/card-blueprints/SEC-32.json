@@ -1,0 +1,476 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-32",
+  "order": 5,
+  "title": "Function Approximation and Deep Q-Learning",
+  "chapters": [
+    {
+      "chapterId": "CH-241",
+      "order": 1,
+      "title": "Value Function Approximation",
+      "cards": [
+        {
+          "id": "IC-3526",
+          "order": 1,
+          "title": "A value table cannot cover enormous state spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3527",
+          "order": 2,
+          "title": "Represent states through reusable features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3528",
+          "order": 3,
+          "title": "Approximate value with a parameterized function",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3529",
+          "order": 4,
+          "title": "Linear value approximation computes a weighted feature sum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3530",
+          "order": 5,
+          "title": "Update weights using a sampled value target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3531",
+          "order": 6,
+          "title": "Semi-gradient methods treat the bootstrap target as fixed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3532",
+          "order": 7,
+          "title": "Generalization transfers learning to similar states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3533",
+          "order": 8,
+          "title": "Tile coding creates overlapping local features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3534",
+          "order": 9,
+          "title": "Neural networks learn nonlinear state representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3535",
+          "order": 10,
+          "title": "Approximation can erase important state distinctions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3536",
+          "order": 11,
+          "title": "Evaluate approximation error beyond training states",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-242",
+      "order": 2,
+      "title": "Instability and the Deadly Triad",
+      "cards": [
+        {
+          "id": "IC-3537",
+          "order": 1,
+          "title": "Function approximation shares parameters across states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3538",
+          "order": 2,
+          "title": "Bootstrapping uses a moving estimated target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3539",
+          "order": 3,
+          "title": "Off-policy experience follows a different action distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3540",
+          "order": 4,
+          "title": "Combining all three can cause unstable updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3541",
+          "order": 5,
+          "title": "Baird's counterexample illustrates divergence in linear settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3542",
+          "order": 6,
+          "title": "Distribution mismatch changes which errors dominate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3543",
+          "order": 7,
+          "title": "Target networks slow target movement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3544",
+          "order": 8,
+          "title": "Replay buffers alter update sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3545",
+          "order": 9,
+          "title": "Gradient-TD methods address selected off-policy settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3546",
+          "order": 10,
+          "title": "Monitor value magnitude and TD error for divergence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3547",
+          "order": 11,
+          "title": "Stability interventions are not universal convergence guarantees",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-243",
+      "order": 3,
+      "title": "Deep Q-Networks",
+      "cards": [
+        {
+          "id": "IC-3548",
+          "order": 1,
+          "title": "Replace a Q-table with a neural network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3549",
+          "order": 2,
+          "title": "Predict one action value for each discrete action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3550",
+          "order": 3,
+          "title": "Preprocess observations into model-ready tensors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3551",
+          "order": 4,
+          "title": "Select an action using epsilon-greedy Q-values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3552",
+          "order": 5,
+          "title": "Record transitions during interaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3553",
+          "order": 6,
+          "title": "Form a Bellman target using a separate target network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3554",
+          "order": 7,
+          "title": "Mask bootstrap values at true terminal states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3555",
+          "order": 8,
+          "title": "Gather the predicted value of the chosen action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3556",
+          "order": 9,
+          "title": "Minimize a squared or Huber TD loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3557",
+          "order": 10,
+          "title": "Backpropagate through the online network only",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3558",
+          "order": 11,
+          "title": "Synchronize target weights periodically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3559",
+          "order": 12,
+          "title": "Trace one complete DQN training iteration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3560",
+          "order": 13,
+          "title": "Evaluate a DQN policy without unnecessary exploration",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-244",
+      "order": 4,
+      "title": "Experience Replay and Target Networks",
+      "cards": [
+        {
+          "id": "IC-3561",
+          "order": 1,
+          "title": "Sequential observations are strongly correlated",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3562",
+          "order": 2,
+          "title": "Store transitions in a bounded replay buffer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3563",
+          "order": 3,
+          "title": "Uniform sampling mixes experiences from different times",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3564",
+          "order": 4,
+          "title": "A warmup period fills the buffer before learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3565",
+          "order": 5,
+          "title": "Replay capacity trades diversity against recency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3566",
+          "order": 6,
+          "title": "Sampling without fresh interaction improves data reuse",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3567",
+          "order": 7,
+          "title": "Prioritized replay emphasizes large TD errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3568",
+          "order": 8,
+          "title": "Importance weights correct prioritized sampling bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3569",
+          "order": 9,
+          "title": "Update priorities after a learning step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3570",
+          "order": 10,
+          "title": "Hard target updates periodically copy parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3571",
+          "order": 11,
+          "title": "Polyak averaging slowly moves target parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3572",
+          "order": 12,
+          "title": "Replay ratios affect sample and compute efficiency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3573",
+          "order": 13,
+          "title": "Test stability across buffer and target-update settings",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-245",
+      "order": 5,
+      "title": "DQN Improvements",
+      "cards": [
+        {
+          "id": "IC-3574",
+          "order": 1,
+          "title": "Noisy maximum targets inflate action values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3575",
+          "order": 2,
+          "title": "Double DQN chooses with the online network and evaluates with the target network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3576",
+          "order": 3,
+          "title": "Dueling networks separate state value from action advantage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3577",
+          "order": 4,
+          "title": "Center advantages to identify the dueling decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3578",
+          "order": 5,
+          "title": "Multi-step DQN targets propagate rewards faster",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3579",
+          "order": 6,
+          "title": "Distributional DQN predicts a return distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3580",
+          "order": 7,
+          "title": "Noisy networks learn parameterized exploration noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3581",
+          "order": 8,
+          "title": "Combine compatible improvements in Rainbow-style agents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3582",
+          "order": 9,
+          "title": "Separate architecture changes from training-budget changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3583",
+          "order": 10,
+          "title": "Compare each improvement through a controlled ablation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3584",
+          "order": 11,
+          "title": "Recognize environments where DQN remains a poor fit",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-246",
+      "order": 6,
+      "title": "Distributional Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3585",
+          "order": 1,
+          "title": "Expected return hides the variability of future outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3586",
+          "order": 2,
+          "title": "Represent the random return rather than only its mean",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3587",
+          "order": 3,
+          "title": "A distributional Bellman target shifts and scales a return distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3588",
+          "order": 4,
+          "title": "Categorical distributional RL uses fixed support atoms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3589",
+          "order": 5,
+          "title": "Project shifted probability mass onto the fixed support",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3590",
+          "order": 6,
+          "title": "Quantile methods learn return locations at fixed probability levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3591",
+          "order": 7,
+          "title": "Quantile regression uses asymmetric error penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3592",
+          "order": 8,
+          "title": "Quantile Huber loss smooths the objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3593",
+          "order": 9,
+          "title": "Implicit quantile networks sample quantile fractions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3594",
+          "order": 10,
+          "title": "Distributional predictions may support risk-sensitive decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3595",
+          "order": 11,
+          "title": "A return distribution is not automatically a calibrated uncertainty estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3596",
+          "order": 12,
+          "title": "Compare mean and tail-return estimates",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
