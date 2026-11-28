@@ -1,0 +1,558 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-11",
+  "chapters": [
+    {
+      "chapterId": "CH-87",
+      "title": "Semi-Supervised Learning",
+      "cards": [
+        {
+          "id": "IC-1368",
+          "order": 1,
+          "title": "Labels can be expensive while unlabeled data is abundant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1369",
+          "order": 2,
+          "title": "Unlabeled geometry can reveal decision structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1370",
+          "order": 3,
+          "title": "Cluster assumption for semi-supervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1371",
+          "order": 4,
+          "title": "Low-density separation assumption",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1372",
+          "order": 5,
+          "title": "Pseudo-label high-confidence examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1373",
+          "order": 6,
+          "title": "Confidence thresholds trade coverage for label quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1374",
+          "order": 7,
+          "title": "Iteratively train on pseudo-labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1375",
+          "order": 8,
+          "title": "Confirmation bias from incorrect pseudo-labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1376",
+          "order": 9,
+          "title": "Consistency under input perturbations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1377",
+          "order": 10,
+          "title": "Graph-based label propagation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1378",
+          "order": 11,
+          "title": "Evaluate benefit against labeled-only training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1379",
+          "order": 12,
+          "title": "When unlabeled data from another distribution hurts",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-88",
+      "title": "Self-Supervised Learning",
+      "cards": [
+        {
+          "id": "IC-1380",
+          "order": 1,
+          "title": "Create a training target from the input itself",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1381",
+          "order": 2,
+          "title": "Predict held-out parts of a sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1382",
+          "order": 3,
+          "title": "Predict the next token from earlier context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1383",
+          "order": 4,
+          "title": "Mask and reconstruct input features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1384",
+          "order": 5,
+          "title": "Learn invariance through multiple views",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1385",
+          "order": 6,
+          "title": "Contrastive positive pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1386",
+          "order": 7,
+          "title": "Negative examples and representation collapse",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1387",
+          "order": 8,
+          "title": "Noncontrastive learning intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1388",
+          "order": 9,
+          "title": "Data augmentation defines acceptable invariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1389",
+          "order": 10,
+          "title": "Pretrain a reusable encoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1390",
+          "order": 11,
+          "title": "Fine-tune on downstream labeled examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1391",
+          "order": 12,
+          "title": "Linear probes evaluate learned representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1392",
+          "order": 13,
+          "title": "Avoid benchmark contamination during pretraining",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1393",
+          "order": 14,
+          "title": "Compare self-supervised representations with supervised baselines",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-89",
+      "title": "Active Learning",
+      "cards": [
+        {
+          "id": "IC-1394",
+          "order": 1,
+          "title": "Not every unlabeled observation is equally valuable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1395",
+          "order": 2,
+          "title": "A labeling budget constrains learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1396",
+          "order": 3,
+          "title": "Start with a small labeled seed set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1397",
+          "order": 4,
+          "title": "Predict scores on unlabeled candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1398",
+          "order": 5,
+          "title": "Uncertainty sampling selects ambiguous examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1399",
+          "order": 6,
+          "title": "Entropy-based acquisition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1400",
+          "order": 7,
+          "title": "Margin-based acquisition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1401",
+          "order": 8,
+          "title": "Query by committee",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1402",
+          "order": 9,
+          "title": "Expected model change intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1403",
+          "order": 10,
+          "title": "Diversity sampling avoids redundant queries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1404",
+          "order": 11,
+          "title": "Batch acquisition for parallel labeling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1405",
+          "order": 12,
+          "title": "Annotator disagreement and label quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1406",
+          "order": 13,
+          "title": "Evaluate learning curves against random acquisition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1407",
+          "order": 14,
+          "title": "Stop querying when marginal gain falls below cost",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-90",
+      "title": "Transfer Learning",
+      "cards": [
+        {
+          "id": "IC-1408",
+          "order": 1,
+          "title": "Knowledge from one task can help another",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1409",
+          "order": 2,
+          "title": "Distinguish source and target tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1410",
+          "order": 3,
+          "title": "Reusable representations versus task-specific heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1411",
+          "order": 4,
+          "title": "Choose a pretrained source model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1412",
+          "order": 5,
+          "title": "Freeze the learned representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1413",
+          "order": 6,
+          "title": "Train a new prediction head",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1414",
+          "order": 7,
+          "title": "Fine-tune selected layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1415",
+          "order": 8,
+          "title": "Fine-tune the full model cautiously",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1416",
+          "order": 9,
+          "title": "Different learning rates for reused and new parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1417",
+          "order": 10,
+          "title": "Domain mismatch limits transfer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1418",
+          "order": 11,
+          "title": "Negative transfer can hurt target performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1419",
+          "order": 12,
+          "title": "Adapt with limited target labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1420",
+          "order": 13,
+          "title": "Validate against a model trained from scratch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1421",
+          "order": 14,
+          "title": "Select adaptation strategy based on data and compute",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-91",
+      "title": "Online and Incremental Learning",
+      "cards": [
+        {
+          "id": "IC-1422",
+          "order": 1,
+          "title": "New observations arrive after an initial training run",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1423",
+          "order": 2,
+          "title": "Batch retraining versus incremental updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1424",
+          "order": 3,
+          "title": "Update a model using one new example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1425",
+          "order": 4,
+          "title": "Sufficient statistics support incremental estimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1426",
+          "order": 5,
+          "title": "Partial-fit interfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1427",
+          "order": 6,
+          "title": "Streaming preprocessing statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1428",
+          "order": 7,
+          "title": "Fixed-size and sliding-window learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1429",
+          "order": 8,
+          "title": "Recency weighting for changing data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1430",
+          "order": 9,
+          "title": "Concept drift changes input-target relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1431",
+          "order": 10,
+          "title": "Delayed labels complicate updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1432",
+          "order": 11,
+          "title": "Prequential evaluation tests before updating",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1433",
+          "order": 12,
+          "title": "Catastrophic forgetting of earlier patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1434",
+          "order": 13,
+          "title": "Replay representative historical examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1435",
+          "order": 14,
+          "title": "Monitor stability of incremental updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1436",
+          "order": 15,
+          "title": "Recover a known-good model after a bad update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1437",
+          "order": 16,
+          "title": "Choose incremental learning versus periodic retraining",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-92",
+      "title": "Reinforcement Learning Foundations",
+      "cards": [
+        {
+          "id": "IC-1438",
+          "order": 1,
+          "title": "Learning decisions requires interaction rather than static labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1439",
+          "order": 2,
+          "title": "An environment defines possible situations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1440",
+          "order": 3,
+          "title": "State summarizes relevant information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1441",
+          "order": 4,
+          "title": "Actions change the environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1442",
+          "order": 5,
+          "title": "Rewards evaluate immediate consequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1443",
+          "order": 6,
+          "title": "Transitions connect states over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1444",
+          "order": 7,
+          "title": "An episode collects a sequence of interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1445",
+          "order": 8,
+          "title": "A policy chooses actions from states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1446",
+          "order": 9,
+          "title": "Discounted return values future rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1447",
+          "order": 10,
+          "title": "Explore unknown actions versus exploit known rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1448",
+          "order": 11,
+          "title": "State values estimate expected return",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1449",
+          "order": 12,
+          "title": "Action values compare choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1450",
+          "order": 13,
+          "title": "A Markov decision process organizes the problem",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1451",
+          "order": 14,
+          "title": "Temporal credit assignment connects earlier actions to later rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1452",
+          "order": 15,
+          "title": "Q-learning intuition from a tiny grid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1453",
+          "order": 16,
+          "title": "Evaluate a policy under repeated episodes",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
