@@ -1,0 +1,367 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-59",
+  "order": 1,
+  "title": "Acoustics and Digital Audio Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-402",
+      "order": 1,
+      "title": "Introduction to Speech and Audio AI",
+      "cards": [
+        {
+          "id": "IC-5448",
+          "order": 1,
+          "title": "Why hearing is more than recording sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5449",
+          "order": 2,
+          "title": "Sound carries events, words and musical structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5450",
+          "order": 3,
+          "title": "Convert air pressure changes into numerical signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5451",
+          "order": 4,
+          "title": "Speech recognition maps audio to linguistic units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5452",
+          "order": 5,
+          "title": "Speech synthesis turns linguistic content into sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5453",
+          "order": 6,
+          "title": "Audio classification identifies acoustic events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5454",
+          "order": 7,
+          "title": "Source separation isolates overlapping signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5455",
+          "order": 8,
+          "title": "Audio enhancement recovers usable observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5456",
+          "order": 9,
+          "title": "Generation creates new audio from learned distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5457",
+          "order": 10,
+          "title": "Choose a task from the required audio output",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-403",
+      "order": 2,
+      "title": "Sound Waves and Acoustic Properties",
+      "cards": [
+        {
+          "id": "IC-5458",
+          "order": 1,
+          "title": "Vibrating objects create pressure variations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5459",
+          "order": 2,
+          "title": "Amplitude measures the size of a pressure variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5460",
+          "order": 3,
+          "title": "Frequency counts oscillations per second",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5461",
+          "order": 4,
+          "title": "Wavelength connects frequency to propagation speed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5462",
+          "order": 5,
+          "title": "Phase describes relative positions within oscillations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5463",
+          "order": 6,
+          "title": "Superposition combines simultaneous waves",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5464",
+          "order": 7,
+          "title": "Harmonics are integer multiples of a fundamental",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5465",
+          "order": 8,
+          "title": "Timbre distinguishes sounds with similar pitch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5466",
+          "order": 9,
+          "title": "Decibels express logarithmic ratios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5467",
+          "order": 10,
+          "title": "Distance and absorption change recorded levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5468",
+          "order": 11,
+          "title": "Reverberation extends sound beyond its direct arrival",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-404",
+      "order": 3,
+      "title": "Digital Sampling and Quantization",
+      "cards": [
+        {
+          "id": "IC-5469",
+          "order": 1,
+          "title": "A microphone converts acoustic pressure into an electrical signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5470",
+          "order": 2,
+          "title": "Sampling measures a signal at discrete times",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5471",
+          "order": 3,
+          "title": "Sample rate controls the representable frequency range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5472",
+          "order": 4,
+          "title": "The Nyquist condition constrains bandlimited sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5473",
+          "order": 5,
+          "title": "Aliasing makes high frequencies appear as lower ones",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5474",
+          "order": 6,
+          "title": "Antialias filtering removes incompatible frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5475",
+          "order": 7,
+          "title": "Quantization maps amplitude into discrete levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5476",
+          "order": 8,
+          "title": "Bit depth trades storage for quantization precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5477",
+          "order": 9,
+          "title": "Clipping loses peaks outside the supported amplitude range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5478",
+          "order": 10,
+          "title": "PCM stores sequential amplitude samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5479",
+          "order": 11,
+          "title": "Resampling requires filtering as well as rate conversion",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-405",
+      "order": 4,
+      "title": "Audio Channels, Formats and Time",
+      "cards": [
+        {
+          "id": "IC-5480",
+          "order": 1,
+          "title": "Mono records one signal channel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5481",
+          "order": 2,
+          "title": "Stereo records two related channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5482",
+          "order": 3,
+          "title": "Channel order matters for multichannel audio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5483",
+          "order": 4,
+          "title": "Interleaved samples differ from planar storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5484",
+          "order": 5,
+          "title": "Sample count and sample rate determine duration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5485",
+          "order": 6,
+          "title": "Audio timestamps preserve synchronization with other streams",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5486",
+          "order": 7,
+          "title": "WAV containers commonly store uncompressed PCM",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5487",
+          "order": 8,
+          "title": "FLAC compresses audio without losing sample information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5488",
+          "order": 9,
+          "title": "Lossy codecs discard selected acoustic information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5489",
+          "order": 10,
+          "title": "Codec delay can shift decoded alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5490",
+          "order": 11,
+          "title": "Inspect metadata and actual decoded signal before processing",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-406",
+      "order": 5,
+      "title": "Human Hearing and Speech Production",
+      "cards": [
+        {
+          "id": "IC-5491",
+          "order": 1,
+          "title": "Airflow and vocal-fold vibration produce voiced speech",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5492",
+          "order": 2,
+          "title": "Unvoiced sounds arise without periodic vocal-fold vibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5493",
+          "order": 3,
+          "title": "The vocal tract shapes the source spectrum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5494",
+          "order": 4,
+          "title": "Formants reveal resonant frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5495",
+          "order": 5,
+          "title": "Phonemes distinguish meaningful sound categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5496",
+          "order": 6,
+          "title": "Coarticulation changes sounds according to neighboring sounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5497",
+          "order": 7,
+          "title": "Pitch relates to perceived fundamental frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5498",
+          "order": 8,
+          "title": "Loudness depends on frequency and level",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5499",
+          "order": 9,
+          "title": "Auditory masking makes some sounds harder to hear",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5500",
+          "order": 10,
+          "title": "Prosody conveys rhythm, stress and intonation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5501",
+          "order": 11,
+          "title": "Perceptual similarity differs from sample-level similarity",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
