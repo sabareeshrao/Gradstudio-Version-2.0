@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-12",
+  "domainId": "DOM-AI",
+  "slug": "probabilistic-ai",
+  "title": "Probabilistic AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs.",
+  "totals": {
+    "sections": 15,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-132",
+      "order": 1,
+      "title": "Uncertainty and Probabilistic AI Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-133",
+      "order": 2,
+      "title": "Random Variables, Distributions and Conditional Independence",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-134",
+      "order": 3,
+      "title": "Bayesian Inference and Belief Updating",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-135",
+      "order": 4,
+      "title": "Probabilistic Graphical Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-136",
+      "order": 5,
+      "title": "Bayesian Networks and Causal Structure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-137",
+      "order": 6,
+      "title": "Markov Random Fields and Factor Graphs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-138",
+      "order": 7,
+      "title": "Exact Inference and Variable Elimination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-139",
+      "order": 8,
+      "title": "Approximate Inference and Monte Carlo Sampling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-140",
+      "order": 9,
+      "title": "Variational Inference and Probabilistic Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-141",
+      "order": 10,
+      "title": "Sequential Probabilistic Models and Filtering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-142",
+      "order": 11,
+      "title": "Probabilistic Programming and Generative Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-143",
+      "order": 12,
+      "title": "Decision Theory, Utility and Risk",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-144",
+      "order": 13,
+      "title": "Causal Inference and Intervention Reasoning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-145",
+      "order": 14,
+      "title": "Calibration, Uncertainty Evaluation and Model Checking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-146",
+      "order": 15,
+      "title": "End-to-End Probabilistic AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
