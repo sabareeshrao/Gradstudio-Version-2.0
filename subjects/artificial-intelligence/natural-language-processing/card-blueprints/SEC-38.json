@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-38",
+  "order": 1,
+  "title": "Language and NLP Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-277",
+      "order": 1,
+      "title": "Introduction to Natural Language Processing",
+      "cards": [
+        {
+          "id": "IC-3957",
+          "order": 1,
+          "title": "Why human language is difficult for computers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3958",
+          "order": 2,
+          "title": "Text as an observable signal of meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3959",
+          "order": 3,
+          "title": "From handcrafted language rules to statistical models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3960",
+          "order": 4,
+          "title": "Learning representations from language data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3961",
+          "order": 5,
+          "title": "Language understanding versus language generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3962",
+          "order": 6,
+          "title": "The difference between syntax and semantics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3963",
+          "order": 7,
+          "title": "Context resolves ambiguous words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3964",
+          "order": 8,
+          "title": "Language tasks at token, sentence and document levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3965",
+          "order": 9,
+          "title": "A complete NLP processing pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3966",
+          "order": 10,
+          "title": "When simple text rules beat complex models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3967",
+          "order": 11,
+          "title": "How NLP connects to other AI disciplines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3968",
+          "order": 12,
+          "title": "Evaluate language systems on real user needs",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-278",
+      "order": 2,
+      "title": "Linguistic Units and Morphology",
+      "cards": [
+        {
+          "id": "IC-3969",
+          "order": 1,
+          "title": "Characters form writing systems",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3970",
+          "order": 2,
+          "title": "Graphemes differ from Unicode code points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3971",
+          "order": 3,
+          "title": "Words are not equally defined across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3972",
+          "order": 4,
+          "title": "Morphemes carry pieces of lexical and grammatical meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3973",
+          "order": 5,
+          "title": "Inflection changes grammatical form",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3974",
+          "order": 6,
+          "title": "Derivation creates related words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3975",
+          "order": 7,
+          "title": "Compounding combines lexical units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3976",
+          "order": 8,
+          "title": "Lemmas represent dictionary forms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3977",
+          "order": 9,
+          "title": "Agglutinative languages produce many surface forms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3978",
+          "order": 10,
+          "title": "Morphological ambiguity affects analysis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3979",
+          "order": 11,
+          "title": "Choose a representation suited to the language",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-279",
+      "order": 3,
+      "title": "Syntax and Grammatical Structure",
+      "cards": [
+        {
+          "id": "IC-3980",
+          "order": 1,
+          "title": "Words play different grammatical roles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3981",
+          "order": 2,
+          "title": "Parts of speech organize lexical categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3982",
+          "order": 3,
+          "title": "Phrases group related words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3983",
+          "order": 4,
+          "title": "Constituency represents nested phrase structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3984",
+          "order": 5,
+          "title": "Dependencies represent relations between words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3985",
+          "order": 6,
+          "title": "Word order affects sentence interpretation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3986",
+          "order": 7,
+          "title": "Agreement constrains grammatical combinations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3987",
+          "order": 8,
+          "title": "Grammatical ambiguity permits multiple parses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3988",
+          "order": 9,
+          "title": "Long-distance dependencies connect distant words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3989",
+          "order": 10,
+          "title": "Compare structural analysis across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3990",
+          "order": 11,
+          "title": "Use syntactic structure as a task-specific signal",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-280",
+      "order": 4,
+      "title": "Semantics and Pragmatics",
+      "cards": [
+        {
+          "id": "IC-3991",
+          "order": 1,
+          "title": "A word can express multiple senses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3992",
+          "order": 2,
+          "title": "Synonymy and antonymy organize lexical meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3993",
+          "order": 3,
+          "title": "Hyponymy relates concepts by specificity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3994",
+          "order": 4,
+          "title": "Compositional meaning depends on word combinations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3995",
+          "order": 5,
+          "title": "Negation changes truth conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3996",
+          "order": 6,
+          "title": "Quantifiers change interpretation scope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3997",
+          "order": 7,
+          "title": "Reference links expressions to entities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3998",
+          "order": 8,
+          "title": "Pragmatic implications go beyond literal meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3999",
+          "order": 9,
+          "title": "Conversational context changes intended meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4000",
+          "order": 10,
+          "title": "World knowledge supports language interpretation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4001",
+          "order": 11,
+          "title": "Distinguish semantic similarity from logical entailment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4002",
+          "order": 12,
+          "title": "Identify meaning that cannot be recovered from isolated text",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-281",
+      "order": 5,
+      "title": "Language Corpora and Annotation",
+      "cards": [
+        {
+          "id": "IC-4003",
+          "order": 1,
+          "title": "A corpus is a selected collection of language observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4004",
+          "order": 2,
+          "title": "Sampling determines which language varieties are represented",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4005",
+          "order": 3,
+          "title": "Documents carry provenance and contextual metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4006",
+          "order": 4,
+          "title": "Define the unit of annotation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4007",
+          "order": 5,
+          "title": "Write an annotation guideline with positive and negative examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4008",
+          "order": 6,
+          "title": "Annotator disagreement reveals ambiguity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4009",
+          "order": 7,
+          "title": "Measure agreement beyond raw matching",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4010",
+          "order": 8,
+          "title": "Adjudicate disagreements consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4011",
+          "order": 9,
+          "title": "Distinguish gold labels from weak labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4012",
+          "order": 10,
+          "title": "Record licensing and consent constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4013",
+          "order": 11,
+          "title": "Version corpus and annotation changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4014",
+          "order": 12,
+          "title": "Audit coverage and label quality before training",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-282",
+      "order": 6,
+      "title": "NLP Task Taxonomy and Baselines",
+      "cards": [
+        {
+          "id": "IC-4015",
+          "order": 1,
+          "title": "Categorize a document using a label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4016",
+          "order": 2,
+          "title": "Tag individual tokens with structured labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4017",
+          "order": 3,
+          "title": "Extract spans and relations from text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4018",
+          "order": 4,
+          "title": "Rank documents against a query",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4019",
+          "order": 5,
+          "title": "Predict whether two texts have a specified relationship",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4020",
+          "order": 6,
+          "title": "Transform a source text into a target text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4021",
+          "order": 7,
+          "title": "Generate a response under explicit constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4022",
+          "order": 8,
+          "title": "Combine retrieval and extraction in question answering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4023",
+          "order": 9,
+          "title": "Select input and output contracts for a task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4024",
+          "order": 10,
+          "title": "Construct a transparent heuristic baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4025",
+          "order": 11,
+          "title": "Choose task metrics before selecting a model",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
