@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-34",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "typescript",
+  "title": "TypeScript",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-517",
+      "order": 1,
+      "title": "TypeScript Foundations and JavaScript Interoperability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-518",
+      "order": 2,
+      "title": "Compiler Configuration and Type Checking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-519",
+      "order": 3,
+      "title": "Primitive, Literal and Special Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-520",
+      "order": 4,
+      "title": "Object Types, Interfaces and Type Aliases",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-521",
+      "order": 5,
+      "title": "Arrays, Tuples and Readonly Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-522",
+      "order": 6,
+      "title": "Functions, Overloads and Callable Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-523",
+      "order": 7,
+      "title": "Union, Intersection and Discriminated Union Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-524",
+      "order": 8,
+      "title": "Type Narrowing, Guards and Control Flow Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-525",
+      "order": 9,
+      "title": "Generics, Constraints and Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-526",
+      "order": 10,
+      "title": "Mapped Types, Indexed Access and Keyof",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-527",
+      "order": 11,
+      "title": "Conditional Types, Infer and Template Literal Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-528",
+      "order": 12,
+      "title": "Utility Types and Advanced Type Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-529",
+      "order": 13,
+      "title": "Classes, Access Modifiers and Abstract Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-530",
+      "order": 14,
+      "title": "Modules, Declaration Files and Third-Party Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-531",
+      "order": 15,
+      "title": "Runtime Validation, API Contracts and Type Safety",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-532",
+      "order": 16,
+      "title": "TypeScript Tooling, Testing and Build Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-533",
+      "order": 17,
+      "title": "Large-Scale Architecture, Refactoring and Type-Level Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-534",
+      "order": 18,
+      "title": "End-to-End TypeScript Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
