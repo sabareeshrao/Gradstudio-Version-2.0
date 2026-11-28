@@ -1,0 +1,488 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-52",
+  "order": 5,
+  "title": "Object Detection and Spatial Localization",
+  "chapters": [
+    {
+      "chapterId": "CH-359",
+      "order": 1,
+      "title": "Bounding Boxes and Localization Geometry",
+      "cards": [
+        {
+          "id": "IC-4935",
+          "order": 1,
+          "title": "A bounding box describes an object's approximate rectangular extent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4936",
+          "order": 2,
+          "title": "Convert between corner and center-width-height coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4937",
+          "order": 3,
+          "title": "Normalize coordinates relative to image size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4938",
+          "order": 4,
+          "title": "Transform boxes during resizing and cropping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4939",
+          "order": 5,
+          "title": "Clip boxes to visible image boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4940",
+          "order": 6,
+          "title": "Distinguish full-object and visible-object annotation conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4941",
+          "order": 7,
+          "title": "Intersection over union measures spatial overlap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4942",
+          "order": 8,
+          "title": "Generalized IoU handles nonoverlapping boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4943",
+          "order": 9,
+          "title": "Distance and complete IoU include additional geometric penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4944",
+          "order": 10,
+          "title": "Assign localization targets to candidate predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4945",
+          "order": 11,
+          "title": "Small objects are sensitive to pixel-scale errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4946",
+          "order": 12,
+          "title": "Visualize localization errors separately from category errors",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-360",
+      "order": 2,
+      "title": "Two-Stage Object Detectors",
+      "cards": [
+        {
+          "id": "IC-4947",
+          "order": 1,
+          "title": "A region proposal narrows where recognition is needed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4948",
+          "order": 2,
+          "title": "Selective search groups image regions into candidate objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4949",
+          "order": 3,
+          "title": "R-CNN classifies separately cropped candidate regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4950",
+          "order": 4,
+          "title": "Shared feature maps avoid repeated convolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4951",
+          "order": 5,
+          "title": "Fast R-CNN pools features from proposed regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4952",
+          "order": 6,
+          "title": "A region proposal network learns candidate boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4953",
+          "order": 7,
+          "title": "Anchor matching assigns foreground and background targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4954",
+          "order": 8,
+          "title": "ROI Align preserves fractional coordinate alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4955",
+          "order": 9,
+          "title": "A second-stage head refines category and box predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4956",
+          "order": 10,
+          "title": "Faster R-CNN trains proposal and detection components together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4957",
+          "order": 11,
+          "title": "Feature pyramids supply regions at suitable scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4958",
+          "order": 12,
+          "title": "Compare proposal recall with final detector recall",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-361",
+      "order": 3,
+      "title": "One-Stage and Anchor-Free Detection",
+      "cards": [
+        {
+          "id": "IC-4959",
+          "order": 1,
+          "title": "Dense prediction removes a separate proposal-classification stage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4960",
+          "order": 2,
+          "title": "A detection head predicts categories and geometry across locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4961",
+          "order": 3,
+          "title": "Anchor boxes encode prior shapes and scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4962",
+          "order": 4,
+          "title": "Match anchors to objects using spatial overlap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4963",
+          "order": 5,
+          "title": "SSD predicts across several feature-map resolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4964",
+          "order": 6,
+          "title": "YOLO-style detectors directly predict object locations and classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4965",
+          "order": 7,
+          "title": "Anchor-free heads predict centers or distances to box edges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4966",
+          "order": 8,
+          "title": "Center sampling selects useful positive locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4967",
+          "order": 9,
+          "title": "Objectness differs from conditional class probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4968",
+          "order": 10,
+          "title": "Foreground-background imbalance motivates specialized losses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4969",
+          "order": 11,
+          "title": "Assign predictions to labels using static or dynamic criteria",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4970",
+          "order": 12,
+          "title": "Compare detector families under a fixed latency budget",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-362",
+      "order": 4,
+      "title": "Transformer-Based Object Detection",
+      "cards": [
+        {
+          "id": "IC-4971",
+          "order": 1,
+          "title": "Dense candidates can produce redundant object predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4972",
+          "order": 2,
+          "title": "Object queries represent candidate output slots",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4973",
+          "order": 3,
+          "title": "A visual encoder produces spatial feature representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4974",
+          "order": 4,
+          "title": "A decoder associates object queries with image evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4975",
+          "order": 5,
+          "title": "DETR predicts a fixed-size set of object candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4976",
+          "order": 6,
+          "title": "Bipartite matching assigns predicted objects to ground truth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4977",
+          "order": 7,
+          "title": "Hungarian matching combines class and localization costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4978",
+          "order": 8,
+          "title": "Unmatched queries learn a no-object category",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4979",
+          "order": 9,
+          "title": "Auxiliary decoder losses support intermediate supervision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4980",
+          "order": 10,
+          "title": "Deformable attention samples selected spatial locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4981",
+          "order": 11,
+          "title": "Multiscale features improve detection of small objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4982",
+          "order": 12,
+          "title": "Compare set prediction with conventional suppression-based pipelines",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-363",
+      "order": 5,
+      "title": "Detection Postprocessing and Evaluation",
+      "cards": [
+        {
+          "id": "IC-4983",
+          "order": 1,
+          "title": "Raw detections need filtering before presentation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4984",
+          "order": 2,
+          "title": "Confidence thresholds determine retained predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4985",
+          "order": 3,
+          "title": "Classwise nonmaximum suppression removes overlapping duplicates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4986",
+          "order": 4,
+          "title": "Class-agnostic suppression can remove distinct overlapping categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4987",
+          "order": 5,
+          "title": "Soft-NMS reduces scores rather than immediately discarding boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4988",
+          "order": 6,
+          "title": "Match predictions to ground-truth objects one-to-one",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4989",
+          "order": 7,
+          "title": "Sort detections by confidence to construct a precision-recall curve",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4990",
+          "order": 8,
+          "title": "Average precision summarizes ranked detection quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4991",
+          "order": 9,
+          "title": "COCO-style AP averages across overlap thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4992",
+          "order": 10,
+          "title": "AP by object size exposes resolution-related failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4993",
+          "order": 11,
+          "title": "False positives may reflect missing annotations rather than model error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4994",
+          "order": 12,
+          "title": "Tune operating thresholds on validation scenes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4995",
+          "order": 13,
+          "title": "Evaluate performance under crowding, occlusion and changed cameras",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-364",
+      "order": 6,
+      "title": "Small Objects, Crowds and Domain Adaptation",
+      "cards": [
+        {
+          "id": "IC-4996",
+          "order": 1,
+          "title": "Tiny objects occupy very few input pixels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4997",
+          "order": 2,
+          "title": "Higher input resolution preserves details at additional compute cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4998",
+          "order": 3,
+          "title": "Tile large images into overlapping crops",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4999",
+          "order": 4,
+          "title": "Merge tile detections using consistent global coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5000",
+          "order": 5,
+          "title": "Feature pyramids reuse fine spatial features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5001",
+          "order": 6,
+          "title": "Crowded objects have overlapping bounding boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5002",
+          "order": 7,
+          "title": "Occluded objects require context without invented evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5003",
+          "order": 8,
+          "title": "Long-tail categories need representative training examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5004",
+          "order": 9,
+          "title": "Synthetic imagery can introduce unrealistic domain cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5005",
+          "order": 10,
+          "title": "Adapt a detector to a changed camera viewpoint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5006",
+          "order": 11,
+          "title": "Evaluate performance by scale, density and visibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5007",
+          "order": 12,
+          "title": "Choose practical mitigations from observed failure patterns",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
