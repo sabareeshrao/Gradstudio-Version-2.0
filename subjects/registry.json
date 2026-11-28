@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 6,
-    "section": 59,
-    "chapter": 402,
-    "ideaCard": 5448,
+    "subject": 7,
+    "section": 70,
+    "chapter": 458,
+    "ideaCard": 6076,
     "simulation": 1
   },
   "subjects": [
@@ -66,6 +66,18 @@
       "ideaCardIdRange": {
         "first": "IC-4654",
         "last": "IC-5447",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-6",
+      "domainId": "DOM-AI",
+      "slug": "speech-and-audio-ai",
+      "title": "Speech and Audio AI",
+      "syllabus": "artificial-intelligence/speech-and-audio-ai/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-5448",
+        "last": "IC-6075",
         "status": "allocated"
       }
     }
