@@ -1,0 +1,1170 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-2",
+  "chapters": [
+    {
+      "chapterId": "CH-9",
+      "title": "Scalars, Vectors and Tensors",
+      "cards": [
+        {
+          "id": "IC-82",
+          "order": 1,
+          "title": "One number as a scalar",
+          "status": "planned"
+        },
+        {
+          "id": "IC-83",
+          "order": 2,
+          "title": "Magnitude versus direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-84",
+          "order": 3,
+          "title": "Coordinates represent a vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-85",
+          "order": 4,
+          "title": "Vector addition as displacement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-86",
+          "order": 5,
+          "title": "Scaling changes vector length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-87",
+          "order": 6,
+          "title": "Dot products measure alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-88",
+          "order": 7,
+          "title": "Orthogonality as zero alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-89",
+          "order": 8,
+          "title": "Norms measure size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-90",
+          "order": 9,
+          "title": "Distance between two vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-91",
+          "order": 10,
+          "title": "Cosine similarity and angle",
+          "status": "planned"
+        },
+        {
+          "id": "IC-92",
+          "order": 11,
+          "title": "Unit vectors remove magnitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-93",
+          "order": 12,
+          "title": "Rows and columns as vector collections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-94",
+          "order": 13,
+          "title": "Tensor axes and dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-95",
+          "order": 14,
+          "title": "Tensor shapes and indexing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-96",
+          "order": 15,
+          "title": "Batch and feature axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-97",
+          "order": 16,
+          "title": "Reshaping without changing element count",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-10",
+      "title": "Matrices and Matrix Operations",
+      "cards": [
+        {
+          "id": "IC-98",
+          "order": 1,
+          "title": "A matrix as a table of vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-99",
+          "order": 2,
+          "title": "Row and column indexing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-100",
+          "order": 3,
+          "title": "Matrix shapes and compatibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-101",
+          "order": 4,
+          "title": "Matrix addition combines matching entries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-102",
+          "order": 5,
+          "title": "Scalar multiplication",
+          "status": "planned"
+        },
+        {
+          "id": "IC-103",
+          "order": 6,
+          "title": "Transpose swaps axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-104",
+          "order": 7,
+          "title": "Matrix-vector multiplication as weighted sums",
+          "status": "planned"
+        },
+        {
+          "id": "IC-105",
+          "order": 8,
+          "title": "Matrix multiplication as composition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-106",
+          "order": 9,
+          "title": "Identity matrix leaves vectors unchanged",
+          "status": "planned"
+        },
+        {
+          "id": "IC-107",
+          "order": 10,
+          "title": "Diagonal matrices scale axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-108",
+          "order": 11,
+          "title": "Symmetric matrices mirror entries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-109",
+          "order": 12,
+          "title": "Matrix rank counts independent directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-110",
+          "order": 13,
+          "title": "Linear dependence in columns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-111",
+          "order": 14,
+          "title": "Matrix inverse reverses an invertible map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-112",
+          "order": 15,
+          "title": "Solving linear systems without explicit inversion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-113",
+          "order": 16,
+          "title": "Ill-conditioned matrices amplify noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-114",
+          "order": 17,
+          "title": "Broadcasting compatible shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-115",
+          "order": 18,
+          "title": "Vectorized matrix computation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-11",
+      "title": "Linear Transformations",
+      "cards": [
+        {
+          "id": "IC-116",
+          "order": 1,
+          "title": "A mapping between vector spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-117",
+          "order": 2,
+          "title": "The linearity test",
+          "status": "planned"
+        },
+        {
+          "id": "IC-118",
+          "order": 3,
+          "title": "Basis vectors define a map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-119",
+          "order": 4,
+          "title": "Scaling along coordinate axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-120",
+          "order": 5,
+          "title": "Rotation preserves lengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-121",
+          "order": 6,
+          "title": "Reflection reverses orientation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-122",
+          "order": 7,
+          "title": "Shearing changes geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-123",
+          "order": 8,
+          "title": "Projection removes a direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-124",
+          "order": 9,
+          "title": "Composition of transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-125",
+          "order": 10,
+          "title": "Order matters in matrix products",
+          "status": "planned"
+        },
+        {
+          "id": "IC-126",
+          "order": 11,
+          "title": "Inverse transformations undo mappings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-127",
+          "order": 12,
+          "title": "Rank describes surviving dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-128",
+          "order": 13,
+          "title": "Null space collapses directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-129",
+          "order": 14,
+          "title": "Change of basis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-130",
+          "order": 15,
+          "title": "Affine transformations add translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-131",
+          "order": 16,
+          "title": "Feature transformations in a learning pipeline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-12",
+      "title": "Eigenvalues and Eigenvectors",
+      "cards": [
+        {
+          "id": "IC-132",
+          "order": 1,
+          "title": "Directions unchanged by a linear map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-133",
+          "order": 2,
+          "title": "Eigenvalues as scale factors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-134",
+          "order": 3,
+          "title": "Reading an eigenvector geometrically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-135",
+          "order": 4,
+          "title": "Solving the eigenvalue equation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-136",
+          "order": 5,
+          "title": "Characteristic polynomial intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-137",
+          "order": 6,
+          "title": "Positive versus negative eigenvalues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-138",
+          "order": 7,
+          "title": "Zero eigenvalues and lost directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-139",
+          "order": 8,
+          "title": "Repeated eigenvalues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-140",
+          "order": 9,
+          "title": "Complex eigenvalues and rotation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-141",
+          "order": 10,
+          "title": "Eigenvectors need not be orthogonal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-142",
+          "order": 11,
+          "title": "Symmetric matrices yield orthogonal eigenvectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-143",
+          "order": 12,
+          "title": "Eigendecomposition as basis change",
+          "status": "planned"
+        },
+        {
+          "id": "IC-144",
+          "order": 13,
+          "title": "Diagonalization and repeated transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-145",
+          "order": 14,
+          "title": "Dominant eigenvector intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-146",
+          "order": 15,
+          "title": "Power iteration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-147",
+          "order": 16,
+          "title": "Covariance matrix eigenvectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-148",
+          "order": 17,
+          "title": "Eigenvalue magnitude and explained variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-149",
+          "order": 18,
+          "title": "Numerical stability and degenerate eigenspaces",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-13",
+      "title": "Probability Theory",
+      "cards": [
+        {
+          "id": "IC-150",
+          "order": 1,
+          "title": "Uncertainty as a measurable quantity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-151",
+          "order": 2,
+          "title": "Sample spaces and events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-152",
+          "order": 3,
+          "title": "Probability axioms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-153",
+          "order": 4,
+          "title": "Complementary events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-154",
+          "order": 5,
+          "title": "Union of events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-155",
+          "order": 6,
+          "title": "Intersection of events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-156",
+          "order": 7,
+          "title": "Mutually exclusive events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-157",
+          "order": 8,
+          "title": "Conditional probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-158",
+          "order": 9,
+          "title": "Independent events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-159",
+          "order": 10,
+          "title": "Conditional independence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-160",
+          "order": 11,
+          "title": "The multiplication rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-161",
+          "order": 12,
+          "title": "The total probability rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-162",
+          "order": 13,
+          "title": "Random variables map outcomes to numbers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-163",
+          "order": 14,
+          "title": "Discrete versus continuous variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-164",
+          "order": 15,
+          "title": "Expected value as weighted average",
+          "status": "planned"
+        },
+        {
+          "id": "IC-165",
+          "order": 16,
+          "title": "Variance as uncertainty in magnitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-166",
+          "order": 17,
+          "title": "Joint probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-167",
+          "order": 18,
+          "title": "Marginalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-168",
+          "order": 19,
+          "title": "Simulating repeated random experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-169",
+          "order": 20,
+          "title": "Distinguishing probability from observed frequency",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-14",
+      "title": "Descriptive and Inferential Statistics",
+      "cards": [
+        {
+          "id": "IC-170",
+          "order": 1,
+          "title": "Population versus sample",
+          "status": "planned"
+        },
+        {
+          "id": "IC-171",
+          "order": 2,
+          "title": "Parameters versus sample statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-172",
+          "order": 3,
+          "title": "Mean as a balance point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-173",
+          "order": 4,
+          "title": "Median as a robust center",
+          "status": "planned"
+        },
+        {
+          "id": "IC-174",
+          "order": 5,
+          "title": "Mode and common outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-175",
+          "order": 6,
+          "title": "Quantiles and percentiles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-176",
+          "order": 7,
+          "title": "Range and interquartile range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-177",
+          "order": 8,
+          "title": "Variance from squared deviations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-178",
+          "order": 9,
+          "title": "Standard deviation in original units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-179",
+          "order": 10,
+          "title": "Covariance between variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-180",
+          "order": 11,
+          "title": "Pearson correlation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-181",
+          "order": 12,
+          "title": "Rank correlation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-182",
+          "order": 13,
+          "title": "Correlation does not establish causation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-183",
+          "order": 14,
+          "title": "Sampling distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-184",
+          "order": 15,
+          "title": "Standard error of a statistic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-185",
+          "order": 16,
+          "title": "Central limit theorem intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-186",
+          "order": 17,
+          "title": "Confidence intervals and repeated coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-187",
+          "order": 18,
+          "title": "Null and alternative hypotheses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-188",
+          "order": 19,
+          "title": "Test statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-189",
+          "order": 20,
+          "title": "P-values and their limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-190",
+          "order": 21,
+          "title": "Type I and Type II errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-191",
+          "order": 22,
+          "title": "Statistical power",
+          "status": "planned"
+        },
+        {
+          "id": "IC-192",
+          "order": 23,
+          "title": "Effect size versus significance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-193",
+          "order": 24,
+          "title": "Bootstrap estimation of uncertainty",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-15",
+      "title": "Probability Distributions",
+      "cards": [
+        {
+          "id": "IC-194",
+          "order": 1,
+          "title": "A distribution describes possible outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-195",
+          "order": 2,
+          "title": "Probability mass functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-196",
+          "order": 3,
+          "title": "Probability density functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-197",
+          "order": 4,
+          "title": "Cumulative distribution functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-198",
+          "order": 5,
+          "title": "Bernoulli trials",
+          "status": "planned"
+        },
+        {
+          "id": "IC-199",
+          "order": 6,
+          "title": "Binomial counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-200",
+          "order": 7,
+          "title": "Categorical outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-201",
+          "order": 8,
+          "title": "Multinomial counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-202",
+          "order": 9,
+          "title": "Uniform distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-203",
+          "order": 10,
+          "title": "Gaussian bell curve",
+          "status": "planned"
+        },
+        {
+          "id": "IC-204",
+          "order": 11,
+          "title": "Normal mean and variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-205",
+          "order": 12,
+          "title": "Standard normal and z-scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-206",
+          "order": 13,
+          "title": "Poisson event counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-207",
+          "order": 14,
+          "title": "Exponential waiting times",
+          "status": "planned"
+        },
+        {
+          "id": "IC-208",
+          "order": 15,
+          "title": "Lognormal positive quantities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-209",
+          "order": 16,
+          "title": "Heavy tails and extreme events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-210",
+          "order": 17,
+          "title": "Multivariate distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-211",
+          "order": 18,
+          "title": "Sampling from a distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-212",
+          "order": 19,
+          "title": "Empirical histograms versus theoretical density",
+          "status": "planned"
+        },
+        {
+          "id": "IC-213",
+          "order": 20,
+          "title": "Selecting a distribution using assumptions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-16",
+      "title": "Bayes' Theorem",
+      "cards": [
+        {
+          "id": "IC-214",
+          "order": 1,
+          "title": "Updating beliefs when evidence arrives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-215",
+          "order": 2,
+          "title": "Prior probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-216",
+          "order": 3,
+          "title": "Likelihood of evidence given a hypothesis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-217",
+          "order": 4,
+          "title": "Marginal evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-218",
+          "order": 5,
+          "title": "Posterior probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-219",
+          "order": 6,
+          "title": "Deriving Bayes from conditional probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-220",
+          "order": 7,
+          "title": "A two-hypothesis update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-221",
+          "order": 8,
+          "title": "Base-rate neglect",
+          "status": "planned"
+        },
+        {
+          "id": "IC-222",
+          "order": 9,
+          "title": "Medical screening as a probability exercise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-223",
+          "order": 10,
+          "title": "Sequential Bayesian updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-224",
+          "order": 11,
+          "title": "Prior sensitivity with limited observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-225",
+          "order": 12,
+          "title": "Likelihood versus posterior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-226",
+          "order": 13,
+          "title": "MAP versus maximum likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-227",
+          "order": 14,
+          "title": "When conditional independence simplifies inference",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-17",
+      "title": "Calculus and Partial Derivatives",
+      "cards": [
+        {
+          "id": "IC-228",
+          "order": 1,
+          "title": "A function maps inputs to outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-229",
+          "order": 2,
+          "title": "Slope as rate of change",
+          "status": "planned"
+        },
+        {
+          "id": "IC-230",
+          "order": 3,
+          "title": "Secant lines approach tangents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-231",
+          "order": 4,
+          "title": "Derivative from a limit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-232",
+          "order": 5,
+          "title": "Derivative of a constant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-233",
+          "order": 6,
+          "title": "Power rule intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-234",
+          "order": 7,
+          "title": "Sum and product rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-235",
+          "order": 8,
+          "title": "Quotient rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-236",
+          "order": 9,
+          "title": "Chain rule as nested sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-237",
+          "order": 10,
+          "title": "Derivatives of exponentials",
+          "status": "planned"
+        },
+        {
+          "id": "IC-238",
+          "order": 11,
+          "title": "Derivatives of logarithms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-239",
+          "order": 12,
+          "title": "Multivariable functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-240",
+          "order": 13,
+          "title": "Holding other variables fixed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-241",
+          "order": 14,
+          "title": "Partial derivatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-242",
+          "order": 15,
+          "title": "Directional derivatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-243",
+          "order": 16,
+          "title": "The gradient vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-244",
+          "order": 17,
+          "title": "Second derivatives and curvature",
+          "status": "planned"
+        },
+        {
+          "id": "IC-245",
+          "order": 18,
+          "title": "Hessian matrix intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-246",
+          "order": 19,
+          "title": "Nondifferentiable points and subgradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-247",
+          "order": 20,
+          "title": "Finite differences check analytic derivatives",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-18",
+      "title": "Gradients and Mathematical Optimization",
+      "cards": [
+        {
+          "id": "IC-248",
+          "order": 1,
+          "title": "Optimization as choosing the best parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-249",
+          "order": 2,
+          "title": "Objective surfaces and contours",
+          "status": "planned"
+        },
+        {
+          "id": "IC-250",
+          "order": 3,
+          "title": "Local and global minima",
+          "status": "planned"
+        },
+        {
+          "id": "IC-251",
+          "order": 4,
+          "title": "Convex versus nonconvex objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-252",
+          "order": 5,
+          "title": "Gradient direction and steepest ascent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-253",
+          "order": 6,
+          "title": "Negative gradients as descent directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-254",
+          "order": 7,
+          "title": "Stationary points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-255",
+          "order": 8,
+          "title": "Saddle points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-256",
+          "order": 9,
+          "title": "First-order optimality conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-257",
+          "order": 10,
+          "title": "Curvature and step sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-258",
+          "order": 11,
+          "title": "Gradient magnitude near a minimum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-259",
+          "order": 12,
+          "title": "Constraints on feasible parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-260",
+          "order": 13,
+          "title": "Lagrange multiplier intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-261",
+          "order": 14,
+          "title": "Projected optimization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-262",
+          "order": 15,
+          "title": "First-order versus second-order methods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-263",
+          "order": 16,
+          "title": "Conditioning and elongated contours",
+          "status": "planned"
+        },
+        {
+          "id": "IC-264",
+          "order": 17,
+          "title": "Analytical versus numerical solutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-265",
+          "order": 18,
+          "title": "Visualizing a two-dimensional optimization landscape",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
