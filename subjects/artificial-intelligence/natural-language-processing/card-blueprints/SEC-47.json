@@ -1,0 +1,512 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-47",
+  "order": 10,
+  "title": "End-to-End NLP Projects",
+  "chapters": [
+    {
+      "chapterId": "CH-329",
+      "order": 1,
+      "title": "Project: Sentiment and Intent Classification",
+      "cards": [
+        {
+          "id": "IC-4577",
+          "order": 1,
+          "title": "Define sentiment or intent labels with examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4578",
+          "order": 2,
+          "title": "Collect a permitted representative text dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4579",
+          "order": 3,
+          "title": "Audit ambiguous and inconsistent labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4580",
+          "order": 4,
+          "title": "Split by conversation or source to avoid leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4581",
+          "order": 5,
+          "title": "Train a TF-IDF classifier as a baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4582",
+          "order": 6,
+          "title": "Fine-tune a contextual encoder on matching labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4583",
+          "order": 7,
+          "title": "Compare macro F1 and classwise recall",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4584",
+          "order": 8,
+          "title": "Inspect negation, sarcasm and rare intents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4585",
+          "order": 9,
+          "title": "Calibrate confidence on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4586",
+          "order": 10,
+          "title": "Define an abstention rule for unfamiliar messages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4587",
+          "order": 11,
+          "title": "Serve predictions using a versioned API",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4588",
+          "order": 12,
+          "title": "Document limitations and monitor incoming language changes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-330",
+      "order": 2,
+      "title": "Project: Entity and Relation Extraction",
+      "cards": [
+        {
+          "id": "IC-4589",
+          "order": 1,
+          "title": "Define an entity and relation schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4590",
+          "order": 2,
+          "title": "Annotate spans with consistent character offsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4591",
+          "order": 3,
+          "title": "Validate nested and overlapping span conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4592",
+          "order": 4,
+          "title": "Create source-independent training and test partitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4593",
+          "order": 5,
+          "title": "Align token labels with subword segmentation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4594",
+          "order": 6,
+          "title": "Train a contextual token or span classifier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4595",
+          "order": 7,
+          "title": "Recover predicted entity spans in the original document",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4596",
+          "order": 8,
+          "title": "Generate candidate entity pairs for relation classification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4597",
+          "order": 9,
+          "title": "Evaluate entity and relation precision separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4598",
+          "order": 10,
+          "title": "Inspect boundary, type and relation-direction errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4599",
+          "order": 11,
+          "title": "Export extracted records with source provenance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4600",
+          "order": 12,
+          "title": "Test the pipeline on unfamiliar documents",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-331",
+      "order": 3,
+      "title": "Project: Semantic Document Search",
+      "cards": [
+        {
+          "id": "IC-4601",
+          "order": 1,
+          "title": "Choose a document corpus with clear usage rights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4602",
+          "order": 2,
+          "title": "Extract and normalize text while preserving document IDs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4603",
+          "order": 3,
+          "title": "Segment documents into retrievable passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4604",
+          "order": 4,
+          "title": "Build an inverted index and BM25 baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4605",
+          "order": 5,
+          "title": "Encode passages with a pretrained sentence encoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4606",
+          "order": 6,
+          "title": "Store vectors in a searchable index",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4607",
+          "order": 7,
+          "title": "Encode incoming queries consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4608",
+          "order": 8,
+          "title": "Combine lexical and dense candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4609",
+          "order": 9,
+          "title": "Rerank candidates using joint query-passage scoring",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4610",
+          "order": 10,
+          "title": "Build a representative relevance judgment set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4611",
+          "order": 11,
+          "title": "Measure recall, ranking quality and latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4612",
+          "order": 12,
+          "title": "Display retrieved evidence and document provenance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4613",
+          "order": 13,
+          "title": "Inspect failures on rare terms and ambiguous queries",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-332",
+      "order": 4,
+      "title": "Project: Evidence-Grounded Question Answering",
+      "cards": [
+        {
+          "id": "IC-4614",
+          "order": 1,
+          "title": "Define the scope of answerable questions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4615",
+          "order": 2,
+          "title": "Collect documents and source metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4616",
+          "order": 3,
+          "title": "Build a passage retrieval baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4617",
+          "order": 4,
+          "title": "Construct question-answer examples with evidence spans",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4618",
+          "order": 5,
+          "title": "Train or adapt an extractive reader",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4619",
+          "order": 6,
+          "title": "Retrieve and rerank relevant passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4620",
+          "order": 7,
+          "title": "Map predicted spans back to their source text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4621",
+          "order": 8,
+          "title": "Support explicit abstention when evidence is missing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4622",
+          "order": 9,
+          "title": "Evaluate retrieval recall separately from answer quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4623",
+          "order": 10,
+          "title": "Test conflicting and multi-hop evidence cases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4624",
+          "order": 11,
+          "title": "Return answers with verifiable source references",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4625",
+          "order": 12,
+          "title": "Document evidence coverage and remaining failure modes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-333",
+      "order": 5,
+      "title": "Project: Multilingual Translation and Summarization",
+      "cards": [
+        {
+          "id": "IC-4626",
+          "order": 1,
+          "title": "Choose supported language pairs and document types",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4627",
+          "order": 2,
+          "title": "Create a small independently reviewed evaluation corpus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4628",
+          "order": 3,
+          "title": "Select a pretrained translation or summarization model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4629",
+          "order": 4,
+          "title": "Inspect tokenization across supported languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4630",
+          "order": 5,
+          "title": "Build a deterministic decoding baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4631",
+          "order": 6,
+          "title": "Apply terminology and length constraints when appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4632",
+          "order": 7,
+          "title": "Measure reference-based scores with compatible tokenization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4633",
+          "order": 8,
+          "title": "Check names, quantities and negation preservation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4634",
+          "order": 9,
+          "title": "Review adequacy and fluency with qualified speakers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4635",
+          "order": 10,
+          "title": "Evaluate source-grounded factual consistency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4636",
+          "order": 11,
+          "title": "Benchmark inference cost for longer documents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4637",
+          "order": 12,
+          "title": "Record language-specific limitations and review requirements",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-334",
+      "order": 6,
+      "title": "Project: Production NLP Capstone",
+      "cards": [
+        {
+          "id": "IC-4638",
+          "order": 1,
+          "title": "Translate a product need into an NLP input-output contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4639",
+          "order": 2,
+          "title": "Define success criteria and unacceptable errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4640",
+          "order": 3,
+          "title": "Audit data provenance, privacy and licensing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4641",
+          "order": 4,
+          "title": "Establish a reproducible dataset and annotation schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4642",
+          "order": 5,
+          "title": "Build a transparent non-neural baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4643",
+          "order": 6,
+          "title": "Select a neural architecture suited to the task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4644",
+          "order": 7,
+          "title": "Run controlled model and preprocessing experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4645",
+          "order": 8,
+          "title": "Evaluate independent and challenge test sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4646",
+          "order": 9,
+          "title": "Perform language-specific and subgroup error analysis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4647",
+          "order": 10,
+          "title": "Calibrate confidence and establish abstention behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4648",
+          "order": 11,
+          "title": "Package the model and matching tokenizer together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4649",
+          "order": 12,
+          "title": "Implement a tested prediction service",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4650",
+          "order": 13,
+          "title": "Benchmark throughput and tail latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4651",
+          "order": 14,
+          "title": "Deploy to an isolated nonproduction environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4652",
+          "order": 15,
+          "title": "Monitor quality, data drift and operational failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4653",
+          "order": 16,
+          "title": "Document rollback, human review and maintenance procedures",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
