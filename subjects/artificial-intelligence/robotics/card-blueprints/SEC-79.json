@@ -1,0 +1,300 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-79",
+  "order": 10,
+  "title": "Robotics Engineering, Reliability and Safety",
+  "chapters": [
+    {
+      "chapterId": "CH-503",
+      "order": 1,
+      "title": "Real-Time Control and System Integration",
+      "cards": [
+        {
+          "id": "IC-6579",
+          "order": 1,
+          "title": "A control loop must meet its specified timing requirements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6580",
+          "order": 2,
+          "title": "A real-time deadline differs from average processing speed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6581",
+          "order": 3,
+          "title": "Measure end-to-end sensor-to-command delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6582",
+          "order": 4,
+          "title": "Separate time-sensitive control from expensive perception tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6583",
+          "order": 5,
+          "title": "Queues and buffers can introduce stale commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6584",
+          "order": 6,
+          "title": "Timestamp data at acquisition rather than only at receipt",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6585",
+          "order": 7,
+          "title": "Use synchronization when observations describe the same event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6586",
+          "order": 8,
+          "title": "Monitor actuator feedback against commanded behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6587",
+          "order": 9,
+          "title": "A watchdog handles selected missing-update conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6588",
+          "order": 10,
+          "title": "Define a controlled safe state when communication fails",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6589",
+          "order": 11,
+          "title": "Test timing under sustained and peak computational workloads",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-504",
+      "order": 2,
+      "title": "Human-Robot Interaction and Safety",
+      "cards": [
+        {
+          "id": "IC-6590",
+          "order": 1,
+          "title": "Physical interaction requires safeguards beyond software accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6591",
+          "order": 2,
+          "title": "Identify hazards from motion, stored energy and tooling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6592",
+          "order": 3,
+          "title": "Risk assessment considers severity and likelihood of harm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6593",
+          "order": 4,
+          "title": "Separate people from hazardous motion using appropriate safeguards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6594",
+          "order": 5,
+          "title": "Collaborative operation requires task-specific risk assessment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6595",
+          "order": 6,
+          "title": "Emergency stopping is distinct from ordinary task cancellation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6596",
+          "order": 7,
+          "title": "Speed and force limits must match validated operating conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6597",
+          "order": 8,
+          "title": "Human-readable status signals communicate current robot behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6598",
+          "order": 9,
+          "title": "A supervisor must be able to intervene when necessary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6599",
+          "order": 10,
+          "title": "Use appropriate qualified review and applicable safety requirements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6600",
+          "order": 11,
+          "title": "Document residual hazards rather than claiming unconditional safety",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-505",
+      "order": 3,
+      "title": "Reliability, Monitoring and Maintenance",
+      "cards": [
+        {
+          "id": "IC-6601",
+          "order": 1,
+          "title": "Mechanical wear changes robot behavior over repeated cycles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6602",
+          "order": 2,
+          "title": "Calibration drift can reduce positioning accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6603",
+          "order": 3,
+          "title": "Monitor temperature, current and vibration within supported limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6604",
+          "order": 4,
+          "title": "Distinguish sensor faults from genuine physical disturbances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6605",
+          "order": 5,
+          "title": "Track repeated task failures by operating condition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6606",
+          "order": 6,
+          "title": "Use preventive maintenance schedules based on equipment guidance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6607",
+          "order": 7,
+          "title": "Predictive maintenance models require validated failure labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6608",
+          "order": 8,
+          "title": "Version robot firmware, configuration and model artifacts together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6609",
+          "order": 9,
+          "title": "Keep diagnostic logs with synchronized timestamps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6610",
+          "order": 10,
+          "title": "Define safe rollback and recovery procedures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6611",
+          "order": 11,
+          "title": "Revalidate performance after repairs or configuration changes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-506",
+      "order": 4,
+      "title": "Deployment and Acceptance Testing",
+      "cards": [
+        {
+          "id": "IC-6612",
+          "order": 1,
+          "title": "Define measurable robot acceptance criteria before integration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6613",
+          "order": 2,
+          "title": "Document workspace geometry and approved operating conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6614",
+          "order": 3,
+          "title": "Verify mechanical and electrical installation with qualified personnel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6615",
+          "order": 4,
+          "title": "Test perception accuracy independently of motion execution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6616",
+          "order": 5,
+          "title": "Verify planning against joint and collision constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6617",
+          "order": 6,
+          "title": "Run dry tests using simulated or safely isolated conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6618",
+          "order": 7,
+          "title": "Check communication-loss and sensor-failure responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6619",
+          "order": 8,
+          "title": "Validate task performance across representative configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6620",
+          "order": 9,
+          "title": "Measure cycle time and energy use without weakening safeguards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6621",
+          "order": 10,
+          "title": "Record acceptance evidence and unresolved limitations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6622",
+          "order": 11,
+          "title": "Require appropriate authorization before physical deployment",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
