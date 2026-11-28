@@ -1,0 +1,518 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-37",
+  "order": 10,
+  "title": "Implementation, Evaluation and Projects",
+  "chapters": [
+    {
+      "chapterId": "CH-271",
+      "order": 1,
+      "title": "Environment Interfaces and Reproducible Experiments",
+      "cards": [
+        {
+          "id": "IC-3879",
+          "order": 1,
+          "title": "Define observation and action space contracts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3880",
+          "order": 2,
+          "title": "Implement a reset method returning initial observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3881",
+          "order": 3,
+          "title": "Implement a step method returning transition information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3882",
+          "order": 4,
+          "title": "Separate termination from truncation in environment APIs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3883",
+          "order": 5,
+          "title": "Validate actions before updating environment state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3884",
+          "order": 6,
+          "title": "Seed environment and agent randomness separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3885",
+          "order": 7,
+          "title": "Use wrappers for observation transforms and statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3886",
+          "order": 8,
+          "title": "Vectorized environments collect multiple rollouts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3887",
+          "order": 9,
+          "title": "Log episode returns and lengths consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3888",
+          "order": 10,
+          "title": "Record configurations, code versions and environment dependencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3889",
+          "order": 11,
+          "title": "Test transition and reward invariants before training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3890",
+          "order": 12,
+          "title": "Use Gymnasium-style interfaces with compatible RL libraries",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-272",
+      "order": 2,
+      "title": "Building and Debugging an RL Training Loop",
+      "cards": [
+        {
+          "id": "IC-3891",
+          "order": 1,
+          "title": "Initialize policy and value parameters independently when needed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3892",
+          "order": 2,
+          "title": "Choose a rollout or replay collection strategy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3893",
+          "order": 3,
+          "title": "Store rewards, actions and episode boundaries correctly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3894",
+          "order": 4,
+          "title": "Calculate targets using the correct terminal mask",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3895",
+          "order": 5,
+          "title": "Detach fixed target values from gradient computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3896",
+          "order": 6,
+          "title": "Update only the intended parameter groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3897",
+          "order": 7,
+          "title": "Track policy entropy and action distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3898",
+          "order": 8,
+          "title": "Inspect critic loss and value estimate magnitudes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3899",
+          "order": 9,
+          "title": "Check reward scale before tuning the optimizer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3900",
+          "order": 10,
+          "title": "Overfit a tiny deterministic environment as a sanity test",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3901",
+          "order": 11,
+          "title": "Save model, optimizer and relevant training state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3902",
+          "order": 12,
+          "title": "Resume a run without accidentally resetting training schedules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3903",
+          "order": 13,
+          "title": "Visualize trajectories to diagnose unexpected behavior",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-273",
+      "order": 3,
+      "title": "RL Evaluation and Benchmarking",
+      "cards": [
+        {
+          "id": "IC-3904",
+          "order": 1,
+          "title": "Set evaluation objectives before training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3905",
+          "order": 2,
+          "title": "Separate evaluation environments from training instances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3906",
+          "order": 3,
+          "title": "Run multiple independent training seeds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3907",
+          "order": 4,
+          "title": "Measure return across multiple evaluation episodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3908",
+          "order": 5,
+          "title": "Distinguish sample efficiency from wall-clock efficiency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3909",
+          "order": 6,
+          "title": "Plot learning curves against environment interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3910",
+          "order": 7,
+          "title": "Report uncertainty across seeds and tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3911",
+          "order": 8,
+          "title": "Use robust aggregate metrics for multi-task benchmarks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3912",
+          "order": 9,
+          "title": "Match tuning and compute budgets between algorithms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3913",
+          "order": 10,
+          "title": "Include random and simple heuristic baselines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3914",
+          "order": 11,
+          "title": "Test robustness to changed initial states and dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3915",
+          "order": 12,
+          "title": "Avoid selecting a method based only on the best seed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3916",
+          "order": 13,
+          "title": "Document unresolved reproducibility limitations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-274",
+      "order": 4,
+      "title": "Project: Grid World and Tabular Control",
+      "cards": [
+        {
+          "id": "IC-3917",
+          "order": 1,
+          "title": "Define a small grid with legal states and actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3918",
+          "order": 2,
+          "title": "Assign goal, step and obstacle rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3919",
+          "order": 3,
+          "title": "Specify deterministic or stochastic movement rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3920",
+          "order": 4,
+          "title": "Compute an optimal policy with value iteration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3921",
+          "order": 5,
+          "title": "Implement a random-policy baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3922",
+          "order": 6,
+          "title": "Build Monte Carlo state-value estimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3923",
+          "order": 7,
+          "title": "Train SARSA using exploratory trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3924",
+          "order": 8,
+          "title": "Train Q-learning on the same environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3925",
+          "order": 9,
+          "title": "Visualize value estimates as a heatmap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3926",
+          "order": 10,
+          "title": "Display greedy policy directions for every reachable state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3927",
+          "order": 11,
+          "title": "Compare exploration schedules and learning rates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3928",
+          "order": 12,
+          "title": "Evaluate convergence against the known planning solution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3929",
+          "order": 13,
+          "title": "Test a modified reward structure without changing evaluation rules",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-275",
+      "order": 5,
+      "title": "Project: Deep RL in Discrete and Continuous Environments",
+      "cards": [
+        {
+          "id": "IC-3930",
+          "order": 1,
+          "title": "Select a small discrete-action benchmark such as CartPole",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3931",
+          "order": 2,
+          "title": "Inspect observation ranges and available actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3932",
+          "order": 3,
+          "title": "Implement a DQN network and replay buffer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3933",
+          "order": 4,
+          "title": "Train with target-network synchronization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3934",
+          "order": 5,
+          "title": "Evaluate discrete control over independent episodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3935",
+          "order": 6,
+          "title": "Choose a continuous-action simulated benchmark",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3936",
+          "order": 7,
+          "title": "Define action bounds and observation normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3937",
+          "order": 8,
+          "title": "Train a PPO or SAC baseline appropriate to the environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3938",
+          "order": 9,
+          "title": "Inspect policy and critic learning statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3939",
+          "order": 10,
+          "title": "Compare sample and compute budgets across runs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3940",
+          "order": 11,
+          "title": "Render held-out trajectories to inspect control quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3941",
+          "order": 12,
+          "title": "Stress-test policies under modified initial conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3942",
+          "order": 13,
+          "title": "Save a reproducible experiment configuration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3943",
+          "order": 14,
+          "title": "Report successful and failed settings without cherry-picking",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-276",
+      "order": 6,
+      "title": "Project: Offline and Safe Decision System",
+      "cards": [
+        {
+          "id": "IC-3944",
+          "order": 1,
+          "title": "Choose a simulated decision task with measurable costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3945",
+          "order": 2,
+          "title": "Collect a fixed dataset using several behavior policies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3946",
+          "order": 3,
+          "title": "Audit state-action support and missing feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3947",
+          "order": 4,
+          "title": "Create a behavior-cloning baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3948",
+          "order": 5,
+          "title": "Train an offline value or policy method",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3949",
+          "order": 6,
+          "title": "Estimate candidate performance with off-policy evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3950",
+          "order": 7,
+          "title": "Define explicit cost and action constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3951",
+          "order": 8,
+          "title": "Implement a fallback for unsupported or uncertain actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3952",
+          "order": 9,
+          "title": "Measure reward and constraint violations on held-out simulation scenarios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3953",
+          "order": 10,
+          "title": "Compare candidate behavior with simple rule-based control",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3954",
+          "order": 11,
+          "title": "Document dataset and model limitations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3955",
+          "order": 12,
+          "title": "Prepare a staged validation plan before any real-world use",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3956",
+          "order": 13,
+          "title": "Define monitoring and rollback criteria for future deployment",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
