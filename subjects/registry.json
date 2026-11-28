@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 41,
-    "section": 662,
+    "subject": 46,
+    "section": 762,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -365,6 +365,51 @@
       "slug": "kotlin",
       "title": "Kotlin",
       "syllabus": "non-artificial-intelligence/kotlin/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-41",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "swift",
+      "title": "Swift",
+      "syllabus": "non-artificial-intelligence/swift/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-42",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "php",
+      "title": "PHP",
+      "syllabus": "non-artificial-intelligence/php/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-43",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "html",
+      "title": "HTML",
+      "syllabus": "non-artificial-intelligence/html/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-44",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "css",
+      "title": "CSS",
+      "syllabus": "non-artificial-intelligence/css/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-45",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "react",
+      "title": "React",
+      "syllabus": "non-artificial-intelligence/react/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
