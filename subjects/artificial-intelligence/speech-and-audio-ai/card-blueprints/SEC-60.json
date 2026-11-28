@@ -1,0 +1,379 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-60",
+  "order": 2,
+  "title": "Audio Signal Processing and Representations",
+  "chapters": [
+    {
+      "chapterId": "CH-407",
+      "order": 1,
+      "title": "Time-Domain Audio Processing",
+      "cards": [
+        {
+          "id": "IC-5502",
+          "order": 1,
+          "title": "A waveform displays amplitude across time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5503",
+          "order": 2,
+          "title": "Remove a constant offset from recorded samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5504",
+          "order": 3,
+          "title": "Peak normalization differs from loudness normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5505",
+          "order": 4,
+          "title": "RMS estimates average signal energy over an interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5506",
+          "order": 5,
+          "title": "Frame a long signal into short overlapping segments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5507",
+          "order": 6,
+          "title": "Window length controls the amount of local context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5508",
+          "order": 7,
+          "title": "Envelope followers track changing signal amplitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5509",
+          "order": 8,
+          "title": "Autocorrelation detects repeated waveform patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5510",
+          "order": 9,
+          "title": "Cross-correlation estimates delays between signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5511",
+          "order": 10,
+          "title": "Fades reduce discontinuities at edit boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5512",
+          "order": 11,
+          "title": "Test time-domain transforms on simple reference signals",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-408",
+      "order": 2,
+      "title": "Fourier Transform and Spectral Analysis",
+      "cards": [
+        {
+          "id": "IC-5513",
+          "order": 1,
+          "title": "A complex signal can be decomposed into sinusoidal components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5514",
+          "order": 2,
+          "title": "The discrete Fourier transform estimates frequency components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5515",
+          "order": 3,
+          "title": "FFT computes the transform efficiently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5516",
+          "order": 4,
+          "title": "Frequency bins depend on sample rate and transform length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5517",
+          "order": 5,
+          "title": "Magnitude describes component strength",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5518",
+          "order": 6,
+          "title": "Phase describes relative timing information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5519",
+          "order": 7,
+          "title": "Conjugate symmetry follows from real-valued signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5520",
+          "order": 8,
+          "title": "Windowing reduces spectral leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5521",
+          "order": 9,
+          "title": "Zero padding interpolates spectral samples without adding true resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5522",
+          "order": 10,
+          "title": "A power spectrum emphasizes energy distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5523",
+          "order": 11,
+          "title": "Reconstruct a waveform using the inverse transform",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5524",
+          "order": 12,
+          "title": "Compare spectra of tones, noise and harmonic sounds",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-409",
+      "order": 3,
+      "title": "Short-Time Fourier Transform and Spectrograms",
+      "cards": [
+        {
+          "id": "IC-5525",
+          "order": 1,
+          "title": "A global spectrum hides changes over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5526",
+          "order": 2,
+          "title": "Compute a spectrum for each short audio frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5527",
+          "order": 3,
+          "title": "Hop length sets the spacing of successive frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5528",
+          "order": 4,
+          "title": "Overlapping windows improve temporal coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5529",
+          "order": 5,
+          "title": "Time-frequency resolution involves a tradeoff",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5530",
+          "order": 6,
+          "title": "A spectrogram stacks frame spectra in time order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5531",
+          "order": 7,
+          "title": "Log magnitudes reveal weaker acoustic components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5532",
+          "order": 8,
+          "title": "Complex spectrograms preserve phase information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5533",
+          "order": 9,
+          "title": "Inverse STFT combines reconstructed windowed frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5534",
+          "order": 10,
+          "title": "Overlap-add must account for window normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5535",
+          "order": 11,
+          "title": "Choose spectrogram settings for the target acoustic event",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-410",
+      "order": 4,
+      "title": "Mel Spectrograms, MFCCs and Acoustic Features",
+      "cards": [
+        {
+          "id": "IC-5536",
+          "order": 1,
+          "title": "Human frequency discrimination is not uniform across frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5537",
+          "order": 2,
+          "title": "The mel scale approximates perceptual frequency spacing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5538",
+          "order": 3,
+          "title": "Triangular filter banks aggregate neighboring spectrum bins",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5539",
+          "order": 4,
+          "title": "Convert filter energies into log-mel features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5540",
+          "order": 5,
+          "title": "MFCCs apply a cosine transform to log filter energies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5541",
+          "order": 6,
+          "title": "Low-order coefficients capture broad spectral shape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5542",
+          "order": 7,
+          "title": "Delta features describe changes over adjacent frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5543",
+          "order": 8,
+          "title": "Cepstral mean normalization reduces selected recording differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5544",
+          "order": 9,
+          "title": "Pitch and energy complement spectral representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5545",
+          "order": 10,
+          "title": "Compare log-mel and MFCC features for a speech task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5546",
+          "order": 11,
+          "title": "Avoid fitting feature statistics on evaluation recordings",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-411",
+      "order": 5,
+      "title": "Digital Filters and Acoustic Measurements",
+      "cards": [
+        {
+          "id": "IC-5547",
+          "order": 1,
+          "title": "A filter changes selected frequency components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5548",
+          "order": 2,
+          "title": "Low-pass filters attenuate high frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5549",
+          "order": 3,
+          "title": "High-pass filters remove slow changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5550",
+          "order": 4,
+          "title": "Band-pass filters isolate a frequency interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5551",
+          "order": 5,
+          "title": "Notch filters attenuate narrowband interference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5552",
+          "order": 6,
+          "title": "FIR filters combine a finite history of samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5553",
+          "order": 7,
+          "title": "IIR filters feed earlier outputs into later calculations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5554",
+          "order": 8,
+          "title": "Phase response can shift or distort waveform timing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5555",
+          "order": 9,
+          "title": "Impulse response characterizes a linear time-invariant system",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5556",
+          "order": 10,
+          "title": "Signal-to-noise ratio compares useful signal and noise energy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5557",
+          "order": 11,
+          "title": "Measure filter effects with synthetic signals and real recordings",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
