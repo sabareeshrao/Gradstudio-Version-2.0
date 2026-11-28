@@ -1,0 +1,452 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-80",
+  "order": 11,
+  "title": "End-to-End Robotics Projects",
+  "chapters": [
+    {
+      "chapterId": "CH-507",
+      "order": 1,
+      "title": "Project: Interactive Two-Link Robot Arm",
+      "cards": [
+        {
+          "id": "IC-6623",
+          "order": 1,
+          "title": "Define a planar arm with two revolute joints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6624",
+          "order": 2,
+          "title": "Choose link lengths and permitted joint-angle ranges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6625",
+          "order": 3,
+          "title": "Draw coordinate frames at both joints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6626",
+          "order": 4,
+          "title": "Compute each joint and endpoint position with forward kinematics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6627",
+          "order": 5,
+          "title": "Visualize the reachable workspace",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6628",
+          "order": 6,
+          "title": "Select a target point within the workspace",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6629",
+          "order": 7,
+          "title": "Compute alternate inverse-kinematics solutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6630",
+          "order": 8,
+          "title": "Display the Jacobian and identify a singular posture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6631",
+          "order": 9,
+          "title": "Generate a bounded joint-space trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6632",
+          "order": 10,
+          "title": "Compare the requested and computed tool poses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6633",
+          "order": 11,
+          "title": "Test unreachable targets and report why they fail",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-508",
+      "order": 2,
+      "title": "Project: Simulated Mobile Robot Navigation",
+      "cards": [
+        {
+          "id": "IC-6634",
+          "order": 1,
+          "title": "Create a simple indoor occupancy map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6635",
+          "order": 2,
+          "title": "Define a differential-drive robot model and footprint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6636",
+          "order": 3,
+          "title": "Integrate wheel velocities into estimated robot poses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6637",
+          "order": 4,
+          "title": "Simulate range observations with configurable noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6638",
+          "order": 5,
+          "title": "Construct a cost map with appropriate clearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6639",
+          "order": 6,
+          "title": "Plan a route using A-star graph search",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6640",
+          "order": 7,
+          "title": "Track the route with a bounded feedback controller",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6641",
+          "order": 8,
+          "title": "Update localization using simulated observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6642",
+          "order": 9,
+          "title": "Introduce a changed obstacle and trigger replanning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6643",
+          "order": 10,
+          "title": "Measure navigation success and path-tracking error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6644",
+          "order": 11,
+          "title": "Test lost-localization recovery and stopping behavior",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-509",
+      "order": 3,
+      "title": "Project: Robot Perception and Object Pose",
+      "cards": [
+        {
+          "id": "IC-6645",
+          "order": 1,
+          "title": "Create or select a simulated scene with known object geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6646",
+          "order": 2,
+          "title": "Define camera and robot coordinate frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6647",
+          "order": 3,
+          "title": "Render or load calibrated visual observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6648",
+          "order": 4,
+          "title": "Detect a suitable object or fiducial reference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6649",
+          "order": 5,
+          "title": "Estimate the object's pose from supported observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6650",
+          "order": 6,
+          "title": "Transform the estimate into the robot base frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6651",
+          "order": 7,
+          "title": "Visualize predicted and ground-truth poses together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6652",
+          "order": 8,
+          "title": "Measure translation and rotation errors independently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6653",
+          "order": 9,
+          "title": "Introduce occlusion and controlled sensor noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6654",
+          "order": 10,
+          "title": "Reject estimates that fail geometric consistency checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6655",
+          "order": 11,
+          "title": "Document conditions under which pose estimates are unreliable",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-510",
+      "order": 4,
+      "title": "Project: Simulated Pick-and-Place",
+      "cards": [
+        {
+          "id": "IC-6656",
+          "order": 1,
+          "title": "Construct a virtual arm, gripper and table scene",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6657",
+          "order": 2,
+          "title": "Verify robot joint limits and collision geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6658",
+          "order": 3,
+          "title": "Define object poses and placement constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6659",
+          "order": 4,
+          "title": "Select a reachable candidate grasp",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6660",
+          "order": 5,
+          "title": "Plan an approach with collision checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6661",
+          "order": 6,
+          "title": "Simulate closing the gripper and verifying attachment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6662",
+          "order": 7,
+          "title": "Update collision geometry to include the held object",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6663",
+          "order": 8,
+          "title": "Generate a bounded transfer trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6664",
+          "order": 9,
+          "title": "Release the object and verify the placement result",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6665",
+          "order": 10,
+          "title": "Test different initial object configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6666",
+          "order": 11,
+          "title": "Record grasp, transport and placement failure categories",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-511",
+      "order": 5,
+      "title": "Project: Learning a Simulated Control Policy",
+      "cards": [
+        {
+          "id": "IC-6667",
+          "order": 1,
+          "title": "Choose a low-risk simulated balancing or reaching task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6668",
+          "order": 2,
+          "title": "Specify observation and action bounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6669",
+          "order": 3,
+          "title": "Build a classical feedback-controller baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6670",
+          "order": 4,
+          "title": "Define a reward and independent task-success metric",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6671",
+          "order": 5,
+          "title": "Collect demonstrations or simulated interaction data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6672",
+          "order": 6,
+          "title": "Train an appropriate imitation or reinforcement learning policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6673",
+          "order": 7,
+          "title": "Compare success across held-out initial configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6674",
+          "order": 8,
+          "title": "Stress-test plausible sensor and dynamics variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6675",
+          "order": 9,
+          "title": "Measure unsafe or invalid action requests separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6676",
+          "order": 10,
+          "title": "Retain a conventional fallback in the simulated system",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6677",
+          "order": 11,
+          "title": "Document the evidence required before considering physical transfer",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-512",
+      "order": 6,
+      "title": "Project: Integrated Autonomous Robot Capstone",
+      "cards": [
+        {
+          "id": "IC-6678",
+          "order": 1,
+          "title": "Define a bounded indoor robot task and measurable success criteria",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6679",
+          "order": 2,
+          "title": "Build a documented simulated robot description",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6680",
+          "order": 3,
+          "title": "Connect perception, state estimation and navigation components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6681",
+          "order": 4,
+          "title": "Implement typed communication between subsystem nodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6682",
+          "order": 5,
+          "title": "Represent the task with a recoverable behavior tree",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6683",
+          "order": 6,
+          "title": "Validate motion requests against configured constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6684",
+          "order": 7,
+          "title": "Use a simulated environment to test normal task completion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6685",
+          "order": 8,
+          "title": "Inject sensor dropout, localization loss and blocked routes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6686",
+          "order": 9,
+          "title": "Measure recovery, latency and task success across repeated trials",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6687",
+          "order": 10,
+          "title": "Record reproducible logs and regression tests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6688",
+          "order": 11,
+          "title": "Prepare a qualified safety-review and acceptance-test plan",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6689",
+          "order": 12,
+          "title": "Keep physical deployment outside the scope of unvalidated experiments",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
