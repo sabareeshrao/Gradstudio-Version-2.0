@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-36",
+  "order": 9,
+  "title": "Offline RL, Imitation and Preference Learning",
+  "chapters": [
+    {
+      "chapterId": "CH-265",
+      "order": 1,
+      "title": "Imitation Learning and Behavior Cloning",
+      "cards": [
+        {
+          "id": "IC-3810",
+          "order": 1,
+          "title": "Demonstrations provide examples of useful decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3811",
+          "order": 2,
+          "title": "Represent expert behavior as observation-action pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3812",
+          "order": 3,
+          "title": "Train a policy with a supervised action objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3813",
+          "order": 4,
+          "title": "Use categorical or continuous action likelihoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3814",
+          "order": 5,
+          "title": "Expert demonstrations may cover only successful trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3815",
+          "order": 6,
+          "title": "Small imitation errors can compound during rollout",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3816",
+          "order": 7,
+          "title": "Covariate shift exposes states absent from demonstrations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3817",
+          "order": 8,
+          "title": "DAgger collects labels at learner-visited states when expert access is available",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3818",
+          "order": 9,
+          "title": "Demonstration quality limits what cloning can learn",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3819",
+          "order": 10,
+          "title": "Combine cloning with later environment interaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3820",
+          "order": 11,
+          "title": "Evaluate behavior on held-out initial conditions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-266",
+      "order": 2,
+      "title": "Inverse Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3821",
+          "order": 1,
+          "title": "Observed behavior may reveal a hidden objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3822",
+          "order": 2,
+          "title": "Many reward functions can explain the same behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3823",
+          "order": 3,
+          "title": "Specify a class of candidate reward functions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3824",
+          "order": 4,
+          "title": "Compare demonstrated and policy-induced state visitation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3825",
+          "order": 5,
+          "title": "Feature expectation matching constrains inferred rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3826",
+          "order": 6,
+          "title": "Maximum entropy IRL models multiple plausible trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3827",
+          "order": 7,
+          "title": "Learn a reward then optimize a policy against it",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3828",
+          "order": 8,
+          "title": "Adversarial imitation matches behavioral occupancy distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3829",
+          "order": 9,
+          "title": "Expert suboptimality complicates reward inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3830",
+          "order": 10,
+          "title": "Validate inferred preferences on novel tradeoffs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3831",
+          "order": 11,
+          "title": "Avoid assuming recovered rewards equal true human intentions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-267",
+      "order": 3,
+      "title": "Offline Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3832",
+          "order": 1,
+          "title": "Historical interaction logs replace online exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3833",
+          "order": 2,
+          "title": "A fixed dataset contains limited state-action coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3834",
+          "order": 3,
+          "title": "Out-of-distribution action estimates can be unreliable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3835",
+          "order": 4,
+          "title": "Bootstrapping can amplify unsupported action values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3836",
+          "order": 5,
+          "title": "Behavior cloning establishes a data-supported baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3837",
+          "order": 6,
+          "title": "Conservative Q-learning penalizes unsupported high action values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3838",
+          "order": 7,
+          "title": "Implicit Q-learning avoids explicit maximization over unseen actions during training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3839",
+          "order": 8,
+          "title": "Behavior-regularized policies stay closer to logged actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3840",
+          "order": 9,
+          "title": "Dataset quality depends on behavior diversity and outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3841",
+          "order": 10,
+          "title": "Separate episode groups across training and evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3842",
+          "order": 11,
+          "title": "Online fine-tuning is a distinct stage after offline learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3843",
+          "order": 12,
+          "title": "Compare policies under coverage and safety constraints",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-268",
+      "order": 4,
+      "title": "Off-Policy Evaluation",
+      "cards": [
+        {
+          "id": "IC-3844",
+          "order": 1,
+          "title": "A deployed candidate may differ from the policy that collected logs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3845",
+          "order": 2,
+          "title": "Record the probability of each logged action when available",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3846",
+          "order": 3,
+          "title": "Importance sampling reweights trajectories toward a target policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3847",
+          "order": 4,
+          "title": "Per-decision importance sampling applies ratios at each time step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3848",
+          "order": 5,
+          "title": "Long horizons amplify variance in probability ratios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3849",
+          "order": 6,
+          "title": "Weighted estimators normalize importance weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3850",
+          "order": 7,
+          "title": "Direct methods estimate returns using learned values or models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3851",
+          "order": 8,
+          "title": "Doubly robust estimators combine models with reweighting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3852",
+          "order": 9,
+          "title": "Fitted Q evaluation estimates target-policy values from fixed data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3853",
+          "order": 10,
+          "title": "Support violations prevent reliable identification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3854",
+          "order": 11,
+          "title": "Report uncertainty and sensitivity to estimator assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3855",
+          "order": 12,
+          "title": "Use controlled online experiments only when appropriate",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-269",
+      "order": 5,
+      "title": "Preference-Based Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3856",
+          "order": 1,
+          "title": "Some outcomes are easier to compare than to score numerically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3857",
+          "order": 2,
+          "title": "Collect pairwise preferences over behaviors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3858",
+          "order": 3,
+          "title": "Fit a reward model to observed comparisons",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3859",
+          "order": 4,
+          "title": "Bradley-Terry likelihood maps reward differences to preference probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3860",
+          "order": 5,
+          "title": "Preference disagreement reflects ambiguity or annotator variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3861",
+          "order": 6,
+          "title": "Optimize the policy against the learned reward model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3862",
+          "order": 7,
+          "title": "Reward models can be exploited outside their training distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3863",
+          "order": 8,
+          "title": "Refresh comparisons for uncertain or novel behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3864",
+          "order": 9,
+          "title": "Separate reward-model accuracy from actual user satisfaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3865",
+          "order": 10,
+          "title": "Use independent evaluation and oversight for consequential decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3866",
+          "order": 11,
+          "title": "Recognize preference learning as an imperfect proxy for intent",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-270",
+      "order": 6,
+      "title": "RLHF, RLAIF and Direct Preference Optimization",
+      "cards": [
+        {
+          "id": "IC-3867",
+          "order": 1,
+          "title": "A pretrained language policy provides an initial behavior distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3868",
+          "order": 2,
+          "title": "Supervised instruction tuning establishes a useful baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3869",
+          "order": 3,
+          "title": "Human preference pairs train a learned reward signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3870",
+          "order": 4,
+          "title": "AI-generated feedback can supplement human comparisons",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3871",
+          "order": 5,
+          "title": "A reference policy anchors optimization to prior behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3872",
+          "order": 6,
+          "title": "KL regularization discourages extreme policy drift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3873",
+          "order": 7,
+          "title": "PPO can optimize a language policy using reward feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3874",
+          "order": 8,
+          "title": "Token log probabilities determine sequence likelihood ratios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3875",
+          "order": 9,
+          "title": "Direct preference optimization derives a pairwise policy objective without a separate RL rollout loop",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3876",
+          "order": 10,
+          "title": "Contrast explicit reward-model training with direct preference methods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3877",
+          "order": 11,
+          "title": "Preference datasets can encode inconsistent or biased judgments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3878",
+          "order": 12,
+          "title": "Evaluate quality and safety beyond preference-model scores",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
