@@ -1,0 +1,488 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-44",
+  "order": 7,
+  "title": "Natural Language Generation and Translation",
+  "chapters": [
+    {
+      "chapterId": "CH-313",
+      "order": 1,
+      "title": "Text Generation Foundations",
+      "cards": [
+        {
+          "id": "IC-4391",
+          "order": 1,
+          "title": "Define the intended output and its constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4392",
+          "order": 2,
+          "title": "Conditional generation differs from unconditional sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4393",
+          "order": 3,
+          "title": "Token probabilities define candidate continuations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4394",
+          "order": 4,
+          "title": "Greedy decoding selects the highest-scoring token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4395",
+          "order": 5,
+          "title": "Beam search maintains competing partial sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4396",
+          "order": 6,
+          "title": "Length penalties affect sequence ranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4397",
+          "order": 7,
+          "title": "Temperature changes the probability distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4398",
+          "order": 8,
+          "title": "Top-k sampling restricts the candidate vocabulary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4399",
+          "order": 9,
+          "title": "Top-p sampling retains a cumulative probability mass",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4400",
+          "order": 10,
+          "title": "Repetition penalties alter repeated-token behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4401",
+          "order": 11,
+          "title": "Stopping rules establish output boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4402",
+          "order": 12,
+          "title": "Compare diversity, coherence and factual support",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-314",
+      "order": 2,
+      "title": "Machine Translation",
+      "cards": [
+        {
+          "id": "IC-4403",
+          "order": 1,
+          "title": "Translation preserves meaning rather than word order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4404",
+          "order": 2,
+          "title": "Parallel corpora pair source and target sentences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4405",
+          "order": 3,
+          "title": "Sentence alignment identifies corresponding examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4406",
+          "order": 4,
+          "title": "Word alignment connects translation units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4407",
+          "order": 5,
+          "title": "Phrase-based translation combines local phrase correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4408",
+          "order": 6,
+          "title": "Neural translation learns conditional target probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4409",
+          "order": 7,
+          "title": "Attention connects source expressions to target tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4410",
+          "order": 8,
+          "title": "Subwords support rare words and morphology",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4411",
+          "order": 9,
+          "title": "Teacher forcing trains translation from aligned targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4412",
+          "order": 10,
+          "title": "Beam search constructs candidate translations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4413",
+          "order": 11,
+          "title": "Handle names, numbers and terminology consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4414",
+          "order": 12,
+          "title": "Assess adequacy and fluency separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4415",
+          "order": 13,
+          "title": "Use human review for important ambiguous translations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-315",
+      "order": 3,
+      "title": "Text Summarization",
+      "cards": [
+        {
+          "id": "IC-4416",
+          "order": 1,
+          "title": "Summarization selects important information under a length budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4417",
+          "order": 2,
+          "title": "Extractive summaries reuse source passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4418",
+          "order": 3,
+          "title": "Abstractive summaries express information in new wording",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4419",
+          "order": 4,
+          "title": "Sentence ranking identifies salient content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4420",
+          "order": 5,
+          "title": "Redundancy reduction prevents repeated points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4421",
+          "order": 6,
+          "title": "Query-focused summaries prioritize a specified information need",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4422",
+          "order": 7,
+          "title": "Long documents may require hierarchical processing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4423",
+          "order": 8,
+          "title": "Train sequence-to-sequence models on document-summary pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4424",
+          "order": 9,
+          "title": "Factual consistency requires support from source material",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4425",
+          "order": 10,
+          "title": "Distinguish compression from unsupported inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4426",
+          "order": 11,
+          "title": "Assess coverage, conciseness and consistency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4427",
+          "order": 12,
+          "title": "Evaluate summaries using references and human judgments",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-316",
+      "order": 4,
+      "title": "Dialogue Systems",
+      "cards": [
+        {
+          "id": "IC-4428",
+          "order": 1,
+          "title": "A dialogue evolves over multiple turns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4429",
+          "order": 2,
+          "title": "An intent represents a user's immediate goal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4430",
+          "order": 3,
+          "title": "Slots capture structured details required for an action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4431",
+          "order": 4,
+          "title": "Dialogue state tracks relevant information across turns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4432",
+          "order": 5,
+          "title": "A policy selects the next conversational action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4433",
+          "order": 6,
+          "title": "Template-based responses enforce predictable output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4434",
+          "order": 7,
+          "title": "Retrieval-based dialogue selects from response candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4435",
+          "order": 8,
+          "title": "Generative dialogue produces new utterances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4436",
+          "order": 9,
+          "title": "Clarification resolves missing or ambiguous information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4437",
+          "order": 10,
+          "title": "Context tracking must respect conversation boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4438",
+          "order": 11,
+          "title": "Ground responses in verified task information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4439",
+          "order": 12,
+          "title": "Evaluate task completion and conversational quality separately",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-317",
+      "order": 5,
+      "title": "Text Editing and Controlled Generation",
+      "cards": [
+        {
+          "id": "IC-4440",
+          "order": 1,
+          "title": "Define what a rewrite should preserve",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4441",
+          "order": 2,
+          "title": "Separate spelling correction from grammatical correction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4442",
+          "order": 3,
+          "title": "Detect candidate errors before replacing text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4443",
+          "order": 4,
+          "title": "Constrained decoding can enforce required terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4444",
+          "order": 5,
+          "title": "A style instruction changes wording without changing facts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4445",
+          "order": 6,
+          "title": "Paraphrase generation must preserve intended meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4446",
+          "order": 7,
+          "title": "Simplification reduces linguistic complexity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4447",
+          "order": 8,
+          "title": "Terminology constraints maintain domain vocabulary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4448",
+          "order": 9,
+          "title": "Structured generation follows an output schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4449",
+          "order": 10,
+          "title": "Validate required fields and prohibited modifications",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4450",
+          "order": 11,
+          "title": "Compare source and output for accidental factual changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4451",
+          "order": 12,
+          "title": "Evaluate transformations with task-specific human review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-318",
+      "order": 6,
+      "title": "Generation Evaluation and Failure Modes",
+      "cards": [
+        {
+          "id": "IC-4452",
+          "order": 1,
+          "title": "Fluent output can still contain incorrect claims",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4453",
+          "order": 2,
+          "title": "Reference overlap does not guarantee semantic quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4454",
+          "order": 3,
+          "title": "BLEU measures modified n-gram precision with a brevity penalty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4455",
+          "order": 4,
+          "title": "ROUGE measures selected reference overlap patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4456",
+          "order": 5,
+          "title": "Embedding-based metrics compare contextual similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4457",
+          "order": 6,
+          "title": "Learned metrics estimate quality from supervised judgments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4458",
+          "order": 7,
+          "title": "Human evaluation separates fluency, relevance and correctness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4459",
+          "order": 8,
+          "title": "Check generated claims against source evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4460",
+          "order": 9,
+          "title": "Identify contradictions and unsupported additions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4461",
+          "order": 10,
+          "title": "Use blind pairwise comparisons to reduce evaluator bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4462",
+          "order": 11,
+          "title": "Report uncertainty and inter-rater agreement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4463",
+          "order": 12,
+          "title": "Design regression sets for known generation failures",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
