@@ -4,7 +4,7 @@
 
 [Interactive syllabus](index.html) · [Canonical JSON](syllabus.json)
 
-All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 through CH-129 have authored lessons; other chapters remain authoring blueprints. IDs are permanent and unpadded.
+All 1,208 individual card titles and permanent IDs are assigned. Expand any chapter in the interactive syllabus to see its ordered titles. CH-121 through CH-130 have authored lessons; other chapters remain authoring blueprints. IDs are permanent and unpadded.
 
 ## SEC-16 — Neural Network Foundations
 
@@ -28,7 +28,7 @@ All 1,208 individual card titles and permanent IDs are assigned. Expand any chap
 | Chapter ID | Chapter | Planned cards | Card IDs |
 |---|---|---:|---|
 | CH-129 | [Chain Rule and Local Gradients](chapters/CH-129/index.html) | 10 | IC-2138–IC-2147 |
-| CH-130 | Backpropagation | 15 | IC-2148–IC-2162 |
+| CH-130 | [Backpropagation](chapters/CH-130/index.html) | 15 | IC-2148–IC-2162 |
 | CH-131 | Automatic Differentiation | 12 | IC-2163–IC-2174 |
 | CH-132 | Loss Functions for Deep Networks | 15 | IC-2175–IC-2189 |
 | CH-133 | Gradient Flow | 12 | IC-2190–IC-2201 |
