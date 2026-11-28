@@ -1,0 +1,446 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-54",
+  "order": 7,
+  "title": "Video Understanding and Visual Tracking",
+  "chapters": [
+    {
+      "chapterId": "CH-371",
+      "order": 1,
+      "title": "Video Representation and Temporal Sampling",
+      "cards": [
+        {
+          "id": "IC-5080",
+          "order": 1,
+          "title": "A video is a sequence of spatial measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5081",
+          "order": 2,
+          "title": "Frame rate determines temporal sampling density",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5082",
+          "order": 3,
+          "title": "Exposure duration and frame interval are different",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5083",
+          "order": 4,
+          "title": "Timestamps preserve irregular temporal spacing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5084",
+          "order": 5,
+          "title": "Frame differencing reveals changing regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5085",
+          "order": 6,
+          "title": "Temporal aliasing distorts fast periodic motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5086",
+          "order": 7,
+          "title": "Video compression exploits similarities between frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5087",
+          "order": 8,
+          "title": "Keyframes and predicted frames have different decoding dependencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5088",
+          "order": 9,
+          "title": "Sample clips without mixing unrelated temporal sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5089",
+          "order": 10,
+          "title": "Choose spatial and temporal resolution for the task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-372",
+      "order": 2,
+      "title": "Optical Flow and Motion Estimation",
+      "cards": [
+        {
+          "id": "IC-5090",
+          "order": 1,
+          "title": "Corresponding pixels move between consecutive frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5091",
+          "order": 2,
+          "title": "Brightness constancy constrains apparent motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5092",
+          "order": 3,
+          "title": "The aperture problem makes local motion ambiguous",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5093",
+          "order": 4,
+          "title": "Lucas-Kanade estimates local flow from image gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5094",
+          "order": 5,
+          "title": "Horn-Schunck introduces spatial smoothness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5095",
+          "order": 6,
+          "title": "Image pyramids support larger displacements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5096",
+          "order": 7,
+          "title": "Warp an image using a candidate flow field",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5097",
+          "order": 8,
+          "title": "Forward-backward consistency identifies unreliable matches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5098",
+          "order": 9,
+          "title": "Occlusions break pixel correspondence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5099",
+          "order": 10,
+          "title": "Learn dense flow from annotated or self-supervised examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5100",
+          "order": 11,
+          "title": "Endpoint error measures flow-vector differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5101",
+          "order": 12,
+          "title": "Separate camera-induced motion from object motion",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-373",
+      "order": 3,
+      "title": "Single-Object Visual Tracking",
+      "cards": [
+        {
+          "id": "IC-5102",
+          "order": 1,
+          "title": "Initialize a target using a known first-frame region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5103",
+          "order": 2,
+          "title": "Predict the target position in a subsequent frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5104",
+          "order": 3,
+          "title": "A template encodes the target's visual appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5105",
+          "order": 4,
+          "title": "Correlation filters locate a similar region efficiently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5106",
+          "order": 5,
+          "title": "Siamese trackers compare template and search features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5107",
+          "order": 6,
+          "title": "Update appearance carefully to avoid tracker drift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5108",
+          "order": 7,
+          "title": "A motion model predicts plausible target movement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5109",
+          "order": 8,
+          "title": "Occlusion requires uncertainty rather than invented locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5110",
+          "order": 9,
+          "title": "Re-detection recovers a lost target when evidence returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5111",
+          "order": 10,
+          "title": "Evaluate success and precision across complete trajectories",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-374",
+      "order": 4,
+      "title": "Multi-Object Tracking",
+      "cards": [
+        {
+          "id": "IC-5112",
+          "order": 1,
+          "title": "Detection alone cannot preserve identities across time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5113",
+          "order": 2,
+          "title": "Represent each trajectory with a state and identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5114",
+          "order": 3,
+          "title": "Kalman filtering predicts position and uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5115",
+          "order": 4,
+          "title": "Associate detections to predicted tracks using a cost matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5116",
+          "order": 5,
+          "title": "Hungarian assignment finds a minimum-cost matching",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5117",
+          "order": 6,
+          "title": "Combine spatial overlap and appearance similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5118",
+          "order": 7,
+          "title": "Track initialization and termination manage object arrivals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5119",
+          "order": 8,
+          "title": "Unmatched observations may represent misses or new objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5120",
+          "order": 9,
+          "title": "Identity switches reveal association failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5121",
+          "order": 10,
+          "title": "SORT combines motion prediction with assignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5122",
+          "order": 11,
+          "title": "Appearance embeddings support association across occlusions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5123",
+          "order": 12,
+          "title": "Evaluate IDF1 and HOTA alongside detection quality",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-375",
+      "order": 5,
+      "title": "Action Recognition and Video Models",
+      "cards": [
+        {
+          "id": "IC-5124",
+          "order": 1,
+          "title": "An action may be indistinguishable from one still frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5125",
+          "order": 2,
+          "title": "Sample a sequence of frames around an event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5126",
+          "order": 3,
+          "title": "Temporal differences complement appearance features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5127",
+          "order": 4,
+          "title": "Two-stream models combine appearance and motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5128",
+          "order": 5,
+          "title": "Three-dimensional convolutions jointly process space and time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5129",
+          "order": 6,
+          "title": "Factorized convolutions separate spatial and temporal processing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5130",
+          "order": 7,
+          "title": "Temporal attention connects evidence across a clip",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5131",
+          "order": 8,
+          "title": "Video Transformers tokenize spatiotemporal regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5132",
+          "order": 9,
+          "title": "Clip-level classification differs from temporal event localization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5133",
+          "order": 10,
+          "title": "Evaluate actions across independent recording sessions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5134",
+          "order": 11,
+          "title": "Inspect errors caused by background shortcuts and temporal ambiguity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-376",
+      "order": 6,
+      "title": "Video Analytics and Event Detection",
+      "cards": [
+        {
+          "id": "IC-5135",
+          "order": 1,
+          "title": "Define events with observable start and end conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5136",
+          "order": 2,
+          "title": "Aggregate frame predictions into temporal segments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5137",
+          "order": 3,
+          "title": "Temporal smoothing reduces isolated prediction fluctuations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5138",
+          "order": 4,
+          "title": "Track confidence before counting object crossings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5139",
+          "order": 5,
+          "title": "Define counting regions with calibrated coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5140",
+          "order": 6,
+          "title": "Distinguish a repeated detection from a new event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5141",
+          "order": 7,
+          "title": "Streaming inference cannot access future frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5142",
+          "order": 8,
+          "title": "Latency budgets limit temporal lookahead",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5143",
+          "order": 9,
+          "title": "Measure event-level precision and timing error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5144",
+          "order": 10,
+          "title": "Review ambiguous events using human oversight",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5145",
+          "order": 11,
+          "title": "Minimize video retention and protect personal information",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
