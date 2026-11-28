@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-55",
+  "order": 8,
+  "title": "Three-Dimensional Vision and Scene Reconstruction",
+  "chapters": [
+    {
+      "chapterId": "CH-377",
+      "order": 1,
+      "title": "Stereo Depth Estimation",
+      "cards": [
+        {
+          "id": "IC-5146",
+          "order": 1,
+          "title": "Disparity provides depth evidence in a calibrated stereo pair",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5147",
+          "order": 2,
+          "title": "A matching cost compares candidate pixel neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5148",
+          "order": 3,
+          "title": "Build a cost volume across possible disparities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5149",
+          "order": 4,
+          "title": "Aggregate neighboring costs to reduce noise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5150",
+          "order": 5,
+          "title": "Winner-take-all selects a candidate disparity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5151",
+          "order": 6,
+          "title": "Smoothness constraints discourage implausible disparity changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5152",
+          "order": 7,
+          "title": "Semi-global matching approximates wider optimization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5153",
+          "order": 8,
+          "title": "Subpixel refinement improves disparity precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5154",
+          "order": 9,
+          "title": "Left-right consistency flags occlusions and invalid estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5155",
+          "order": 10,
+          "title": "Convert disparity to depth using focal length and baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5156",
+          "order": 11,
+          "title": "Depth uncertainty grows with distance for fixed disparity error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5157",
+          "order": 12,
+          "title": "Evaluate depth only where valid reference measurements exist",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-378",
+      "order": 2,
+      "title": "Monocular Depth Estimation",
+      "cards": [
+        {
+          "id": "IC-5158",
+          "order": 1,
+          "title": "A single image does not determine metric depth uniquely",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5159",
+          "order": 2,
+          "title": "Perspective and occlusion provide relative depth cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5160",
+          "order": 3,
+          "title": "Known object sizes can help constrain scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5161",
+          "order": 4,
+          "title": "Supervised depth learning uses reference distance maps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5162",
+          "order": 5,
+          "title": "Self-supervised methods use view reconstruction signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5163",
+          "order": 6,
+          "title": "Photometric losses rely on assumptions about scene appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5164",
+          "order": 7,
+          "title": "Moving objects violate rigid-scene assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5165",
+          "order": 8,
+          "title": "Scale ambiguity limits monocular metric reconstruction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5166",
+          "order": 9,
+          "title": "Relative and metric depth require different evaluation protocols",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5167",
+          "order": 10,
+          "title": "Inspect depth discontinuities near object boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5168",
+          "order": 11,
+          "title": "Represent uncertainty on reflective and textureless surfaces",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-379",
+      "order": 3,
+      "title": "Point Clouds and 3D Representations",
+      "cards": [
+        {
+          "id": "IC-5169",
+          "order": 1,
+          "title": "A point cloud records sampled three-dimensional positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5170",
+          "order": 2,
+          "title": "Coordinate frames determine the interpretation of each point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5171",
+          "order": 3,
+          "title": "Depth maps can be back-projected into 3D points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5172",
+          "order": 4,
+          "title": "Voxel grids discretize three-dimensional space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5173",
+          "order": 5,
+          "title": "Meshes connect vertices into surfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5174",
+          "order": 6,
+          "title": "Surface normals describe local orientation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5175",
+          "order": 7,
+          "title": "Signed distance fields encode distance and inside-outside structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5176",
+          "order": 8,
+          "title": "Point neighborhoods support local geometric features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5177",
+          "order": 9,
+          "title": "PointNet-style networks aggregate unordered point features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5178",
+          "order": 10,
+          "title": "Sparse voxel operations avoid processing empty space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5179",
+          "order": 11,
+          "title": "Compare point clouds, meshes and implicit surfaces by task and cost",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-380",
+      "order": 4,
+      "title": "Structure from Motion",
+      "cards": [
+        {
+          "id": "IC-5180",
+          "order": 1,
+          "title": "Overlapping photographs contain evidence of camera motion and scene structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5181",
+          "order": 2,
+          "title": "Match distinctive features between camera views",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5182",
+          "order": 3,
+          "title": "Estimate relative pose from calibrated correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5183",
+          "order": 4,
+          "title": "Triangulate a scene point from multiple viewing rays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5184",
+          "order": 5,
+          "title": "Reject points inconsistent with camera visibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5185",
+          "order": 6,
+          "title": "Incrementally add cameras and reconstructed points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5186",
+          "order": 7,
+          "title": "Bundle adjustment jointly refines camera parameters and 3D structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5187",
+          "order": 8,
+          "title": "A monocular reconstruction is generally ambiguous up to similarity scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5188",
+          "order": 9,
+          "title": "Loop correspondences reduce accumulated errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5189",
+          "order": 10,
+          "title": "Degenerate camera motion can prevent reliable reconstruction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5190",
+          "order": 11,
+          "title": "Evaluate reprojection error and independent geometric accuracy",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-381",
+      "order": 5,
+      "title": "Visual Odometry and SLAM",
+      "cards": [
+        {
+          "id": "IC-5191",
+          "order": 1,
+          "title": "A moving camera can estimate its own trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5192",
+          "order": 2,
+          "title": "Visual odometry estimates motion between successive observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5193",
+          "order": 3,
+          "title": "Feature-based methods track sparse correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5194",
+          "order": 4,
+          "title": "Direct methods minimize photometric alignment error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5195",
+          "order": 5,
+          "title": "A map stores reusable scene geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5196",
+          "order": 6,
+          "title": "Keyframes reduce redundant computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5197",
+          "order": 7,
+          "title": "Loop closure recognizes previously observed places",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5198",
+          "order": 8,
+          "title": "Pose graphs represent relative constraints among camera poses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5199",
+          "order": 9,
+          "title": "Graph optimization distributes accumulated trajectory corrections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5200",
+          "order": 10,
+          "title": "Dynamic objects can corrupt static-world assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5201",
+          "order": 11,
+          "title": "Combine visual and inertial evidence when available",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5202",
+          "order": 12,
+          "title": "Evaluate trajectory error and mapping consistency separately",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-382",
+      "order": 6,
+      "title": "Neural Scene Representations",
+      "cards": [
+        {
+          "id": "IC-5203",
+          "order": 1,
+          "title": "A continuous function can represent a scene without a conventional mesh",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5204",
+          "order": 2,
+          "title": "Neural radiance fields predict density and view-dependent color",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5205",
+          "order": 3,
+          "title": "Camera rays sample candidate locations in the scene",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5206",
+          "order": 4,
+          "title": "Volume rendering accumulates radiance along a ray",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5207",
+          "order": 5,
+          "title": "Multiview image loss supplies reconstruction supervision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5208",
+          "order": 6,
+          "title": "Positional encodings help represent fine spatial detail",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5209",
+          "order": 7,
+          "title": "A radiance field supports rendering novel viewpoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5210",
+          "order": 8,
+          "title": "Three-dimensional Gaussian splatting represents scenes with oriented primitives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5211",
+          "order": 9,
+          "title": "Project Gaussian primitives into a target view",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5212",
+          "order": 10,
+          "title": "Appearance and geometry can remain ambiguous under sparse viewpoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5213",
+          "order": 11,
+          "title": "Compare novel-view rendering quality and actual geometric fidelity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5214",
+          "order": 12,
+          "title": "Measure memory, reconstruction time and rendering speed",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
