@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-28",
+  "order": 1,
+  "title": "Reinforcement Learning Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-217",
+      "order": 1,
+      "title": "Introduction to Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3258",
+          "order": 1,
+          "title": "When correct answers are unavailable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3259",
+          "order": 2,
+          "title": "Learning through consequences instead of labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3260",
+          "order": 3,
+          "title": "An agent chooses an action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3261",
+          "order": 4,
+          "title": "An environment responds to a decision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3262",
+          "order": 5,
+          "title": "Rewards express desired outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3263",
+          "order": 6,
+          "title": "An interaction creates experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3264",
+          "order": 7,
+          "title": "Trial and error improves behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3265",
+          "order": 8,
+          "title": "Delayed consequences complicate learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3266",
+          "order": 9,
+          "title": "A policy becomes the learned decision rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3267",
+          "order": 10,
+          "title": "Compare RL with supervised and unsupervised learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3268",
+          "order": 11,
+          "title": "Identify problems that require sequential decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3269",
+          "order": 12,
+          "title": "Recognize when RL is unnecessary",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-218",
+      "order": 2,
+      "title": "Agent–Environment Interaction",
+      "cards": [
+        {
+          "id": "IC-3270",
+          "order": 1,
+          "title": "An observation reveals part of the environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3271",
+          "order": 2,
+          "title": "A state summarizes decision-relevant information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3272",
+          "order": 3,
+          "title": "An action changes the situation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3273",
+          "order": 4,
+          "title": "The environment samples the next outcome",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3274",
+          "order": 5,
+          "title": "A reward accompanies a transition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3275",
+          "order": 6,
+          "title": "Represent experience as a transition tuple",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3276",
+          "order": 7,
+          "title": "An episode ends at a terminal condition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3277",
+          "order": 8,
+          "title": "Continuing tasks do not require episode boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3278",
+          "order": 9,
+          "title": "Reset the environment between independent episodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3279",
+          "order": 10,
+          "title": "Distinguish termination from time-limit truncation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3280",
+          "order": 11,
+          "title": "Trace a complete interaction in a grid world",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-219",
+      "order": 3,
+      "title": "Rewards, Returns and Horizons",
+      "cards": [
+        {
+          "id": "IC-3281",
+          "order": 1,
+          "title": "Immediate reward differs from long-run success",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3282",
+          "order": 2,
+          "title": "Accumulate rewards across a trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3283",
+          "order": 3,
+          "title": "Finite-horizon returns depend on episode length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3284",
+          "order": 4,
+          "title": "Discount future rewards geometrically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3285",
+          "order": 5,
+          "title": "Compute a discounted return by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3286",
+          "order": 6,
+          "title": "Discount factor changes the effective planning horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3287",
+          "order": 7,
+          "title": "Negative rewards can express costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3288",
+          "order": 8,
+          "title": "Average reward for continuing tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3289",
+          "order": 9,
+          "title": "Sparse rewards provide little local guidance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3290",
+          "order": 10,
+          "title": "Dense rewards provide frequent feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3291",
+          "order": 11,
+          "title": "Reward scaling affects learning dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3292",
+          "order": 12,
+          "title": "Reward clipping can change the objective",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-220",
+      "order": 4,
+      "title": "Policies and Trajectories",
+      "cards": [
+        {
+          "id": "IC-3293",
+          "order": 1,
+          "title": "A policy maps information to action choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3294",
+          "order": 2,
+          "title": "Deterministic policies choose a single action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3295",
+          "order": 3,
+          "title": "Stochastic policies assign action probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3296",
+          "order": 4,
+          "title": "Sample an action from a categorical distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3297",
+          "order": 5,
+          "title": "Represent continuous actions with a distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3298",
+          "order": 6,
+          "title": "Roll out a policy to produce a trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3299",
+          "order": 7,
+          "title": "The same policy can produce different outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3300",
+          "order": 8,
+          "title": "Trajectory probability combines policy and dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3301",
+          "order": 9,
+          "title": "Behavior policy collects experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3302",
+          "order": 10,
+          "title": "Target policy is the one being improved",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3303",
+          "order": 11,
+          "title": "Compare policies across multiple independent rollouts",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-221",
+      "order": 5,
+      "title": "Exploration and Exploitation",
+      "cards": [
+        {
+          "id": "IC-3304",
+          "order": 1,
+          "title": "Known actions have uncertain long-term value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3305",
+          "order": 2,
+          "title": "Greedy action selection exploits current estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3306",
+          "order": 3,
+          "title": "Random exploration discovers alternatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3307",
+          "order": 4,
+          "title": "Epsilon-greedy balances random and greedy choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3308",
+          "order": 5,
+          "title": "Decay exploration as evidence accumulates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3309",
+          "order": 6,
+          "title": "Optimistic estimates encourage untried actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3310",
+          "order": 7,
+          "title": "Uncertainty can guide exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3311",
+          "order": 8,
+          "title": "Exploration costs immediate reward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3312",
+          "order": 9,
+          "title": "Sparse rewards make random search inefficient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3313",
+          "order": 10,
+          "title": "Distinguish training exploration from evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3314",
+          "order": 11,
+          "title": "Evaluate exploration strategies under equal interaction budgets",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-222",
+      "order": 6,
+      "title": "Reward Design and Credit Assignment",
+      "cards": [
+        {
+          "id": "IC-3315",
+          "order": 1,
+          "title": "Specify success through measurable consequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3316",
+          "order": 2,
+          "title": "Proxy rewards can diverge from intended outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3317",
+          "order": 3,
+          "title": "Delayed rewards must be attributed to earlier actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3318",
+          "order": 4,
+          "title": "Temporal credit assignment connects decisions to outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3319",
+          "order": 5,
+          "title": "Reward shaping supplies intermediate feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3320",
+          "order": 6,
+          "title": "Potential-based shaping can preserve optimal policies under stated conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3321",
+          "order": 7,
+          "title": "Penalties discourage undesirable transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3322",
+          "order": 8,
+          "title": "Reward hacking exploits poorly specified objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3323",
+          "order": 9,
+          "title": "Separate hard constraints from scalar rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3324",
+          "order": 10,
+          "title": "Inspect trajectories instead of trusting aggregate reward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3325",
+          "order": 11,
+          "title": "Test reward design against unintended shortcuts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3326",
+          "order": 12,
+          "title": "Revise objectives using observed failure cases",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
