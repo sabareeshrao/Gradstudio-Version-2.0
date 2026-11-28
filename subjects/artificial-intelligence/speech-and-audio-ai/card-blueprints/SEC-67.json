@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-67",
+  "order": 9,
+  "title": "Multimodal Audio and Spoken AI Systems",
+  "chapters": [
+    {
+      "chapterId": "CH-442",
+      "order": 1,
+      "title": "Audio-Text Models",
+      "cards": [
+        {
+          "id": "IC-5892",
+          "order": 1,
+          "title": "Text descriptions can provide weak supervision for acoustic content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5893",
+          "order": 2,
+          "title": "Encode audio and text into modality-specific representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5894",
+          "order": 3,
+          "title": "Project paired audio and text into a shared embedding space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5895",
+          "order": 4,
+          "title": "Contrastive training aligns corresponding clips and captions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5896",
+          "order": 5,
+          "title": "Audio captioning generates text grounded in recorded sounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5897",
+          "order": 6,
+          "title": "Audio question answering conditions answers on acoustic evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5898",
+          "order": 7,
+          "title": "Time-localized grounding connects a description to a recording interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5899",
+          "order": 8,
+          "title": "Language priors may invent sounds absent from recordings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5900",
+          "order": 9,
+          "title": "Long recordings require temporal coverage strategies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5901",
+          "order": 10,
+          "title": "Evaluate caption factuality and audio-text retrieval separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5902",
+          "order": 11,
+          "title": "Abstain from acoustic claims unsupported by the recording",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-443",
+      "order": 2,
+      "title": "Speech Translation and Multilingual Audio",
+      "cards": [
+        {
+          "id": "IC-5903",
+          "order": 1,
+          "title": "Speech translation maps spoken source content to another language",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5904",
+          "order": 2,
+          "title": "A cascaded system transcribes before translating",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5905",
+          "order": 3,
+          "title": "Recognition errors propagate through a translation cascade",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5906",
+          "order": 4,
+          "title": "Direct speech translation learns target text from source audio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5907",
+          "order": 5,
+          "title": "Parallel audio and translation data define supervision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5908",
+          "order": 6,
+          "title": "Language identification helps select language-aware processing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5909",
+          "order": 7,
+          "title": "Code switching complicates single-language assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5910",
+          "order": 8,
+          "title": "Named entities and quantities require careful preservation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5911",
+          "order": 9,
+          "title": "Speech-to-speech translation adds target synthesis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5912",
+          "order": 10,
+          "title": "Simultaneous translation trades delay for linguistic context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5913",
+          "order": 11,
+          "title": "Evaluate meaning preservation, language coverage and latency",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-444",
+      "order": 3,
+      "title": "Spoken Dialogue and Voice Agents",
+      "cards": [
+        {
+          "id": "IC-5914",
+          "order": 1,
+          "title": "A voice interface adds timing to text-based conversation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5915",
+          "order": 2,
+          "title": "Voice activity detection identifies a possible user turn",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5916",
+          "order": 3,
+          "title": "Streaming ASR supplies incremental linguistic input",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5917",
+          "order": 4,
+          "title": "Dialogue state maintains relevant turn context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5918",
+          "order": 5,
+          "title": "A response policy decides whether to answer or clarify",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5919",
+          "order": 6,
+          "title": "Streaming synthesis begins playback before the entire response is complete",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5920",
+          "order": 7,
+          "title": "Barge-in allows users to interrupt ongoing speech",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5921",
+          "order": 8,
+          "title": "Endpoint decisions affect perceived responsiveness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5922",
+          "order": 9,
+          "title": "Separate microphone, recognition, reasoning and synthesis delays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5923",
+          "order": 10,
+          "title": "Handle uncertain recognition without executing incorrect actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5924",
+          "order": 11,
+          "title": "Evaluate task completion and interruption recovery in realistic dialogues",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-445",
+      "order": 4,
+      "title": "Audio-Visual Speech and Event Understanding",
+      "cards": [
+        {
+          "id": "IC-5925",
+          "order": 1,
+          "title": "Lip movement provides visual evidence about speech",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5926",
+          "order": 2,
+          "title": "Audio and video streams need a common time reference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5927",
+          "order": 3,
+          "title": "Synchronization errors weaken multimodal learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5928",
+          "order": 4,
+          "title": "Visual features complement acoustics in noisy environments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5929",
+          "order": 5,
+          "title": "Early fusion combines features before prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5930",
+          "order": 6,
+          "title": "Late fusion combines independently predicted evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5931",
+          "order": 7,
+          "title": "Cross-modal attention aligns acoustic and visual sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5932",
+          "order": 8,
+          "title": "Active-speaker detection links visible speaking activity to audio segments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5933",
+          "order": 9,
+          "title": "Missing or occluded visual inputs require fallback behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5934",
+          "order": 10,
+          "title": "Evaluate each modality independently before claiming fusion gains",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5935",
+          "order": 11,
+          "title": "Respect recording consent and avoid unsupported identity inferences",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-446",
+      "order": 5,
+      "title": "Audio Authenticity and Responsible Evaluation",
+      "cards": [
+        {
+          "id": "IC-5936",
+          "order": 1,
+          "title": "Synthetic and manipulated recordings can sound natural",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5937",
+          "order": 2,
+          "title": "Detection models learn statistical cues rather than proving authenticity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5938",
+          "order": 3,
+          "title": "Codec and recording conditions can mimic manipulation artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5939",
+          "order": 4,
+          "title": "Evaluate detection on synthesis methods excluded from training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5940",
+          "order": 5,
+          "title": "Provenance records can provide evidence beyond signal analysis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5941",
+          "order": 6,
+          "title": "Watermark absence does not establish that audio is genuine",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5942",
+          "order": 7,
+          "title": "False accusations can result from poorly calibrated detectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5943",
+          "order": 8,
+          "title": "Separate content verification from speaker similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5944",
+          "order": 9,
+          "title": "Preserve original recordings and documented processing histories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5945",
+          "order": 10,
+          "title": "Use qualified human review for consequential authenticity decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5946",
+          "order": 11,
+          "title": "Communicate uncertainty instead of declaring authenticity from one model score",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
