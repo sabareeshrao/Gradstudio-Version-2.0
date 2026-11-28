@@ -1,0 +1,482 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-57",
+  "order": 10,
+  "title": "Computer Vision Engineering and Evaluation",
+  "chapters": [
+    {
+      "chapterId": "CH-389",
+      "order": 1,
+      "title": "OpenCV and Image Processing Pipelines",
+      "cards": [
+        {
+          "id": "IC-5285",
+          "order": 1,
+          "title": "Decode an image without losing its original metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5286",
+          "order": 2,
+          "title": "OpenCV channel ordering differs from common RGB interfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5287",
+          "order": 3,
+          "title": "Convert image arrays between libraries deliberately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5288",
+          "order": 4,
+          "title": "Choose numeric types before arithmetic to avoid overflow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5289",
+          "order": 5,
+          "title": "Apply color conversion and thresholding in a repeatable pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5290",
+          "order": 6,
+          "title": "Compose filters and morphological operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5291",
+          "order": 7,
+          "title": "Find contours and measure connected regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5292",
+          "order": 8,
+          "title": "Draw diagnostic overlays without modifying source images",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5293",
+          "order": 9,
+          "title": "Use geometric transforms with explicit coordinate conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5294",
+          "order": 10,
+          "title": "Profile processing time for representative image sizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5295",
+          "order": 11,
+          "title": "Create regression tests for synthetic geometric patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5296",
+          "order": 12,
+          "title": "Verify the same pipeline on actual acquisition hardware",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-390",
+      "order": 2,
+      "title": "Vision Data Loaders and Augmentation",
+      "cards": [
+        {
+          "id": "IC-5297",
+          "order": 1,
+          "title": "Decode images consistently across training and evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5298",
+          "order": 2,
+          "title": "Validate image dimensions and label schema before batching",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5299",
+          "order": 3,
+          "title": "Group related frames to prevent evaluation leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5300",
+          "order": 4,
+          "title": "Resize images while maintaining aspect ratio when required",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5301",
+          "order": 5,
+          "title": "Letterboxing adds padding and changes coordinate mappings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5302",
+          "order": 6,
+          "title": "Apply spatial transforms jointly to images, boxes and masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5303",
+          "order": 7,
+          "title": "Apply color transforms only to the image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5304",
+          "order": 8,
+          "title": "Filter or clip annotations after random crops",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5305",
+          "order": 9,
+          "title": "Balance rare examples without contaminating held-out sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5306",
+          "order": 10,
+          "title": "Cache expensive decoding where appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5307",
+          "order": 11,
+          "title": "Inspect augmented samples rather than trusting configuration alone",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5308",
+          "order": 12,
+          "title": "Track augmentation seeds and preprocessing versions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-391",
+      "order": 3,
+      "title": "Training and Evaluating Visual Models",
+      "cards": [
+        {
+          "id": "IC-5309",
+          "order": 1,
+          "title": "Choose a baseline appropriate to the visual prediction task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5310",
+          "order": 2,
+          "title": "Select losses consistent with annotation granularity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5311",
+          "order": 3,
+          "title": "Match model output geometry to training targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5312",
+          "order": 4,
+          "title": "Handle ignored and uncertain annotations explicitly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5313",
+          "order": 5,
+          "title": "Monitor validation metrics by image and object size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5314",
+          "order": 6,
+          "title": "Use confidence thresholds selected on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5315",
+          "order": 7,
+          "title": "Report uncertainty across independent training runs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5316",
+          "order": 8,
+          "title": "Compare architectures at matched resolution and compute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5317",
+          "order": 9,
+          "title": "Inspect systematic failures using image overlays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5318",
+          "order": 10,
+          "title": "Measure sensitivity to camera and environmental changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5319",
+          "order": 11,
+          "title": "Keep test images independent of model selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5320",
+          "order": 12,
+          "title": "Record training artifacts, dataset versions and evaluation protocols",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-392",
+      "order": 4,
+      "title": "Explainability and Responsible Vision",
+      "cards": [
+        {
+          "id": "IC-5321",
+          "order": 1,
+          "title": "Visual explanations should address a specific prediction question",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5322",
+          "order": 2,
+          "title": "Gradient-based saliency estimates local sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5323",
+          "order": 3,
+          "title": "Grad-CAM aggregates gradients over spatial feature maps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5324",
+          "order": 4,
+          "title": "Occlusion tests perturb regions to assess prediction changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5325",
+          "order": 5,
+          "title": "Attribution maps can be unstable under irrelevant transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5326",
+          "order": 6,
+          "title": "Test explanation faithfulness using controlled perturbations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5327",
+          "order": 7,
+          "title": "Background correlations can undermine intended visual reasoning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5328",
+          "order": 8,
+          "title": "Evaluate relevant subgroup differences with appropriate data safeguards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5329",
+          "order": 9,
+          "title": "Image collection may expose sensitive personal information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5330",
+          "order": 10,
+          "title": "Limit retention and access to original visual records",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5331",
+          "order": 11,
+          "title": "Avoid inferring unsupported identity or personal attributes from appearance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5332",
+          "order": 12,
+          "title": "Define human review and correction procedures for consequential predictions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-393",
+      "order": 5,
+      "title": "Real-Time and Edge Vision",
+      "cards": [
+        {
+          "id": "IC-5333",
+          "order": 1,
+          "title": "Capture, decode, preprocess and inference contribute separate latency costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5334",
+          "order": 2,
+          "title": "Measure frame throughput independently of end-to-end latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5335",
+          "order": 3,
+          "title": "A bounded frame queue prevents unbounded delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5336",
+          "order": 4,
+          "title": "Frame dropping trades temporal coverage for responsiveness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5337",
+          "order": 5,
+          "title": "Batching improves throughput but can increase waiting time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5338",
+          "order": 6,
+          "title": "Use hardware-aware model sizes and input resolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5339",
+          "order": 7,
+          "title": "Quantization requires representative visual calibration images",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5340",
+          "order": 8,
+          "title": "Benchmark on the actual target accelerator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5341",
+          "order": 9,
+          "title": "Apply postprocessing in consistent coordinate systems",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5342",
+          "order": 10,
+          "title": "Track thermal throttling and memory pressure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5343",
+          "order": 11,
+          "title": "Define fallback behavior when cameras or models fail",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5344",
+          "order": 12,
+          "title": "Evaluate real-time performance over sustained workloads",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-394",
+      "order": 6,
+      "title": "Production Vision Monitoring",
+      "cards": [
+        {
+          "id": "IC-5345",
+          "order": 1,
+          "title": "Monitor camera availability and image decoding failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5346",
+          "order": 2,
+          "title": "Track exposure, focus and resolution changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5347",
+          "order": 3,
+          "title": "Compare incoming image statistics against reference conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5348",
+          "order": 4,
+          "title": "Monitor detection counts and confidence distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5349",
+          "order": 5,
+          "title": "Separate data drift from confirmed prediction degradation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5350",
+          "order": 6,
+          "title": "Sample representative errors for qualified annotation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5351",
+          "order": 7,
+          "title": "Track false alerts and missed events where labels exist",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5352",
+          "order": 8,
+          "title": "Version camera configuration alongside model artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5353",
+          "order": 9,
+          "title": "Test updates against recorded reference scenes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5354",
+          "order": 10,
+          "title": "Deploy candidate models to isolated environments before promotion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5355",
+          "order": 11,
+          "title": "Define alert thresholds and rollback triggers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5356",
+          "order": 12,
+          "title": "Protect stored visual data and feedback throughout maintenance",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
