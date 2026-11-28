@@ -1,0 +1,482 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-53",
+  "order": 6,
+  "title": "Segmentation, Pose and Structured Vision",
+  "chapters": [
+    {
+      "chapterId": "CH-365",
+      "order": 1,
+      "title": "Semantic Segmentation",
+      "cards": [
+        {
+          "id": "IC-5008",
+          "order": 1,
+          "title": "A semantic mask assigns a category to every valid pixel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5009",
+          "order": 2,
+          "title": "A label image differs from a colorized visualization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5010",
+          "order": 3,
+          "title": "Dense prediction must preserve spatial correspondence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5011",
+          "order": 4,
+          "title": "Downsampled features lose boundary precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5012",
+          "order": 5,
+          "title": "An encoder-decoder restores spatial resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5013",
+          "order": 6,
+          "title": "Skip connections recover fine image details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5014",
+          "order": 7,
+          "title": "U-Net combines corresponding feature levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5015",
+          "order": 8,
+          "title": "Atrous convolution expands context without equivalent downsampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5016",
+          "order": 9,
+          "title": "DeepLab-style context modules combine spatial scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5017",
+          "order": 10,
+          "title": "Ignore-label pixels must not contribute to the training objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5018",
+          "order": 11,
+          "title": "Cross entropy and Dice objectives emphasize different errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5019",
+          "order": 12,
+          "title": "Evaluate per-class IoU and mean IoU",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5020",
+          "order": 13,
+          "title": "Inspect boundary quality and small foreground regions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-366",
+      "order": 2,
+      "title": "Instance and Panoptic Segmentation",
+      "cards": [
+        {
+          "id": "IC-5021",
+          "order": 1,
+          "title": "Semantic labels merge adjacent objects of the same category",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5022",
+          "order": 2,
+          "title": "Instance masks distinguish separate objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5023",
+          "order": 3,
+          "title": "A mask head predicts foreground pixels within a candidate region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5024",
+          "order": 4,
+          "title": "Mask R-CNN adds a mask branch to region-based detection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5025",
+          "order": 5,
+          "title": "Prototype-based masks combine reusable spatial components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5026",
+          "order": 6,
+          "title": "Query-based mask prediction treats masks as a set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5027",
+          "order": 7,
+          "title": "Match predicted instances to ground-truth masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5028",
+          "order": 8,
+          "title": "Mask AP measures both recognition and pixel overlap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5029",
+          "order": 9,
+          "title": "Panoptic segmentation combines countable objects and background regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5030",
+          "order": 10,
+          "title": "Resolve competing instance masks into a consistent panoptic image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5031",
+          "order": 11,
+          "title": "Panoptic quality combines recognition and segmentation quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5032",
+          "order": 12,
+          "title": "Compare task formulations on crowded scenes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-367",
+      "order": 3,
+      "title": "Interactive and Promptable Segmentation",
+      "cards": [
+        {
+          "id": "IC-5033",
+          "order": 1,
+          "title": "A user can indicate a target region with a spatial prompt",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5034",
+          "order": 2,
+          "title": "Positive points identify desired foreground",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5035",
+          "order": 3,
+          "title": "Negative points exclude unwanted regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5036",
+          "order": 4,
+          "title": "A bounding box constrains a segmentation request",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5037",
+          "order": 5,
+          "title": "An image encoder computes reusable visual features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5038",
+          "order": 6,
+          "title": "A prompt encoder represents user guidance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5039",
+          "order": 7,
+          "title": "A mask decoder combines image and prompt representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5040",
+          "order": 8,
+          "title": "Several plausible masks may fit an ambiguous prompt",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5041",
+          "order": 9,
+          "title": "Iterative refinement corrects earlier mask predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5042",
+          "order": 10,
+          "title": "Measure quality as a function of user interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5043",
+          "order": 11,
+          "title": "Distinguish promptable segmentation from semantic labeling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5044",
+          "order": 12,
+          "title": "Evaluate unfamiliar objects and domain-specific imagery",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-368",
+      "order": 4,
+      "title": "Human Pose and Landmark Estimation",
+      "cards": [
+        {
+          "id": "IC-5045",
+          "order": 1,
+          "title": "Keypoints represent meaningful spatial landmarks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5046",
+          "order": 2,
+          "title": "A skeleton defines connections between body landmarks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5047",
+          "order": 3,
+          "title": "Direct coordinate regression predicts landmark locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5048",
+          "order": 4,
+          "title": "Heatmaps represent spatial evidence for each landmark",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5049",
+          "order": 5,
+          "title": "Convert heatmaps into coordinate estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5050",
+          "order": 6,
+          "title": "Occluded landmarks require visibility conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5051",
+          "order": 7,
+          "title": "Top-down pose estimation starts from person detections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5052",
+          "order": 8,
+          "title": "Bottom-up estimation groups detected keypoints into individuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5053",
+          "order": 9,
+          "title": "Part affinity fields encode potential limb associations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5054",
+          "order": 10,
+          "title": "Object keypoint similarity normalizes errors by scale and landmark tolerance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5055",
+          "order": 11,
+          "title": "Temporal smoothing can reduce pose jitter",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5056",
+          "order": 12,
+          "title": "Pose estimates do not establish identity or personal attributes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-369",
+      "order": 5,
+      "title": "Optical Character Recognition and Document Vision",
+      "cards": [
+        {
+          "id": "IC-5057",
+          "order": 1,
+          "title": "Text recognition must recover symbols from visual measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5058",
+          "order": 2,
+          "title": "Text detection locates lines or words in an image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5059",
+          "order": 3,
+          "title": "Rotated text requires orientation-aware geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5060",
+          "order": 4,
+          "title": "Perspective correction can straighten a document region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5061",
+          "order": 5,
+          "title": "Character segmentation is unreliable for connected writing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5062",
+          "order": 6,
+          "title": "Sequence recognizers transcribe without explicit character boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5063",
+          "order": 7,
+          "title": "CTC aligns image features with variable-length text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5064",
+          "order": 8,
+          "title": "Attention-based recognition conditions characters on visual context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5065",
+          "order": 9,
+          "title": "Reading order differs from spatial proximity in complex layouts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5066",
+          "order": 10,
+          "title": "Document layout analysis identifies tables and text regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5067",
+          "order": 11,
+          "title": "Character error rate measures transcription differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5068",
+          "order": 12,
+          "title": "Evaluate OCR by script, font, blur and page layout",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-370",
+      "order": 6,
+      "title": "Boundary, Saliency and Visual Quality Estimation",
+      "cards": [
+        {
+          "id": "IC-5069",
+          "order": 1,
+          "title": "A boundary prediction describes meaningful region transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5070",
+          "order": 2,
+          "title": "Low-level edges differ from semantic object boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5071",
+          "order": 3,
+          "title": "Boundary supervision emphasizes thin structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5072",
+          "order": 4,
+          "title": "Saliency detection estimates visually prominent regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5073",
+          "order": 5,
+          "title": "Task-dependent attention differs from generic visual saliency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5074",
+          "order": 6,
+          "title": "Class activation maps provide coarse localization cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5075",
+          "order": 7,
+          "title": "Image quality metrics can compare against a reference image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5076",
+          "order": 8,
+          "title": "No-reference quality prediction estimates degradation from one image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5077",
+          "order": 9,
+          "title": "Occlusion and blur affect different tasks differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5078",
+          "order": 10,
+          "title": "Visualize uncertainty near ambiguous object boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5079",
+          "order": 11,
+          "title": "Evaluate structural accuracy rather than relying on pixel accuracy alone",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
