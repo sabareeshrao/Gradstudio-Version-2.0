@@ -1,0 +1,592 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-16",
+  "order": 1,
+  "title": "Neural Network Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-121",
+      "order": 1,
+      "title": "Introduction to Deep Learning",
+      "cards": [
+        {
+          "id": "IC-2050",
+          "order": 1,
+          "title": "When handcrafted features become a bottleneck",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2051",
+          "order": 2,
+          "title": "Learn features directly from examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2052",
+          "order": 3,
+          "title": "Stack simple transformations to build complex ones",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2053",
+          "order": 4,
+          "title": "A layer changes the representation of data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2054",
+          "order": 5,
+          "title": "Depth creates a hierarchy of abstractions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2055",
+          "order": 6,
+          "title": "A network as a parameterized function",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2056",
+          "order": 7,
+          "title": "Training discovers useful representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2057",
+          "order": 8,
+          "title": "Inference reuses learned transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2058",
+          "order": 9,
+          "title": "Depth versus width",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2059",
+          "order": 10,
+          "title": "Why data and compute enabled deep learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2060",
+          "order": 11,
+          "title": "Where deep learning outperforms classical ML",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2061",
+          "order": 12,
+          "title": "When a simpler model is the better choice",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-122",
+      "order": 2,
+      "title": "Artificial Neuron",
+      "cards": [
+        {
+          "id": "IC-2062",
+          "order": 1,
+          "title": "From inputs to a weighted sum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2063",
+          "order": 2,
+          "title": "Weights express feature sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2064",
+          "order": 3,
+          "title": "Bias shifts the activation threshold",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2065",
+          "order": 4,
+          "title": "A neuron combines multiple signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2066",
+          "order": 5,
+          "title": "Activation converts a score into an output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2067",
+          "order": 6,
+          "title": "The geometric meaning of a neuron",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2068",
+          "order": 7,
+          "title": "Compute an individual neuron by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2069",
+          "order": 8,
+          "title": "Multiple neurons detect different patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2070",
+          "order": 9,
+          "title": "A neuron is not a biological brain simulation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-123",
+      "order": 3,
+      "title": "Perceptron and Linear Separability",
+      "cards": [
+        {
+          "id": "IC-2071",
+          "order": 1,
+          "title": "A binary decision from a threshold",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2072",
+          "order": 2,
+          "title": "A line divides two classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2073",
+          "order": 3,
+          "title": "The perceptron update on a mistake",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2074",
+          "order": 4,
+          "title": "Walk through one training example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2075",
+          "order": 5,
+          "title": "Convergence under linear separability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2076",
+          "order": 6,
+          "title": "Represent AND and OR with thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2077",
+          "order": 7,
+          "title": "Why XOR defeats a single linear boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2078",
+          "order": 8,
+          "title": "Combine hidden units to solve XOR",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2079",
+          "order": 9,
+          "title": "From hard thresholds to differentiable units",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-124",
+      "order": 4,
+      "title": "Activation Functions",
+      "cards": [
+        {
+          "id": "IC-2080",
+          "order": 1,
+          "title": "Why stacking linear layers still gives a linear map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2081",
+          "order": 2,
+          "title": "Nonlinearity enables curved decision boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2082",
+          "order": 3,
+          "title": "Sigmoid compresses scores to probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2083",
+          "order": 4,
+          "title": "Tanh centers bounded activations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2084",
+          "order": 5,
+          "title": "ReLU opens a positive gradient path",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2085",
+          "order": 6,
+          "title": "Dead ReLU units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2086",
+          "order": 7,
+          "title": "Leaky ReLU and PReLU preserve negative slopes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2087",
+          "order": 8,
+          "title": "ELU and smooth negative responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2088",
+          "order": 9,
+          "title": "GELU gates inputs smoothly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2089",
+          "order": 10,
+          "title": "SiLU and Swish",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2090",
+          "order": 11,
+          "title": "Softplus as smooth rectification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2091",
+          "order": 12,
+          "title": "Softmax produces competing class probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2092",
+          "order": 13,
+          "title": "Select activations for hidden and output layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2093",
+          "order": 14,
+          "title": "Compare activation derivatives visually",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-125",
+      "order": 5,
+      "title": "Multilayer Perceptrons",
+      "cards": [
+        {
+          "id": "IC-2094",
+          "order": 1,
+          "title": "Arrange neurons into layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2095",
+          "order": 2,
+          "title": "Dense connections between adjacent layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2096",
+          "order": 3,
+          "title": "Input, hidden and output representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2097",
+          "order": 4,
+          "title": "Layer weights as a matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2098",
+          "order": 5,
+          "title": "Bias vectors in a dense layer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2099",
+          "order": 6,
+          "title": "Forward pass through two hidden layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2100",
+          "order": 7,
+          "title": "Hidden units combine simple boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2101",
+          "order": 8,
+          "title": "Width controls the number of features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2102",
+          "order": 9,
+          "title": "Depth composes features hierarchically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2103",
+          "order": 10,
+          "title": "Count trainable parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2104",
+          "order": 11,
+          "title": "Universal approximation intuition and its limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2105",
+          "order": 12,
+          "title": "Construct a small MLP for XOR",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2106",
+          "order": 13,
+          "title": "Choose an MLP architecture for tabular data",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-126",
+      "order": 6,
+      "title": "Tensors and Neural Network Shapes",
+      "cards": [
+        {
+          "id": "IC-2107",
+          "order": 1,
+          "title": "A tensor organizes values along named axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2108",
+          "order": 2,
+          "title": "Batch, feature and channel dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2109",
+          "order": 3,
+          "title": "Dense layer input and output shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2110",
+          "order": 4,
+          "title": "Matrix multiplication across batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2111",
+          "order": 5,
+          "title": "Broadcasting a bias across examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2112",
+          "order": 6,
+          "title": "Reshape versus transpose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2113",
+          "order": 7,
+          "title": "Flatten structured inputs cautiously",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2114",
+          "order": 8,
+          "title": "Concatenate and stack representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2115",
+          "order": 9,
+          "title": "Contiguous storage and tensor views",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2116",
+          "order": 10,
+          "title": "Shape assertions catch architecture bugs",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-127",
+      "order": 7,
+      "title": "Computation Graphs",
+      "cards": [
+        {
+          "id": "IC-2117",
+          "order": 1,
+          "title": "Represent a computation as connected operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2118",
+          "order": 2,
+          "title": "Nodes store inputs, parameters and results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2119",
+          "order": 3,
+          "title": "Directed edges express dependencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2120",
+          "order": 4,
+          "title": "A forward pass evaluates the graph",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2121",
+          "order": 5,
+          "title": "Cache intermediates needed for derivatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2122",
+          "order": 6,
+          "title": "Branches share intermediate results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2123",
+          "order": 7,
+          "title": "Shared parameters accumulate multiple influences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2124",
+          "order": 8,
+          "title": "Dynamic versus static graphs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2125",
+          "order": 9,
+          "title": "Trace the graph of a tiny neural network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2126",
+          "order": 10,
+          "title": "Graph lifetime and memory management",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-128",
+      "order": 8,
+      "title": "Forward Propagation",
+      "cards": [
+        {
+          "id": "IC-2127",
+          "order": 1,
+          "title": "Initialize a batch of input vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2128",
+          "order": 2,
+          "title": "Apply the first affine transformation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2129",
+          "order": 3,
+          "title": "Apply the hidden activation elementwise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2130",
+          "order": 4,
+          "title": "Pass the representation to the next layer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2131",
+          "order": 5,
+          "title": "Compute logits without prematurely normalizing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2132",
+          "order": 6,
+          "title": "Convert logits into task-appropriate outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2133",
+          "order": 7,
+          "title": "Trace a numeric forward pass",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2134",
+          "order": 8,
+          "title": "Batch computation versus single-example computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2135",
+          "order": 9,
+          "title": "Detect shape and numerical errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2136",
+          "order": 10,
+          "title": "Inspect intermediate activations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2137",
+          "order": 11,
+          "title": "Separate model construction from forward execution",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
