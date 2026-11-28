@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-15",
+  "domainId": "DOM-AI",
+  "slug": "generative-ai",
+  "title": "Generative AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-175",
+      "order": 1,
+      "title": "Generative AI Foundations and Problem Formulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-176",
+      "order": 2,
+      "title": "Generative Modeling Objectives and Data Distributions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-177",
+      "order": 3,
+      "title": "Latent Representations and Generative Autoencoders",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-178",
+      "order": 4,
+      "title": "Adversarial Generative Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-179",
+      "order": 5,
+      "title": "Autoregressive Generation Across Modalities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-180",
+      "order": 6,
+      "title": "Diffusion and Score-Based Generative Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-181",
+      "order": 7,
+      "title": "Flow-Based Generation and Flow Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-182",
+      "order": 8,
+      "title": "Conditional Generation and Controllability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-183",
+      "order": 9,
+      "title": "Text Generation and Structured Outputs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-184",
+      "order": 10,
+      "title": "Image Generation and Editing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-185",
+      "order": 11,
+      "title": "Audio, Speech and Music Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-186",
+      "order": 12,
+      "title": "Video, Animation and 3D Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-187",
+      "order": 13,
+      "title": "Training Data, Synthetic Data and Model Adaptation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-188",
+      "order": 14,
+      "title": "Generation Evaluation, Fidelity and Diversity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-189",
+      "order": 15,
+      "title": "Provenance, Copyright, Safety and Responsible Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-190",
+      "order": 16,
+      "title": "Generative AI Engineering and Production Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-191",
+      "order": 17,
+      "title": "End-to-End Generative AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
