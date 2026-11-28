@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 66,
-    "section": 1161,
+    "subject": 71,
+    "section": 1268,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -590,6 +590,51 @@
       "slug": "bash",
       "title": "Bash",
       "syllabus": "non-artificial-intelligence/bash/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-66",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "sql",
+      "title": "SQL",
+      "syllabus": "non-artificial-intelligence/sql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-67",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "postgresql",
+      "title": "PostgreSQL",
+      "syllabus": "non-artificial-intelligence/postgresql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-68",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "mysql",
+      "title": "MySQL",
+      "syllabus": "non-artificial-intelligence/mysql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-69",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "mongodb",
+      "title": "MongoDB",
+      "syllabus": "non-artificial-intelligence/mongodb/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-70",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "redis",
+      "title": "Redis",
+      "syllabus": "non-artificial-intelligence/redis/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
