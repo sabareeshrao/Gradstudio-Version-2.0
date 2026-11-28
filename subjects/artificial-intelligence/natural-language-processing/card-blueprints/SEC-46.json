@@ -1,0 +1,476 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-46",
+  "order": 9,
+  "title": "NLP Evaluation, Engineering and Responsible Deployment",
+  "chapters": [
+    {
+      "chapterId": "CH-323",
+      "order": 1,
+      "title": "Dataset Splits and Benchmark Design",
+      "cards": [
+        {
+          "id": "IC-4506",
+          "order": 1,
+          "title": "Define the unit of independence before splitting text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4507",
+          "order": 2,
+          "title": "Near-duplicate documents can leak across partitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4508",
+          "order": 3,
+          "title": "Group documents by author, source or conversation when appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4509",
+          "order": 4,
+          "title": "Chronological splits test changing language use",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4510",
+          "order": 5,
+          "title": "Stratify labels without breaking group constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4511",
+          "order": 6,
+          "title": "Prevent test-set vocabulary or statistic leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4512",
+          "order": 7,
+          "title": "Benchmark contamination can inflate pretrained model results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4513",
+          "order": 8,
+          "title": "Create challenge examples for specific linguistic abilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4514",
+          "order": 9,
+          "title": "Compare performance on natural and adversarial subsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4515",
+          "order": 10,
+          "title": "Keep final evaluation independent of hyperparameter selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4516",
+          "order": 11,
+          "title": "Document dataset provenance and benchmark limitations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-324",
+      "order": 2,
+      "title": "Classification, Tagging and Retrieval Metrics",
+      "cards": [
+        {
+          "id": "IC-4517",
+          "order": 1,
+          "title": "Match the metric to the prediction unit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4518",
+          "order": 2,
+          "title": "Accuracy can obscure minority-label errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4519",
+          "order": 3,
+          "title": "Macro F1 gives each class equal weight",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4520",
+          "order": 4,
+          "title": "Micro F1 pools individual prediction outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4521",
+          "order": 5,
+          "title": "Span-level F1 requires correct extraction boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4522",
+          "order": 6,
+          "title": "Token accuracy can hide entity extraction failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4523",
+          "order": 7,
+          "title": "Precision at k measures useful retrieved results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4524",
+          "order": 8,
+          "title": "Recall at k measures coverage of relevant items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4525",
+          "order": 9,
+          "title": "Mean reciprocal rank rewards early relevant results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4526",
+          "order": 10,
+          "title": "Mean average precision summarizes ranked relevance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4527",
+          "order": 11,
+          "title": "NDCG weights highly ranked graded relevance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4528",
+          "order": 12,
+          "title": "Compare metric differences using paired resampling",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-325",
+      "order": 3,
+      "title": "Error Analysis and Robustness",
+      "cards": [
+        {
+          "id": "IC-4529",
+          "order": 1,
+          "title": "Inspect representative errors rather than only aggregate scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4530",
+          "order": 2,
+          "title": "Create an error taxonomy from observed failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4531",
+          "order": 3,
+          "title": "Separate annotation mistakes from model mistakes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4532",
+          "order": 4,
+          "title": "Test typos and orthographic variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4533",
+          "order": 5,
+          "title": "Change irrelevant details to test invariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4534",
+          "order": 6,
+          "title": "Change critical facts to test sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4535",
+          "order": 7,
+          "title": "Probe negation and quantifier scope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4536",
+          "order": 8,
+          "title": "Measure performance across text lengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4537",
+          "order": 9,
+          "title": "Inspect uncertainty under unfamiliar topics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4538",
+          "order": 10,
+          "title": "Use counterfactual examples without changing unrelated factors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4539",
+          "order": 11,
+          "title": "Prioritize repairs by frequency and user impact",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4540",
+          "order": 12,
+          "title": "Maintain a versioned regression test suite",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-326",
+      "order": 4,
+      "title": "Privacy, Fairness and Responsible NLP",
+      "cards": [
+        {
+          "id": "IC-4541",
+          "order": 1,
+          "title": "Text can contain directly identifying information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4542",
+          "order": 2,
+          "title": "Sensitive information may be inferable from context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4543",
+          "order": 3,
+          "title": "Minimize collected text to what the task requires",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4544",
+          "order": 4,
+          "title": "Redaction can preserve or destroy relevant meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4545",
+          "order": 5,
+          "title": "Training corpora may reflect historical stereotypes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4546",
+          "order": 6,
+          "title": "Evaluate subgroup differences using appropriate consent and context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4547",
+          "order": 7,
+          "title": "Distinguish offensive input detection from judging a person's identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4548",
+          "order": 8,
+          "title": "Annotator perspectives influence subjective label definitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4549",
+          "order": 9,
+          "title": "Memorized text may expose training examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4550",
+          "order": 10,
+          "title": "Verify licenses and permitted uses of text datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4551",
+          "order": 11,
+          "title": "Define human review for consequential language decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4552",
+          "order": 12,
+          "title": "Document limitations, appeals and correction procedures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-327",
+      "order": 5,
+      "title": "NLP Libraries and Pipeline Implementation",
+      "cards": [
+        {
+          "id": "IC-4553",
+          "order": 1,
+          "title": "Represent documents with stable IDs and original offsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4554",
+          "order": 2,
+          "title": "Use regular expressions for well-defined pattern tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4555",
+          "order": 3,
+          "title": "Build a tokenizer and text normalization pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4556",
+          "order": 4,
+          "title": "Use spaCy-style components for linguistic annotation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4557",
+          "order": 5,
+          "title": "Represent sparse features with scikit-learn vectorizers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4558",
+          "order": 6,
+          "title": "Load pretrained tokenizers and models with compatible checkpoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4559",
+          "order": 7,
+          "title": "Batch tokenization and model inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4560",
+          "order": 8,
+          "title": "Align word-level annotations with subword predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4561",
+          "order": 9,
+          "title": "Create reproducible training and evaluation scripts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4562",
+          "order": 10,
+          "title": "Write unit tests for text transforms and offsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4563",
+          "order": 11,
+          "title": "Track models, tokenizer versions and preprocessing settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4564",
+          "order": 12,
+          "title": "Compare library outputs on representative multilingual fixtures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-328",
+      "order": 6,
+      "title": "Serving and Monitoring NLP Systems",
+      "cards": [
+        {
+          "id": "IC-4565",
+          "order": 1,
+          "title": "Define request text limits and supported encodings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4566",
+          "order": 2,
+          "title": "Reject malformed or oversized requests predictably",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4567",
+          "order": 3,
+          "title": "Load tokenizer and model artifacts together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4568",
+          "order": 4,
+          "title": "Batch requests while respecting latency requirements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4569",
+          "order": 5,
+          "title": "Cache deterministic preprocessing when useful",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4570",
+          "order": 6,
+          "title": "Measure latency by input length and batch size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4571",
+          "order": 7,
+          "title": "Return structured outputs with source offsets where relevant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4572",
+          "order": 8,
+          "title": "Monitor language and topic distribution drift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4573",
+          "order": 9,
+          "title": "Track low-confidence and abstained predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4574",
+          "order": 10,
+          "title": "Collect corrective feedback with privacy controls",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4575",
+          "order": 11,
+          "title": "Roll out new model versions using staged evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4576",
+          "order": 12,
+          "title": "Maintain fallback behavior and rollback procedures",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
