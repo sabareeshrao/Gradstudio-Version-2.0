@@ -1,0 +1,610 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-19",
+  "order": 4,
+  "title": "Convolutional Neural Networks",
+  "chapters": [
+    {
+      "chapterId": "CH-145",
+      "order": 1,
+      "title": "Convolution and Local Receptive Fields",
+      "cards": [
+        {
+          "id": "IC-2332",
+          "order": 1,
+          "title": "Dense connections discard spatial structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2333",
+          "order": 2,
+          "title": "A local receptive field sees a small image region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2334",
+          "order": 3,
+          "title": "Slide a kernel across the image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2335",
+          "order": 4,
+          "title": "Multiply local pixels by kernel weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2336",
+          "order": 5,
+          "title": "Sum responses into a feature map",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2337",
+          "order": 6,
+          "title": "Share the same weights across spatial positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2338",
+          "order": 7,
+          "title": "Convolution versus cross-correlation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2339",
+          "order": 8,
+          "title": "Detect horizontal and vertical edges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2340",
+          "order": 9,
+          "title": "Translation equivariance and its limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2341",
+          "order": 10,
+          "title": "Calculate convolution output dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2342",
+          "order": 11,
+          "title": "Compare convolution parameter counts with dense layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2343",
+          "order": 12,
+          "title": "Learn kernels rather than manually defining filters",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-146",
+      "order": 2,
+      "title": "Stride, Padding and Dilation",
+      "cards": [
+        {
+          "id": "IC-2344",
+          "order": 1,
+          "title": "A valid convolution shrinks spatial dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2345",
+          "order": 2,
+          "title": "Padding preserves boundary information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2346",
+          "order": 3,
+          "title": "Zero padding changes edge responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2347",
+          "order": 4,
+          "title": "Same padding and asymmetric boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2348",
+          "order": 5,
+          "title": "Stride samples fewer spatial positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2349",
+          "order": 6,
+          "title": "Stride reduces computation and resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2350",
+          "order": 7,
+          "title": "Dilation expands kernel coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2351",
+          "order": 8,
+          "title": "Dilated kernels leave gaps in sampled positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2352",
+          "order": 9,
+          "title": "Calculate effective kernel size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2353",
+          "order": 10,
+          "title": "Combine kernel, stride, dilation and padding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2354",
+          "order": 11,
+          "title": "Visualize receptive fields across successive layers",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-147",
+      "order": 3,
+      "title": "Channels and Feature Maps",
+      "cards": [
+        {
+          "id": "IC-2355",
+          "order": 1,
+          "title": "Images contain multiple input channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2356",
+          "order": 2,
+          "title": "A kernel spans all input channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2357",
+          "order": 3,
+          "title": "Sum channel-specific responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2358",
+          "order": 4,
+          "title": "Multiple kernels create multiple output channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2359",
+          "order": 5,
+          "title": "Tensor layouts NCHW and NHWC",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2360",
+          "order": 6,
+          "title": "Bias is shared within an output channel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2361",
+          "order": 7,
+          "title": "Count convolution weights across channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2362",
+          "order": 8,
+          "title": "A 1×1 convolution mixes channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2363",
+          "order": 9,
+          "title": "Grouped convolution restricts channel connections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2364",
+          "order": 10,
+          "title": "Depthwise convolution processes channels separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2365",
+          "order": 11,
+          "title": "Pointwise convolution mixes depthwise responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2366",
+          "order": 12,
+          "title": "Trace a complete multi-channel convolution",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-148",
+      "order": 4,
+      "title": "Pooling and Spatial Reduction",
+      "cards": [
+        {
+          "id": "IC-2367",
+          "order": 1,
+          "title": "Why feature maps need spatial compression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2368",
+          "order": 2,
+          "title": "Max pooling retains strongest local responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2369",
+          "order": 3,
+          "title": "Average pooling summarizes local evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2370",
+          "order": 4,
+          "title": "Stride controls pooling overlap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2371",
+          "order": 5,
+          "title": "Pooling introduces limited translation tolerance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2372",
+          "order": 6,
+          "title": "Global average pooling replaces large dense heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2373",
+          "order": 7,
+          "title": "Global max pooling detects feature presence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2374",
+          "order": 8,
+          "title": "Strided convolution learns its own downsampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2375",
+          "order": 9,
+          "title": "Aliasing can erase useful details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2376",
+          "order": 10,
+          "title": "Compare pooling on small image patterns",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-149",
+      "order": 5,
+      "title": "CNN Architecture and Feature Hierarchies",
+      "cards": [
+        {
+          "id": "IC-2377",
+          "order": 1,
+          "title": "Early layers respond to simple visual edges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2378",
+          "order": 2,
+          "title": "Intermediate layers combine textures and shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2379",
+          "order": 3,
+          "title": "Deep layers represent task-specific structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2380",
+          "order": 4,
+          "title": "Receptive fields grow with depth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2381",
+          "order": 5,
+          "title": "Build a convolution-activation-pooling block",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2382",
+          "order": 6,
+          "title": "Increase channels as spatial size shrinks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2383",
+          "order": 7,
+          "title": "Flatten feature maps into a classifier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2384",
+          "order": 8,
+          "title": "Use global pooling before a prediction head",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2385",
+          "order": 9,
+          "title": "Trace tensor shapes across a CNN",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2386",
+          "order": 10,
+          "title": "Compute parameters and approximate FLOPs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2387",
+          "order": 11,
+          "title": "Visualize intermediate feature maps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2388",
+          "order": 12,
+          "title": "Design a CNN for a small image dataset",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-150",
+      "order": 6,
+      "title": "Classic CNN Architectures",
+      "cards": [
+        {
+          "id": "IC-2389",
+          "order": 1,
+          "title": "LeNet combines convolution and subsampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2390",
+          "order": 2,
+          "title": "AlexNet scales convolutional feature learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2391",
+          "order": 3,
+          "title": "VGG repeats small convolution kernels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2392",
+          "order": 4,
+          "title": "Two 3×3 layers versus one larger kernel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2393",
+          "order": 5,
+          "title": "Inception branches process multiple spatial scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2394",
+          "order": 6,
+          "title": "Bottleneck convolutions reduce branch cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2395",
+          "order": 7,
+          "title": "ResNet adds residual shortcuts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2396",
+          "order": 8,
+          "title": "DenseNet concatenates earlier representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2397",
+          "order": 9,
+          "title": "MobileNet uses depthwise separable convolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2398",
+          "order": 10,
+          "title": "EfficientNet balances depth, width and resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2399",
+          "order": 11,
+          "title": "ConvNeXt modernizes the convolutional block",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2400",
+          "order": 12,
+          "title": "Compare architecture families under a fixed budget",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-151",
+      "order": 7,
+      "title": "Residual Networks",
+      "cards": [
+        {
+          "id": "IC-2401",
+          "order": 1,
+          "title": "Adding layers can worsen optimization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2402",
+          "order": 2,
+          "title": "Learn a residual correction instead of a full transformation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2403",
+          "order": 3,
+          "title": "Identity shortcuts carry unmodified signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2404",
+          "order": 4,
+          "title": "Residual addition requires compatible shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2405",
+          "order": 5,
+          "title": "Projection shortcuts change resolution or channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2406",
+          "order": 6,
+          "title": "Derive the gradient through a residual addition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2407",
+          "order": 7,
+          "title": "A basic residual block",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2408",
+          "order": 8,
+          "title": "A bottleneck residual block",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2409",
+          "order": 9,
+          "title": "Pre-activation residual design",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2410",
+          "order": 10,
+          "title": "Skip connections do not remove all optimization difficulties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2411",
+          "order": 11,
+          "title": "Build a small residual network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2412",
+          "order": 12,
+          "title": "Compare plain and residual training curves",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-152",
+      "order": 8,
+      "title": "Efficient Convolutional Designs",
+      "cards": [
+        {
+          "id": "IC-2413",
+          "order": 1,
+          "title": "Compute cost depends on spatial size and channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2414",
+          "order": 2,
+          "title": "Depthwise separable convolution factorizes spatial and channel mixing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2415",
+          "order": 3,
+          "title": "Inverted residual blocks expand then compress channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2416",
+          "order": 4,
+          "title": "Linear bottlenecks preserve information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2417",
+          "order": 5,
+          "title": "Squeeze-and-excitation recalibrates channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2418",
+          "order": 6,
+          "title": "Channel shuffle mixes grouped features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2419",
+          "order": 7,
+          "title": "Compound scaling changes multiple dimensions together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2420",
+          "order": 8,
+          "title": "Hardware efficiency differs from theoretical FLOPs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2421",
+          "order": 9,
+          "title": "Measure latency on the target device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2422",
+          "order": 10,
+          "title": "Balance accuracy, memory and inference throughput",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
