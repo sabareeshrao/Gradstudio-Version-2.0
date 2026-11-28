@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 56,
-    "section": 956,
+    "subject": 61,
+    "section": 1068,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -500,6 +500,51 @@
       "slug": "aws",
       "title": "AWS",
       "syllabus": "non-artificial-intelligence/aws/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-56",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "azure",
+      "title": "Microsoft Azure",
+      "syllabus": "non-artificial-intelligence/azure/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-57",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "google-cloud-platform",
+      "title": "Google Cloud Platform",
+      "syllabus": "non-artificial-intelligence/google-cloud-platform/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-58",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "docker",
+      "title": "Docker",
+      "syllabus": "non-artificial-intelligence/docker/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-59",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "syllabus": "non-artificial-intelligence/kubernetes/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-60",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "terraform",
+      "title": "Terraform",
+      "syllabus": "non-artificial-intelligence/terraform/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
