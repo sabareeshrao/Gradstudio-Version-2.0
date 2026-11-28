@@ -1,0 +1,494 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-43",
+  "order": 6,
+  "title": "Semantic Matching, Retrieval and Question Answering",
+  "chapters": [
+    {
+      "chapterId": "CH-307",
+      "order": 1,
+      "title": "Information Retrieval Foundations",
+      "cards": [
+        {
+          "id": "IC-4317",
+          "order": 1,
+          "title": "A query expresses an information need",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4318",
+          "order": 2,
+          "title": "Index a corpus so queries need not scan every document",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4319",
+          "order": 3,
+          "title": "An inverted index maps terms to document postings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4320",
+          "order": 4,
+          "title": "Intersect and merge postings for Boolean retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4321",
+          "order": 5,
+          "title": "Term positions enable phrase matching",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4322",
+          "order": 6,
+          "title": "Document length changes lexical score interpretation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4323",
+          "order": 7,
+          "title": "BM25 balances term saturation and length normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4324",
+          "order": 8,
+          "title": "Build a searchable index from a small corpus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4325",
+          "order": 9,
+          "title": "Rank documents by a relevance score",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4326",
+          "order": 10,
+          "title": "Relevance judgments may be incomplete or subjective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4327",
+          "order": 11,
+          "title": "Distinguish document retrieval from answer generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4328",
+          "order": 12,
+          "title": "Compare lexical retrieval against a simple Boolean baseline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-308",
+      "order": 2,
+      "title": "Semantic Search and Neural Retrieval",
+      "cards": [
+        {
+          "id": "IC-4329",
+          "order": 1,
+          "title": "Lexical overlap can miss semantically equivalent passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4330",
+          "order": 2,
+          "title": "Encode queries and passages into a shared representation space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4331",
+          "order": 3,
+          "title": "A bi-encoder allows precomputed document vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4332",
+          "order": 4,
+          "title": "Similarity scores rank candidate passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4333",
+          "order": 5,
+          "title": "Train using relevant and irrelevant query-passage pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4334",
+          "order": 6,
+          "title": "Mine hard negatives from lexical retrieval results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4335",
+          "order": 7,
+          "title": "Contrastive retrieval learns query-document alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4336",
+          "order": 8,
+          "title": "Approximate vector search trades recall for speed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4337",
+          "order": 9,
+          "title": "Combine dense and lexical results with rank fusion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4338",
+          "order": 10,
+          "title": "A cross-encoder jointly scores query and document tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4339",
+          "order": 11,
+          "title": "Rerank only a small candidate set to control cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4340",
+          "order": 12,
+          "title": "Evaluate recall before assessing reranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4341",
+          "order": 13,
+          "title": "Investigate failures on names, numbers and rare terminology",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-309",
+      "order": 3,
+      "title": "Text Similarity and Paraphrase Detection",
+      "cards": [
+        {
+          "id": "IC-4342",
+          "order": 1,
+          "title": "String equality is stricter than meaning equivalence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4343",
+          "order": 2,
+          "title": "Edit distance counts character-level changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4344",
+          "order": 3,
+          "title": "Token overlap measures shared lexical evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4345",
+          "order": 4,
+          "title": "Jaccard similarity compares term sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4346",
+          "order": 5,
+          "title": "Embedding similarity estimates semantic relatedness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4347",
+          "order": 6,
+          "title": "Paraphrases preserve meaning while changing wording",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4348",
+          "order": 7,
+          "title": "High similarity can coexist with opposite factual claims",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4349",
+          "order": 8,
+          "title": "Cross-encoders compare texts using joint context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4350",
+          "order": 9,
+          "title": "Train on positive paraphrases and difficult nonparaphrases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4351",
+          "order": 10,
+          "title": "Calibrate a decision threshold for the application",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4352",
+          "order": 11,
+          "title": "Test near-duplicate detection across document sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4353",
+          "order": 12,
+          "title": "Separate semantic similarity from duplicate identity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-310",
+      "order": 4,
+      "title": "Natural Language Inference",
+      "cards": [
+        {
+          "id": "IC-4354",
+          "order": 1,
+          "title": "A premise provides evidence for a hypothesis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4355",
+          "order": 2,
+          "title": "Entailment means the hypothesis follows from the premise",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4356",
+          "order": 3,
+          "title": "Contradiction means the two cannot both hold under the interpretation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4357",
+          "order": 4,
+          "title": "Neutral hypotheses remain unsupported rather than false",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4358",
+          "order": 5,
+          "title": "Negation and quantifiers create difficult inference cases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4359",
+          "order": 6,
+          "title": "Lexical overlap can mislead an inference model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4360",
+          "order": 7,
+          "title": "Encode premise and hypothesis as a text pair",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4361",
+          "order": 8,
+          "title": "Fine-tune a three-way inference classifier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4362",
+          "order": 9,
+          "title": "Generate contrast examples by changing a critical fact",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4363",
+          "order": 10,
+          "title": "Evaluate robustness against annotation artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4364",
+          "order": 11,
+          "title": "Use inference scores cautiously in factual verification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4365",
+          "order": 12,
+          "title": "Recognize that missing context limits inference judgments",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-311",
+      "order": 5,
+      "title": "Extractive Question Answering",
+      "cards": [
+        {
+          "id": "IC-4366",
+          "order": 1,
+          "title": "A question identifies an information need within supplied context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4367",
+          "order": 2,
+          "title": "An answer can be represented as a source span",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4368",
+          "order": 3,
+          "title": "Encode question and passage together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4369",
+          "order": 4,
+          "title": "Predict a distribution over answer start positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4370",
+          "order": 5,
+          "title": "Predict a distribution over answer end positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4371",
+          "order": 6,
+          "title": "Enforce valid span boundaries during decoding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4372",
+          "order": 7,
+          "title": "Handle unanswerable questions with explicit abstention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4373",
+          "order": 8,
+          "title": "Split long contexts into overlapping windows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4374",
+          "order": 9,
+          "title": "Map subword predictions back to source characters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4375",
+          "order": 10,
+          "title": "Combine candidate answers across context windows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4376",
+          "order": 11,
+          "title": "Exact match and token F1 measure span quality differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4377",
+          "order": 12,
+          "title": "Evaluate evidence attribution and unanswerable detection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4378",
+          "order": 13,
+          "title": "Inspect failures involving multiple plausible spans",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-312",
+      "order": 6,
+      "title": "Open-Domain and Multi-Hop Question Answering",
+      "cards": [
+        {
+          "id": "IC-4379",
+          "order": 1,
+          "title": "Open-domain questions require evidence retrieval before answering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4380",
+          "order": 2,
+          "title": "Retrieve candidates from a broad document collection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4381",
+          "order": 3,
+          "title": "Rerank evidence for relevance to the question",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4382",
+          "order": 4,
+          "title": "Combine evidence from several passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4383",
+          "order": 5,
+          "title": "Multi-hop questions require intermediate relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4384",
+          "order": 6,
+          "title": "Decompose complex questions into simpler information needs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4385",
+          "order": 7,
+          "title": "Distinguish sufficient evidence from merely related passages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4386",
+          "order": 8,
+          "title": "Use extractive and generative readers for different answer contracts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4387",
+          "order": 9,
+          "title": "Track source passages for answer verification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4388",
+          "order": 10,
+          "title": "Abstain when evidence does not support an answer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4389",
+          "order": 11,
+          "title": "Evaluate retrieval recall and answer accuracy independently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4390",
+          "order": 12,
+          "title": "Test questions with contradictory or outdated sources",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
