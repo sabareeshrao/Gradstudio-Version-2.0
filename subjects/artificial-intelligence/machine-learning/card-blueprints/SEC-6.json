@@ -1,0 +1,882 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-6",
+  "chapters": [
+    {
+      "chapterId": "CH-45",
+      "title": "Introduction to Classification",
+      "cards": [
+        {
+          "id": "IC-640",
+          "order": 1,
+          "title": "Discrete targets define classification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-641",
+          "order": 2,
+          "title": "Classes versus continuous quantities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-642",
+          "order": 3,
+          "title": "Scores as evidence for a class",
+          "status": "planned"
+        },
+        {
+          "id": "IC-643",
+          "order": 4,
+          "title": "Decision boundaries partition feature space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-644",
+          "order": 5,
+          "title": "Binary and multiclass outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-645",
+          "order": 6,
+          "title": "Predicted probability versus chosen label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-646",
+          "order": 7,
+          "title": "Majority-class baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-647",
+          "order": 8,
+          "title": "Choose a classifier using errors and data characteristics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-46",
+      "title": "Logistic Regression",
+      "cards": [
+        {
+          "id": "IC-648",
+          "order": 1,
+          "title": "Why linear regression is awkward for probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-649",
+          "order": 2,
+          "title": "A linear score represents evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-650",
+          "order": 3,
+          "title": "Odds express relative probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-651",
+          "order": 4,
+          "title": "Log odds remove the probability bound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-652",
+          "order": 5,
+          "title": "Sigmoid maps scores to probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-653",
+          "order": 6,
+          "title": "Derive odds from a linear score",
+          "status": "planned"
+        },
+        {
+          "id": "IC-654",
+          "order": 7,
+          "title": "A probability threshold creates a decision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-655",
+          "order": 8,
+          "title": "Coefficients shift log odds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-656",
+          "order": 9,
+          "title": "Exponentiated coefficients change odds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-657",
+          "order": 10,
+          "title": "Intercept as baseline log odds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-658",
+          "order": 11,
+          "title": "Binary cross-entropy from Bernoulli likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-659",
+          "order": 12,
+          "title": "Confident wrong predictions incur greater loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-660",
+          "order": 13,
+          "title": "Gradient of logistic loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-661",
+          "order": 14,
+          "title": "Iterative fitting of coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-662",
+          "order": 15,
+          "title": "A linear decision boundary in two dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-663",
+          "order": 16,
+          "title": "Feature transformations create nonlinear boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-664",
+          "order": 17,
+          "title": "L2-regularized logistic regression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-665",
+          "order": 18,
+          "title": "L1-regularized logistic regression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-666",
+          "order": 19,
+          "title": "Complete separation and diverging weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-667",
+          "order": 20,
+          "title": "Class weighting changes the training objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-668",
+          "order": 21,
+          "title": "Inspect probability calibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-669",
+          "order": 22,
+          "title": "Adjust a threshold for asymmetric error cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-670",
+          "order": 23,
+          "title": "Fit a binary classifier from scratch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-671",
+          "order": 24,
+          "title": "Interpret coefficients without claiming causation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-47",
+      "title": "K-Nearest Neighbors",
+      "cards": [
+        {
+          "id": "IC-672",
+          "order": 1,
+          "title": "Use nearby examples instead of fitting weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-673",
+          "order": 2,
+          "title": "Define neighborhood in feature space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-674",
+          "order": 3,
+          "title": "Euclidean distance between observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-675",
+          "order": 4,
+          "title": "Manhattan distance and alternative metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-676",
+          "order": 5,
+          "title": "Find the k closest examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-677",
+          "order": 6,
+          "title": "Majority voting among neighbors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-678",
+          "order": 7,
+          "title": "Distance-weighted voting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-679",
+          "order": 8,
+          "title": "Neighbors can predict continuous targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-680",
+          "order": 9,
+          "title": "K controls local flexibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-681",
+          "order": 10,
+          "title": "Tie-breaking in classification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-682",
+          "order": 11,
+          "title": "Feature scaling changes neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-683",
+          "order": 12,
+          "title": "Irrelevant dimensions distort similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-684",
+          "order": 13,
+          "title": "Brute-force neighbor search costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-685",
+          "order": 14,
+          "title": "KD trees and approximate indexing intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-686",
+          "order": 15,
+          "title": "Select k and metric using validation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-48",
+      "title": "Naive Bayes",
+      "cards": [
+        {
+          "id": "IC-687",
+          "order": 1,
+          "title": "Classify by comparing conditional probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-688",
+          "order": 2,
+          "title": "Estimate class priors from examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-689",
+          "order": 3,
+          "title": "Likelihood of a feature given a class",
+          "status": "planned"
+        },
+        {
+          "id": "IC-690",
+          "order": 4,
+          "title": "Conditional independence as a simplifying assumption",
+          "status": "planned"
+        },
+        {
+          "id": "IC-691",
+          "order": 5,
+          "title": "Multiply likelihoods across features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-692",
+          "order": 6,
+          "title": "Use log probabilities to avoid underflow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-693",
+          "order": 7,
+          "title": "Normalize class scores when needed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-694",
+          "order": 8,
+          "title": "Zero-frequency problem",
+          "status": "planned"
+        },
+        {
+          "id": "IC-695",
+          "order": 9,
+          "title": "Laplace smoothing adds pseudo-counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-696",
+          "order": 10,
+          "title": "Bernoulli Naive Bayes for binary features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-697",
+          "order": 11,
+          "title": "Multinomial Naive Bayes for counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-698",
+          "order": 12,
+          "title": "Gaussian Naive Bayes for continuous inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-699",
+          "order": 13,
+          "title": "Estimate per-class Gaussian parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-700",
+          "order": 14,
+          "title": "Text classification with token counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-701",
+          "order": 15,
+          "title": "Correlated features violate assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-702",
+          "order": 16,
+          "title": "Rare classes and prior sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-703",
+          "order": 17,
+          "title": "Incremental updates using sufficient statistics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-704",
+          "order": 18,
+          "title": "Compare classification accuracy and calibration",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-49",
+      "title": "Support Vector Machines",
+      "cards": [
+        {
+          "id": "IC-705",
+          "order": 1,
+          "title": "Many lines can separate two classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-706",
+          "order": 2,
+          "title": "Margin measures separation from boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-707",
+          "order": 3,
+          "title": "Choose the widest separating margin",
+          "status": "planned"
+        },
+        {
+          "id": "IC-708",
+          "order": 4,
+          "title": "Support vectors determine the boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-709",
+          "order": 5,
+          "title": "Represent a separating hyperplane",
+          "status": "planned"
+        },
+        {
+          "id": "IC-710",
+          "order": 6,
+          "title": "Scale the hyperplane without changing its boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-711",
+          "order": 7,
+          "title": "Functional versus geometric margin",
+          "status": "planned"
+        },
+        {
+          "id": "IC-712",
+          "order": 8,
+          "title": "Hard-margin constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-713",
+          "order": 9,
+          "title": "Minimum weight norm maximizes margin",
+          "status": "planned"
+        },
+        {
+          "id": "IC-714",
+          "order": 10,
+          "title": "Nonseparable classes need slack variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-715",
+          "order": 11,
+          "title": "Soft-margin optimization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-716",
+          "order": 12,
+          "title": "C controls penalty for violations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-717",
+          "order": 13,
+          "title": "Hinge loss connects to margin constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-718",
+          "order": 14,
+          "title": "Primal optimization intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-719",
+          "order": 15,
+          "title": "Dual optimization uses inner products",
+          "status": "planned"
+        },
+        {
+          "id": "IC-720",
+          "order": 16,
+          "title": "Support vector coefficients in the dual",
+          "status": "planned"
+        },
+        {
+          "id": "IC-721",
+          "order": 17,
+          "title": "Linear SVM prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-722",
+          "order": 18,
+          "title": "Feature scaling before margin fitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-723",
+          "order": 19,
+          "title": "Kernelized SVM for nonlinear boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-724",
+          "order": 20,
+          "title": "Gamma controls local kernel influence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-725",
+          "order": 21,
+          "title": "C and gamma interaction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-726",
+          "order": 22,
+          "title": "One-versus-one multiclass SVM",
+          "status": "planned"
+        },
+        {
+          "id": "IC-727",
+          "order": 23,
+          "title": "Training cost and dataset size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-728",
+          "order": 24,
+          "title": "Scores need probability calibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-729",
+          "order": 25,
+          "title": "Fit and diagnose an SVM boundary",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-50",
+      "title": "Kernel Methods",
+      "cards": [
+        {
+          "id": "IC-730",
+          "order": 1,
+          "title": "A linear boundary can fail on concentric classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-731",
+          "order": 2,
+          "title": "Map features into a richer space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-732",
+          "order": 3,
+          "title": "Explicit quadratic feature mapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-733",
+          "order": 4,
+          "title": "Inner products replace direct coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-734",
+          "order": 5,
+          "title": "A kernel computes mapped similarity implicitly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-735",
+          "order": 6,
+          "title": "Kernel trick saves explicit expansion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-736",
+          "order": 7,
+          "title": "Linear kernel as ordinary dot product",
+          "status": "planned"
+        },
+        {
+          "id": "IC-737",
+          "order": 8,
+          "title": "Polynomial kernel creates interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-738",
+          "order": 9,
+          "title": "RBF kernel measures local similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-739",
+          "order": 10,
+          "title": "Gamma changes the similarity radius",
+          "status": "planned"
+        },
+        {
+          "id": "IC-740",
+          "order": 11,
+          "title": "Kernel matrix organizes pairwise similarities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-741",
+          "order": 12,
+          "title": "Positive semidefinite kernel requirement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-742",
+          "order": 13,
+          "title": "Feature scaling changes kernel distances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-743",
+          "order": 14,
+          "title": "Kernel bandwidth and model flexibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-744",
+          "order": 15,
+          "title": "Kernel PCA as nonlinear projection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-745",
+          "order": 16,
+          "title": "Kernel matrix memory grows quadratically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-746",
+          "order": 17,
+          "title": "Approximate kernels for larger datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-747",
+          "order": 18,
+          "title": "Compare kernel choices with validation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-51",
+      "title": "Binary, Multiclass and Multilabel Classification",
+      "cards": [
+        {
+          "id": "IC-748",
+          "order": 1,
+          "title": "Two exclusive classes require one binary decision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-749",
+          "order": 2,
+          "title": "Multiple exclusive classes require one chosen label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-750",
+          "order": 3,
+          "title": "Independent labels can coexist in one example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-751",
+          "order": 4,
+          "title": "Encode classes with integer IDs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-752",
+          "order": 5,
+          "title": "One-hot encoding for exclusive classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-753",
+          "order": 6,
+          "title": "Multi-hot encoding for label sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-754",
+          "order": 7,
+          "title": "One-versus-rest decomposes a multiclass task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-755",
+          "order": 8,
+          "title": "One-versus-one trains pairwise classifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-756",
+          "order": 9,
+          "title": "Softmax produces exclusive probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-757",
+          "order": 10,
+          "title": "Independent sigmoids produce multilabel scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-758",
+          "order": 11,
+          "title": "Label dependencies and classifier chains",
+          "status": "planned"
+        },
+        {
+          "id": "IC-759",
+          "order": 12,
+          "title": "Per-label thresholds for imbalanced tags",
+          "status": "planned"
+        },
+        {
+          "id": "IC-760",
+          "order": 13,
+          "title": "Macro versus micro aggregation across labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-761",
+          "order": 14,
+          "title": "Choose output representation based on task semantics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-52",
+      "title": "Classification Thresholds and Probability Calibration",
+      "cards": [
+        {
+          "id": "IC-762",
+          "order": 1,
+          "title": "A score is not automatically a probability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-763",
+          "order": 2,
+          "title": "Default threshold can be unsuitable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-764",
+          "order": 3,
+          "title": "Threshold changes positive and negative predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-765",
+          "order": 4,
+          "title": "Compute expected error cost across thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-766",
+          "order": 5,
+          "title": "Threshold selection on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-767",
+          "order": 6,
+          "title": "Reliability diagrams compare predicted and observed rates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-768",
+          "order": 7,
+          "title": "Calibration error as probability discrepancy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-769",
+          "order": 8,
+          "title": "Brier score measures probability accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-770",
+          "order": 9,
+          "title": "Log loss penalizes probability errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-771",
+          "order": 10,
+          "title": "Platt scaling fits a sigmoid calibrator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-772",
+          "order": 11,
+          "title": "Isotonic regression fits monotonic calibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-773",
+          "order": 12,
+          "title": "Temperature scaling adjusts confidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-774",
+          "order": 13,
+          "title": "Calibrate using independent predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-775",
+          "order": 14,
+          "title": "Calibration shifts when prevalence changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-776",
+          "order": 15,
+          "title": "Decision thresholds versus probability calibration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-777",
+          "order": 16,
+          "title": "Evaluate calibrated probabilities and business decisions separately",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
