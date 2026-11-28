@@ -1,0 +1,622 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-21",
+  "order": 6,
+  "title": "Attention and Transformer Foundations",
+  "chapters": [
+    {
+      "chapterId": "CH-161",
+      "order": 1,
+      "title": "The Attention Idea",
+      "cards": [
+        {
+          "id": "IC-2515",
+          "order": 1,
+          "title": "A fixed representation loses source details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2516",
+          "order": 2,
+          "title": "Retain all source hidden states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2517",
+          "order": 3,
+          "title": "A query expresses what information is needed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2518",
+          "order": 4,
+          "title": "Keys identify possible information sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2519",
+          "order": 5,
+          "title": "Values carry information to retrieve",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2520",
+          "order": 6,
+          "title": "Score query-key compatibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2521",
+          "order": 7,
+          "title": "Normalize scores into attention weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2522",
+          "order": 8,
+          "title": "Compute a weighted sum of values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2523",
+          "order": 9,
+          "title": "Soft attention retrieves differentiably",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2524",
+          "order": 10,
+          "title": "Compute attention on three source tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2525",
+          "order": 11,
+          "title": "Attention weights change with the query",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2526",
+          "order": 12,
+          "title": "Attention weights alone are not causal explanations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-162",
+      "order": 2,
+      "title": "Scaled Dot-Product Attention",
+      "cards": [
+        {
+          "id": "IC-2527",
+          "order": 1,
+          "title": "Project representations into queries, keys and values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2528",
+          "order": 2,
+          "title": "The dot product measures query-key alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2529",
+          "order": 3,
+          "title": "Matrix multiplication computes all pair scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2530",
+          "order": 4,
+          "title": "Large key dimensions inflate score variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2531",
+          "order": 5,
+          "title": "Scale scores by square root of key dimension",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2532",
+          "order": 6,
+          "title": "Softmax normalizes over allowed key positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2533",
+          "order": 7,
+          "title": "Multiply attention weights by the value matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2534",
+          "order": 8,
+          "title": "Trace query, key and value shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2535",
+          "order": 9,
+          "title": "Stable softmax subtracts the maximum score",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2536",
+          "order": 10,
+          "title": "Calculate a tiny attention matrix by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2537",
+          "order": 11,
+          "title": "Distinguish self-attention from cross-attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2538",
+          "order": 12,
+          "title": "Measure quadratic score-matrix growth",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-163",
+      "order": 3,
+      "title": "Multi-Head Attention",
+      "cards": [
+        {
+          "id": "IC-2539",
+          "order": 1,
+          "title": "One attention distribution captures one weighted mixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2540",
+          "order": 2,
+          "title": "Project queries into distinct learned subspaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2541",
+          "order": 3,
+          "title": "Split features across multiple heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2542",
+          "order": 4,
+          "title": "Compute attention independently per head",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2543",
+          "order": 5,
+          "title": "Concatenate the head outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2544",
+          "order": 6,
+          "title": "Apply an output projection to mix heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2545",
+          "order": 7,
+          "title": "Choose head dimension and head count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2546",
+          "order": 8,
+          "title": "Count multi-head projection parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2547",
+          "order": 9,
+          "title": "Inspect head behavior on a short sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2548",
+          "order": 10,
+          "title": "Heads can learn redundant patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2549",
+          "order": 11,
+          "title": "Multi-query attention shares key-value projections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2550",
+          "order": 12,
+          "title": "Grouped-query attention shares keys and values across groups",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-164",
+      "order": 4,
+      "title": "Positional Representations",
+      "cards": [
+        {
+          "id": "IC-2551",
+          "order": 1,
+          "title": "Self-attention alone is permutation equivariant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2552",
+          "order": 2,
+          "title": "Order information must enter token representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2553",
+          "order": 3,
+          "title": "Learn absolute position embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2554",
+          "order": 4,
+          "title": "Sinusoidal encodings provide structured frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2555",
+          "order": 5,
+          "title": "Combine token and position representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2556",
+          "order": 6,
+          "title": "Relative position biases depend on offsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2557",
+          "order": 7,
+          "title": "Rotary embeddings rotate query and key coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2558",
+          "order": 8,
+          "title": "Rotation encodes relative displacement in dot products",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2559",
+          "order": 9,
+          "title": "ALiBi adds distance-dependent attention bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2560",
+          "order": 10,
+          "title": "Position interpolation extends pretrained context cautiously",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2561",
+          "order": 11,
+          "title": "Padding positions require consistent indexing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2562",
+          "order": 12,
+          "title": "Compare positional methods under longer sequences",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-165",
+      "order": 5,
+      "title": "Masks and Causal Attention",
+      "cards": [
+        {
+          "id": "IC-2563",
+          "order": 1,
+          "title": "Padding tokens must not attract attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2564",
+          "order": 2,
+          "title": "Convert a validity mask into attention exclusions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2565",
+          "order": 3,
+          "title": "Add negative infinity to forbidden scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2566",
+          "order": 4,
+          "title": "Causal masking prevents access to future tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2567",
+          "order": 5,
+          "title": "Build a triangular causal mask",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2568",
+          "order": 6,
+          "title": "Combine causal and padding restrictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2569",
+          "order": 7,
+          "title": "Broadcast masks across batch and heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2570",
+          "order": 8,
+          "title": "All-masked rows can produce undefined softmax values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2571",
+          "order": 9,
+          "title": "Cross-attention masks target valid source positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2572",
+          "order": 10,
+          "title": "Verify causal behavior with a perturbation test",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-166",
+      "order": 6,
+      "title": "Transformer Block",
+      "cards": [
+        {
+          "id": "IC-2573",
+          "order": 1,
+          "title": "Self-attention mixes information across tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2574",
+          "order": 2,
+          "title": "A positionwise feedforward network transforms each token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2575",
+          "order": 3,
+          "title": "Expand hidden width in the feedforward sublayer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2576",
+          "order": 4,
+          "title": "Nonlinear activations enrich token features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2577",
+          "order": 5,
+          "title": "Residual addition preserves the previous representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2578",
+          "order": 6,
+          "title": "Normalize before or after each sublayer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2579",
+          "order": 7,
+          "title": "Stack blocks to refine token representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2580",
+          "order": 8,
+          "title": "Trace all tensor shapes through one block",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2581",
+          "order": 9,
+          "title": "Count attention and feedforward parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2582",
+          "order": 10,
+          "title": "Gated feedforward variants combine two projections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2583",
+          "order": 11,
+          "title": "Dropout regularizes sublayer outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2584",
+          "order": 12,
+          "title": "Implement one Transformer block from primitive layers",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-167",
+      "order": 7,
+      "title": "Encoder, Decoder and Encoder-Decoder Transformers",
+      "cards": [
+        {
+          "id": "IC-2585",
+          "order": 1,
+          "title": "An encoder can attend to all valid input tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2586",
+          "order": 2,
+          "title": "A decoder uses causal self-attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2587",
+          "order": 3,
+          "title": "Cross-attention retrieves encoder representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2588",
+          "order": 4,
+          "title": "Encoder-only networks learn contextual input features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2589",
+          "order": 5,
+          "title": "Decoder-only networks predict successive tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2590",
+          "order": 6,
+          "title": "Encoder-decoder networks transform source into target sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2591",
+          "order": 7,
+          "title": "Choose a pooling or prediction head for an encoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2592",
+          "order": 8,
+          "title": "Shift decoder targets for teacher-forced training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2593",
+          "order": 9,
+          "title": "Compare bidirectional and autoregressive information flow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2594",
+          "order": 10,
+          "title": "Compute sequence-to-sequence tensor shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2595",
+          "order": 11,
+          "title": "Choose architecture based on learning objective",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-168",
+      "order": 8,
+      "title": "Efficient Attention and Long Sequences",
+      "cards": [
+        {
+          "id": "IC-2596",
+          "order": 1,
+          "title": "Attention score storage grows quadratically with length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2597",
+          "order": 2,
+          "title": "Compute and memory bottlenecks are different",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2598",
+          "order": 3,
+          "title": "Tiled attention avoids materializing the full score matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2599",
+          "order": 4,
+          "title": "Online softmax combines partial normalizations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2600",
+          "order": 5,
+          "title": "FlashAttention improves memory access without changing exact attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2601",
+          "order": 6,
+          "title": "Local window attention limits candidate positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2602",
+          "order": 7,
+          "title": "Sparse attention connects selected positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2603",
+          "order": 8,
+          "title": "Linear attention approximates or reformulates token mixing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2604",
+          "order": 9,
+          "title": "KV caching reuses prior decoder keys and values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2605",
+          "order": 10,
+          "title": "Cache size grows with generated context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2606",
+          "order": 11,
+          "title": "Grouped-query attention reduces cache storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2607",
+          "order": 12,
+          "title": "Benchmark latency and memory across context lengths",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
