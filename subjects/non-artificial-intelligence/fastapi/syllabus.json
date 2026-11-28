@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-52",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "fastapi",
+  "title": "FastAPI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-877",
+      "order": 1,
+      "title": "FastAPI Foundations and ASGI Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-878",
+      "order": 2,
+      "title": "Project Structure, Routing and Path Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-879",
+      "order": 3,
+      "title": "Python Type Hints and Pydantic Data Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-880",
+      "order": 4,
+      "title": "Path, Query, Header and Request Body Parameters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-881",
+      "order": 5,
+      "title": "Validation, Serialization and Response Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-882",
+      "order": 6,
+      "title": "Dependency Injection and Resource Lifecycles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-883",
+      "order": 7,
+      "title": "HTTP Errors, Exception Handlers and Middleware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-884",
+      "order": 8,
+      "title": "Async-Await, Concurrency and Blocking Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-885",
+      "order": 9,
+      "title": "Database Integration and Transaction Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-886",
+      "order": 10,
+      "title": "Authentication, Authorization and OAuth2 Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-887",
+      "order": 11,
+      "title": "OpenAPI Documentation and API Contract Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-888",
+      "order": 12,
+      "title": "File Uploads, Streaming and Background Tasks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-889",
+      "order": 13,
+      "title": "WebSockets and Real-Time APIs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-890",
+      "order": 14,
+      "title": "Testing, Dependency Overrides and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-891",
+      "order": 15,
+      "title": "Performance, Observability and Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-892",
+      "order": 16,
+      "title": "Security, Packaging, Containers and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-893",
+      "order": 17,
+      "title": "End-to-End FastAPI Backend Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
