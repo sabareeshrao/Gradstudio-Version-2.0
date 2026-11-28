@@ -5,7 +5,7 @@
     "subject": 2,
     "section": 16,
     "chapter": 121,
-    "ideaCard": 1,
+    "ideaCard": 2050,
     "simulation": 1
   },
   "subjects": [
@@ -14,7 +14,12 @@
       "domainId": "DOM-AI",
       "slug": "machine-learning",
       "title": "Machine Learning",
-      "syllabus": "artificial-intelligence/machine-learning/syllabus.json"
+      "syllabus": "artificial-intelligence/machine-learning/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-1",
+        "last": "IC-2049",
+        "status": "allocated"
+      }
     }
   ],
   "reservedIds": {
