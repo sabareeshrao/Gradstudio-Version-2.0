@@ -1,0 +1,616 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-20",
+  "order": 5,
+  "title": "Sequence Models and Recurrent Networks",
+  "chapters": [
+    {
+      "chapterId": "CH-153",
+      "order": 1,
+      "title": "Sequential Data and Temporal Representations",
+      "cards": [
+        {
+          "id": "IC-2423",
+          "order": 1,
+          "title": "Independent examples cannot represent temporal dependence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2424",
+          "order": 2,
+          "title": "A sequence has an ordered axis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2425",
+          "order": 3,
+          "title": "Variable-length sequences need explicit handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2426",
+          "order": 4,
+          "title": "Represent symbols as numeric embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2427",
+          "order": 5,
+          "title": "Distinguish sequence labels from token labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2428",
+          "order": 6,
+          "title": "Many-to-one versus many-to-many mappings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2429",
+          "order": 7,
+          "title": "Causal prediction cannot use future inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2430",
+          "order": 8,
+          "title": "Padding batches creates artificial positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2431",
+          "order": 9,
+          "title": "Masks distinguish valid positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2432",
+          "order": 10,
+          "title": "Truncation changes available context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2433",
+          "order": 11,
+          "title": "Construct inputs and targets for next-step prediction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-154",
+      "order": 2,
+      "title": "Recurrent Neural Networks",
+      "cards": [
+        {
+          "id": "IC-2434",
+          "order": 1,
+          "title": "Reuse a hidden state to summarize prior inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2435",
+          "order": 2,
+          "title": "A recurrent cell combines input and previous state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2436",
+          "order": 3,
+          "title": "Share cell weights across time steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2437",
+          "order": 4,
+          "title": "Unroll a recurrence into a computation graph",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2438",
+          "order": 5,
+          "title": "Initialize the first hidden state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2439",
+          "order": 6,
+          "title": "Compute successive states by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2440",
+          "order": 7,
+          "title": "Read a sequence from the final state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2441",
+          "order": 8,
+          "title": "Predict at every time step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2442",
+          "order": 9,
+          "title": "Variable-length recurrence and masking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2443",
+          "order": 10,
+          "title": "Stateful versus reset-between-sequence execution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2444",
+          "order": 11,
+          "title": "The hidden state is a compressed memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2445",
+          "order": 12,
+          "title": "Long dependencies challenge simple recurrence",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-155",
+      "order": 3,
+      "title": "Backpropagation Through Time",
+      "cards": [
+        {
+          "id": "IC-2446",
+          "order": 1,
+          "title": "Unroll repeated operations through time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2447",
+          "order": 2,
+          "title": "A shared recurrent weight receives gradients at every step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2448",
+          "order": 3,
+          "title": "Propagate loss from the final state backward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2449",
+          "order": 4,
+          "title": "Combine losses across sequence positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2450",
+          "order": 5,
+          "title": "Repeated recurrent Jacobians shape gradient flow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2451",
+          "order": 6,
+          "title": "Vanishing gradients erase distant influence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2452",
+          "order": 7,
+          "title": "Exploding gradients destabilize recurrent updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2453",
+          "order": 8,
+          "title": "Truncated BPTT limits the backward horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2454",
+          "order": 9,
+          "title": "Detach states at truncation boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2455",
+          "order": 10,
+          "title": "Trade off memory, compute and context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2456",
+          "order": 11,
+          "title": "Gradient clipping in recurrent training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2457",
+          "order": 12,
+          "title": "Trace a tiny recurrent backward pass",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-156",
+      "order": 4,
+      "title": "Long Short-Term Memory",
+      "cards": [
+        {
+          "id": "IC-2458",
+          "order": 1,
+          "title": "Simple recurrence overwrites useful memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2459",
+          "order": 2,
+          "title": "Separate cell state from hidden output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2460",
+          "order": 3,
+          "title": "A forget gate controls retained memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2461",
+          "order": 4,
+          "title": "An input gate controls new information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2462",
+          "order": 5,
+          "title": "A candidate vector proposes content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2463",
+          "order": 6,
+          "title": "Combine retained and incoming memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2464",
+          "order": 7,
+          "title": "An output gate exposes selected state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2465",
+          "order": 8,
+          "title": "Compute one LSTM step numerically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2466",
+          "order": 9,
+          "title": "Additive memory updates improve gradient paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2467",
+          "order": 10,
+          "title": "Initialize forget-gate bias deliberately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2468",
+          "order": 11,
+          "title": "Stack LSTM layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2469",
+          "order": 12,
+          "title": "Bidirectional LSTMs read both directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2470",
+          "order": 13,
+          "title": "Mask variable-length LSTM batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2471",
+          "order": 14,
+          "title": "Inspect gate values without assuming semantic meanings",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-157",
+      "order": 5,
+      "title": "Gated Recurrent Units",
+      "cards": [
+        {
+          "id": "IC-2472",
+          "order": 1,
+          "title": "Can memory gating use fewer components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2473",
+          "order": 2,
+          "title": "The update gate mixes old and candidate states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2474",
+          "order": 3,
+          "title": "The reset gate controls past-state influence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2475",
+          "order": 4,
+          "title": "Construct the candidate state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2476",
+          "order": 5,
+          "title": "Compute one GRU step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2477",
+          "order": 6,
+          "title": "Compare GRU state with LSTM cell and hidden states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2478",
+          "order": 7,
+          "title": "Count GRU and LSTM parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2479",
+          "order": 8,
+          "title": "Stack recurrent layers with dropout",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2480",
+          "order": 9,
+          "title": "Compare training and inference costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2481",
+          "order": 10,
+          "title": "Choose GRU or LSTM through task-specific evaluation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-158",
+      "order": 6,
+      "title": "Encoder-Decoder Sequence Models",
+      "cards": [
+        {
+          "id": "IC-2482",
+          "order": 1,
+          "title": "Input and output sequences may have different lengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2483",
+          "order": 2,
+          "title": "An encoder processes the source sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2484",
+          "order": 3,
+          "title": "A context representation connects encoder and decoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2485",
+          "order": 4,
+          "title": "A decoder emits outputs autoregressively",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2486",
+          "order": 5,
+          "title": "Start and end tokens control generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2487",
+          "order": 6,
+          "title": "Teacher forcing supplies previous target tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2488",
+          "order": 7,
+          "title": "Exposure bias appears during free generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2489",
+          "order": 8,
+          "title": "Greedy decoding selects one output per step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2490",
+          "order": 9,
+          "title": "Beam search maintains candidate sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2491",
+          "order": 10,
+          "title": "Length normalization changes beam ranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2492",
+          "order": 11,
+          "title": "A fixed context vector becomes a bottleneck",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2493",
+          "order": 12,
+          "title": "Evaluate generated sequences with task-specific metrics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-159",
+      "order": 7,
+      "title": "Temporal Convolutional Networks",
+      "cards": [
+        {
+          "id": "IC-2494",
+          "order": 1,
+          "title": "Recurrence is not the only way to model order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2495",
+          "order": 2,
+          "title": "Causal convolution excludes future observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2496",
+          "order": 3,
+          "title": "Dilated temporal kernels expand context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2497",
+          "order": 4,
+          "title": "Stack dilations to create exponential receptive-field growth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2498",
+          "order": 5,
+          "title": "Residual temporal blocks preserve information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2499",
+          "order": 6,
+          "title": "Pad or crop without leaking future values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2500",
+          "order": 7,
+          "title": "Parallel computation across sequence positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2501",
+          "order": 8,
+          "title": "Calculate maximum temporal context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2502",
+          "order": 9,
+          "title": "Compare TCN and recurrent inductive biases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2503",
+          "order": 10,
+          "title": "Apply causal convolutions to a forecasting task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-160",
+      "order": 8,
+      "title": "Sequence Modeling in Practice",
+      "cards": [
+        {
+          "id": "IC-2504",
+          "order": 1,
+          "title": "Choose the observation and prediction horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2505",
+          "order": 2,
+          "title": "Create shifted input-target windows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2506",
+          "order": 3,
+          "title": "Split sequences chronologically or by entity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2507",
+          "order": 4,
+          "title": "Build a padded batch with attention or loss masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2508",
+          "order": 5,
+          "title": "Distinguish packed recurrent sequences from padding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2509",
+          "order": 6,
+          "title": "Track token-level and sequence-level metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2510",
+          "order": 7,
+          "title": "Handle unequal sequence lengths at inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2511",
+          "order": 8,
+          "title": "Prevent hidden states from crossing unrelated examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2512",
+          "order": 9,
+          "title": "Benchmark recurrent and convolutional baselines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2513",
+          "order": 10,
+          "title": "Inspect errors by sequence length and horizon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2514",
+          "order": 11,
+          "title": "Test robustness to missing sequence observations",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
