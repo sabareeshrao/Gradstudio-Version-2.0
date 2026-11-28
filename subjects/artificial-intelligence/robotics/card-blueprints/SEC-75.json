@@ -1,0 +1,379 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-75",
+  "order": 6,
+  "title": "Motion Planning and Autonomous Decision-Making",
+  "chapters": [
+    {
+      "chapterId": "CH-483",
+      "order": 1,
+      "title": "Configuration Space and Collision Checking",
+      "cards": [
+        {
+          "id": "IC-6358",
+          "order": 1,
+          "title": "A robot's configuration describes its joint or base coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6359",
+          "order": 2,
+          "title": "Obstacles in workspace induce forbidden robot configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6360",
+          "order": 3,
+          "title": "A point in configuration space can represent a complete robot posture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6361",
+          "order": 4,
+          "title": "A collision checker tests a candidate configuration against geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6362",
+          "order": 5,
+          "title": "Self-collision differs from collision with an external object",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6363",
+          "order": 6,
+          "title": "Robot footprints approximate planar occupied regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6364",
+          "order": 7,
+          "title": "Inflation provides clearance for selected geometric approximations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6365",
+          "order": 8,
+          "title": "Discrete collision sampling can miss collisions between samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6366",
+          "order": 9,
+          "title": "Continuous collision checks consider motion between configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6367",
+          "order": 10,
+          "title": "Joint limits and mechanical constraints define feasibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6368",
+          "order": 11,
+          "title": "Visualize free and forbidden configurations for a two-link arm",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-484",
+      "order": 2,
+      "title": "Graph Search and Grid Planning",
+      "cards": [
+        {
+          "id": "IC-6369",
+          "order": 1,
+          "title": "Represent traversable configurations as graph nodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6370",
+          "order": 2,
+          "title": "Edges encode allowable transitions and costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6371",
+          "order": 3,
+          "title": "Breadth-first search finds minimum-edge paths on unweighted graphs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6372",
+          "order": 4,
+          "title": "Dijkstra's algorithm expands by accumulated path cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6373",
+          "order": 5,
+          "title": "A-star adds a heuristic estimate of remaining cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6374",
+          "order": 6,
+          "title": "An admissible heuristic does not overestimate optimal remaining cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6375",
+          "order": 7,
+          "title": "Grid resolution affects path quality and search size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6376",
+          "order": 8,
+          "title": "Diagonal edges require consistent corner-collision rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6377",
+          "order": 9,
+          "title": "Dynamic obstacles can invalidate a previously valid path",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6378",
+          "order": 10,
+          "title": "D-star-style replanning updates paths when edge costs change",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6379",
+          "order": 11,
+          "title": "Compare search quality, expansion count and runtime on the same map",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-485",
+      "order": 3,
+      "title": "Sampling-Based Motion Planning",
+      "cards": [
+        {
+          "id": "IC-6380",
+          "order": 1,
+          "title": "Explicitly enumerating high-dimensional configuration space is expensive",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6381",
+          "order": 2,
+          "title": "Random samples explore reachable free configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6382",
+          "order": 3,
+          "title": "A probabilistic roadmap connects sampled configurations into a graph",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6383",
+          "order": 4,
+          "title": "A rapidly exploring random tree grows toward sampled states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6384",
+          "order": 5,
+          "title": "Nearest-neighbor queries identify expansion points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6385",
+          "order": 6,
+          "title": "A steering function proposes a local connection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6386",
+          "order": 7,
+          "title": "Reject sampled connections that violate collision constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6387",
+          "order": 8,
+          "title": "RRT-Connect grows trees from start and goal regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6388",
+          "order": 9,
+          "title": "RRT-star rewiring improves path cost under stated assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6389",
+          "order": 10,
+          "title": "Narrow passages make uniform sampling inefficient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6390",
+          "order": 11,
+          "title": "Evaluate planning success and runtime over independent seeds",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-486",
+      "order": 4,
+      "title": "Trajectory Generation and Optimization",
+      "cards": [
+        {
+          "id": "IC-6391",
+          "order": 1,
+          "title": "A geometric path needs timing before it becomes executable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6392",
+          "order": 2,
+          "title": "Waypoints describe selected intermediate configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6393",
+          "order": 3,
+          "title": "Polynomial interpolation connects boundary conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6394",
+          "order": 4,
+          "title": "Trapezoidal velocity profiles enforce selected speed and acceleration limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6395",
+          "order": 5,
+          "title": "S-curve profiles reduce abrupt changes in acceleration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6396",
+          "order": 6,
+          "title": "Time parameterization respects joint-specific motion bounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6397",
+          "order": 7,
+          "title": "Trajectory smoothing reduces discontinuities in reference commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6398",
+          "order": 8,
+          "title": "Optimization can balance clearance, duration and control effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6399",
+          "order": 9,
+          "title": "Dynamic constraints distinguish feasible from merely collision-free paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6400",
+          "order": 10,
+          "title": "Recheck collisions after smoothing or retiming",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6401",
+          "order": 11,
+          "title": "Validate generated trajectories against simulated actuator limits",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-487",
+      "order": 5,
+      "title": "Behavior Trees and Task Planning",
+      "cards": [
+        {
+          "id": "IC-6402",
+          "order": 1,
+          "title": "A robot task may contain several dependent actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6403",
+          "order": 2,
+          "title": "Finite-state machines represent discrete behavior transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6404",
+          "order": 3,
+          "title": "A behavior tree composes conditions and actions hierarchically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6405",
+          "order": 4,
+          "title": "Sequence nodes require ordered child success",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6406",
+          "order": 5,
+          "title": "Fallback nodes select alternative actions after failure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6407",
+          "order": 6,
+          "title": "Running status represents unfinished activity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6408",
+          "order": 7,
+          "title": "Blackboards store shared task information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6409",
+          "order": 8,
+          "title": "Preconditions determine whether a symbolic action is applicable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6410",
+          "order": 9,
+          "title": "Effects describe expected changes after an action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6411",
+          "order": 10,
+          "title": "Task planning chooses a sequence of compatible symbolic actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6412",
+          "order": 11,
+          "title": "Monitor real outcomes before advancing a task plan",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6413",
+          "order": 12,
+          "title": "Build a simulated recovery path for an unavailable object",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
