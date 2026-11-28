@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-68",
+  "order": 10,
+  "title": "Audio AI Engineering, Evaluation and Deployment",
+  "chapters": [
+    {
+      "chapterId": "CH-447",
+      "order": 1,
+      "title": "Audio Libraries and Feature Pipelines",
+      "cards": [
+        {
+          "id": "IC-5947",
+          "order": 1,
+          "title": "Read waveform samples and metadata with an audio library",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5948",
+          "order": 2,
+          "title": "Convert integer PCM to floating-point amplitudes correctly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5949",
+          "order": 3,
+          "title": "Inspect array axes and channel layout before transformation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5950",
+          "order": 4,
+          "title": "Use NumPy and SciPy for reproducible signal experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5951",
+          "order": 5,
+          "title": "Extract spectrogram features with librosa or equivalent tools",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5952",
+          "order": 6,
+          "title": "Build differentiable audio transforms in a tensor framework",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5953",
+          "order": 7,
+          "title": "Match feature parameters to pretrained model requirements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5954",
+          "order": 8,
+          "title": "Cache deterministic feature calculations when appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5955",
+          "order": 9,
+          "title": "Keep waveform and feature timestamps consistent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5956",
+          "order": 10,
+          "title": "Write tests using tones, silence and impulses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5957",
+          "order": 11,
+          "title": "Compare numerical outputs across library implementations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-448",
+      "order": 2,
+      "title": "Training Neural Audio Models",
+      "cards": [
+        {
+          "id": "IC-5958",
+          "order": 1,
+          "title": "Construct dataset items with waveform, metadata and labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5959",
+          "order": 2,
+          "title": "Batch variable-length recordings using padding and masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5960",
+          "order": 3,
+          "title": "Group batches by duration to reduce padding waste",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5961",
+          "order": 4,
+          "title": "Choose sequence losses that respect valid frame lengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5962",
+          "order": 5,
+          "title": "Normalize audio consistently across training and evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5963",
+          "order": 6,
+          "title": "Balance rare languages or acoustic events in training batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5964",
+          "order": 7,
+          "title": "Monitor learning curves and audio-specific validation metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5965",
+          "order": 8,
+          "title": "Check whether the model can overfit a tiny diagnostic dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5966",
+          "order": 9,
+          "title": "Inspect gradients and invalid feature values during failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5967",
+          "order": 10,
+          "title": "Save model, preprocessing and tokenizer configurations together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5968",
+          "order": 11,
+          "title": "Track experiment seeds, dataset versions and compute budgets",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-449",
+      "order": 3,
+      "title": "Audio Evaluation and Error Analysis",
+      "cards": [
+        {
+          "id": "IC-5969",
+          "order": 1,
+          "title": "Define the evaluation unit as a recording, utterance or event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5970",
+          "order": 2,
+          "title": "Separate independent speakers and sessions across splits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5971",
+          "order": 3,
+          "title": "Report transcription metrics with explicit normalization rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5972",
+          "order": 4,
+          "title": "Measure recognition quality by accent, language and noise level",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5973",
+          "order": 5,
+          "title": "Evaluate audio tagging on overlapping and rare sound events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5974",
+          "order": 6,
+          "title": "Distinguish objective signal metrics from subjective listening quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5975",
+          "order": 7,
+          "title": "Use blinded and randomized listening comparisons",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5976",
+          "order": 8,
+          "title": "Estimate variability across independent evaluation samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5977",
+          "order": 9,
+          "title": "Inspect representative error categories alongside aggregate scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5978",
+          "order": 10,
+          "title": "Avoid comparing scores obtained under incompatible protocols",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5979",
+          "order": 11,
+          "title": "Maintain a regression set of reproducible audio failure cases",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-450",
+      "order": 4,
+      "title": "Real-Time and Edge Audio Processing",
+      "cards": [
+        {
+          "id": "IC-5980",
+          "order": 1,
+          "title": "An audio callback must finish before its next buffer deadline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5981",
+          "order": 2,
+          "title": "Buffer size trades processing overhead for responsiveness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5982",
+          "order": 3,
+          "title": "Ring buffers retain a bounded history of input samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5983",
+          "order": 4,
+          "title": "Overlapping frames require consistent state across callbacks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5984",
+          "order": 5,
+          "title": "Streaming feature extraction cannot depend on unseen future samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5985",
+          "order": 6,
+          "title": "Asynchronous queues isolate recording from model computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5986",
+          "order": 7,
+          "title": "Backpressure prevents growing delay in continuous streams",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5987",
+          "order": 8,
+          "title": "Measure real-time factor on the actual target device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5988",
+          "order": 9,
+          "title": "Quantization reduces memory but can affect weak acoustic signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5989",
+          "order": 10,
+          "title": "Profile power, memory and sustained latency on edge hardware",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5990",
+          "order": 11,
+          "title": "Provide safe fallback behavior when audio input or inference fails",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-451",
+      "order": 5,
+      "title": "Privacy, Safety and Production Monitoring",
+      "cards": [
+        {
+          "id": "IC-5991",
+          "order": 1,
+          "title": "Audio recordings may contain private conversations and bystanders",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5992",
+          "order": 2,
+          "title": "Collect only recordings needed for the stated purpose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5993",
+          "order": 3,
+          "title": "Document consent and retention periods for voice datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5994",
+          "order": 4,
+          "title": "Restrict access to original audio and speaker embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5995",
+          "order": 5,
+          "title": "Redact or omit unnecessary sensitive transcript content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5996",
+          "order": 6,
+          "title": "Monitor device, sample-rate and acoustic distribution changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5997",
+          "order": 7,
+          "title": "Measure recognition degradation using authorized reviewed samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5998",
+          "order": 8,
+          "title": "Track false activations and dropped audio intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5999",
+          "order": 9,
+          "title": "Version speech models, tokenizers and feature configurations together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6000",
+          "order": 10,
+          "title": "Use staged releases and compare against known-good behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6001",
+          "order": 11,
+          "title": "Establish human review, incident reporting and rollback procedures",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
