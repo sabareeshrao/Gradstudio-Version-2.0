@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-18",
+  "domainId": "DOM-AI",
+  "slug": "agentic-ai",
+  "title": "Agentic AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-230",
+      "order": 1,
+      "title": "Agentic AI Foundations and Autonomy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-231",
+      "order": 2,
+      "title": "Agent Architecture and Agentic Execution Loops",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-232",
+      "order": 3,
+      "title": "Goals, Tasks, Context and State Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-233",
+      "order": 4,
+      "title": "Tool Calling and External System Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-234",
+      "order": 5,
+      "title": "Reasoning, Planning and Task Decomposition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-235",
+      "order": 6,
+      "title": "Working, Episodic and Semantic Memory",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-236",
+      "order": 7,
+      "title": "Retrieval and Knowledge-Grounded Agents",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-237",
+      "order": 8,
+      "title": "Reflection, Verification and Error Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-238",
+      "order": 9,
+      "title": "Workflow Orchestration and Stateful Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-239",
+      "order": 10,
+      "title": "Human-in-the-Loop Interaction and Approval",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-240",
+      "order": 11,
+      "title": "Computer Use, Browser and Software Agents",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-241",
+      "order": 12,
+      "title": "Multi-Agent Collaboration and Delegation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-242",
+      "order": 13,
+      "title": "Agent Evaluation, Benchmarks and Observability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-243",
+      "order": 14,
+      "title": "Agent Security, Permissions and Trust Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-244",
+      "order": 15,
+      "title": "Reliability, Latency and Cost Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-245",
+      "order": 16,
+      "title": "Production Agent Engineering and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-246",
+      "order": 17,
+      "title": "End-to-End Agentic AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
