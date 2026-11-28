@@ -1,0 +1,603 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-58",
+  "order": 11,
+  "title": "End-to-End Computer Vision Projects",
+  "chapters": [
+    {
+      "chapterId": "CH-395",
+      "order": 1,
+      "title": "Project: Classical Document Scanner",
+      "cards": [
+        {
+          "id": "IC-5357",
+          "order": 1,
+          "title": "Define a document boundary and target output format",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5358",
+          "order": 2,
+          "title": "Capture documents at several angles and lighting conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5359",
+          "order": 3,
+          "title": "Convert images to a suitable grayscale representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5360",
+          "order": 4,
+          "title": "Reduce noise without erasing document boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5361",
+          "order": 5,
+          "title": "Detect strong edges using gradient operators",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5362",
+          "order": 6,
+          "title": "Find candidate quadrilateral contours",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5363",
+          "order": 7,
+          "title": "Order document corners consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5364",
+          "order": 8,
+          "title": "Estimate the homography to a rectangular destination",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5365",
+          "order": 9,
+          "title": "Warp the document into a front-facing image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5366",
+          "order": 10,
+          "title": "Adjust contrast for legible text while retaining the original",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5367",
+          "order": 11,
+          "title": "Evaluate boundary errors on independent examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5368",
+          "order": 12,
+          "title": "Package a scanner with explicit failure handling",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-396",
+      "order": 2,
+      "title": "Project: Image Classification and Defect Inspection",
+      "cards": [
+        {
+          "id": "IC-5369",
+          "order": 1,
+          "title": "Define visual classes and acceptable defect criteria",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5370",
+          "order": 2,
+          "title": "Collect permitted samples of normal and defective objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5371",
+          "order": 3,
+          "title": "Split images by physical item or acquisition batch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5372",
+          "order": 4,
+          "title": "Inspect annotation consistency across subtle defects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5373",
+          "order": 5,
+          "title": "Train a handcrafted-feature classifier as a baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5374",
+          "order": 6,
+          "title": "Fine-tune a pretrained visual backbone",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5375",
+          "order": 7,
+          "title": "Select augmentations matching plausible inspection conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5376",
+          "order": 8,
+          "title": "Compare classwise precision and recall on independent items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5377",
+          "order": 9,
+          "title": "Choose an inspection threshold based on error costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5378",
+          "order": 10,
+          "title": "Inspect explanations and visual failure cases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5379",
+          "order": 11,
+          "title": "Route uncertain cases to a human reviewer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5380",
+          "order": 12,
+          "title": "Test inference latency on the intended inspection device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5381",
+          "order": 13,
+          "title": "Document untested defect types and operational limits",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-397",
+      "order": 3,
+      "title": "Project: Object Detection in Images",
+      "cards": [
+        {
+          "id": "IC-5382",
+          "order": 1,
+          "title": "Choose object classes and bounding-box conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5383",
+          "order": 2,
+          "title": "Collect diverse images with appropriate permissions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5384",
+          "order": 3,
+          "title": "Validate boxes against image coordinate bounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5385",
+          "order": 4,
+          "title": "Split data by scene or acquisition source",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5386",
+          "order": 5,
+          "title": "Train a compact detection baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5387",
+          "order": 6,
+          "title": "Apply synchronized image and annotation augmentations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5388",
+          "order": 7,
+          "title": "Inspect predictions throughout training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5389",
+          "order": 8,
+          "title": "Evaluate AP and recall across object sizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5390",
+          "order": 9,
+          "title": "Tune confidence and suppression on validation images",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5391",
+          "order": 10,
+          "title": "Review occlusion and crowded-scene failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5392",
+          "order": 11,
+          "title": "Export the trained detector and validate coordinate parity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5393",
+          "order": 12,
+          "title": "Serve detections with class, box and score outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5394",
+          "order": 13,
+          "title": "Benchmark speed and accuracy under representative workloads",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-398",
+      "order": 4,
+      "title": "Project: Semantic Segmentation",
+      "cards": [
+        {
+          "id": "IC-5395",
+          "order": 1,
+          "title": "Define pixel labels and ignored regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5396",
+          "order": 2,
+          "title": "Create image-mask pairs with consistent dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5397",
+          "order": 3,
+          "title": "Audit class boundaries and annotation quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5398",
+          "order": 4,
+          "title": "Split by scene rather than individual adjacent frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5399",
+          "order": 5,
+          "title": "Build a small encoder-decoder segmentation baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5400",
+          "order": 6,
+          "title": "Apply paired spatial transforms using nearest-neighbor mask interpolation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5401",
+          "order": 7,
+          "title": "Train with losses suited to foreground imbalance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5402",
+          "order": 8,
+          "title": "Compute per-class IoU and mean IoU",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5403",
+          "order": 9,
+          "title": "Inspect thin structures and ambiguous boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5404",
+          "order": 10,
+          "title": "Compare predictions at several input resolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5405",
+          "order": 11,
+          "title": "Export the model and restore masks to source coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5406",
+          "order": 12,
+          "title": "Test unfamiliar scenes and document limitations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-399",
+      "order": 5,
+      "title": "Project: Video Tracking and Counting",
+      "cards": [
+        {
+          "id": "IC-5407",
+          "order": 1,
+          "title": "Choose a permitted recorded video with observable objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5408",
+          "order": 2,
+          "title": "Define a counting event and spatial crossing region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5409",
+          "order": 3,
+          "title": "Decode frames with consistent timestamps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5410",
+          "order": 4,
+          "title": "Run an object detector on selected frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5411",
+          "order": 5,
+          "title": "Initialize and update a motion-based tracker",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5412",
+          "order": 6,
+          "title": "Associate detections with existing tracks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5413",
+          "order": 7,
+          "title": "Handle temporarily missing detections without inventing observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5414",
+          "order": 8,
+          "title": "Detect crossings using consecutive verified track positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5415",
+          "order": 9,
+          "title": "Avoid counting the same crossing repeatedly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5416",
+          "order": 10,
+          "title": "Compare predicted counts against manual annotations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5417",
+          "order": 11,
+          "title": "Evaluate tracking identities and event timing separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5418",
+          "order": 12,
+          "title": "Profile sustained streaming latency and queue growth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5419",
+          "order": 13,
+          "title": "Document privacy safeguards and deployment constraints",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-400",
+      "order": 6,
+      "title": "Project: Stereo Reconstruction and Visual Measurement",
+      "cards": [
+        {
+          "id": "IC-5420",
+          "order": 1,
+          "title": "Capture or select a calibrated stereo image pair",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5421",
+          "order": 2,
+          "title": "Verify camera intrinsics and relative pose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5422",
+          "order": 3,
+          "title": "Undistort and rectify both camera images",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5423",
+          "order": 4,
+          "title": "Inspect epipolar alignment using matched features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5424",
+          "order": 5,
+          "title": "Construct disparity estimates with a classical stereo matcher",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5425",
+          "order": 6,
+          "title": "Reject invalid matches using consistency checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5426",
+          "order": 7,
+          "title": "Convert valid disparities into metric depths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5427",
+          "order": 8,
+          "title": "Back-project depth samples into a point cloud",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5428",
+          "order": 9,
+          "title": "Visualize geometry from several viewpoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5429",
+          "order": 10,
+          "title": "Compare estimated distances against independent measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5430",
+          "order": 11,
+          "title": "Quantify uncertainty at different depths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5431",
+          "order": 12,
+          "title": "Document surfaces and viewpoints where reconstruction fails",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-401",
+      "order": 7,
+      "title": "Project: Production Computer Vision Capstone",
+      "cards": [
+        {
+          "id": "IC-5432",
+          "order": 1,
+          "title": "Translate the product need into measurable visual outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5433",
+          "order": 2,
+          "title": "Define acceptable operating conditions and failure costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5434",
+          "order": 3,
+          "title": "Audit data rights, privacy and annotation provenance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5435",
+          "order": 4,
+          "title": "Establish a reproducible acquisition and dataset version",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5436",
+          "order": 5,
+          "title": "Build a deterministic or classical baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5437",
+          "order": 6,
+          "title": "Select a learned architecture matched to the task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5438",
+          "order": 7,
+          "title": "Validate all spatial transformations and coordinate mappings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5439",
+          "order": 8,
+          "title": "Run controlled architecture and augmentation experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5440",
+          "order": 9,
+          "title": "Evaluate independent scenes and difficult operating conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5441",
+          "order": 10,
+          "title": "Inspect visual errors and estimate confidence reliability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5442",
+          "order": 11,
+          "title": "Benchmark model latency, memory and throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5443",
+          "order": 12,
+          "title": "Export and test the model on its target runtime",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5444",
+          "order": 13,
+          "title": "Build a versioned inference interface with diagnostic outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5445",
+          "order": 14,
+          "title": "Deploy to an isolated nonproduction environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5446",
+          "order": 15,
+          "title": "Monitor acquisition health and prediction quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5447",
+          "order": 16,
+          "title": "Prepare human review, rollback and maintenance procedures",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
