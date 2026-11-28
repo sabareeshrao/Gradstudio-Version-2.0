@@ -1,0 +1,1002 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-14",
+  "chapters": [
+    {
+      "chapterId": "CH-107",
+      "title": "Machine Learning with NumPy, Pandas and Scikit-learn",
+      "cards": [
+        {
+          "id": "IC-1718",
+          "order": 1,
+          "title": "Create an isolated Python project environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1719",
+          "order": 2,
+          "title": "Represent a numeric dataset with NumPy arrays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1720",
+          "order": 3,
+          "title": "Inspect array shape, dtype and axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1721",
+          "order": 4,
+          "title": "Index and slice samples and features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1722",
+          "order": 5,
+          "title": "Vectorize a feature transformation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1723",
+          "order": 6,
+          "title": "Use broadcasting for column scaling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1724",
+          "order": 7,
+          "title": "Compute summary statistics along selected axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1725",
+          "order": 8,
+          "title": "Load tabular data with Pandas",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1726",
+          "order": 9,
+          "title": "Inspect DataFrame schemas and dtypes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1727",
+          "order": 10,
+          "title": "Filter rows and select feature columns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1728",
+          "order": 11,
+          "title": "Join related tables with key validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1729",
+          "order": 12,
+          "title": "Aggregate event records by entity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1730",
+          "order": 13,
+          "title": "Handle missing values using Pandas",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1731",
+          "order": 14,
+          "title": "Separate features and targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1732",
+          "order": 15,
+          "title": "Create a reproducible scikit-learn split",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1733",
+          "order": 16,
+          "title": "Understand estimator fit and predict interfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1734",
+          "order": 17,
+          "title": "Use transform and fit_transform correctly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1735",
+          "order": 18,
+          "title": "Build numeric preprocessing with StandardScaler",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1736",
+          "order": 19,
+          "title": "Build categorical preprocessing with OneHotEncoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1737",
+          "order": 20,
+          "title": "Combine feature transformations with ColumnTransformer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1738",
+          "order": 21,
+          "title": "Chain preprocessing and estimators using Pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1739",
+          "order": 22,
+          "title": "Train a baseline estimator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1740",
+          "order": 23,
+          "title": "Compute evaluation metrics with scikit-learn",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1741",
+          "order": 24,
+          "title": "Run cross-validation with a pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1742",
+          "order": 25,
+          "title": "Tune an estimator with a search object",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1743",
+          "order": 26,
+          "title": "Package a reproducible notebook as a training script",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-108",
+      "title": "Machine Learning Pipelines",
+      "cards": [
+        {
+          "id": "IC-1744",
+          "order": 1,
+          "title": "A reproducible pipeline turns raw data into predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1745",
+          "order": 2,
+          "title": "Define the input dataset contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1746",
+          "order": 3,
+          "title": "Separate training and serving transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1747",
+          "order": 4,
+          "title": "Represent preprocessing as composable stages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1748",
+          "order": 5,
+          "title": "Column-specific preprocessing branches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1749",
+          "order": 6,
+          "title": "Fit transformation state on training data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1750",
+          "order": 7,
+          "title": "Pass fitted transformations into prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1751",
+          "order": 8,
+          "title": "Compose custom transformers with standard interfaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1752",
+          "order": 9,
+          "title": "Validate feature names and output shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1753",
+          "order": 10,
+          "title": "Handle unknown categories in production",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1754",
+          "order": 11,
+          "title": "Keep supervised transformations inside validation folds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1755",
+          "order": 12,
+          "title": "Combine pipeline and cross-validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1756",
+          "order": 13,
+          "title": "Tune parameters through nested pipeline names",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1757",
+          "order": 14,
+          "title": "Cache expensive deterministic transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1758",
+          "order": 15,
+          "title": "Version data preprocessing logic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1759",
+          "order": 16,
+          "title": "Test each pipeline component independently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1760",
+          "order": 17,
+          "title": "Test the pipeline on a representative fixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1761",
+          "order": 18,
+          "title": "Detect train-serving transformation discrepancies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1762",
+          "order": 19,
+          "title": "Persist the entire fitted pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1763",
+          "order": 20,
+          "title": "Define retraining inputs and outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1764",
+          "order": 21,
+          "title": "Run pipeline stages in a scheduled workflow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1765",
+          "order": 22,
+          "title": "Trace a raw record through to its prediction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-109",
+      "title": "Experiment Tracking and Reproducibility",
+      "cards": [
+        {
+          "id": "IC-1766",
+          "order": 1,
+          "title": "A model result needs a record of how it was produced",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1767",
+          "order": 2,
+          "title": "Assign a unique experiment run ID",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1768",
+          "order": 3,
+          "title": "Track source-code commit references",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1769",
+          "order": 4,
+          "title": "Version training and evaluation datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1770",
+          "order": 5,
+          "title": "Record the feature schema and preprocessing version",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1771",
+          "order": 6,
+          "title": "Capture hyperparameters and random seeds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1772",
+          "order": 7,
+          "title": "Record package and runtime dependencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1773",
+          "order": 8,
+          "title": "Log training curves and intermediate metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1774",
+          "order": 9,
+          "title": "Record validation and final test metrics separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1775",
+          "order": 10,
+          "title": "Store model artifacts with run metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1776",
+          "order": 11,
+          "title": "Track hardware and compute budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1777",
+          "order": 12,
+          "title": "Compare runs under a fixed evaluation protocol",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1778",
+          "order": 13,
+          "title": "Recognize nondeterminism beyond random seeds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1779",
+          "order": 14,
+          "title": "Reproduce a selected run in a clean environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1780",
+          "order": 15,
+          "title": "Track experiment lineage through derived models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1781",
+          "order": 16,
+          "title": "Decide whether an improvement is repeatable",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-110",
+      "title": "Model Serialization and Versioning",
+      "cards": [
+        {
+          "id": "IC-1782",
+          "order": 1,
+          "title": "A trained model must survive process restarts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1783",
+          "order": 2,
+          "title": "Serialization encodes fitted model state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1784",
+          "order": 3,
+          "title": "Save preprocessing state with model parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1785",
+          "order": 4,
+          "title": "Python pickle compatibility and trust risks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1786",
+          "order": 5,
+          "title": "Joblib for array-heavy Python estimators",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1787",
+          "order": 6,
+          "title": "Portable model formats such as ONNX",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1788",
+          "order": 7,
+          "title": "Check operator support before format conversion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1789",
+          "order": 8,
+          "title": "Validate prediction parity after serialization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1790",
+          "order": 9,
+          "title": "Assign immutable model artifact versions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1791",
+          "order": 10,
+          "title": "Record dependency and schema compatibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1792",
+          "order": 11,
+          "title": "Register model metadata and evaluation evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1793",
+          "order": 12,
+          "title": "Promote a candidate using an explicit stage label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1794",
+          "order": 13,
+          "title": "Roll back to a known-good model version",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1795",
+          "order": 14,
+          "title": "Verify artifact integrity before loading",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-111",
+      "title": "Model Serving with APIs",
+      "cards": [
+        {
+          "id": "IC-1796",
+          "order": 1,
+          "title": "A model becomes a service through a prediction interface",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1797",
+          "order": 2,
+          "title": "Define an input request schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1798",
+          "order": 3,
+          "title": "Validate required fields and data types",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1799",
+          "order": 4,
+          "title": "Specify a stable output response schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1800",
+          "order": 5,
+          "title": "Load a fitted model once at startup",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1801",
+          "order": 6,
+          "title": "Reuse the trained preprocessing pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1802",
+          "order": 7,
+          "title": "Convert a request into model-ready features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1803",
+          "order": 8,
+          "title": "Run inference and return a prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1804",
+          "order": 9,
+          "title": "Return scores and confidence with clear semantics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1805",
+          "order": 10,
+          "title": "Handle invalid requests with appropriate error codes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1806",
+          "order": 11,
+          "title": "Version the prediction API contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1807",
+          "order": 12,
+          "title": "Provide health and readiness endpoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1808",
+          "order": 13,
+          "title": "Measure cold-start versus warm latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1809",
+          "order": 14,
+          "title": "Control concurrency and model thread usage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1810",
+          "order": 15,
+          "title": "Set timeouts and resource limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1811",
+          "order": 16,
+          "title": "Log request metadata without exposing sensitive values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1812",
+          "order": 17,
+          "title": "Authenticate and authorize prediction clients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1813",
+          "order": 18,
+          "title": "Containerize the inference service",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1814",
+          "order": 19,
+          "title": "Test predictions against known fixtures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1815",
+          "order": 20,
+          "title": "Deploy a canary version with a rollback path",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-112",
+      "title": "Batch and Real-Time Inference",
+      "cards": [
+        {
+          "id": "IC-1816",
+          "order": 1,
+          "title": "Decide whether predictions are needed now or later",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1817",
+          "order": 2,
+          "title": "Batch inference processes a collection on a schedule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1818",
+          "order": 3,
+          "title": "Online inference responds to an individual request",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1819",
+          "order": 4,
+          "title": "Compare latency and throughput objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1820",
+          "order": 5,
+          "title": "Choose a batch input format",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1821",
+          "order": 6,
+          "title": "Partition large prediction workloads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1822",
+          "order": 7,
+          "title": "Write idempotent batch outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1823",
+          "order": 8,
+          "title": "Retry failed batch partitions safely",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1824",
+          "order": 9,
+          "title": "Align prediction outputs with stable entity IDs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1825",
+          "order": 10,
+          "title": "Cache reusable online predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1826",
+          "order": 11,
+          "title": "Use micro-batches to improve throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1827",
+          "order": 12,
+          "title": "Measure queue time separately from model execution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1828",
+          "order": 13,
+          "title": "Handle traffic bursts and backpressure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1829",
+          "order": 14,
+          "title": "Manage feature freshness in real-time requests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1830",
+          "order": 15,
+          "title": "Track model versions in batch and online outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1831",
+          "order": 16,
+          "title": "Compare batch and online cost profiles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1832",
+          "order": 17,
+          "title": "Design fallbacks for unavailable online features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1833",
+          "order": 18,
+          "title": "Choose an inference mode based on the product decision",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-113",
+      "title": "Model Monitoring and Data Drift",
+      "cards": [
+        {
+          "id": "IC-1834",
+          "order": 1,
+          "title": "Production behavior can change after deployment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1835",
+          "order": 2,
+          "title": "Establish a baseline distribution for inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1836",
+          "order": 3,
+          "title": "Monitor feature schema violations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1837",
+          "order": 4,
+          "title": "Track missing values and category shifts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1838",
+          "order": 5,
+          "title": "Data drift changes the input distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1839",
+          "order": 6,
+          "title": "Concept drift changes the input-target relationship",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1840",
+          "order": 7,
+          "title": "Label drift changes the target distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1841",
+          "order": 8,
+          "title": "Measure population stability index cautiously",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1842",
+          "order": 9,
+          "title": "Use KS statistics for numeric drift checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1843",
+          "order": 10,
+          "title": "Compare categorical distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1844",
+          "order": 11,
+          "title": "Monitor prediction score distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1845",
+          "order": 12,
+          "title": "Track delayed ground-truth labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1846",
+          "order": 13,
+          "title": "Measure actual performance as labels arrive",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1847",
+          "order": 14,
+          "title": "Distinguish drift from seasonality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1848",
+          "order": 15,
+          "title": "Monitor latency, throughput and errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1849",
+          "order": 16,
+          "title": "Track prediction failures across subgroups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1850",
+          "order": 17,
+          "title": "Set thresholds against natural baseline variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1851",
+          "order": 18,
+          "title": "Avoid excessive alerts from multiple comparisons",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1852",
+          "order": 19,
+          "title": "Investigate drift before changing models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1853",
+          "order": 20,
+          "title": "Create a model performance dashboard",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1854",
+          "order": 21,
+          "title": "Define escalation and rollback triggers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1855",
+          "order": 22,
+          "title": "Evaluate monitoring coverage against known failure scenarios",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-114",
+      "title": "Automated Retraining and MLOps Foundations",
+      "cards": [
+        {
+          "id": "IC-1856",
+          "order": 1,
+          "title": "Manual training cannot support every production update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1857",
+          "order": 2,
+          "title": "Separate model development from operational workflows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1858",
+          "order": 3,
+          "title": "Version datasets and feature definitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1859",
+          "order": 4,
+          "title": "Define a reproducible training job",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1860",
+          "order": 5,
+          "title": "Trigger training on schedule or validated drift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1861",
+          "order": 6,
+          "title": "Orchestrate preprocessing and fitting dependencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1862",
+          "order": 7,
+          "title": "Run data quality gates before training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1863",
+          "order": 8,
+          "title": "Evaluate candidates against the current champion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1864",
+          "order": 9,
+          "title": "Apply minimum acceptance thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1865",
+          "order": 10,
+          "title": "Register passing candidate artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1866",
+          "order": 11,
+          "title": "Require review for high-impact deployment decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1867",
+          "order": 12,
+          "title": "Automate staging deployment and smoke tests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1868",
+          "order": 13,
+          "title": "Use shadow inference to compare behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1869",
+          "order": 14,
+          "title": "Canary rollout limits exposure to changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1870",
+          "order": 15,
+          "title": "Automate rollback when guardrails fail",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1871",
+          "order": 16,
+          "title": "Maintain audit logs across the model lifecycle",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1872",
+          "order": 17,
+          "title": "Control infrastructure permissions and secrets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1873",
+          "order": 18,
+          "title": "Monitor pipeline failures and retry safely",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1874",
+          "order": 19,
+          "title": "Measure retraining benefits against cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1875",
+          "order": 20,
+          "title": "Distinguish continuous training from continuous deployment",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
