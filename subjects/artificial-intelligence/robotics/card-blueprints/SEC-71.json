@@ -1,0 +1,391 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-71",
+  "order": 2,
+  "title": "Spatial Mathematics and Rigid-Body Kinematics",
+  "chapters": [
+    {
+      "chapterId": "CH-463",
+      "order": 1,
+      "title": "Coordinate Frames and Rotations",
+      "cards": [
+        {
+          "id": "IC-6130",
+          "order": 1,
+          "title": "A coordinate value requires a reference frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6131",
+          "order": 2,
+          "title": "A point and a free vector transform differently under translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6132",
+          "order": 3,
+          "title": "A rotation matrix represents a change of orientation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6133",
+          "order": 4,
+          "title": "Orthogonal rotation matrices preserve vector length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6134",
+          "order": 5,
+          "title": "Compose rotations in a specified order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6135",
+          "order": 6,
+          "title": "Three-dimensional rotations do not generally commute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6136",
+          "order": 7,
+          "title": "Euler angles express orientation through ordered axis rotations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6137",
+          "order": 8,
+          "title": "Gimbal lock exposes a coordinate singularity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6138",
+          "order": 9,
+          "title": "Axis-angle describes a rotation around a direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6139",
+          "order": 10,
+          "title": "Unit quaternions represent orientation without Euler-angle singularities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6140",
+          "order": 11,
+          "title": "Normalize quaternions and account for equivalent signs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6141",
+          "order": 12,
+          "title": "Use consistent active and passive transformation conventions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-464",
+      "order": 2,
+      "title": "Rigid Transformations and Frame Chains",
+      "cards": [
+        {
+          "id": "IC-6142",
+          "order": 1,
+          "title": "A rigid transformation combines rotation and translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6143",
+          "order": 2,
+          "title": "Homogeneous coordinates encode rigid transformations in matrix form",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6144",
+          "order": 3,
+          "title": "Transform a local point into a world frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6145",
+          "order": 4,
+          "title": "Invert a rigid transformation using its rotation and translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6146",
+          "order": 5,
+          "title": "Compose transformations along a kinematic chain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6147",
+          "order": 6,
+          "title": "Transformation multiplication order determines the result",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6148",
+          "order": 7,
+          "title": "Express a relative pose between two moving frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6149",
+          "order": 8,
+          "title": "A transform tree organizes parent-child frame relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6150",
+          "order": 9,
+          "title": "Timestamp transforms when frames move over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6151",
+          "order": 10,
+          "title": "Validate frame conventions using known reference poses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6152",
+          "order": 11,
+          "title": "Visualize several coordinate frames in one scene",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-465",
+      "order": 3,
+      "title": "Forward Kinematics",
+      "cards": [
+        {
+          "id": "IC-6153",
+          "order": 1,
+          "title": "Joint coordinates determine the pose of each link",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6154",
+          "order": 2,
+          "title": "A configuration vector collects independent joint variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6155",
+          "order": 3,
+          "title": "A link transformation represents one stage of a serial chain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6156",
+          "order": 4,
+          "title": "Denavit-Hartenberg parameters standardize selected frame assignments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6157",
+          "order": 5,
+          "title": "Alternative conventions require matching parameter definitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6158",
+          "order": 6,
+          "title": "Multiply link transformations to obtain end-effector pose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6159",
+          "order": 7,
+          "title": "Compute the position of a planar two-link arm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6160",
+          "order": 8,
+          "title": "Extend planar calculations to spatial manipulators",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6161",
+          "order": 9,
+          "title": "Map joint limits into a reachable workspace",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6162",
+          "order": 10,
+          "title": "Separate a reachable position from a reachable orientation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6163",
+          "order": 11,
+          "title": "Check analytical kinematics against simulation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-466",
+      "order": 4,
+      "title": "Inverse Kinematics",
+      "cards": [
+        {
+          "id": "IC-6164",
+          "order": 1,
+          "title": "A desired tool pose does not directly specify joint coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6165",
+          "order": 2,
+          "title": "Several configurations can reach the same target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6166",
+          "order": 3,
+          "title": "Some target poses lie outside the robot workspace",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6167",
+          "order": 4,
+          "title": "Geometric inverse kinematics solves selected simple mechanisms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6168",
+          "order": 5,
+          "title": "Elbow-up and elbow-down configurations produce alternate solutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6169",
+          "order": 6,
+          "title": "Numerical inverse kinematics iteratively reduces pose error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6170",
+          "order": 7,
+          "title": "Initial configuration influences iterative convergence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6171",
+          "order": 8,
+          "title": "Joint limits restrict candidate solutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6172",
+          "order": 9,
+          "title": "Position and orientation errors need consistent scaling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6173",
+          "order": 10,
+          "title": "Redundant robots can optimize secondary objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6174",
+          "order": 11,
+          "title": "Detect unreachable or poorly conditioned targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6175",
+          "order": 12,
+          "title": "Validate the resulting pose with forward kinematics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-467",
+      "order": 5,
+      "title": "Jacobians, Velocities and Singularities",
+      "cards": [
+        {
+          "id": "IC-6176",
+          "order": 1,
+          "title": "Joint velocities combine into end-effector linear and angular velocity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6177",
+          "order": 2,
+          "title": "A Jacobian maps local configuration changes into task-space motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6178",
+          "order": 3,
+          "title": "Differentiate planar forward kinematics to construct a Jacobian",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6179",
+          "order": 4,
+          "title": "Geometric Jacobians use joint axes and lever arms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6180",
+          "order": 5,
+          "title": "A twist represents instantaneous rigid-body motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6181",
+          "order": 6,
+          "title": "A singular configuration loses selected instantaneous motion directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6182",
+          "order": 7,
+          "title": "Rank and singular values describe local motion capability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6183",
+          "order": 8,
+          "title": "A pseudoinverse estimates joint velocities for a desired tool velocity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6184",
+          "order": 9,
+          "title": "Damped least squares limits extreme velocities near singularities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6185",
+          "order": 10,
+          "title": "The null space permits secondary joint motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6186",
+          "order": 11,
+          "title": "A Jacobian transpose maps task-space wrench into joint effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6187",
+          "order": 12,
+          "title": "Compare predicted and measured small displacements",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
