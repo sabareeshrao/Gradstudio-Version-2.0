@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 36,
-    "section": 556,
+    "subject": 41,
+    "section": 662,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -320,6 +320,51 @@
       "slug": "c",
       "title": "C",
       "syllabus": "non-artificial-intelligence/c/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-36",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "cpp",
+      "title": "C++",
+      "syllabus": "non-artificial-intelligence/cpp/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-37",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "csharp",
+      "title": "C#",
+      "syllabus": "non-artificial-intelligence/csharp/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-38",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "go",
+      "title": "Go",
+      "syllabus": "non-artificial-intelligence/go/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-39",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "rust",
+      "title": "Rust",
+      "syllabus": "non-artificial-intelligence/rust/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-40",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "kotlin",
+      "title": "Kotlin",
+      "syllabus": "non-artificial-intelligence/kotlin/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
