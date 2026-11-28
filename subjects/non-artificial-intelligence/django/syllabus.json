@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-51",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "django",
+  "title": "Django",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-859",
+      "order": 1,
+      "title": "Django Foundations and Project Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-860",
+      "order": 2,
+      "title": "Projects, Applications, Settings and URL Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-861",
+      "order": 3,
+      "title": "Views, Requests, Responses and Middleware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-862",
+      "order": 4,
+      "title": "Templates, Context and Static Assets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-863",
+      "order": 5,
+      "title": "Models, Fields and Database Relationships",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-864",
+      "order": 6,
+      "title": "ORM Queries, Managers and Query Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-865",
+      "order": 7,
+      "title": "Database Migrations and Schema Evolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-866",
+      "order": 8,
+      "title": "Forms, Validation and File Uploads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-867",
+      "order": 9,
+      "title": "Django Admin and Content Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-868",
+      "order": 10,
+      "title": "Authentication, Sessions and Permissions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-869",
+      "order": 11,
+      "title": "Class-Based Views and Reusable Application Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-870",
+      "order": 12,
+      "title": "Django REST Framework and API Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-871",
+      "order": 13,
+      "title": "Transactions, Caching and Application Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-872",
+      "order": 14,
+      "title": "Asynchronous Views, Tasks and Background Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-873",
+      "order": 15,
+      "title": "Testing, Fixtures and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-874",
+      "order": 16,
+      "title": "Security, Configuration and Production Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-875",
+      "order": 17,
+      "title": "Logging, Observability and Operational Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-876",
+      "order": 18,
+      "title": "End-to-End Django Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
