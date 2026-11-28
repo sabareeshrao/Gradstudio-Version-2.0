@@ -1,0 +1,470 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-51",
+  "order": 4,
+  "title": "Image Recognition and Visual Representations",
+  "chapters": [
+    {
+      "chapterId": "CH-353",
+      "order": 1,
+      "title": "Image Classification",
+      "cards": [
+        {
+          "id": "IC-4865",
+          "order": 1,
+          "title": "An image classifier maps a scene to a defined label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4866",
+          "order": 2,
+          "title": "Single-label classification assumes mutually exclusive categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4867",
+          "order": 3,
+          "title": "Multilabel classification recognizes coexisting concepts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4868",
+          "order": 4,
+          "title": "A visual feature extractor separates representation from prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4869",
+          "order": 5,
+          "title": "Global pooling converts spatial features into an image representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4870",
+          "order": 6,
+          "title": "Class logits express relative evidence for categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4871",
+          "order": 7,
+          "title": "Train with appropriate image-label objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4872",
+          "order": 8,
+          "title": "Top-k accuracy measures whether the correct category is among candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4873",
+          "order": 9,
+          "title": "Class imbalance changes the interpretation of accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4874",
+          "order": 10,
+          "title": "Inspect confusion between visually similar classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4875",
+          "order": 11,
+          "title": "Distinguish unknown objects from known-class uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4876",
+          "order": 12,
+          "title": "Build a recognition baseline before increasing model complexity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-354",
+      "order": 2,
+      "title": "Convolutional Feature Extraction for Vision",
+      "cards": [
+        {
+          "id": "IC-4877",
+          "order": 1,
+          "title": "Local image structure motivates spatially shared filters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4878",
+          "order": 2,
+          "title": "Visualize a learned edge-sensitive filter",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4879",
+          "order": 3,
+          "title": "Feature maps retain the locations of visual responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4880",
+          "order": 4,
+          "title": "Receptive fields expand from local details to object parts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4881",
+          "order": 5,
+          "title": "Downsampling trades localization precision for semantic context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4882",
+          "order": 6,
+          "title": "Feature pyramids preserve several spatial scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4883",
+          "order": 7,
+          "title": "Channel responses can encode different appearance patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4884",
+          "order": 8,
+          "title": "Activation maps reveal responses without proving causal importance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4885",
+          "order": 9,
+          "title": "Transfer a trained convolutional backbone to a new visual task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4886",
+          "order": 10,
+          "title": "Select intermediate feature levels for a spatial prediction head",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4887",
+          "order": 11,
+          "title": "Compare image recognition under changed texture and background",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-355",
+      "order": 3,
+      "title": "Vision Transformers and Patch Representations",
+      "cards": [
+        {
+          "id": "IC-4888",
+          "order": 1,
+          "title": "An image patch becomes a visual token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4889",
+          "order": 2,
+          "title": "Patch size determines the spatial granularity of tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4890",
+          "order": 3,
+          "title": "Patch projection converts pixel neighborhoods into embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4891",
+          "order": 4,
+          "title": "Two-dimensional position information identifies spatial arrangement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4892",
+          "order": 5,
+          "title": "Attention connects distant image regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4893",
+          "order": 6,
+          "title": "Global attention has quadratic cost in visual token count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4894",
+          "order": 7,
+          "title": "Windowed attention reduces spatial interaction cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4895",
+          "order": 8,
+          "title": "Hierarchical token merging builds multiscale features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4896",
+          "order": 9,
+          "title": "Class tokens and pooling summarize image evidence differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4897",
+          "order": 10,
+          "title": "Adapt a pretrained patch model to a different image resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4898",
+          "order": 11,
+          "title": "Compare spatial inductive biases of CNNs and vision Transformers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4899",
+          "order": 12,
+          "title": "Inspect patch-level failures on very small objects",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-356",
+      "order": 4,
+      "title": "Transfer Learning for Visual Tasks",
+      "cards": [
+        {
+          "id": "IC-4900",
+          "order": 1,
+          "title": "Pretrained visual backbones reduce the need for target labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4901",
+          "order": 2,
+          "title": "Choose source pretraining with relevant image characteristics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4902",
+          "order": 3,
+          "title": "Replace the image classification head for a new label set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4903",
+          "order": 4,
+          "title": "Train a frozen-backbone baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4904",
+          "order": 5,
+          "title": "Unfreeze later visual layers to adapt semantic features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4905",
+          "order": 6,
+          "title": "Unfreeze earlier layers when low-level appearance differs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4906",
+          "order": 7,
+          "title": "Align image preprocessing with the pretrained checkpoint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4907",
+          "order": 8,
+          "title": "Adjust input resolution without silently changing normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4908",
+          "order": 9,
+          "title": "Compare fine-tuning with training from scratch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4909",
+          "order": 10,
+          "title": "Detect negative transfer across camera and domain changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4910",
+          "order": 11,
+          "title": "Select adaptation strategy using labeled-data and compute budgets",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-357",
+      "order": 5,
+      "title": "Visual Self-Supervision and Image Embeddings",
+      "cards": [
+        {
+          "id": "IC-4911",
+          "order": 1,
+          "title": "Unlabeled images can supply representation-learning targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4912",
+          "order": 2,
+          "title": "Construct two appearance views of the same image",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4913",
+          "order": 3,
+          "title": "Select augmentations that preserve the relevant identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4914",
+          "order": 4,
+          "title": "Contrastive learning aligns views in a visual embedding space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4915",
+          "order": 5,
+          "title": "Masked patch prediction learns from missing image regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4916",
+          "order": 6,
+          "title": "Teacher-student models supply representation targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4917",
+          "order": 7,
+          "title": "Global image features support image-to-image retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4918",
+          "order": 8,
+          "title": "Dense visual features support matching individual regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4919",
+          "order": 9,
+          "title": "Measure retrieval quality using relevant image judgments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4920",
+          "order": 10,
+          "title": "Visualize embedding neighborhoods without assuming semantic ground truth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4921",
+          "order": 11,
+          "title": "Evaluate representations using frozen probes and limited labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4922",
+          "order": 12,
+          "title": "Distinguish visual similarity from category identity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-358",
+      "order": 6,
+      "title": "Fine-Grained, Few-Shot and Open-Set Recognition",
+      "cards": [
+        {
+          "id": "IC-4923",
+          "order": 1,
+          "title": "Fine-grained categories differ through subtle visual details",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4924",
+          "order": 2,
+          "title": "Local object parts can distinguish similar categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4925",
+          "order": 3,
+          "title": "Background correlations may dominate fine-grained predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4926",
+          "order": 4,
+          "title": "Few-shot recognition compares examples from unfamiliar classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4927",
+          "order": 5,
+          "title": "Prototype classifiers represent each class by an embedding center",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4928",
+          "order": 6,
+          "title": "Support and query images must have independent provenance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4929",
+          "order": 7,
+          "title": "Open-set recognition allows unknown categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4930",
+          "order": 8,
+          "title": "Distance to known prototypes can flag unfamiliar images",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4931",
+          "order": 9,
+          "title": "Confidence thresholds require representative unknown examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4932",
+          "order": 10,
+          "title": "Zero-shot recognition scores image embeddings against category descriptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4933",
+          "order": 11,
+          "title": "Evaluate known-class accuracy and unknown detection separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4934",
+          "order": 12,
+          "title": "Inspect failures involving visually related unseen categories",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
