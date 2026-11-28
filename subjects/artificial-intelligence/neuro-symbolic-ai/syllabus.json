@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-22",
+  "domainId": "DOM-AI",
+  "slug": "neuro-symbolic-ai",
+  "title": "Neuro-Symbolic AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-298",
+      "order": 1,
+      "title": "Neuro-Symbolic AI Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-299",
+      "order": 2,
+      "title": "Neural Representations and Symbolic Abstractions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-300",
+      "order": 3,
+      "title": "Logic, Rules and Knowledge-Based Reasoning Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-301",
+      "order": 4,
+      "title": "Grounding Symbols in Learned Perception",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-302",
+      "order": 5,
+      "title": "Knowledge Graph Integration with Neural Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-303",
+      "order": 6,
+      "title": "Differentiable Logic and Soft Logical Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-304",
+      "order": 7,
+      "title": "Neural-Symbolic Program Induction and Synthesis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-305",
+      "order": 8,
+      "title": "Neural Theorem Proving and Learned Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-306",
+      "order": 9,
+      "title": "Constraint-Guided Learning and Structured Prediction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-307",
+      "order": 10,
+      "title": "Symbolic Planning with Neural Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-308",
+      "order": 11,
+      "title": "Compositional Generalization and Systematic Reasoning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-309",
+      "order": 12,
+      "title": "Language Models with Symbolic Solvers and Verification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-310",
+      "order": 13,
+      "title": "Knowledge Acquisition, Rule Learning and Revision",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-311",
+      "order": 14,
+      "title": "Hybrid Architecture Design and Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-312",
+      "order": 15,
+      "title": "Evaluation, Explainability and Robustness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-313",
+      "order": 16,
+      "title": "End-to-End Neuro-Symbolic AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
