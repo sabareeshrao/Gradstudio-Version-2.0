@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-7",
+  "domainId": "DOM-AI",
+  "slug": "robotics",
+  "title": "Robotics",
+  "prerequisiteSubjectIds": [
+    "SUB-1",
+    "SUB-2",
+    "SUB-3",
+    "SUB-5"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct physical mechanisms, spatial geometry, feedback, perception, planning, manipulation, learning, worked experiments and failure modes. Begin with mechanical and electrical principles before autonomy and learned behavior. ML, DL, RL and CV support advanced chapters rather than being repeated. Simulations precede supervised physical validation; no lesson blueprint establishes physical deployment safety. Counts are planning targets, not completed lessons.",
+  "blueprintPolicy": "Canonical section blueprints contain permanent card IDs, titles, order and planning status. Preserve IDs during revisions.",
+  "totals": {
+    "sections": 11,
+    "chapters": 55,
+    "plannedIdeaCards": 614,
+    "titledIdeaCards": 614
+  },
+  "sections": [
+    {
+      "id": "SEC-70",
+      "order": 1,
+      "title": "Robotics Foundations and Physical Systems",
+      "plannedIdeaCards": 54,
+      "cardBlueprint": "card-blueprints/SEC-70.json",
+      "chapters": [
+        {
+          "id": "CH-458",
+          "order": 1,
+          "title": "Introduction to Robotics",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6076",
+            "last": "IC-6085"
+          }
+        },
+        {
+          "id": "CH-459",
+          "order": 2,
+          "title": "Robot Anatomy and Degrees of Freedom",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6086",
+            "last": "IC-6096"
+          }
+        },
+        {
+          "id": "CH-460",
+          "order": 3,
+          "title": "Actuators and Mechanical Transmission",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6097",
+            "last": "IC-6107"
+          }
+        },
+        {
+          "id": "CH-461",
+          "order": 4,
+          "title": "Robot Sensors and Measurement",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6108",
+            "last": "IC-6118"
+          }
+        },
+        {
+          "id": "CH-462",
+          "order": 5,
+          "title": "Power, Embedded Systems and Interfaces",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6119",
+            "last": "IC-6129"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-71",
+      "order": 2,
+      "title": "Spatial Mathematics and Rigid-Body Kinematics",
+      "plannedIdeaCards": 58,
+      "cardBlueprint": "card-blueprints/SEC-71.json",
+      "chapters": [
+        {
+          "id": "CH-463",
+          "order": 1,
+          "title": "Coordinate Frames and Rotations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6130",
+            "last": "IC-6141"
+          }
+        },
+        {
+          "id": "CH-464",
+          "order": 2,
+          "title": "Rigid Transformations and Frame Chains",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6142",
+            "last": "IC-6152"
+          }
+        },
+        {
+          "id": "CH-465",
+          "order": 3,
+          "title": "Forward Kinematics",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6153",
+            "last": "IC-6163"
+          }
+        },
+        {
+          "id": "CH-466",
+          "order": 4,
+          "title": "Inverse Kinematics",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6164",
+            "last": "IC-6175"
+          }
+        },
+        {
+          "id": "CH-467",
+          "order": 5,
+          "title": "Jacobians, Velocities and Singularities",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6176",
+            "last": "IC-6187"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-72",
+      "order": 3,
+      "title": "Robot Dynamics and Feedback Control",
+      "plannedIdeaCards": 60,
+      "cardBlueprint": "card-blueprints/SEC-72.json",
+      "chapters": [
+        {
+          "id": "CH-468",
+          "order": 1,
+          "title": "Robot Dynamics and Forces",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6188",
+            "last": "IC-6199"
+          }
+        },
+        {
+          "id": "CH-469",
+          "order": 2,
+          "title": "Feedback and Control-System Foundations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6200",
+            "last": "IC-6211"
+          }
+        },
+        {
+          "id": "CH-470",
+          "order": 3,
+          "title": "PID Control",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6212",
+            "last": "IC-6223"
+          }
+        },
+        {
+          "id": "CH-471",
+          "order": 4,
+          "title": "State-Space and Model-Based Control",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6224",
+            "last": "IC-6235"
+          }
+        },
+        {
+          "id": "CH-472",
+          "order": 5,
+          "title": "Trajectory Tracking and Contact Control",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6236",
+            "last": "IC-6247"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-73",
+      "order": 4,
+      "title": "Robot Perception and State Estimation",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-73.json",
+      "chapters": [
+        {
+          "id": "CH-473",
+          "order": 1,
+          "title": "Sensor Models and Calibration",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6248",
+            "last": "IC-6258"
+          }
+        },
+        {
+          "id": "CH-474",
+          "order": 2,
+          "title": "Bayesian State Estimation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6259",
+            "last": "IC-6269"
+          }
+        },
+        {
+          "id": "CH-475",
+          "order": 3,
+          "title": "Kalman Filters and Sensor Fusion",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6270",
+            "last": "IC-6280"
+          }
+        },
+        {
+          "id": "CH-476",
+          "order": 4,
+          "title": "Robot Vision and Range Perception",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6281",
+            "last": "IC-6291"
+          }
+        },
+        {
+          "id": "CH-477",
+          "order": 5,
+          "title": "Occupancy Mapping and Environment Representation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6292",
+            "last": "IC-6302"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-74",
+      "order": 5,
+      "title": "Mobile Robotics and Localization",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-74.json",
+      "chapters": [
+        {
+          "id": "CH-478",
+          "order": 1,
+          "title": "Wheeled Robot Kinematics",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6303",
+            "last": "IC-6313"
+          }
+        },
+        {
+          "id": "CH-479",
+          "order": 2,
+          "title": "Odometry and Dead Reckoning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6314",
+            "last": "IC-6324"
+          }
+        },
+        {
+          "id": "CH-480",
+          "order": 3,
+          "title": "Localization in a Known Map",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6325",
+            "last": "IC-6335"
+          }
+        },
+        {
+          "id": "CH-481",
+          "order": 4,
+          "title": "Simultaneous Localization and Mapping",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6336",
+            "last": "IC-6346"
+          }
+        },
+        {
+          "id": "CH-482",
+          "order": 5,
+          "title": "Navigation Architecture and Recovery",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6347",
+            "last": "IC-6357"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-75",
+      "order": 6,
+      "title": "Motion Planning and Autonomous Decision-Making",
+      "plannedIdeaCards": 56,
+      "cardBlueprint": "card-blueprints/SEC-75.json",
+      "chapters": [
+        {
+          "id": "CH-483",
+          "order": 1,
+          "title": "Configuration Space and Collision Checking",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6358",
+            "last": "IC-6368"
+          }
+        },
+        {
+          "id": "CH-484",
+          "order": 2,
+          "title": "Graph Search and Grid Planning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6369",
+            "last": "IC-6379"
+          }
+        },
+        {
+          "id": "CH-485",
+          "order": 3,
+          "title": "Sampling-Based Motion Planning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6380",
+            "last": "IC-6390"
+          }
+        },
+        {
+          "id": "CH-486",
+          "order": 4,
+          "title": "Trajectory Generation and Optimization",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6391",
+            "last": "IC-6401"
+          }
+        },
+        {
+          "id": "CH-487",
+          "order": 5,
+          "title": "Behavior Trees and Task Planning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6402",
+            "last": "IC-6413"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-76",
+      "order": 7,
+      "title": "Robot Manipulation and Physical Interaction",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-76.json",
+      "chapters": [
+        {
+          "id": "CH-488",
+          "order": 1,
+          "title": "Grippers and End-Effectors",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6414",
+            "last": "IC-6424"
+          }
+        },
+        {
+          "id": "CH-489",
+          "order": 2,
+          "title": "Grasp Representation and Planning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6425",
+            "last": "IC-6435"
+          }
+        },
+        {
+          "id": "CH-490",
+          "order": 3,
+          "title": "Pick-and-Place and Manipulation Sequences",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6436",
+            "last": "IC-6446"
+          }
+        },
+        {
+          "id": "CH-491",
+          "order": 4,
+          "title": "Contact-Rich Manipulation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6447",
+            "last": "IC-6457"
+          }
+        },
+        {
+          "id": "CH-492",
+          "order": 5,
+          "title": "Learning-Based Manipulation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6458",
+            "last": "IC-6468"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-77",
+      "order": 8,
+      "title": "Robot Learning and Embodied Intelligence",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-77.json",
+      "chapters": [
+        {
+          "id": "CH-493",
+          "order": 1,
+          "title": "Learning Robot Dynamics and Perception",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6469",
+            "last": "IC-6479"
+          }
+        },
+        {
+          "id": "CH-494",
+          "order": 2,
+          "title": "Imitation Learning for Robotics",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6480",
+            "last": "IC-6490"
+          }
+        },
+        {
+          "id": "CH-495",
+          "order": 3,
+          "title": "Reinforcement Learning and Sim-to-Real",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6491",
+            "last": "IC-6501"
+          }
+        },
+        {
+          "id": "CH-496",
+          "order": 4,
+          "title": "Vision-Language-Action Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6502",
+            "last": "IC-6512"
+          }
+        },
+        {
+          "id": "CH-497",
+          "order": 5,
+          "title": "Humanoid, Legged and Multi-Robot Systems",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6513",
+            "last": "IC-6523"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-78",
+      "order": 9,
+      "title": "ROS, Simulation and Robotics Software",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-78.json",
+      "chapters": [
+        {
+          "id": "CH-498",
+          "order": 1,
+          "title": "ROS 2 Architecture",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6524",
+            "last": "IC-6534"
+          }
+        },
+        {
+          "id": "CH-499",
+          "order": 2,
+          "title": "Robot Description and Transform Management",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6535",
+            "last": "IC-6545"
+          }
+        },
+        {
+          "id": "CH-500",
+          "order": 3,
+          "title": "Physics Simulation and Digital Twins",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6546",
+            "last": "IC-6556"
+          }
+        },
+        {
+          "id": "CH-501",
+          "order": 4,
+          "title": "Navigation and Manipulation Software Stacks",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6557",
+            "last": "IC-6567"
+          }
+        },
+        {
+          "id": "CH-502",
+          "order": 5,
+          "title": "Robot Testing, Logging and Debugging",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6568",
+            "last": "IC-6578"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-79",
+      "order": 10,
+      "title": "Robotics Engineering, Reliability and Safety",
+      "plannedIdeaCards": 44,
+      "cardBlueprint": "card-blueprints/SEC-79.json",
+      "chapters": [
+        {
+          "id": "CH-503",
+          "order": 1,
+          "title": "Real-Time Control and System Integration",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6579",
+            "last": "IC-6589"
+          }
+        },
+        {
+          "id": "CH-504",
+          "order": 2,
+          "title": "Human-Robot Interaction and Safety",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6590",
+            "last": "IC-6600"
+          }
+        },
+        {
+          "id": "CH-505",
+          "order": 3,
+          "title": "Reliability, Monitoring and Maintenance",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6601",
+            "last": "IC-6611"
+          }
+        },
+        {
+          "id": "CH-506",
+          "order": 4,
+          "title": "Deployment and Acceptance Testing",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6612",
+            "last": "IC-6622"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-80",
+      "order": 11,
+      "title": "End-to-End Robotics Projects",
+      "plannedIdeaCards": 67,
+      "cardBlueprint": "card-blueprints/SEC-80.json",
+      "chapters": [
+        {
+          "id": "CH-507",
+          "order": 1,
+          "title": "Project: Interactive Two-Link Robot Arm",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6623",
+            "last": "IC-6633"
+          }
+        },
+        {
+          "id": "CH-508",
+          "order": 2,
+          "title": "Project: Simulated Mobile Robot Navigation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6634",
+            "last": "IC-6644"
+          }
+        },
+        {
+          "id": "CH-509",
+          "order": 3,
+          "title": "Project: Robot Perception and Object Pose",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6645",
+            "last": "IC-6655"
+          }
+        },
+        {
+          "id": "CH-510",
+          "order": 4,
+          "title": "Project: Simulated Pick-and-Place",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6656",
+            "last": "IC-6666"
+          }
+        },
+        {
+          "id": "CH-511",
+          "order": 5,
+          "title": "Project: Learning a Simulated Control Policy",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6667",
+            "last": "IC-6677"
+          }
+        },
+        {
+          "id": "CH-512",
+          "order": 6,
+          "title": "Project: Integrated Autonomous Robot Capstone",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6678",
+            "last": "IC-6689"
+          }
+        }
+      ]
+    }
+  ]
+}
