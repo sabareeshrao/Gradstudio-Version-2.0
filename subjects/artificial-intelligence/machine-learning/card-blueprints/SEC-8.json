@@ -1,0 +1,882 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-8",
+  "chapters": [
+    {
+      "chapterId": "CH-63",
+      "title": "Introduction to Unsupervised Learning",
+      "cards": [
+        {
+          "id": "IC-974",
+          "order": 1,
+          "title": "Learning without a target column",
+          "status": "planned"
+        },
+        {
+          "id": "IC-975",
+          "order": 2,
+          "title": "Similarity as a substitute for labeled guidance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-976",
+          "order": 3,
+          "title": "Discovering groups of observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-977",
+          "order": 4,
+          "title": "Recovering lower-dimensional structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-978",
+          "order": 5,
+          "title": "Finding unusual observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-979",
+          "order": 6,
+          "title": "Learning density from examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-980",
+          "order": 7,
+          "title": "Evaluate structure without ground truth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-981",
+          "order": 8,
+          "title": "When unsupervised outputs need human interpretation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-64",
+      "title": "Clustering Fundamentals",
+      "cards": [
+        {
+          "id": "IC-982",
+          "order": 1,
+          "title": "Define similarity before defining a cluster",
+          "status": "planned"
+        },
+        {
+          "id": "IC-983",
+          "order": 2,
+          "title": "Distances between observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-984",
+          "order": 3,
+          "title": "Feature scaling alters group geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-985",
+          "order": 4,
+          "title": "Compact versus connected clusters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-986",
+          "order": 5,
+          "title": "Hard versus soft membership",
+          "status": "planned"
+        },
+        {
+          "id": "IC-987",
+          "order": 6,
+          "title": "Centroid-based grouping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-988",
+          "order": 7,
+          "title": "Density-based grouping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-989",
+          "order": 8,
+          "title": "Hierarchical grouping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-990",
+          "order": 9,
+          "title": "Clusters can overlap or vary in size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-991",
+          "order": 10,
+          "title": "Silhouette score compares cohesion and separation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-992",
+          "order": 11,
+          "title": "Internal metrics versus domain usefulness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-993",
+          "order": 12,
+          "title": "Select a clustering family for the expected geometry",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-65",
+      "title": "K-Means Clustering",
+      "cards": [
+        {
+          "id": "IC-994",
+          "order": 1,
+          "title": "Represent each group by a central point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-995",
+          "order": 2,
+          "title": "Choose the number of clusters k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-996",
+          "order": 3,
+          "title": "Initialize centroids",
+          "status": "planned"
+        },
+        {
+          "id": "IC-997",
+          "order": 4,
+          "title": "Assign each point to its nearest centroid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-998",
+          "order": 5,
+          "title": "Update each centroid to the cluster mean",
+          "status": "planned"
+        },
+        {
+          "id": "IC-999",
+          "order": 6,
+          "title": "Repeat assignment and update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1000",
+          "order": 7,
+          "title": "Within-cluster squared distance objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1001",
+          "order": 8,
+          "title": "Run one iteration on a small dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1002",
+          "order": 9,
+          "title": "Visualize movement of cluster centers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1003",
+          "order": 10,
+          "title": "Convergence to a local solution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1004",
+          "order": 11,
+          "title": "Initialization sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1005",
+          "order": 12,
+          "title": "K-means++ spreads initial centers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1006",
+          "order": 13,
+          "title": "Multiple restarts improve reliability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1007",
+          "order": 14,
+          "title": "Empty clusters require handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1008",
+          "order": 15,
+          "title": "Feature scaling changes assignments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1009",
+          "order": 16,
+          "title": "Elbow method for choosing k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1010",
+          "order": 17,
+          "title": "Silhouette analysis for candidate k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1011",
+          "order": 18,
+          "title": "Mini-batch K-means for large data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1012",
+          "order": 19,
+          "title": "Failure on non-spherical clusters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1013",
+          "order": 20,
+          "title": "Interpret centroids as representative profiles",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-66",
+      "title": "Hierarchical Clustering",
+      "cards": [
+        {
+          "id": "IC-1014",
+          "order": 1,
+          "title": "Clusters can form a hierarchy rather than a flat partition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1015",
+          "order": 2,
+          "title": "Start with each observation as a cluster",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1016",
+          "order": 3,
+          "title": "Merge the nearest two clusters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1017",
+          "order": 4,
+          "title": "Update distances after a merge",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1018",
+          "order": 5,
+          "title": "Single linkage follows nearest pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1019",
+          "order": 6,
+          "title": "Complete linkage uses farthest pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1020",
+          "order": 7,
+          "title": "Average linkage aggregates pair distances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1021",
+          "order": 8,
+          "title": "Ward linkage minimizes variance increase",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1022",
+          "order": 9,
+          "title": "Construct a small dendrogram by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1023",
+          "order": 10,
+          "title": "Read merge heights in a dendrogram",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1024",
+          "order": 11,
+          "title": "Cut the tree to obtain a partition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1025",
+          "order": 12,
+          "title": "Chaining under single linkage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1026",
+          "order": 13,
+          "title": "Sensitivity to distance metric",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1027",
+          "order": 14,
+          "title": "Divisive clustering reverses the process",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1028",
+          "order": 15,
+          "title": "Connectivity constraints on merges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1029",
+          "order": 16,
+          "title": "Memory costs of pairwise distances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1030",
+          "order": 17,
+          "title": "Compare linkage methods on irregular groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1031",
+          "order": 18,
+          "title": "Use hierarchy when multiple resolutions matter",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-67",
+      "title": "DBSCAN and HDBSCAN",
+      "cards": [
+        {
+          "id": "IC-1032",
+          "order": 1,
+          "title": "Clusters can be connected dense regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1033",
+          "order": 2,
+          "title": "Define a local neighborhood radius epsilon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1034",
+          "order": 3,
+          "title": "Minimum points define local density",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1035",
+          "order": 4,
+          "title": "Core points have dense neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1036",
+          "order": 5,
+          "title": "Border points attach to core regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1037",
+          "order": 6,
+          "title": "Noise points belong to no cluster",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1038",
+          "order": 7,
+          "title": "Density reachability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1039",
+          "order": 8,
+          "title": "Density connectivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1040",
+          "order": 9,
+          "title": "Expand a DBSCAN cluster from a core point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1041",
+          "order": 10,
+          "title": "Visualize irregular cluster shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1042",
+          "order": 11,
+          "title": "Choose epsilon with k-distance plots",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1043",
+          "order": 12,
+          "title": "Minimum samples and dimensionality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1044",
+          "order": 13,
+          "title": "Varying density challenges global epsilon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1045",
+          "order": 14,
+          "title": "Metric and scaling change neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1046",
+          "order": 15,
+          "title": "HDBSCAN explores density across scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1047",
+          "order": 16,
+          "title": "Core distance measures local sparsity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1048",
+          "order": 17,
+          "title": "Mutual reachability distance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1049",
+          "order": 18,
+          "title": "Minimum spanning tree representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1050",
+          "order": 19,
+          "title": "Condensed cluster hierarchy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1051",
+          "order": 20,
+          "title": "Cluster persistence selects stable groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1052",
+          "order": 21,
+          "title": "Soft memberships and outlier scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1053",
+          "order": 22,
+          "title": "Compare DBSCAN and HDBSCAN on unequal densities",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-68",
+      "title": "Gaussian Mixture Models",
+      "cards": [
+        {
+          "id": "IC-1054",
+          "order": 1,
+          "title": "Hard assignments hide membership uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1055",
+          "order": 2,
+          "title": "A mixture combines multiple distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1056",
+          "order": 3,
+          "title": "Gaussian components have means and covariances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1057",
+          "order": 4,
+          "title": "Mixing weights define prior component probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1058",
+          "order": 5,
+          "title": "Compute likelihood under each component",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1059",
+          "order": 6,
+          "title": "Normalize responsibilities for soft assignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1060",
+          "order": 7,
+          "title": "Estimate means from weighted observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1061",
+          "order": 8,
+          "title": "Estimate covariance from weighted residuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1062",
+          "order": 9,
+          "title": "Update mixture weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1063",
+          "order": 10,
+          "title": "Iterate responsibility and parameter updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1064",
+          "order": 11,
+          "title": "Visualize overlapping elliptical components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1065",
+          "order": 12,
+          "title": "Spherical versus diagonal covariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1066",
+          "order": 13,
+          "title": "Full covariance captures orientation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1067",
+          "order": 14,
+          "title": "Tied covariance shares structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1068",
+          "order": 15,
+          "title": "Initialization using K-means",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1069",
+          "order": 16,
+          "title": "Likelihood can diverge around isolated points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1070",
+          "order": 17,
+          "title": "Regularize covariance matrices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1071",
+          "order": 18,
+          "title": "Select component count with AIC",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1072",
+          "order": 19,
+          "title": "Select component count with BIC",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1073",
+          "order": 20,
+          "title": "Sample from a fitted mixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1074",
+          "order": 21,
+          "title": "Detect low-density observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1075",
+          "order": 22,
+          "title": "Compare mixture models with centroid clustering",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-69",
+      "title": "Expectation-Maximization Algorithm",
+      "cards": [
+        {
+          "id": "IC-1076",
+          "order": 1,
+          "title": "Hidden variables make likelihood optimization difficult",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1077",
+          "order": 2,
+          "title": "Distinguish observed and latent variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1078",
+          "order": 3,
+          "title": "Complete-data likelihood intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1079",
+          "order": 4,
+          "title": "Marginalize over unknown assignments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1080",
+          "order": 5,
+          "title": "Current parameters imply a latent distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1081",
+          "order": 6,
+          "title": "Expectation step computes responsibilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1082",
+          "order": 7,
+          "title": "Maximization step updates parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1083",
+          "order": 8,
+          "title": "Alternate E and M steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1084",
+          "order": 9,
+          "title": "Track observed-data log likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1085",
+          "order": 10,
+          "title": "Why exact EM does not decrease likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1086",
+          "order": 11,
+          "title": "Lower-bound interpretation using Jensen intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1087",
+          "order": 12,
+          "title": "A coin-mixture example with hidden coin identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1088",
+          "order": 13,
+          "title": "Compute one E-step numerically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1089",
+          "order": 14,
+          "title": "Compute one M-step numerically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1090",
+          "order": 15,
+          "title": "Repeat until likelihood stabilizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1091",
+          "order": 16,
+          "title": "Initialization and local optima",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1092",
+          "order": 17,
+          "title": "Hard EM versus soft EM",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1093",
+          "order": 18,
+          "title": "Generalized EM permits partial improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1094",
+          "order": 19,
+          "title": "Numerical underflow and log-sum-exp",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1095",
+          "order": 20,
+          "title": "Apply the EM pattern beyond Gaussian mixtures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-70",
+      "title": "Association Rule Learning",
+      "cards": [
+        {
+          "id": "IC-1096",
+          "order": 1,
+          "title": "Transactions contain sets of items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1097",
+          "order": 2,
+          "title": "Represent item presence in a transaction matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1098",
+          "order": 3,
+          "title": "Itemset support as observed frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1099",
+          "order": 4,
+          "title": "Frequent itemsets meet a support threshold",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1100",
+          "order": 5,
+          "title": "Downward closure prunes candidate sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1101",
+          "order": 6,
+          "title": "Apriori generates larger candidates from smaller ones",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1102",
+          "order": 7,
+          "title": "Scan transactions to count supports",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1103",
+          "order": 8,
+          "title": "Construct a frequent-itemset lattice",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1104",
+          "order": 9,
+          "title": "Create rules from frequent itemsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1105",
+          "order": 10,
+          "title": "Confidence as conditional co-occurrence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1106",
+          "order": 11,
+          "title": "Lift compares confidence to baseline frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1107",
+          "order": 12,
+          "title": "Conviction and alternative association metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1108",
+          "order": 13,
+          "title": "FP-growth compresses repeated transaction prefixes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1109",
+          "order": 14,
+          "title": "Rare but useful associations may be missed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1110",
+          "order": 15,
+          "title": "Association is not a causal recommendation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1111",
+          "order": 16,
+          "title": "Validate actionable rules on later transactions",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
