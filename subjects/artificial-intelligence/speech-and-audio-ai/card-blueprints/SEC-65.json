@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-65",
+  "order": 7,
+  "title": "Speech Enhancement and Source Separation",
+  "chapters": [
+    {
+      "chapterId": "CH-432",
+      "order": 1,
+      "title": "Noise Reduction and Speech Enhancement",
+      "cards": [
+        {
+          "id": "IC-5781",
+          "order": 1,
+          "title": "A recording combines desired speech with unwanted acoustic energy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5782",
+          "order": 2,
+          "title": "Additive noise differs from reverberation and nonlinear distortion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5783",
+          "order": 3,
+          "title": "Estimate a noise spectrum from nonspeech intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5784",
+          "order": 4,
+          "title": "Spectral subtraction removes estimated noise energy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5785",
+          "order": 5,
+          "title": "Wiener filtering balances signal preservation and noise suppression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5786",
+          "order": 6,
+          "title": "A time-frequency mask estimates the speech-dominant components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5787",
+          "order": 7,
+          "title": "Neural enhancement predicts masks or clean features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5788",
+          "order": 8,
+          "title": "Complex masks can modify magnitude and phase together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5789",
+          "order": 9,
+          "title": "Waveform models learn enhancement directly in time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5790",
+          "order": 10,
+          "title": "Over-suppression can erase quiet speech sounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5791",
+          "order": 11,
+          "title": "Compare enhanced audio using intelligibility and distortion measures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-433",
+      "order": 2,
+      "title": "Source Separation",
+      "cards": [
+        {
+          "id": "IC-5792",
+          "order": 1,
+          "title": "Several sound sources can contribute to a single mixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5793",
+          "order": 2,
+          "title": "Separation is ambiguous without structural assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5794",
+          "order": 3,
+          "title": "Time-frequency sparsity helps isolate dominant sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5795",
+          "order": 4,
+          "title": "Nonnegative matrix factorization decomposes spectral mixtures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5796",
+          "order": 5,
+          "title": "A neural separator predicts source-specific masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5797",
+          "order": 6,
+          "title": "Permutation-invariant training resolves arbitrary output ordering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5798",
+          "order": 7,
+          "title": "Time-domain separation learns representations optimized for waveform reconstruction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5799",
+          "order": 8,
+          "title": "Use mixture consistency to constrain separated outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5800",
+          "order": 9,
+          "title": "Overlapping speakers may remain difficult to distinguish",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5801",
+          "order": 10,
+          "title": "Scale-invariant SDR measures reconstruction relative to target signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5802",
+          "order": 11,
+          "title": "Listen for residual interference and missing content",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-434",
+      "order": 3,
+      "title": "Microphone Arrays and Beamforming",
+      "cards": [
+        {
+          "id": "IC-5803",
+          "order": 1,
+          "title": "Spatially separated microphones receive delayed versions of a sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5804",
+          "order": 2,
+          "title": "Time difference of arrival provides directional evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5805",
+          "order": 3,
+          "title": "Cross-correlation estimates relative arrival delays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5806",
+          "order": 4,
+          "title": "Generalized cross-correlation emphasizes useful phase information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5807",
+          "order": 5,
+          "title": "Delay-and-sum beamforming aligns a selected direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5808",
+          "order": 6,
+          "title": "Steering vectors describe array response to a source direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5809",
+          "order": 7,
+          "title": "Spatial covariance matrices summarize multichannel observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5810",
+          "order": 8,
+          "title": "MVDR beamforming reduces interference while preserving a modeled target direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5811",
+          "order": 9,
+          "title": "Array geometry and synchronization affect spatial estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5812",
+          "order": 10,
+          "title": "Reverberation complicates directional localization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5813",
+          "order": 11,
+          "title": "Evaluate beamforming under changed source positions and rooms",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-435",
+      "order": 4,
+      "title": "Echo Cancellation and Dereverberation",
+      "cards": [
+        {
+          "id": "IC-5814",
+          "order": 1,
+          "title": "A playback signal can return through a recording microphone",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5815",
+          "order": 2,
+          "title": "An acoustic echo path changes the delayed playback waveform",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5816",
+          "order": 3,
+          "title": "Adaptive filters estimate an evolving echo path",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5817",
+          "order": 4,
+          "title": "Subtract predicted echo from the microphone mixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5818",
+          "order": 5,
+          "title": "Double-talk makes echo estimation difficult",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5819",
+          "order": 6,
+          "title": "Residual echo suppression complements linear cancellation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5820",
+          "order": 7,
+          "title": "A room impulse response describes direct and reflected sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5821",
+          "order": 8,
+          "title": "Early reflections differ from long reverberant tails",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5822",
+          "order": 9,
+          "title": "Dereverberation estimates a less reverberant signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5823",
+          "order": 10,
+          "title": "Evaluate distortion of near-end speech during playback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5824",
+          "order": 11,
+          "title": "Test systems when loudspeaker and microphone positions change",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-436",
+      "order": 5,
+      "title": "Enhancement Evaluation and Tradeoffs",
+      "cards": [
+        {
+          "id": "IC-5825",
+          "order": 1,
+          "title": "Waveform fidelity does not guarantee perceived clarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5826",
+          "order": 2,
+          "title": "SNR improvement measures relative noise reduction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5827",
+          "order": 3,
+          "title": "SI-SDR evaluates separation with scale invariance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5828",
+          "order": 4,
+          "title": "STOI approximates selected aspects of speech intelligibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5829",
+          "order": 5,
+          "title": "Perceptual quality models have limited validation domains",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5830",
+          "order": 6,
+          "title": "Human listening tests reveal artifacts missed by aggregate scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5831",
+          "order": 7,
+          "title": "Measure recognition errors before and after enhancement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5832",
+          "order": 8,
+          "title": "Preserve source recordings for verification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5833",
+          "order": 9,
+          "title": "Estimate algorithmic delay from windowing and lookahead",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5834",
+          "order": 10,
+          "title": "Benchmark noise reduction on previously unseen acoustic conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5835",
+          "order": 11,
+          "title": "Select the operating point according to listening and downstream needs",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
