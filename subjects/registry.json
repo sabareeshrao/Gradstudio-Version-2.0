@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 8,
-    "section": 81,
+    "subject": 13,
+    "section": 147,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -92,6 +92,46 @@
         "last": "IC-6689",
         "status": "allocated"
       }
+    },
+    {
+      "id": "SUB-8",
+      "domainId": "DOM-AI",
+      "slug": "expert-systems",
+      "title": "Expert Systems",
+      "syllabus": "artificial-intelligence/expert-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-9",
+      "domainId": "DOM-AI",
+      "slug": "knowledge-representation-and-reasoning",
+      "title": "Knowledge Representation and Reasoning",
+      "syllabus": "artificial-intelligence/knowledge-representation-and-reasoning/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-10",
+      "domainId": "DOM-AI",
+      "slug": "evolutionary-computing",
+      "title": "Evolutionary Computing",
+      "syllabus": "artificial-intelligence/evolutionary-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-11",
+      "domainId": "DOM-AI",
+      "slug": "fuzzy-logic",
+      "title": "Fuzzy Logic",
+      "syllabus": "artificial-intelligence/fuzzy-logic/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-12",
+      "domainId": "DOM-AI",
+      "slug": "probabilistic-ai",
+      "title": "Probabilistic AI",
+      "syllabus": "artificial-intelligence/probabilistic-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
     }
   ],
   "reservedIds": {
