@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-20",
+  "domainId": "DOM-AI",
+  "slug": "retrieval-augmented-generation",
+  "title": "Retrieval-Augmented Generation (RAG)",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-263",
+      "order": 1,
+      "title": "RAG Foundations and Knowledge Grounding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-264",
+      "order": 2,
+      "title": "Data Sources, Document Ingestion and Parsing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-265",
+      "order": 3,
+      "title": "Document Cleaning, Metadata and Provenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-266",
+      "order": 4,
+      "title": "Chunking, Segmentation and Context Windows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-267",
+      "order": 5,
+      "title": "Text Embeddings and Similarity Measures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-268",
+      "order": 6,
+      "title": "Vector Indexes, Databases and ANN Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-269",
+      "order": 7,
+      "title": "Lexical Retrieval, BM25 and Sparse Representations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-270",
+      "order": 8,
+      "title": "Hybrid Retrieval and Rank Fusion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-271",
+      "order": 9,
+      "title": "Query Understanding, Rewriting and Expansion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-272",
+      "order": 10,
+      "title": "Reranking and Candidate Selection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-273",
+      "order": 11,
+      "title": "Context Assembly, Compression and Prompt Construction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-274",
+      "order": 12,
+      "title": "Grounded Generation, Attribution and Citations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-275",
+      "order": 13,
+      "title": "Advanced RAG: Hierarchical, Multi-Hop and Graph Retrieval",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-276",
+      "order": 14,
+      "title": "Multimodal and Structured-Data RAG",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-277",
+      "order": 15,
+      "title": "Agentic Retrieval and Adaptive RAG",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-278",
+      "order": 16,
+      "title": "Retrieval and Generation Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-279",
+      "order": 17,
+      "title": "Security, Access Control and Prompt Injection Defense",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-280",
+      "order": 18,
+      "title": "RAG Observability, Performance and Production Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-281",
+      "order": 19,
+      "title": "End-to-End RAG Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
