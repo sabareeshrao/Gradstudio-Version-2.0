@@ -1,0 +1,379 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-64",
+  "order": 6,
+  "title": "Audio Understanding and Acoustic Event Recognition",
+  "chapters": [
+    {
+      "chapterId": "CH-427",
+      "order": 1,
+      "title": "Audio Classification",
+      "cards": [
+        {
+          "id": "IC-5725",
+          "order": 1,
+          "title": "An audio clip can contain several simultaneous event categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5726",
+          "order": 2,
+          "title": "Global audio tagging differs from event localization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5727",
+          "order": 3,
+          "title": "A log-mel representation exposes acoustic patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5728",
+          "order": 4,
+          "title": "Spectrogram convolution learns local time-frequency features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5729",
+          "order": 5,
+          "title": "Temporal pooling aggregates evidence across a clip",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5730",
+          "order": 6,
+          "title": "Audio Transformers model relationships among acoustic patches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5731",
+          "order": 7,
+          "title": "Multilabel sigmoid outputs allow coexisting sounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5732",
+          "order": 8,
+          "title": "Class imbalance can hide rare acoustic events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5733",
+          "order": 9,
+          "title": "Evaluate macro metrics and per-class performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5734",
+          "order": 10,
+          "title": "Inspect errors caused by background noise and recording devices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5735",
+          "order": 11,
+          "title": "Compare waveform and spectrogram input baselines",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-428",
+      "order": 2,
+      "title": "Sound Event Detection",
+      "cards": [
+        {
+          "id": "IC-5736",
+          "order": 1,
+          "title": "A sound event has both a category and a time interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5737",
+          "order": 2,
+          "title": "Frame-level labels describe event activity over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5738",
+          "order": 3,
+          "title": "Strong labels contain boundaries while weak labels may only name events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5739",
+          "order": 4,
+          "title": "Temporal models connect related frame predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5740",
+          "order": 5,
+          "title": "Overlapping events require multiple active labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5741",
+          "order": 6,
+          "title": "Threshold and hysteresis convert scores into event intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5742",
+          "order": 7,
+          "title": "Merge brief gaps according to a validated event definition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5743",
+          "order": 8,
+          "title": "Collar-based metrics tolerate limited boundary differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5744",
+          "order": 9,
+          "title": "Segment metrics compare activity over fixed time bins",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5745",
+          "order": 10,
+          "title": "Evaluate false alerts during long background recordings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5746",
+          "order": 11,
+          "title": "Visualize predicted intervals over an annotated spectrogram",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-429",
+      "order": 3,
+      "title": "Voice Activity and Keyword Spotting",
+      "cards": [
+        {
+          "id": "IC-5747",
+          "order": 1,
+          "title": "Voice activity detection distinguishes speech from other acoustic content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5748",
+          "order": 2,
+          "title": "Energy thresholds provide a simple but noise-sensitive baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5749",
+          "order": 3,
+          "title": "Spectral features improve speech and silence discrimination",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5750",
+          "order": 4,
+          "title": "A small neural VAD can operate frame by frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5751",
+          "order": 5,
+          "title": "Hangover rules avoid fragmenting natural pauses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5752",
+          "order": 6,
+          "title": "Keyword spotting detects a predefined spoken phrase",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5753",
+          "order": 7,
+          "title": "A wake-word detector must reject phonetically similar distractors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5754",
+          "order": 8,
+          "title": "Sliding windows support continuous keyword inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5755",
+          "order": 9,
+          "title": "False accepts per hour quantify unintended activations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5756",
+          "order": 10,
+          "title": "False rejection rate measures missed target utterances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5757",
+          "order": 11,
+          "title": "Tune thresholds using realistic background audio and authorized speech",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-430",
+      "order": 4,
+      "title": "Speaker Diarization and Speaker Representations",
+      "cards": [
+        {
+          "id": "IC-5758",
+          "order": 1,
+          "title": "Diarization asks which speaker segment occurs when",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5759",
+          "order": 2,
+          "title": "Speaker embeddings summarize recurring acoustic voice characteristics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5760",
+          "order": 3,
+          "title": "Segment recordings into speech-containing regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5761",
+          "order": 4,
+          "title": "Cluster segment embeddings without assigning real-world identities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5762",
+          "order": 5,
+          "title": "Estimate the number of speakers when it is not supplied",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5763",
+          "order": 6,
+          "title": "Resegmentation refines predicted speaker boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5764",
+          "order": 7,
+          "title": "Overlapping speech challenges exclusive speaker labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5765",
+          "order": 8,
+          "title": "End-to-end diarization can predict multiple active speakers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5766",
+          "order": 9,
+          "title": "Diarization error rate combines misses, false alarms and speaker confusion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5767",
+          "order": 10,
+          "title": "Evaluate on recordings from speakers excluded from training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5768",
+          "order": 11,
+          "title": "Treat speaker representations as sensitive data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5769",
+          "order": 12,
+          "title": "Distinguish anonymous within-recording labels from identity claims",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-431",
+      "order": 5,
+      "title": "Audio Embeddings and Semantic Retrieval",
+      "cards": [
+        {
+          "id": "IC-5770",
+          "order": 1,
+          "title": "Audio similarity depends on what a task considers relevant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5771",
+          "order": 2,
+          "title": "Pretrained audio encoders produce reusable acoustic representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5772",
+          "order": 3,
+          "title": "Pool temporal features into clip-level embedding vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5773",
+          "order": 4,
+          "title": "Contrastive learning associates related audio clips",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5774",
+          "order": 5,
+          "title": "Audio-text alignment connects sound with descriptive language",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5775",
+          "order": 6,
+          "title": "Text queries can retrieve relevant acoustic events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5776",
+          "order": 7,
+          "title": "Audio queries can retrieve similar recordings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5777",
+          "order": 8,
+          "title": "Hard negatives distinguish similar but different sound sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5778",
+          "order": 9,
+          "title": "Index embeddings for scalable retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5779",
+          "order": 10,
+          "title": "Measure recall and ranking accuracy against independent relevance labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5780",
+          "order": 11,
+          "title": "Inspect failures on rare events and misleading background sounds",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
