@@ -1,0 +1,488 @@
+{
+  "subjectId": "SUB-5",
+  "sectionId": "SEC-50",
+  "order": 3,
+  "title": "Classical Features and Geometric Vision",
+  "chapters": [
+    {
+      "chapterId": "CH-347",
+      "order": 1,
+      "title": "Corners, Keypoints and Local Descriptors",
+      "cards": [
+        {
+          "id": "IC-4792",
+          "order": 1,
+          "title": "A flat image region provides weak positional evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4793",
+          "order": 2,
+          "title": "A corner changes intensity in multiple directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4794",
+          "order": 3,
+          "title": "The structure tensor summarizes local gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4795",
+          "order": 4,
+          "title": "Harris scoring identifies corner-like neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4796",
+          "order": 5,
+          "title": "Shi-Tomasi uses the smaller structure-tensor eigenvalue",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4797",
+          "order": 6,
+          "title": "FAST detects corners through a circular intensity test",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4798",
+          "order": 7,
+          "title": "Scale-space searches features across resolutions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4799",
+          "order": 8,
+          "title": "SIFT identifies scale-stable keypoints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4800",
+          "order": 9,
+          "title": "Orientation assignment supports rotation tolerance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4801",
+          "order": 10,
+          "title": "SIFT descriptors summarize local gradient distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4802",
+          "order": 11,
+          "title": "ORB combines fast keypoints with binary descriptors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4803",
+          "order": 12,
+          "title": "Hamming distance compares binary descriptors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4804",
+          "order": 13,
+          "title": "Evaluate repeatability across transformed images",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-348",
+      "order": 2,
+      "title": "Feature Matching and Robust Estimation",
+      "cards": [
+        {
+          "id": "IC-4805",
+          "order": 1,
+          "title": "Match local descriptors between two views",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4806",
+          "order": 2,
+          "title": "Nearest-neighbor distance identifies a candidate correspondence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4807",
+          "order": 3,
+          "title": "A ratio test rejects ambiguous nearest matches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4808",
+          "order": 4,
+          "title": "Mutual matching checks consistency in both directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4809",
+          "order": 5,
+          "title": "Repeated textures produce misleading correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4810",
+          "order": 6,
+          "title": "Geometric constraints reject impossible matches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4811",
+          "order": 7,
+          "title": "Least squares is sensitive to outlier correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4812",
+          "order": 8,
+          "title": "RANSAC samples minimal candidate models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4813",
+          "order": 9,
+          "title": "Count inliers using a residual threshold",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4814",
+          "order": 10,
+          "title": "Refit the model using accepted inliers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4815",
+          "order": 11,
+          "title": "Estimate confidence from sample size and inlier rate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4816",
+          "order": 12,
+          "title": "Inspect matches and geometric residuals together",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-349",
+      "order": 3,
+      "title": "Homographies and Image Stitching",
+      "cards": [
+        {
+          "id": "IC-4817",
+          "order": 1,
+          "title": "A planar scene can induce a projective image mapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4818",
+          "order": 2,
+          "title": "Four suitable point pairs determine a homography up to scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4819",
+          "order": 3,
+          "title": "Direct linear transformation estimates projective parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4820",
+          "order": 4,
+          "title": "Normalize point coordinates for numerical stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4821",
+          "order": 5,
+          "title": "Collinear points create degenerate configurations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4822",
+          "order": 6,
+          "title": "RANSAC removes incorrect matches before fitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4823",
+          "order": 7,
+          "title": "Warp one image into a common reference frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4824",
+          "order": 8,
+          "title": "Calculate the panorama canvas bounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4825",
+          "order": 9,
+          "title": "Blend overlaps to reduce visible seams",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4826",
+          "order": 10,
+          "title": "Exposure differences require compensation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4827",
+          "order": 11,
+          "title": "Parallax violates a single global homography",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4828",
+          "order": 12,
+          "title": "Evaluate stitching using overlap alignment and artifacts",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-350",
+      "order": 4,
+      "title": "Shape, Texture and Classical Recognition",
+      "cards": [
+        {
+          "id": "IC-4829",
+          "order": 1,
+          "title": "Contours describe the boundaries of connected regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4830",
+          "order": 2,
+          "title": "Image moments summarize spatial mass distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4831",
+          "order": 3,
+          "title": "Centroids locate the center of a region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4832",
+          "order": 4,
+          "title": "Hu moments provide selected geometric invariances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4833",
+          "order": 5,
+          "title": "Compactness and aspect ratio describe shape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4834",
+          "order": 6,
+          "title": "HOG describes local gradient orientation distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4835",
+          "order": 7,
+          "title": "Local binary patterns compare neighboring intensities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4836",
+          "order": 8,
+          "title": "Gabor filters respond to oriented frequency patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4837",
+          "order": 9,
+          "title": "Texture statistics distinguish repeated surface structures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4838",
+          "order": 10,
+          "title": "Combine handcrafted features into a classifier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4839",
+          "order": 11,
+          "title": "Template matching compares a known pattern with image regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4840",
+          "order": 12,
+          "title": "Inspect failure under scale, rotation and illumination changes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-351",
+      "order": 5,
+      "title": "Camera Calibration and Projective Geometry",
+      "cards": [
+        {
+          "id": "IC-4841",
+          "order": 1,
+          "title": "Intrinsic parameters describe the camera projection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4842",
+          "order": 2,
+          "title": "Extrinsic parameters locate the camera relative to a reference frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4843",
+          "order": 3,
+          "title": "A calibration target supplies known three-dimensional points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4844",
+          "order": 4,
+          "title": "Estimate focal lengths and principal point from observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4845",
+          "order": 5,
+          "title": "Radial distortion bends points around the optical center",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4846",
+          "order": 6,
+          "title": "Tangential distortion reflects lens-sensor misalignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4847",
+          "order": 7,
+          "title": "Reprojection error measures calibration fit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4848",
+          "order": 8,
+          "title": "Collect varied calibration views to constrain parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4849",
+          "order": 9,
+          "title": "Undistort image coordinates using estimated coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4850",
+          "order": 10,
+          "title": "A projection matrix combines camera geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4851",
+          "order": 11,
+          "title": "Perspective-n-point estimates camera pose from known correspondences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4852",
+          "order": 12,
+          "title": "Validate calibration on images not used for fitting",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-352",
+      "order": 6,
+      "title": "Epipolar Geometry and Stereo Foundations",
+      "cards": [
+        {
+          "id": "IC-4853",
+          "order": 1,
+          "title": "Two cameras observe the same scene from different locations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4854",
+          "order": 2,
+          "title": "A baseline separates camera centers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4855",
+          "order": 3,
+          "title": "Corresponding image points define viewing rays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4856",
+          "order": 4,
+          "title": "An epipolar plane intersects each image in an epipolar line",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4857",
+          "order": 5,
+          "title": "The fundamental matrix relates corresponding pixel coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4858",
+          "order": 6,
+          "title": "The essential matrix uses calibrated camera coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4859",
+          "order": 7,
+          "title": "Rectification aligns corresponding points along image rows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4860",
+          "order": 8,
+          "title": "Disparity measures horizontal displacement after rectification",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4861",
+          "order": 9,
+          "title": "Depth is inversely proportional to disparity in calibrated rectified stereo",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4862",
+          "order": 10,
+          "title": "Occlusion creates points without valid matches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4863",
+          "order": 11,
+          "title": "Low texture makes correspondence ambiguous",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4864",
+          "order": 12,
+          "title": "Check stereo geometry using held-out correspondences",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
