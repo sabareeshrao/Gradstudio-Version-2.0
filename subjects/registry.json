@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 2,
-    "section": 16,
-    "chapter": 121,
-    "ideaCard": 2050,
+    "subject": 3,
+    "section": 28,
+    "chapter": 217,
+    "ideaCard": 3258,
     "simulation": 1
   },
   "subjects": [
@@ -18,6 +18,18 @@
       "ideaCardIdRange": {
         "first": "IC-1",
         "last": "IC-2049",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-2",
+      "domainId": "DOM-AI",
+      "slug": "deep-learning",
+      "title": "Deep Learning",
+      "syllabus": "artificial-intelligence/deep-learning/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-2050",
+        "last": "IC-3257",
         "status": "allocated"
       }
     }
