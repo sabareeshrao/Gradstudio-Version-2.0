@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-36",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "cpp",
+  "title": "C++",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-556",
+      "order": 1,
+      "title": "C++ Foundations, Standards and Compilation Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-557",
+      "order": 2,
+      "title": "Types, Expressions and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-558",
+      "order": 3,
+      "title": "Functions, References, Scope and Overloading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-559",
+      "order": 4,
+      "title": "Classes, Objects and Encapsulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-560",
+      "order": 5,
+      "title": "Constructors, Destructors and Object Lifetime",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-561",
+      "order": 6,
+      "title": "Pointers, Memory Ownership and RAII",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-562",
+      "order": 7,
+      "title": "Copy and Move Semantics and Value Categories",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-563",
+      "order": 8,
+      "title": "Inheritance, Virtual Functions and Runtime Polymorphism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-564",
+      "order": 9,
+      "title": "Templates, Specialization and Generic Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-565",
+      "order": 10,
+      "title": "Concepts, Constraints and Compile-Time Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-566",
+      "order": 11,
+      "title": "Standard Library Containers and Iterators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-567",
+      "order": 12,
+      "title": "Algorithms, Ranges and Functional Abstractions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-568",
+      "order": 13,
+      "title": "Strings, Views, Numeric Types and Utilities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-569",
+      "order": 14,
+      "title": "Exceptions, Error Handling and Resource Safety",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-570",
+      "order": 15,
+      "title": "Smart Pointers, Allocators and Memory Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-571",
+      "order": 16,
+      "title": "Concurrency, Threads and the C++ Memory Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-572",
+      "order": 17,
+      "title": "Coroutines and Asynchronous Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-573",
+      "order": 18,
+      "title": "File I/O, Networking Integration and Systems Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-574",
+      "order": 19,
+      "title": "Translation Units, Linking, Modules and ABI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-575",
+      "order": 20,
+      "title": "CMake, Dependencies and Cross-Platform Builds",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-576",
+      "order": 21,
+      "title": "Testing, Debugging, Sanitizers and Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-577",
+      "order": 22,
+      "title": "Performance Engineering and Modern C++ Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-578",
+      "order": 23,
+      "title": "End-to-End C++ Systems and Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
