@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-11",
+  "domainId": "DOM-AI",
+  "slug": "fuzzy-logic",
+  "title": "Fuzzy Logic",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs.",
+  "totals": {
+    "sections": 12,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-120",
+      "order": 1,
+      "title": "Fuzzy Logic Foundations and Vagueness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-121",
+      "order": 2,
+      "title": "Fuzzy Sets and Membership Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-122",
+      "order": 3,
+      "title": "Fuzzy Set Operations and Relations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-123",
+      "order": 4,
+      "title": "Fuzzy Rules and Linguistic Variables",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-124",
+      "order": 5,
+      "title": "Fuzzification and Defuzzification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-125",
+      "order": 6,
+      "title": "Mamdani and Sugeno Inference Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-126",
+      "order": 7,
+      "title": "Fuzzy Control and Decision Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-127",
+      "order": 8,
+      "title": "Type-2 Fuzzy Sets and Uncertainty in Membership",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-128",
+      "order": 9,
+      "title": "Neuro-Fuzzy Systems and Adaptive Learning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-129",
+      "order": 10,
+      "title": "Fuzzy Clustering and Pattern Recognition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-130",
+      "order": 11,
+      "title": "Validation, Interpretability and Robustness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-131",
+      "order": 12,
+      "title": "End-to-End Fuzzy Logic Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
