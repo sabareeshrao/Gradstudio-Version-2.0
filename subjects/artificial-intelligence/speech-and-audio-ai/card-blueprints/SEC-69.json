@@ -1,0 +1,494 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-69",
+  "order": 11,
+  "title": "End-to-End Speech and Audio AI Projects",
+  "chapters": [
+    {
+      "chapterId": "CH-452",
+      "order": 1,
+      "title": "Project: Interactive Audio Signal Analyzer",
+      "cards": [
+        {
+          "id": "IC-6002",
+          "order": 1,
+          "title": "Generate original test tones and impulses for controlled experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6003",
+          "order": 2,
+          "title": "Load a permitted recording and inspect sample rate and channels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6004",
+          "order": 3,
+          "title": "Plot the waveform with an accurate time axis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6005",
+          "order": 4,
+          "title": "Measure peak and RMS levels across selected intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6006",
+          "order": 5,
+          "title": "Compute and visualize the frequency spectrum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6007",
+          "order": 6,
+          "title": "Change FFT size to explore frequency resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6008",
+          "order": 7,
+          "title": "Generate a spectrogram with adjustable window and hop settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6009",
+          "order": 8,
+          "title": "Apply a selected digital filter and compare before-after signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6010",
+          "order": 9,
+          "title": "Display mel features and MFCCs for a speech example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6011",
+          "order": 10,
+          "title": "Test that reconstruction preserves expected duration and scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6012",
+          "order": 11,
+          "title": "Document the meaning and limits of every displayed measurement",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-453",
+      "order": 2,
+      "title": "Project: Speech-to-Text System",
+      "cards": [
+        {
+          "id": "IC-6013",
+          "order": 1,
+          "title": "Choose a supported language and transcription contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6014",
+          "order": 2,
+          "title": "Collect a permitted evaluation set with verified transcripts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6015",
+          "order": 3,
+          "title": "Normalize sample rates and channel layouts consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6016",
+          "order": 4,
+          "title": "Build an offline pretrained ASR baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6017",
+          "order": 5,
+          "title": "Evaluate word and character errors under declared normalization rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6018",
+          "order": 6,
+          "title": "Inspect mistakes involving numbers, names and unfamiliar terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6019",
+          "order": 7,
+          "title": "Adapt a speech model using independent authorized labeled examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6020",
+          "order": 8,
+          "title": "Implement chunked recognition with overlapping context where appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6021",
+          "order": 9,
+          "title": "Merge partial outputs without duplicating words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6022",
+          "order": 10,
+          "title": "Measure time to first partial transcript and finalization delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6023",
+          "order": 11,
+          "title": "Expose timestamped transcripts with uncertainty handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6024",
+          "order": 12,
+          "title": "Document language, recording and privacy limitations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-454",
+      "order": 3,
+      "title": "Project: Text-to-Speech Application",
+      "cards": [
+        {
+          "id": "IC-6025",
+          "order": 1,
+          "title": "Define a synthesis task using an authorized voice",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6026",
+          "order": 2,
+          "title": "Choose pronunciation and text normalization conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6027",
+          "order": 3,
+          "title": "Prepare permitted text-audio examples if adaptation is required",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6028",
+          "order": 4,
+          "title": "Run a pretrained synthesis baseline on a representative text set",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6029",
+          "order": 5,
+          "title": "Inspect pronunciation of numbers and uncommon words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6030",
+          "order": 6,
+          "title": "Generate acoustic representations and decode them into waveforms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6031",
+          "order": 7,
+          "title": "Expose supported rate and prosody settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6032",
+          "order": 8,
+          "title": "Test long utterances for missing or repeated content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6033",
+          "order": 9,
+          "title": "Evaluate intelligibility and naturalness with listening tests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6034",
+          "order": 10,
+          "title": "Measure synthesis speed and playback startup latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6035",
+          "order": 11,
+          "title": "Disclose synthetic output and document voice usage permissions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6036",
+          "order": 12,
+          "title": "Package the model with a reproducible synthesis configuration",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-455",
+      "order": 4,
+      "title": "Project: Environmental Sound and Wake-Word Detection",
+      "cards": [
+        {
+          "id": "IC-6037",
+          "order": 1,
+          "title": "Define target events and distracting background categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6038",
+          "order": 2,
+          "title": "Collect permitted recordings with event labels and timestamps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6039",
+          "order": 3,
+          "title": "Split recordings by source and session",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6040",
+          "order": 4,
+          "title": "Generate consistent log-mel representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6041",
+          "order": 5,
+          "title": "Train a lightweight audio classification baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6042",
+          "order": 6,
+          "title": "Train a frame-based event or keyword detector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6043",
+          "order": 7,
+          "title": "Convert confidence scores into timestamped event intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6044",
+          "order": 8,
+          "title": "Tune activation thresholds on realistic continuous recordings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6045",
+          "order": 9,
+          "title": "Measure false activations per hour and missed events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6046",
+          "order": 10,
+          "title": "Inspect failures across microphone and noise conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6047",
+          "order": 11,
+          "title": "Benchmark continuous inference on the intended device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6048",
+          "order": 12,
+          "title": "Document unsupported acoustic conditions and fallback behavior",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-456",
+      "order": 5,
+      "title": "Project: Speech Enhancement and Separation",
+      "cards": [
+        {
+          "id": "IC-6049",
+          "order": 1,
+          "title": "Choose a dataset containing permitted clean speech and noise sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6050",
+          "order": 2,
+          "title": "Create mixtures with documented signal-to-noise ratios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6051",
+          "order": 3,
+          "title": "Build a classical spectral-filtering baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6052",
+          "order": 4,
+          "title": "Train or adapt a neural time-frequency masking model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6053",
+          "order": 5,
+          "title": "Reconstruct waveforms with consistent overlap-add normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6054",
+          "order": 6,
+          "title": "Compare estimates against held-out clean reference signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6055",
+          "order": 7,
+          "title": "Measure SI-SDR and selected intelligibility metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6056",
+          "order": 8,
+          "title": "Run an ASR comparison before and after enhancement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6057",
+          "order": 9,
+          "title": "Inspect audio artifacts through blinded listening examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6058",
+          "order": 10,
+          "title": "Measure enhancement delay in streaming conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6059",
+          "order": 11,
+          "title": "Preserve original audio alongside enhanced results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6060",
+          "order": 12,
+          "title": "Document cases where filtering removes important speech information",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-457",
+      "order": 6,
+      "title": "Project: Real-Time Spoken AI Capstone",
+      "cards": [
+        {
+          "id": "IC-6061",
+          "order": 1,
+          "title": "Define a voice interaction with explicit supported actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6062",
+          "order": 2,
+          "title": "Specify user consent and audio-retention boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6063",
+          "order": 3,
+          "title": "Implement microphone capture with a bounded audio buffer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6064",
+          "order": 4,
+          "title": "Add voice activity detection and endpoint estimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6065",
+          "order": 5,
+          "title": "Stream audio into a speech recognition component",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6066",
+          "order": 6,
+          "title": "Represent partial and final transcripts distinctly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6067",
+          "order": 7,
+          "title": "Use uncertain transcripts to trigger clarification when necessary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6068",
+          "order": 8,
+          "title": "Connect recognized language to a constrained dialogue component",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6069",
+          "order": 9,
+          "title": "Stream authorized synthetic speech back to the listener",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6070",
+          "order": 10,
+          "title": "Support user interruption and cancellation of playback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6071",
+          "order": 11,
+          "title": "Measure end-to-end latency across pipeline stages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6072",
+          "order": 12,
+          "title": "Test background noise, network interruption and ambiguous speech",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6073",
+          "order": 13,
+          "title": "Evaluate task completion with a representative test suite",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6074",
+          "order": 14,
+          "title": "Deploy first in an isolated nonproduction environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6075",
+          "order": 15,
+          "title": "Document monitoring, privacy controls and rollback behavior",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
