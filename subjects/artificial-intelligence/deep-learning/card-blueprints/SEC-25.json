@@ -1,0 +1,706 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-25",
+  "order": 10,
+  "title": "Deep Learning Implementation and Experimentation",
+  "chapters": [
+    {
+      "chapterId": "CH-193",
+      "order": 1,
+      "title": "PyTorch Fundamentals",
+      "cards": [
+        {
+          "id": "IC-2910",
+          "order": 1,
+          "title": "Create a tensor from raw numeric data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2911",
+          "order": 2,
+          "title": "Choose a tensor dtype and device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2912",
+          "order": 3,
+          "title": "Move a tensor between CPU and GPU",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2913",
+          "order": 4,
+          "title": "Inspect shape, stride and storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2914",
+          "order": 5,
+          "title": "Index and slice tensors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2915",
+          "order": 6,
+          "title": "Broadcast tensors in arithmetic operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2916",
+          "order": 7,
+          "title": "Reduce tensors across specified axes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2917",
+          "order": 8,
+          "title": "Enable gradient tracking with requires_grad",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2918",
+          "order": 9,
+          "title": "Call backward to populate parameter gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2919",
+          "order": 10,
+          "title": "Disable gradient recording for inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2920",
+          "order": 11,
+          "title": "Build an nn.Module with registered parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2921",
+          "order": 12,
+          "title": "Inspect model state dictionaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2922",
+          "order": 13,
+          "title": "Test a forward pass using a small fixture",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-194",
+      "order": 2,
+      "title": "TensorFlow and Keras Fundamentals",
+      "cards": [
+        {
+          "id": "IC-2923",
+          "order": 1,
+          "title": "Represent inputs as TensorFlow tensors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2924",
+          "order": 2,
+          "title": "Choose tensor shapes and dtypes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2925",
+          "order": 3,
+          "title": "Build a Keras layer with trainable weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2926",
+          "order": 4,
+          "title": "Use a sequential model for a simple stack",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2927",
+          "order": 5,
+          "title": "Construct a functional model with multiple branches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2928",
+          "order": 6,
+          "title": "Subclass a model for custom forward behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2929",
+          "order": 7,
+          "title": "Configure a loss, optimizer and metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2930",
+          "order": 8,
+          "title": "Fit a model with validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2931",
+          "order": 9,
+          "title": "Use callbacks for checkpoints and early stopping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2932",
+          "order": 10,
+          "title": "Compute custom gradients with GradientTape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2933",
+          "order": 11,
+          "title": "Compile graph execution with tf.function",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2934",
+          "order": 12,
+          "title": "Save and reload a trained Keras model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2935",
+          "order": 13,
+          "title": "Compare predictions before and after serialization",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-195",
+      "order": 3,
+      "title": "Dataset and DataLoader Design",
+      "cards": [
+        {
+          "id": "IC-2936",
+          "order": 1,
+          "title": "Define a single training example and its target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2937",
+          "order": 2,
+          "title": "Map dataset indices to examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2938",
+          "order": 3,
+          "title": "Stream examples from large sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2939",
+          "order": 4,
+          "title": "Transform samples before batching",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2940",
+          "order": 5,
+          "title": "Shuffle training data without changing label alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2941",
+          "order": 6,
+          "title": "Collate variable-size inputs into a batch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2942",
+          "order": 7,
+          "title": "Separate training and validation transforms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2943",
+          "order": 8,
+          "title": "Parallel data loading with worker processes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2944",
+          "order": 9,
+          "title": "Prefetch data to overlap reading with computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2945",
+          "order": 10,
+          "title": "Pinned host memory can speed device transfers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2946",
+          "order": 11,
+          "title": "Seed workers for reproducible randomness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2947",
+          "order": 12,
+          "title": "Profile the input pipeline for bottlenecks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2948",
+          "order": 13,
+          "title": "Validate label ranges and batch shapes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-196",
+      "order": 4,
+      "title": "Building a Training Loop",
+      "cards": [
+        {
+          "id": "IC-2949",
+          "order": 1,
+          "title": "Set the model to training mode",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2950",
+          "order": 2,
+          "title": "Fetch a batch and move it to the target device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2951",
+          "order": 3,
+          "title": "Clear accumulated gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2952",
+          "order": 4,
+          "title": "Compute the forward predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2953",
+          "order": 5,
+          "title": "Evaluate the task loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2954",
+          "order": 6,
+          "title": "Backpropagate the loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2955",
+          "order": 7,
+          "title": "Optionally clip gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2956",
+          "order": 8,
+          "title": "Update parameters with the optimizer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2957",
+          "order": 9,
+          "title": "Advance the learning-rate scheduler at its intended cadence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2958",
+          "order": 10,
+          "title": "Aggregate metrics weighted by sample count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2959",
+          "order": 11,
+          "title": "Switch to evaluation mode for validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2960",
+          "order": 12,
+          "title": "Save the best validation checkpoint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2961",
+          "order": 13,
+          "title": "Resume training with optimizer and scheduler state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2962",
+          "order": 14,
+          "title": "Handle the last partial batch correctly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2963",
+          "order": 15,
+          "title": "Test that a small dataset can be overfit",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-197",
+      "order": 5,
+      "title": "GPU Computing for Deep Learning",
+      "cards": [
+        {
+          "id": "IC-2964",
+          "order": 1,
+          "title": "Neural operations expose many parallel arithmetic tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2965",
+          "order": 2,
+          "title": "A GPU executes many threads concurrently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2966",
+          "order": 3,
+          "title": "Kernels implement tensor operations on device hardware",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2967",
+          "order": 4,
+          "title": "Global device memory differs from on-chip memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2968",
+          "order": 5,
+          "title": "Matrix multiplication dominates many neural layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2969",
+          "order": 6,
+          "title": "Tensor cores accelerate compatible matrix operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2970",
+          "order": 7,
+          "title": "Host-device transfers add latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2971",
+          "order": 8,
+          "title": "Device synchronization affects timing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2972",
+          "order": 9,
+          "title": "Kernel launches have overhead",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2973",
+          "order": 10,
+          "title": "Fuse operations to reduce intermediate memory traffic",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2974",
+          "order": 11,
+          "title": "Batch size affects device utilization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2975",
+          "order": 12,
+          "title": "Profile memory bandwidth versus compute saturation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2976",
+          "order": 13,
+          "title": "Distinguish allocated and reserved GPU memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2977",
+          "order": 14,
+          "title": "Diagnose out-of-memory failures without guessing",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-198",
+      "order": 6,
+      "title": "Mixed Precision Training",
+      "cards": [
+        {
+          "id": "IC-2978",
+          "order": 1,
+          "title": "Floating-point formats trade precision for memory and throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2979",
+          "order": 2,
+          "title": "FP32 offers a broad numerical working range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2980",
+          "order": 3,
+          "title": "FP16 has limited exponent range",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2981",
+          "order": 4,
+          "title": "BF16 retains an exponent range comparable to FP32",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2982",
+          "order": 5,
+          "title": "Autocast selects operation-specific precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2983",
+          "order": 6,
+          "title": "Keep sensitive reductions at adequate precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2984",
+          "order": 7,
+          "title": "Loss scaling prevents FP16 gradient underflow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2985",
+          "order": 8,
+          "title": "Detect overflow before applying an optimizer update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2986",
+          "order": 9,
+          "title": "Dynamic scaling adjusts the scale over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2987",
+          "order": 10,
+          "title": "Optimizer state may remain in higher precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2988",
+          "order": 11,
+          "title": "Compare numerical stability with full precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2989",
+          "order": 12,
+          "title": "Measure actual throughput and memory improvements",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-199",
+      "order": 7,
+      "title": "Experiment Design and Reproducibility",
+      "cards": [
+        {
+          "id": "IC-2990",
+          "order": 1,
+          "title": "Start with a measurable hypothesis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2991",
+          "order": 2,
+          "title": "Use a simple baseline to test added complexity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2992",
+          "order": 3,
+          "title": "Keep data splits fixed across comparisons",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2993",
+          "order": 4,
+          "title": "Record model architecture and hyperparameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2994",
+          "order": 5,
+          "title": "Track random seeds across libraries and workers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2995",
+          "order": 6,
+          "title": "Deterministic operations may cost performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2996",
+          "order": 7,
+          "title": "Run several seeds to measure variability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2997",
+          "order": 8,
+          "title": "Change one component in an ablation study",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2998",
+          "order": 9,
+          "title": "Track training compute and wall-clock time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2999",
+          "order": 10,
+          "title": "Separate checkpoint selection from test evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3000",
+          "order": 11,
+          "title": "Log failure runs instead of discarding evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3001",
+          "order": 12,
+          "title": "Document environment and dataset versions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3002",
+          "order": 13,
+          "title": "Compare results with uncertainty rather than single scores",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-200",
+      "order": 8,
+      "title": "Profiling and Debugging Neural Networks",
+      "cards": [
+        {
+          "id": "IC-3003",
+          "order": 1,
+          "title": "Reproduce a failure using a minimal example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3004",
+          "order": 2,
+          "title": "Check tensor shapes at layer boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3005",
+          "order": 3,
+          "title": "Verify data and labels before modifying the network",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3006",
+          "order": 4,
+          "title": "Inspect forward activations for invalid values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3007",
+          "order": 5,
+          "title": "Trace the first operation producing NaN",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3008",
+          "order": 6,
+          "title": "Inspect gradients before the optimizer step",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3009",
+          "order": 7,
+          "title": "Use anomaly detection selectively",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3010",
+          "order": 8,
+          "title": "Check whether frozen parameters receive gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3011",
+          "order": 9,
+          "title": "Detect unintended graph retention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3012",
+          "order": 10,
+          "title": "Profile operator time with representative batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3013",
+          "order": 11,
+          "title": "Identify input pipeline stalls in GPU timelines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3014",
+          "order": 12,
+          "title": "Use memory snapshots to find retained tensors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3015",
+          "order": 13,
+          "title": "Test fixes against a reproducible failing fixture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3016",
+          "order": 14,
+          "title": "Separate correctness fixes from performance optimizations",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
