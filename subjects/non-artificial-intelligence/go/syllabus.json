@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-38",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "go",
+  "title": "Go",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-600",
+      "order": 1,
+      "title": "Go Foundations, Toolchain and Program Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-601",
+      "order": 2,
+      "title": "Types, Variables, Constants and Operators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-602",
+      "order": 3,
+      "title": "Control Flow, Functions and Multiple Return Values",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-603",
+      "order": 4,
+      "title": "Arrays, Slices, Maps and Strings",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-604",
+      "order": 5,
+      "title": "Structs, Methods, Pointers and Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-605",
+      "order": 6,
+      "title": "Interfaces, Type Assertions and Dynamic Behavior",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-606",
+      "order": 7,
+      "title": "Generics, Type Parameters and Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-607",
+      "order": 8,
+      "title": "Errors, Defer, Panic and Recover",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-608",
+      "order": 9,
+      "title": "Packages, Modules and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-609",
+      "order": 10,
+      "title": "Goroutines and Concurrent Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-610",
+      "order": 11,
+      "title": "Channels, Select and Communication Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-611",
+      "order": 12,
+      "title": "Synchronization, Atomics and the Go Memory Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-612",
+      "order": 13,
+      "title": "Context, Cancellation and Graceful Shutdown",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-613",
+      "order": 14,
+      "title": "Standard Library, Files and Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-614",
+      "order": 15,
+      "title": "Networking, HTTP Services and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-615",
+      "order": 16,
+      "title": "Database Access and Transaction Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-616",
+      "order": 17,
+      "title": "Testing, Fuzzing, Benchmarking and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-617",
+      "order": 18,
+      "title": "Runtime, Scheduler, Garbage Collection and Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-618",
+      "order": 19,
+      "title": "Production Service Design, Security and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-619",
+      "order": 20,
+      "title": "End-to-End Go Systems and Backend Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
