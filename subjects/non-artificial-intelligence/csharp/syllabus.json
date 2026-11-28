@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-37",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "csharp",
+  "title": "C#",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-579",
+      "order": 1,
+      "title": "C# Foundations and the .NET Execution Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-580",
+      "order": 2,
+      "title": "Types, Variables, Operators and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-581",
+      "order": 3,
+      "title": "Methods, Parameters and Scope",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-582",
+      "order": 4,
+      "title": "Classes, Objects, Structs and Records",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-583",
+      "order": 5,
+      "title": "Interfaces, Inheritance and Polymorphism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-584",
+      "order": 6,
+      "title": "Properties, Indexers and Object Initialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-585",
+      "order": 7,
+      "title": "Nullable Reference Types and Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-586",
+      "order": 8,
+      "title": "Generics, Constraints and Collections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-587",
+      "order": 9,
+      "title": "Delegates, Events and Lambda Expressions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-588",
+      "order": 10,
+      "title": "LINQ and Functional Data Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-589",
+      "order": 11,
+      "title": "Exceptions, Disposal and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-590",
+      "order": 12,
+      "title": "Strings, Dates, Numbers and Core Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-591",
+      "order": 13,
+      "title": "File I/O, Streams and Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-592",
+      "order": 14,
+      "title": "Tasks, Async-Await and Cancellation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-593",
+      "order": 15,
+      "title": "Threads, Synchronization and Concurrent Collections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-594",
+      "order": 16,
+      "title": "Reflection, Attributes and Source Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-595",
+      "order": 17,
+      "title": "CLR, Garbage Collection and Memory Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-596",
+      "order": 18,
+      "title": "Networking, HTTP and Database Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-597",
+      "order": 19,
+      "title": "Projects, NuGet, Build and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-598",
+      "order": 20,
+      "title": "Testing, Debugging and Performance Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-599",
+      "order": 21,
+      "title": "Secure Application Design and End-to-End C# Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
