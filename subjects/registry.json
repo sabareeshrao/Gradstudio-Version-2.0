@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 4,
-    "section": 38,
-    "chapter": 277,
-    "ideaCard": 3957,
+    "subject": 5,
+    "section": 48,
+    "chapter": 335,
+    "ideaCard": 4654,
     "simulation": 1
   },
   "subjects": [
@@ -42,6 +42,18 @@
       "ideaCardIdRange": {
         "first": "IC-3258",
         "last": "IC-3956",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-4",
+      "domainId": "DOM-AI",
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing",
+      "syllabus": "artificial-intelligence/natural-language-processing/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-3957",
+        "last": "IC-4653",
         "status": "allocated"
       }
     }
