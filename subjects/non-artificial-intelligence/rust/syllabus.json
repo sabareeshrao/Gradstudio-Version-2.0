@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-39",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "rust",
+  "title": "Rust",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-620",
+      "order": 1,
+      "title": "Rust Foundations, Cargo and Compilation Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-621",
+      "order": 2,
+      "title": "Variables, Primitive Types, Expressions and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-622",
+      "order": 3,
+      "title": "Functions, Scope and Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-623",
+      "order": 4,
+      "title": "Ownership, Moves and Copy Semantics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-624",
+      "order": 5,
+      "title": "Borrowing, References and Lifetimes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-625",
+      "order": 6,
+      "title": "Structs, Enums and Algebraic Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-626",
+      "order": 7,
+      "title": "Option, Result and Error Propagation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-627",
+      "order": 8,
+      "title": "Traits, Generics and Associated Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-628",
+      "order": 9,
+      "title": "Collections, Strings and Iterators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-629",
+      "order": 10,
+      "title": "Closures, Functional Patterns and Iterator Adapters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-630",
+      "order": 11,
+      "title": "Modules, Crates, Workspaces and Visibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-631",
+      "order": 12,
+      "title": "Smart Pointers, Interior Mutability and Shared Ownership",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-632",
+      "order": 13,
+      "title": "Threads, Send, Sync and Safe Concurrency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-633",
+      "order": 14,
+      "title": "Async-Await, Futures and Asynchronous Runtimes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-634",
+      "order": 15,
+      "title": "Memory Layout, Unsafe Rust and Foreign Function Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-635",
+      "order": 16,
+      "title": "Declarative and Procedural Macros",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-636",
+      "order": 17,
+      "title": "File I/O, Serialization and Network Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-637",
+      "order": 18,
+      "title": "Testing, Documentation, Debugging and Benchmarking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-638",
+      "order": 19,
+      "title": "Performance, Reliability and Secure Systems Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-639",
+      "order": 20,
+      "title": "Embedded, WebAssembly and Cross-Platform Rust",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-640",
+      "order": 21,
+      "title": "End-to-End Rust Systems and Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
