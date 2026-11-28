@@ -1,0 +1,676 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-24",
+  "order": 9,
+  "title": "Specialized Deep Network Architectures",
+  "chapters": [
+    {
+      "chapterId": "CH-185",
+      "order": 1,
+      "title": "Vision Transformers",
+      "cards": [
+        {
+          "id": "IC-2808",
+          "order": 1,
+          "title": "Divide an image into fixed-size patches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2809",
+          "order": 2,
+          "title": "Flatten and project each patch into a token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2810",
+          "order": 3,
+          "title": "Add spatial position representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2811",
+          "order": 4,
+          "title": "Apply self-attention across image tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2812",
+          "order": 5,
+          "title": "A class token aggregates global evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2813",
+          "order": 6,
+          "title": "Pooling offers an alternative to a class token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2814",
+          "order": 7,
+          "title": "Patch size determines token count and compute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2815",
+          "order": 8,
+          "title": "Image resolution changes the token grid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2816",
+          "order": 9,
+          "title": "Interpolate position embeddings when resolution changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2817",
+          "order": 10,
+          "title": "Window attention processes local image neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2818",
+          "order": 11,
+          "title": "Hierarchical Transformers build multi-scale representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2819",
+          "order": 12,
+          "title": "Compare CNN and ViT inductive biases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2820",
+          "order": 13,
+          "title": "Fine-tune a pretrained vision Transformer",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-186",
+      "order": 2,
+      "title": "Object Detection Networks",
+      "cards": [
+        {
+          "id": "IC-2821",
+          "order": 1,
+          "title": "Classification alone does not locate objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2822",
+          "order": 2,
+          "title": "Represent a box with coordinates and class scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2823",
+          "order": 3,
+          "title": "Intersection over union measures box overlap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2824",
+          "order": 4,
+          "title": "Anchor-based detectors start from candidate boxes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2825",
+          "order": 5,
+          "title": "Anchor-free detectors predict locations directly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2826",
+          "order": 6,
+          "title": "Two-stage detectors refine region proposals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2827",
+          "order": 7,
+          "title": "ROI alignment extracts region features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2828",
+          "order": 8,
+          "title": "One-stage detectors predict densely across feature maps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2829",
+          "order": 9,
+          "title": "Feature pyramids handle different object scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2830",
+          "order": 10,
+          "title": "Box regression losses measure localization errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2831",
+          "order": 11,
+          "title": "Non-maximum suppression removes redundant detections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2832",
+          "order": 12,
+          "title": "DETR frames detection as set prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2833",
+          "order": 13,
+          "title": "Hungarian matching assigns predictions to targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2834",
+          "order": 14,
+          "title": "Evaluate average precision at multiple IoU thresholds",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-187",
+      "order": 3,
+      "title": "Image Segmentation Networks",
+      "cards": [
+        {
+          "id": "IC-2835",
+          "order": 1,
+          "title": "A class label is needed for every pixel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2836",
+          "order": 2,
+          "title": "Semantic versus instance versus panoptic segmentation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2837",
+          "order": 3,
+          "title": "Downsampling removes spatial precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2838",
+          "order": 4,
+          "title": "Upsampling restores output resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2839",
+          "order": 5,
+          "title": "Skip connections recover fine spatial features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2840",
+          "order": 6,
+          "title": "U-Net combines encoder and decoder feature maps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2841",
+          "order": 7,
+          "title": "Transposed convolution learns spatial expansion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2842",
+          "order": 8,
+          "title": "Interpolation followed by convolution reduces checkerboard artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2843",
+          "order": 9,
+          "title": "Atrous spatial pyramid pooling captures multiple scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2844",
+          "order": 10,
+          "title": "Dice loss handles sparse foreground regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2845",
+          "order": 11,
+          "title": "Pixelwise cross entropy and class weighting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2846",
+          "order": 12,
+          "title": "Instance masks separate individual objects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2847",
+          "order": 13,
+          "title": "Evaluate IoU and Dice per class",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2848",
+          "order": 14,
+          "title": "Inspect segmentation boundary failures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-188",
+      "order": 4,
+      "title": "Graph Neural Networks",
+      "cards": [
+        {
+          "id": "IC-2849",
+          "order": 1,
+          "title": "Graphs describe entities and their relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2850",
+          "order": 2,
+          "title": "Nodes, edges and attributes form graph inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2851",
+          "order": 3,
+          "title": "An adjacency structure encodes neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2852",
+          "order": 4,
+          "title": "A message depends on source and destination features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2853",
+          "order": 5,
+          "title": "Aggregate incoming messages at each node",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2854",
+          "order": 6,
+          "title": "Update node features using the aggregated signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2855",
+          "order": 7,
+          "title": "Stack message passing to expand receptive fields",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2856",
+          "order": 8,
+          "title": "Graph convolution uses normalized neighbor aggregation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2857",
+          "order": 9,
+          "title": "GraphSAGE samples and aggregates neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2858",
+          "order": 10,
+          "title": "Graph attention learns neighbor importance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2859",
+          "order": 11,
+          "title": "Permutation-invariant aggregation handles arbitrary node order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2860",
+          "order": 12,
+          "title": "Graph pooling creates graph-level embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2861",
+          "order": 13,
+          "title": "Node, edge and graph prediction objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2862",
+          "order": 14,
+          "title": "Oversmoothing makes distant node features similar",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2863",
+          "order": 15,
+          "title": "Evaluate graph splits without leaking links",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-189",
+      "order": 5,
+      "title": "Siamese and Two-Tower Networks",
+      "cards": [
+        {
+          "id": "IC-2864",
+          "order": 1,
+          "title": "Compare two inputs without enumerating all pair combinations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2865",
+          "order": 2,
+          "title": "Independent encoders create compact item vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2866",
+          "order": 3,
+          "title": "Shared weights impose a common representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2867",
+          "order": 4,
+          "title": "Separate towers accommodate different input modalities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2868",
+          "order": 5,
+          "title": "Dot product scores matching pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2869",
+          "order": 6,
+          "title": "Train using paired examples and negatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2870",
+          "order": 7,
+          "title": "In-batch negatives reduce explicit sampling costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2871",
+          "order": 8,
+          "title": "Precompute candidate vectors for retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2872",
+          "order": 9,
+          "title": "Approximate nearest-neighbor search accelerates retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2873",
+          "order": 10,
+          "title": "Cross-encoders refine selected pair scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2874",
+          "order": 11,
+          "title": "Evaluate retrieval latency and recall together",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-190",
+      "order": 6,
+      "title": "Mixture-of-Experts Networks",
+      "cards": [
+        {
+          "id": "IC-2875",
+          "order": 1,
+          "title": "Not every input needs every parameter",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2876",
+          "order": 2,
+          "title": "Specialized expert sub-networks process different tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2877",
+          "order": 3,
+          "title": "A router scores candidate experts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2878",
+          "order": 4,
+          "title": "Top-k routing activates a subset of experts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2879",
+          "order": 5,
+          "title": "Combine expert outputs using routing weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2880",
+          "order": 6,
+          "title": "Sparse activation increases total capacity without equal per-token compute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2881",
+          "order": 7,
+          "title": "Expert load imbalance creates bottlenecks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2882",
+          "order": 8,
+          "title": "Auxiliary losses encourage balanced routing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2883",
+          "order": 9,
+          "title": "Expert capacity limits can drop or reroute tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2884",
+          "order": 10,
+          "title": "All-to-all communication distributes expert inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2885",
+          "order": 11,
+          "title": "Compare dense and sparse training costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2886",
+          "order": 12,
+          "title": "Inspect routing behavior without assuming expert semantics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-191",
+      "order": 7,
+      "title": "State Space Models",
+      "cards": [
+        {
+          "id": "IC-2887",
+          "order": 1,
+          "title": "A state summarizes information across a sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2888",
+          "order": 2,
+          "title": "Continuous state dynamics describe evolving memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2889",
+          "order": 3,
+          "title": "Discretization converts dynamics into sequence updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2890",
+          "order": 4,
+          "title": "Input influences the internal state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2891",
+          "order": 5,
+          "title": "Readout maps state into an output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2892",
+          "order": 6,
+          "title": "Linear time-invariant recurrence admits convolutional computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2893",
+          "order": 7,
+          "title": "Structured state matrices improve long-range modeling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2894",
+          "order": 8,
+          "title": "Selective state space models use input-dependent dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2895",
+          "order": 9,
+          "title": "Parallel scans accelerate compatible recurrences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2896",
+          "order": 10,
+          "title": "Compare sequence memory with attention caches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2897",
+          "order": 11,
+          "title": "Evaluate state-space models on long-context tasks",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-192",
+      "order": 8,
+      "title": "Neural Architecture Search and Design",
+      "cards": [
+        {
+          "id": "IC-2898",
+          "order": 1,
+          "title": "Architecture choices form a search space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2899",
+          "order": 2,
+          "title": "Define allowed operators and connections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2900",
+          "order": 3,
+          "title": "Use resource constraints in the search objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2901",
+          "order": 4,
+          "title": "Random architecture search establishes a baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2902",
+          "order": 5,
+          "title": "Evolutionary search mutates and selects candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2903",
+          "order": 6,
+          "title": "Differentiable search relaxes discrete choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2904",
+          "order": 7,
+          "title": "Weight sharing estimates candidates cheaply",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2905",
+          "order": 8,
+          "title": "Proxy training can misrank full-sized models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2906",
+          "order": 9,
+          "title": "Latency-aware search targets actual hardware",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2907",
+          "order": 10,
+          "title": "Pareto fronts expose accuracy-cost tradeoffs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2908",
+          "order": 11,
+          "title": "Retrain selected architectures fairly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2909",
+          "order": 12,
+          "title": "Compare automated search with human-designed baselines",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
