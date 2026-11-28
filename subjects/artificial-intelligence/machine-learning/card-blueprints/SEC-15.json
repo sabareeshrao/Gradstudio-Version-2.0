@@ -1,0 +1,1086 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-15",
+  "chapters": [
+    {
+      "chapterId": "CH-115",
+      "title": "House Price Prediction",
+      "cards": [
+        {
+          "id": "IC-1876",
+          "order": 1,
+          "title": "Define the property valuation decision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1877",
+          "order": 2,
+          "title": "Choose sale price as the prediction target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1878",
+          "order": 3,
+          "title": "Specify a realistic prediction date",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1879",
+          "order": 4,
+          "title": "Collect property transactions and characteristics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1880",
+          "order": 5,
+          "title": "Create stable property identifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1881",
+          "order": 6,
+          "title": "Audit missing and duplicate records",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1882",
+          "order": 7,
+          "title": "Explore price distribution and skew",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1883",
+          "order": 8,
+          "title": "Visualize price against area",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1884",
+          "order": 9,
+          "title": "Investigate neighborhood effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1885",
+          "order": 10,
+          "title": "Construct age and renovation features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1886",
+          "order": 11,
+          "title": "Encode property categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1887",
+          "order": 12,
+          "title": "Avoid post-sale information leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1888",
+          "order": 13,
+          "title": "Create chronological and geographic validation splits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1889",
+          "order": 14,
+          "title": "Build a median-price baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1890",
+          "order": 15,
+          "title": "Fit a simple area-based regression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1891",
+          "order": 16,
+          "title": "Fit a multivariable regression pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1892",
+          "order": 17,
+          "title": "Compare a tree-based regression model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1893",
+          "order": 18,
+          "title": "Tune the selected model on validation data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1894",
+          "order": 19,
+          "title": "Measure MAE and errors across price bands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1895",
+          "order": 20,
+          "title": "Inspect residuals across neighborhoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1896",
+          "order": 21,
+          "title": "Explain a representative property prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1897",
+          "order": 22,
+          "title": "Estimate uncertainty for difficult properties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1898",
+          "order": 23,
+          "title": "Serve a validated property-price estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1899",
+          "order": 24,
+          "title": "Document limitations and monitor transaction-market changes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-116",
+      "title": "Customer Churn Prediction",
+      "cards": [
+        {
+          "id": "IC-1900",
+          "order": 1,
+          "title": "Define churn for a subscription business",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1901",
+          "order": 2,
+          "title": "Choose an observation window",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1902",
+          "order": 3,
+          "title": "Choose a future churn-label window",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1903",
+          "order": 4,
+          "title": "Determine eligible active customers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1904",
+          "order": 5,
+          "title": "Create one row per customer snapshot",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1905",
+          "order": 6,
+          "title": "Extract subscription tenure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1906",
+          "order": 7,
+          "title": "Aggregate recent product usage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1907",
+          "order": 8,
+          "title": "Measure changes in engagement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1908",
+          "order": 9,
+          "title": "Represent support interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1909",
+          "order": 10,
+          "title": "Construct payment and renewal features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1910",
+          "order": 11,
+          "title": "Avoid features recorded after the churn event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1911",
+          "order": 12,
+          "title": "Inspect missingness and label imbalance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1912",
+          "order": 13,
+          "title": "Split by time and customer identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1913",
+          "order": 14,
+          "title": "Create a majority and simple rule baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1914",
+          "order": 15,
+          "title": "Fit logistic regression as an interpretable baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1915",
+          "order": 16,
+          "title": "Compare random forest predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1916",
+          "order": 17,
+          "title": "Train a boosted-tree candidate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1917",
+          "order": 18,
+          "title": "Handle class imbalance in training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1918",
+          "order": 19,
+          "title": "Evaluate with precision-recall metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1919",
+          "order": 20,
+          "title": "Calibrate estimated churn probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1920",
+          "order": 21,
+          "title": "Set an intervention threshold based on budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1921",
+          "order": 22,
+          "title": "Compare recall at a fixed outreach capacity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1922",
+          "order": 23,
+          "title": "Inspect feature importance and subgroup errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1923",
+          "order": 24,
+          "title": "Generate an actionable retention list",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1924",
+          "order": 25,
+          "title": "Test whether interventions actually improve retention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1925",
+          "order": 26,
+          "title": "Monitor engagement drift and delayed churn labels",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-117",
+      "title": "Credit Card Fraud Detection",
+      "cards": [
+        {
+          "id": "IC-1926",
+          "order": 1,
+          "title": "Define the fraud detection decision and review capacity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1927",
+          "order": 2,
+          "title": "Distinguish transactions from cardholder entities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1928",
+          "order": 3,
+          "title": "Choose verified fraud outcomes as labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1929",
+          "order": 4,
+          "title": "Account for delayed chargeback information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1930",
+          "order": 5,
+          "title": "Build a transaction event schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1931",
+          "order": 6,
+          "title": "Audit duplicate and reversed transactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1932",
+          "order": 7,
+          "title": "Construct amount and currency features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1933",
+          "order": 8,
+          "title": "Represent transaction time and channel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1934",
+          "order": 9,
+          "title": "Aggregate prior transaction frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1935",
+          "order": 10,
+          "title": "Compute historical spending deviations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1936",
+          "order": 11,
+          "title": "Encode merchant and category attributes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1937",
+          "order": 12,
+          "title": "Use only information available at decision time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1938",
+          "order": 13,
+          "title": "Inspect rare-event prevalence over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1939",
+          "order": 14,
+          "title": "Split chronologically with entity-aware checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1940",
+          "order": 15,
+          "title": "Build a transparent rule-based baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1941",
+          "order": 16,
+          "title": "Fit a class-weighted logistic baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1942",
+          "order": 17,
+          "title": "Fit a tree ensemble on historical transactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1943",
+          "order": 18,
+          "title": "Compare cost-sensitive learning methods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1944",
+          "order": 19,
+          "title": "Validate sampling only inside training folds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1945",
+          "order": 20,
+          "title": "Evaluate precision-recall at rare-event prevalence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1946",
+          "order": 21,
+          "title": "Measure recall under a fixed alert budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1947",
+          "order": 22,
+          "title": "Estimate costs of false declines and missed fraud",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1948",
+          "order": 23,
+          "title": "Calibrate risk scores using realistic prevalence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1949",
+          "order": 24,
+          "title": "Select thresholds for review and abstention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1950",
+          "order": 25,
+          "title": "Review false positives across customer groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1951",
+          "order": 26,
+          "title": "Explain alerts to authorized analysts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1952",
+          "order": 27,
+          "title": "Serve low-latency risk predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1953",
+          "order": 28,
+          "title": "Queue uncertain cases for human review",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1954",
+          "order": 29,
+          "title": "Monitor fraud pattern shifts and label delays",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1955",
+          "order": 30,
+          "title": "Audit feedback and update models under controlled review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-118",
+      "title": "Customer Segmentation",
+      "cards": [
+        {
+          "id": "IC-1956",
+          "order": 1,
+          "title": "Define the customer segmentation business objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1957",
+          "order": 2,
+          "title": "Choose the customer entity and observation window",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1958",
+          "order": 3,
+          "title": "Collect customer purchase histories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1959",
+          "order": 4,
+          "title": "Construct recency features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1960",
+          "order": 5,
+          "title": "Construct frequency features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1961",
+          "order": 6,
+          "title": "Construct monetary-value features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1962",
+          "order": 7,
+          "title": "Add engagement and channel features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1963",
+          "order": 8,
+          "title": "Check skew in behavioral measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1964",
+          "order": 9,
+          "title": "Handle missing and anomalous records",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1965",
+          "order": 10,
+          "title": "Scale features for distance-based methods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1966",
+          "order": 11,
+          "title": "Explore customer relationships visually",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1967",
+          "order": 12,
+          "title": "Fit a K-means segmentation baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1968",
+          "order": 13,
+          "title": "Use elbow analysis to compare cluster counts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1969",
+          "order": 14,
+          "title": "Use silhouette scores to assess separation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1970",
+          "order": 15,
+          "title": "Compare hierarchical clustering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1971",
+          "order": 16,
+          "title": "Compare density-based clustering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1972",
+          "order": 17,
+          "title": "Evaluate segment stability across resamples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1973",
+          "order": 18,
+          "title": "Profile clusters using original feature units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1974",
+          "order": 19,
+          "title": "Give segments descriptive names based on evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1975",
+          "order": 20,
+          "title": "Identify ambiguous membership cases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1976",
+          "order": 21,
+          "title": "Test whether segment differences matter operationally",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1977",
+          "order": 22,
+          "title": "Design a repeatable assignment workflow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1978",
+          "order": 23,
+          "title": "Measure drift in segment composition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1979",
+          "order": 24,
+          "title": "Validate segment usefulness with controlled business experiments",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-119",
+      "title": "Product Recommendation System",
+      "cards": [
+        {
+          "id": "IC-1980",
+          "order": 1,
+          "title": "Define the recommendation surface and user objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1981",
+          "order": 2,
+          "title": "Collect user-item interaction events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1982",
+          "order": 3,
+          "title": "Separate impressions from clicks and purchases",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1983",
+          "order": 4,
+          "title": "Build stable user and item identifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1984",
+          "order": 5,
+          "title": "Create a chronological evaluation dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1985",
+          "order": 6,
+          "title": "Audit item availability and catalog changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1986",
+          "order": 7,
+          "title": "Construct a popularity baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1987",
+          "order": 8,
+          "title": "Represent item metadata for content filtering",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1988",
+          "order": 9,
+          "title": "Build sparse user-item interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1989",
+          "order": 10,
+          "title": "Generate content-based candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1990",
+          "order": 11,
+          "title": "Generate item-item collaborative candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1991",
+          "order": 12,
+          "title": "Learn latent user and item factors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1992",
+          "order": 13,
+          "title": "Weight implicit interactions by confidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1993",
+          "order": 14,
+          "title": "Handle negative examples and unobserved interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1994",
+          "order": 15,
+          "title": "Address cold-start users with context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1995",
+          "order": 16,
+          "title": "Address cold-start items using metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1996",
+          "order": 17,
+          "title": "Merge and deduplicate candidate sets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1997",
+          "order": 18,
+          "title": "Filter unavailable or already consumed items",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1998",
+          "order": 19,
+          "title": "Construct ranking features without future leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-1999",
+          "order": 20,
+          "title": "Train a simple ranking model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2000",
+          "order": 21,
+          "title": "Evaluate retrieval recall at k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2001",
+          "order": 22,
+          "title": "Evaluate ranking with NDCG at k",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2002",
+          "order": 23,
+          "title": "Measure catalog coverage and diversity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2003",
+          "order": 24,
+          "title": "Inspect recommendation exposure across item groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2004",
+          "order": 25,
+          "title": "Compare personalization with popularity baselines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2005",
+          "order": 26,
+          "title": "Serve candidates and ranking within latency limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2006",
+          "order": 27,
+          "title": "Cache frequent user or item computations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2007",
+          "order": 28,
+          "title": "Run a controlled online experiment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2008",
+          "order": 29,
+          "title": "Monitor interaction feedback loops",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2009",
+          "order": 30,
+          "title": "Iterate ranking under relevance and diversity constraints",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-120",
+      "title": "Production ML System",
+      "cards": [
+        {
+          "id": "IC-2010",
+          "order": 1,
+          "title": "Translate a business problem into an ML decision contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2011",
+          "order": 2,
+          "title": "Define success metrics and non-ML alternatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2012",
+          "order": 3,
+          "title": "Identify stakeholders and harmful failure modes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2013",
+          "order": 4,
+          "title": "Define eligible input events and target labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2014",
+          "order": 5,
+          "title": "Design a versioned source-data schema",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2015",
+          "order": 6,
+          "title": "Build a reproducible data ingestion job",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2016",
+          "order": 7,
+          "title": "Validate schema, missingness and unique identifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2017",
+          "order": 8,
+          "title": "Document label provenance and availability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2018",
+          "order": 9,
+          "title": "Construct a point-in-time feature dataset",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2019",
+          "order": 10,
+          "title": "Split data according to deployment chronology",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2020",
+          "order": 11,
+          "title": "Implement a leakage-safe preprocessing pipeline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2021",
+          "order": 12,
+          "title": "Create a transparent baseline model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2022",
+          "order": 13,
+          "title": "Select candidate model families",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2023",
+          "order": 14,
+          "title": "Build reproducible model training scripts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2024",
+          "order": 15,
+          "title": "Run controlled hyperparameter experiments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2025",
+          "order": 16,
+          "title": "Record dataset, code and configuration lineage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2026",
+          "order": 17,
+          "title": "Compare candidates on fixed validation metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2027",
+          "order": 18,
+          "title": "Perform subgroup and robustness evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2028",
+          "order": 19,
+          "title": "Test the final candidate on untouched data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2029",
+          "order": 20,
+          "title": "Set decision thresholds and abstention rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2030",
+          "order": 21,
+          "title": "Prepare a model card and limitations report",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2031",
+          "order": 22,
+          "title": "Serialize the fitted preprocessing and estimator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2032",
+          "order": 23,
+          "title": "Validate model artifact prediction parity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2033",
+          "order": 24,
+          "title": "Register the candidate model and metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2034",
+          "order": 25,
+          "title": "Implement a versioned prediction API",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2035",
+          "order": 26,
+          "title": "Validate API inputs and response schemas",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2036",
+          "order": 27,
+          "title": "Implement health checks and observability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2037",
+          "order": 28,
+          "title": "Containerize the inference workload",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2038",
+          "order": 29,
+          "title": "Add automated data and model unit tests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2039",
+          "order": 30,
+          "title": "Add integration tests using representative requests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2040",
+          "order": 31,
+          "title": "Benchmark serving latency and throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2041",
+          "order": 32,
+          "title": "Deploy to a nonproduction environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2042",
+          "order": 33,
+          "title": "Run shadow or canary evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2043",
+          "order": 34,
+          "title": "Require explicit approval for production promotion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2044",
+          "order": 35,
+          "title": "Define model and service rollback procedures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2045",
+          "order": 36,
+          "title": "Monitor input drift and service health",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2046",
+          "order": 37,
+          "title": "Collect delayed outcome labels safely",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2047",
+          "order": 38,
+          "title": "Define retraining and human review triggers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2048",
+          "order": 39,
+          "title": "Run a reproducible retraining experiment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2049",
+          "order": 40,
+          "title": "Complete an incident and maintenance runbook",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
