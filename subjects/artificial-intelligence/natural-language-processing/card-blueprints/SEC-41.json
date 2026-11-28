@@ -1,0 +1,476 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-41",
+  "order": 4,
+  "title": "Neural Language Representations",
+  "chapters": [
+    {
+      "chapterId": "CH-295",
+      "order": 1,
+      "title": "Contextual Word Representations",
+      "cards": [
+        {
+          "id": "IC-4172",
+          "order": 1,
+          "title": "Static vectors assign one meaning to every occurrence of a word",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4173",
+          "order": 2,
+          "title": "Surrounding tokens provide evidence about word sense",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4174",
+          "order": 3,
+          "title": "A recurrent encoder builds context-dependent states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4175",
+          "order": 4,
+          "title": "Bidirectional context combines left and right evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4176",
+          "order": 5,
+          "title": "ELMo combines representations from several language-model layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4177",
+          "order": 6,
+          "title": "Transformer encoders contextualize every token",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4178",
+          "order": 7,
+          "title": "Compare representations of an ambiguous word in two sentences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4179",
+          "order": 8,
+          "title": "Pool subword states to recover a word representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4180",
+          "order": 9,
+          "title": "Contextual representations change with sentence structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4181",
+          "order": 10,
+          "title": "Probe linguistic information without assuming causal use",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4182",
+          "order": 11,
+          "title": "Compare static and contextual embeddings on a controlled task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-296",
+      "order": 2,
+      "title": "Neural Language Modeling",
+      "cards": [
+        {
+          "id": "IC-4183",
+          "order": 1,
+          "title": "Predict the next token from its preceding context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4184",
+          "order": 2,
+          "title": "Convert token IDs into learned input embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4185",
+          "order": 3,
+          "title": "A neural encoder summarizes available context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4186",
+          "order": 4,
+          "title": "Project hidden features into vocabulary logits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4187",
+          "order": 5,
+          "title": "Normalize vocabulary scores into token probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4188",
+          "order": 6,
+          "title": "Shift training inputs and targets by one position",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4189",
+          "order": 7,
+          "title": "Cross entropy measures next-token prediction error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4190",
+          "order": 8,
+          "title": "Teacher forcing permits parallel prediction in causal Transformers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4191",
+          "order": 9,
+          "title": "Padding tokens should not contribute to language-model loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4192",
+          "order": 10,
+          "title": "Weight tying shares input and output embeddings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4193",
+          "order": 11,
+          "title": "Evaluate held-out token likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4194",
+          "order": 12,
+          "title": "Compare recurrent and attention-based language modeling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4195",
+          "order": 13,
+          "title": "Distinguish modeling probability from factual reliability",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-297",
+      "order": 3,
+      "title": "Sentence and Document Embeddings",
+      "cards": [
+        {
+          "id": "IC-4196",
+          "order": 1,
+          "title": "Token representations need aggregation for sentence comparison",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4197",
+          "order": 2,
+          "title": "Mean pooling summarizes valid token states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4198",
+          "order": 3,
+          "title": "Max pooling emphasizes strong feature responses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4199",
+          "order": 4,
+          "title": "A designated classification token can represent a sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4200",
+          "order": 5,
+          "title": "Attention pooling learns which tokens contribute",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4201",
+          "order": 6,
+          "title": "Sentence-pair supervision improves semantic similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4202",
+          "order": 7,
+          "title": "Siamese encoders produce independent sentence vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4203",
+          "order": 8,
+          "title": "Contrastive objectives separate unrelated sentences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4204",
+          "order": 9,
+          "title": "Hard negatives distinguish subtly different meanings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4205",
+          "order": 10,
+          "title": "Long documents may require hierarchical aggregation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4206",
+          "order": 11,
+          "title": "Normalize vectors for cosine-based retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4207",
+          "order": 12,
+          "title": "Evaluate embeddings using similarity judgments and retrieval metrics",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-298",
+      "order": 4,
+      "title": "Pretrained Language Encoders",
+      "cards": [
+        {
+          "id": "IC-4208",
+          "order": 1,
+          "title": "Large unlabeled corpora provide reusable language representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4209",
+          "order": 2,
+          "title": "Masked language modeling creates targets from hidden tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4210",
+          "order": 3,
+          "title": "Bidirectional encoders reconstruct tokens using surrounding evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4211",
+          "order": 4,
+          "title": "Special tokens establish sequence boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4212",
+          "order": 5,
+          "title": "BERT-style representations support token and sentence tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4213",
+          "order": 6,
+          "title": "RoBERTa-style training modifies masking and pretraining choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4214",
+          "order": 7,
+          "title": "DistilBERT-style compression transfers encoder behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4215",
+          "order": 8,
+          "title": "Domain-specific pretraining adapts vocabulary and usage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4216",
+          "order": 9,
+          "title": "Select appropriate hidden states for downstream tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4217",
+          "order": 10,
+          "title": "A pretrained encoder requires its matching tokenizer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4218",
+          "order": 11,
+          "title": "Fine-tune with labeled examples rather than training from scratch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4219",
+          "order": 12,
+          "title": "Compare frozen encoders with end-to-end adaptation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-299",
+      "order": 5,
+      "title": "Encoder, Decoder and Sequence-to-Sequence NLP",
+      "cards": [
+        {
+          "id": "IC-4220",
+          "order": 1,
+          "title": "Input understanding and output generation require different information flow",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4221",
+          "order": 2,
+          "title": "Encoder-only models assign contextual features to input positions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4222",
+          "order": 3,
+          "title": "Decoder-only models predict future tokens causally",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4223",
+          "order": 4,
+          "title": "Encoder-decoder models condition generation on source representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4224",
+          "order": 5,
+          "title": "Cross-attention connects target steps with source context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4225",
+          "order": 6,
+          "title": "Span corruption trains reconstruction of missing source segments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4226",
+          "order": 7,
+          "title": "T5 represents diverse tasks as text-to-text transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4227",
+          "order": 8,
+          "title": "BART reconstructs corrupted text using an encoder and decoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4228",
+          "order": 9,
+          "title": "Choose output heads for classification, tagging or generation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4229",
+          "order": 10,
+          "title": "Compare compute costs for long inputs and outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4230",
+          "order": 11,
+          "title": "Choose an architecture according to the task rather than popularity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-300",
+      "order": 6,
+      "title": "Adapting Language Models to NLP Tasks",
+      "cards": [
+        {
+          "id": "IC-4231",
+          "order": 1,
+          "title": "Define the output contract before choosing adaptation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4232",
+          "order": 2,
+          "title": "Replace a pretrained classification head with task-specific outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4233",
+          "order": 3,
+          "title": "Freeze language representations to train a lightweight classifier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4234",
+          "order": 4,
+          "title": "Fine-tune an encoder using a small labeled corpus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4235",
+          "order": 5,
+          "title": "Use different learning rates for pretrained and new parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4236",
+          "order": 6,
+          "title": "Adapt a model to specialized language using continued pretraining",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4237",
+          "order": 7,
+          "title": "LoRA updates low-rank parameter components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4238",
+          "order": 8,
+          "title": "Adapters insert small trainable transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4239",
+          "order": 9,
+          "title": "Multitask fine-tuning shares useful representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4240",
+          "order": 10,
+          "title": "Domain adaptation can reduce performance on earlier domains",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4241",
+          "order": 11,
+          "title": "Use a held-out test set for every adaptation claim",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4242",
+          "order": 12,
+          "title": "Compare adaptation with a strong lexical baseline",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
