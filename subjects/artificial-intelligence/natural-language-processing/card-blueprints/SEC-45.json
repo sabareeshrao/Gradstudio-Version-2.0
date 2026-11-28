@@ -1,0 +1,288 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-45",
+  "order": 8,
+  "title": "Multilingual and Low-Resource NLP",
+  "chapters": [
+    {
+      "chapterId": "CH-319",
+      "order": 1,
+      "title": "Multilingual Text Representation",
+      "cards": [
+        {
+          "id": "IC-4464",
+          "order": 1,
+          "title": "Writing systems differ in character inventory and direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4465",
+          "order": 2,
+          "title": "Languages differ in word boundaries and morphological richness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4466",
+          "order": 3,
+          "title": "A shared tokenizer allocates vocabulary across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4467",
+          "order": 4,
+          "title": "Token fertility reveals unequal fragmentation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4468",
+          "order": 5,
+          "title": "Shared multilingual embeddings connect language representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4469",
+          "order": 6,
+          "title": "Language identification can guide preprocessing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4470",
+          "order": 7,
+          "title": "Code switching mixes language varieties within one utterance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4471",
+          "order": 8,
+          "title": "Transliteration differs from translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4472",
+          "order": 9,
+          "title": "Dialect and register variation affect model predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4473",
+          "order": 10,
+          "title": "Evaluate language coverage without relying on English-only averages",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-320",
+      "order": 2,
+      "title": "Cross-Lingual Transfer",
+      "cards": [
+        {
+          "id": "IC-4474",
+          "order": 1,
+          "title": "A model trained in one language may transfer to another",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4475",
+          "order": 2,
+          "title": "Shared representations provide a route to zero-shot transfer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4476",
+          "order": 3,
+          "title": "Parallel examples support cross-lingual alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4477",
+          "order": 4,
+          "title": "Translation-based transfer creates target-language training examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4478",
+          "order": 5,
+          "title": "Multilingual pretraining shares parameters across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4479",
+          "order": 6,
+          "title": "Language-specific adapters specialize shared representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4480",
+          "order": 7,
+          "title": "Few-shot labels can correct target-language errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4481",
+          "order": 8,
+          "title": "Transfer can fail when grammatical structures differ",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4482",
+          "order": 9,
+          "title": "Compare zero-shot and supervised target-language results",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4483",
+          "order": 10,
+          "title": "Measure performance separately for each language pair",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4484",
+          "order": 11,
+          "title": "Audit whether translation introduces label errors",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-321",
+      "order": 3,
+      "title": "Low-Resource and Domain-Specific NLP",
+      "cards": [
+        {
+          "id": "IC-4485",
+          "order": 1,
+          "title": "Limited labeled examples make conventional training difficult",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4486",
+          "order": 2,
+          "title": "Unlabeled target-domain text can support continued pretraining",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4487",
+          "order": 3,
+          "title": "Weak supervision combines imperfect labeling rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4488",
+          "order": 4,
+          "title": "Active learning selects informative annotation candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4489",
+          "order": 5,
+          "title": "Data augmentation must preserve labels and local language conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4490",
+          "order": 6,
+          "title": "Synthetic examples can introduce distribution artifacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4491",
+          "order": 7,
+          "title": "Transfer from a related language may provide useful features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4492",
+          "order": 8,
+          "title": "Domain vocabulary requires specialized evaluation examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4493",
+          "order": 9,
+          "title": "Few-shot adaptation needs careful split design",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4494",
+          "order": 10,
+          "title": "Use uncertainty estimates when evidence is scarce",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4495",
+          "order": 11,
+          "title": "Allocate annotation effort according to measured failure modes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-322",
+      "order": 4,
+      "title": "Multilingual Evaluation and Localization",
+      "cards": [
+        {
+          "id": "IC-4496",
+          "order": 1,
+          "title": "Translated benchmarks may not represent native language usage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4497",
+          "order": 2,
+          "title": "Native-speaker annotation captures local meaning distinctions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4498",
+          "order": 3,
+          "title": "Normalize metrics across unequal sample counts carefully",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4499",
+          "order": 4,
+          "title": "Evaluate named entities and numerals under local conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4500",
+          "order": 5,
+          "title": "Check morphology-sensitive token and span alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4501",
+          "order": 6,
+          "title": "Evaluate culturally specific idioms and pragmatic meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4502",
+          "order": 7,
+          "title": "Assess performance on mixed-language queries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4503",
+          "order": 8,
+          "title": "Localization adapts user-facing text beyond translation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4504",
+          "order": 9,
+          "title": "Compare quality across dialects without treating one as inherently inferior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4505",
+          "order": 10,
+          "title": "Report language-specific limitations and coverage gaps",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
