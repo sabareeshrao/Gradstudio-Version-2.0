@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 71,
-    "section": 1268,
+    "subject": 81,
+    "section": 1467,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -635,6 +635,96 @@
       "slug": "redis",
       "title": "Redis",
       "syllabus": "non-artificial-intelligence/redis/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-71",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "apache-kafka",
+      "title": "Apache Kafka",
+      "syllabus": "non-artificial-intelligence/apache-kafka/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-72",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "apache-spark",
+      "title": "Apache Spark",
+      "syllabus": "non-artificial-intelligence/apache-spark/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-73",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "elasticsearch",
+      "title": "Elasticsearch",
+      "syllabus": "non-artificial-intelligence/elasticsearch/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-74",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "snowflake",
+      "title": "Snowflake",
+      "syllabus": "non-artificial-intelligence/snowflake/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-75",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "data-engineering",
+      "title": "Data Engineering",
+      "syllabus": "non-artificial-intelligence/data-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-76",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "data-analytics",
+      "title": "Data Analytics",
+      "syllabus": "non-artificial-intelligence/data-analytics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-77",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "data-structures-and-algorithms",
+      "title": "Data Structures and Algorithms",
+      "syllabus": "non-artificial-intelligence/data-structures-and-algorithms/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-78",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "system-design",
+      "title": "System Design",
+      "syllabus": "non-artificial-intelligence/system-design/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-79",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-networking",
+      "title": "Computer Networking",
+      "syllabus": "non-artificial-intelligence/computer-networking/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-80",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "operating-systems",
+      "title": "Operating Systems",
+      "syllabus": "non-artificial-intelligence/operating-systems/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
