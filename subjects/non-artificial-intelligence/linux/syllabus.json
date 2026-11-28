@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-64",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "linux",
+  "title": "Linux",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1119",
+      "order": 1,
+      "title": "Linux Foundations, Distributions and Operating System Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1120",
+      "order": 2,
+      "title": "Shell Interaction, Terminal and Command-Line Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1121",
+      "order": 3,
+      "title": "Filesystem Hierarchy, Paths and File Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1122",
+      "order": 4,
+      "title": "Users, Groups, Ownership and Permissions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1123",
+      "order": 5,
+      "title": "Text Processing, Search, Pipes and Redirection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1124",
+      "order": 6,
+      "title": "Processes, Signals, Jobs and Process Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1125",
+      "order": 7,
+      "title": "Boot Process, Systemd and Service Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1126",
+      "order": 8,
+      "title": "Package Management and Software Installation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1127",
+      "order": 9,
+      "title": "Storage Devices, Partitions, Filesystems and Mounts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1128",
+      "order": 10,
+      "title": "Memory, CPU, Scheduling and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1129",
+      "order": 11,
+      "title": "Linux Networking, Interfaces, Routing and DNS",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1130",
+      "order": 12,
+      "title": "SSH, Remote Administration and Secure File Transfer",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1131",
+      "order": 13,
+      "title": "Environment Variables, Configuration and Shell Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1132",
+      "order": 14,
+      "title": "Logs, Journald and System Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1133",
+      "order": 15,
+      "title": "Scheduled Tasks, Cron and Systemd Timers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1134",
+      "order": 16,
+      "title": "Archives, Backups and Data Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1135",
+      "order": 17,
+      "title": "Kernel Interfaces, Devices, Modules and System Calls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1136",
+      "order": 18,
+      "title": "Firewalls, Access Controls and System Hardening",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1137",
+      "order": 19,
+      "title": "Namespaces, Control Groups and Container Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1138",
+      "order": 20,
+      "title": "Performance Monitoring, Profiling and Troubleshooting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1139",
+      "order": 21,
+      "title": "Virtualization, Cloud Instances and Server Administration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1140",
+      "order": 22,
+      "title": "Automation, Reliability and Production Linux Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1141",
+      "order": 23,
+      "title": "End-to-End Linux Administration and Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
