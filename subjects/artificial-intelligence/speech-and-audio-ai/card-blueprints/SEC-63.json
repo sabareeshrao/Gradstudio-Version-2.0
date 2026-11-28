@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-63",
+  "order": 5,
+  "title": "Speech Synthesis and Spoken Language Generation",
+  "chapters": [
+    {
+      "chapterId": "CH-422",
+      "order": 1,
+      "title": "Text-to-Speech Pipeline",
+      "cards": [
+        {
+          "id": "IC-5670",
+          "order": 1,
+          "title": "A written sentence leaves many acoustic choices unspecified",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5671",
+          "order": 2,
+          "title": "Text normalization expands numbers and abbreviations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5672",
+          "order": 3,
+          "title": "Grapheme-to-phoneme conversion predicts pronunciation units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5673",
+          "order": 4,
+          "title": "Lexicons supply irregular or domain-specific pronunciations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5674",
+          "order": 5,
+          "title": "A text encoder represents linguistic context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5675",
+          "order": 6,
+          "title": "Duration prediction determines how long units are spoken",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5676",
+          "order": 7,
+          "title": "Pitch and energy predictions control selected prosodic properties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5677",
+          "order": 8,
+          "title": "An acoustic model produces a speech representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5678",
+          "order": 9,
+          "title": "A vocoder converts acoustic features into a waveform",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5679",
+          "order": 10,
+          "title": "Compare intelligibility, naturalness and pronunciation accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5680",
+          "order": 11,
+          "title": "Inspect failures on unfamiliar names and mixed-language text",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-423",
+      "order": 2,
+      "title": "Neural Acoustic Models",
+      "cards": [
+        {
+          "id": "IC-5681",
+          "order": 1,
+          "title": "Map variable-length text sequences into longer acoustic sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5682",
+          "order": 2,
+          "title": "Autoregressive acoustic decoders predict successive spectrogram frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5683",
+          "order": 3,
+          "title": "Attention learns alignments between text units and frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5684",
+          "order": 4,
+          "title": "Attention failures can cause omissions or repetitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5685",
+          "order": 5,
+          "title": "Tacotron-style models learn spectrogram generation from text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5686",
+          "order": 6,
+          "title": "Duration-based models expand text features to frame-level sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5687",
+          "order": 7,
+          "title": "FastSpeech-style models generate frames in parallel",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5688",
+          "order": 8,
+          "title": "Explicit pitch and energy conditioning gives controllable variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5689",
+          "order": 9,
+          "title": "Joint acoustic and waveform training can remove intermediate boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5690",
+          "order": 10,
+          "title": "Compare inference speed with intelligibility and alignment stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5691",
+          "order": 11,
+          "title": "Evaluate synthesis on long sentences beyond training examples",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-424",
+      "order": 3,
+      "title": "Neural Vocoders",
+      "cards": [
+        {
+          "id": "IC-5692",
+          "order": 1,
+          "title": "A magnitude spectrogram alone does not determine waveform phase",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5693",
+          "order": 2,
+          "title": "Griffin-Lim iteratively estimates a compatible phase",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5694",
+          "order": 3,
+          "title": "WaveNet models waveform samples autoregressively",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5695",
+          "order": 4,
+          "title": "Sample-level autoregression creates a costly sequential generation loop",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5696",
+          "order": 5,
+          "title": "Parallel vocoders generate many waveform samples together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5697",
+          "order": 6,
+          "title": "Flow-based vocoders transform simple noise into conditioned waveforms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5698",
+          "order": 7,
+          "title": "GAN-based vocoders learn realistic waveform patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5699",
+          "order": 8,
+          "title": "Multi-resolution spectral losses compare structure at several scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5700",
+          "order": 9,
+          "title": "Diffusion vocoders gradually denoise conditioned audio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5701",
+          "order": 10,
+          "title": "Vocoder inputs must match the acoustic model's feature conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5702",
+          "order": 11,
+          "title": "Measure real-time factor and listen for artifacts",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-425",
+      "order": 4,
+      "title": "Prosody, Expressive and Multilingual Speech",
+      "cards": [
+        {
+          "id": "IC-5703",
+          "order": 1,
+          "title": "The same text can be spoken with different intonation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5704",
+          "order": 2,
+          "title": "Pitch contours represent changes in fundamental frequency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5705",
+          "order": 3,
+          "title": "Duration patterns contribute to rhythm and stress",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5706",
+          "order": 4,
+          "title": "Energy trajectories influence perceived emphasis",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5707",
+          "order": 5,
+          "title": "Style embeddings summarize learned speaking characteristics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5708",
+          "order": 6,
+          "title": "Reference prosody can guide synthesis without copying lexical content",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5709",
+          "order": 7,
+          "title": "Explicit controls can alter speaking rate and pitch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5710",
+          "order": 8,
+          "title": "Multilingual synthesis shares selected phonetic or linguistic representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5711",
+          "order": 9,
+          "title": "Code switching requires compatible pronunciation handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5712",
+          "order": 10,
+          "title": "Expressive style labels may be subjective or ambiguous",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5713",
+          "order": 11,
+          "title": "Evaluate prosodic naturalness with diverse qualified listeners",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-426",
+      "order": 5,
+      "title": "Voice Adaptation and Responsible Synthesis",
+      "cards": [
+        {
+          "id": "IC-5714",
+          "order": 1,
+          "title": "A speaker representation can condition a synthesis model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5715",
+          "order": 2,
+          "title": "Voice adaptation uses authorized recordings to learn acoustic characteristics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5716",
+          "order": 3,
+          "title": "Separate linguistic content from speaker-dependent attributes imperfectly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5717",
+          "order": 4,
+          "title": "Adaptation quality depends on recording coverage and consistency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5718",
+          "order": 5,
+          "title": "Speaker similarity and intelligibility are different measures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5719",
+          "order": 6,
+          "title": "Cross-language adaptation can distort pronunciation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5720",
+          "order": 7,
+          "title": "Consent must cover the intended synthetic voice use",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5721",
+          "order": 8,
+          "title": "Disclose synthetic speech to listeners in appropriate contexts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5722",
+          "order": 9,
+          "title": "Provenance and watermarking can support authenticity checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5723",
+          "order": 10,
+          "title": "Avoid using similarity scores as proof of real speaker identity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5724",
+          "order": 11,
+          "title": "Evaluate misuse risks and define access controls for synthesis systems",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
