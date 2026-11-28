@@ -1,0 +1,700 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-26",
+  "order": 11,
+  "title": "Scaling, Compression and Deployment",
+  "chapters": [
+    {
+      "chapterId": "CH-201",
+      "order": 1,
+      "title": "Distributed Data Parallel Training",
+      "cards": [
+        {
+          "id": "IC-3017",
+          "order": 1,
+          "title": "One device can become a training throughput bottleneck",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3018",
+          "order": 2,
+          "title": "Replicate the model across worker processes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3019",
+          "order": 3,
+          "title": "Partition training examples among workers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3020",
+          "order": 4,
+          "title": "Compute local forward and backward passes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3021",
+          "order": 5,
+          "title": "All-reduce synchronizes parameter gradients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3022",
+          "order": 6,
+          "title": "Average gradients to match a global batch objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3023",
+          "order": 7,
+          "title": "Each replica applies the same parameter updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3024",
+          "order": 8,
+          "title": "Distributed samplers prevent redundant data coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3025",
+          "order": 9,
+          "title": "Gradient buckets overlap communication with computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3026",
+          "order": 10,
+          "title": "Global batch size affects learning dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3027",
+          "order": 11,
+          "title": "Distinguish synchronous and asynchronous training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3028",
+          "order": 12,
+          "title": "Checkpoint without duplicating writes across ranks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3029",
+          "order": 13,
+          "title": "Measure scaling efficiency relative to one device",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3030",
+          "order": 14,
+          "title": "Diagnose stragglers and collective communication failures",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-202",
+      "order": 2,
+      "title": "Model Parallelism and Sharded Training",
+      "cards": [
+        {
+          "id": "IC-3031",
+          "order": 1,
+          "title": "A model may exceed the memory of one accelerator",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3032",
+          "order": 2,
+          "title": "Separate data parallelism from model partitioning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3033",
+          "order": 3,
+          "title": "Tensor parallelism splits large layer operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3034",
+          "order": 4,
+          "title": "Pipeline parallelism assigns layers to different stages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3035",
+          "order": 5,
+          "title": "Microbatches reduce pipeline idle time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3036",
+          "order": 6,
+          "title": "Pipeline bubbles reduce utilization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3037",
+          "order": 7,
+          "title": "Fully sharded data parallelism partitions model state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3038",
+          "order": 8,
+          "title": "Gather parameters only when required for computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3039",
+          "order": 9,
+          "title": "Reduce-scatter distributes gradients after backward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3040",
+          "order": 10,
+          "title": "ZeRO partitions optimizer states, gradients and parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3041",
+          "order": 11,
+          "title": "Activation checkpointing trades recomputation for memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3042",
+          "order": 12,
+          "title": "CPU offloading trades bandwidth for device capacity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3043",
+          "order": 13,
+          "title": "Combine parallelism strategies under topology constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3044",
+          "order": 14,
+          "title": "Estimate per-device memory before launching training",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-203",
+      "order": 3,
+      "title": "Training Memory and Compute Estimation",
+      "cards": [
+        {
+          "id": "IC-3045",
+          "order": 1,
+          "title": "Parameters are only one component of training memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3046",
+          "order": 2,
+          "title": "Calculate weight storage from parameter count and dtype",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3047",
+          "order": 3,
+          "title": "Estimate gradient storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3048",
+          "order": 4,
+          "title": "Estimate optimizer moment storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3049",
+          "order": 5,
+          "title": "Activation memory grows with batch and sequence dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3050",
+          "order": 6,
+          "title": "Temporary workspaces add peak memory usage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3051",
+          "order": 7,
+          "title": "Activation checkpointing avoids storing selected intermediates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3052",
+          "order": 8,
+          "title": "Gradient accumulation reduces per-step activation memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3053",
+          "order": 9,
+          "title": "Compute FLOPs for a dense matrix multiplication",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3054",
+          "order": 10,
+          "title": "Estimate convolution and attention FLOPs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3055",
+          "order": 11,
+          "title": "Training requires forward and backward computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3056",
+          "order": 12,
+          "title": "Measure actual memory rather than relying solely on formulas",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3057",
+          "order": 13,
+          "title": "Construct a resource budget for a proposed architecture",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-204",
+      "order": 4,
+      "title": "Pruning and Sparsity",
+      "cards": [
+        {
+          "id": "IC-3058",
+          "order": 1,
+          "title": "Some model parameters may contribute little to predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3059",
+          "order": 2,
+          "title": "Magnitude pruning removes small weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3060",
+          "order": 3,
+          "title": "Unstructured pruning removes individual connections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3061",
+          "order": 4,
+          "title": "Structured pruning removes channels or entire units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3062",
+          "order": 5,
+          "title": "Apply masks without changing tensor dimensions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3063",
+          "order": 6,
+          "title": "Iterative pruning alternates removal and recovery training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3064",
+          "order": 7,
+          "title": "One-shot pruning reduces preparation cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3065",
+          "order": 8,
+          "title": "Fine-tune after pruning to recover performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3066",
+          "order": 9,
+          "title": "Sparsity must match supported hardware kernels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3067",
+          "order": 10,
+          "title": "Structured sparsity can accelerate compatible operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3068",
+          "order": 11,
+          "title": "Measure accuracy at multiple sparsity levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3069",
+          "order": 12,
+          "title": "Compare actual latency with theoretical parameter reduction",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-205",
+      "order": 5,
+      "title": "Neural Network Quantization",
+      "cards": [
+        {
+          "id": "IC-3070",
+          "order": 1,
+          "title": "Lower precision can reduce model storage and inference cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3071",
+          "order": 2,
+          "title": "Map floating-point values onto discrete integer levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3072",
+          "order": 3,
+          "title": "Scale controls the spacing of quantized values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3073",
+          "order": 4,
+          "title": "Zero point aligns real zero with an integer code",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3074",
+          "order": 5,
+          "title": "Symmetric versus asymmetric quantization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3075",
+          "order": 6,
+          "title": "Per-tensor versus per-channel scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3076",
+          "order": 7,
+          "title": "Activation outliers can dominate quantization ranges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3077",
+          "order": 8,
+          "title": "Calibrate activation ranges using representative inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3078",
+          "order": 9,
+          "title": "Post-training quantization changes an already trained model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3079",
+          "order": 10,
+          "title": "Quantization-aware training simulates rounding effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3080",
+          "order": 11,
+          "title": "Weight-only quantization keeps activations at higher precision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3081",
+          "order": 12,
+          "title": "Dequantization and integer accumulation during inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3082",
+          "order": 13,
+          "title": "Compare FP16, INT8 and lower-bit tradeoffs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3083",
+          "order": 14,
+          "title": "Validate accuracy and actual device speed after conversion",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-206",
+      "order": 6,
+      "title": "Knowledge Distillation",
+      "cards": [
+        {
+          "id": "IC-3084",
+          "order": 1,
+          "title": "A large model can teach a smaller model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3085",
+          "order": 2,
+          "title": "Teacher probabilities provide information beyond hard labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3086",
+          "order": 3,
+          "title": "Temperature softens class distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3087",
+          "order": 4,
+          "title": "Student predictions match teacher output distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3088",
+          "order": 5,
+          "title": "KL divergence measures disagreement between distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3089",
+          "order": 6,
+          "title": "Combine distillation with supervised target loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3090",
+          "order": 7,
+          "title": "Intermediate feature matching transfers representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3091",
+          "order": 8,
+          "title": "Offline distillation uses a fixed teacher",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3092",
+          "order": 9,
+          "title": "Online distillation trains cooperating networks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3093",
+          "order": 10,
+          "title": "A smaller model may not reproduce every teacher behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3094",
+          "order": 11,
+          "title": "Choose student size using deployment constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3095",
+          "order": 12,
+          "title": "Evaluate distillation versus training the same student from scratch",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-207",
+      "order": 7,
+      "title": "Inference Optimization and Model Serving",
+      "cards": [
+        {
+          "id": "IC-3096",
+          "order": 1,
+          "title": "Separate training graphs from inference graphs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3097",
+          "order": 2,
+          "title": "Disable training-only stochastic operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3098",
+          "order": 3,
+          "title": "Export a portable computation graph when supported",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3099",
+          "order": 4,
+          "title": "Validate exported model numerical parity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3100",
+          "order": 5,
+          "title": "Graph compilers fuse compatible operations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3101",
+          "order": 6,
+          "title": "Static shapes can enable specialized kernels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3102",
+          "order": 7,
+          "title": "Dynamic shapes require additional handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3103",
+          "order": 8,
+          "title": "Batch inference trades latency for throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3104",
+          "order": 9,
+          "title": "Warmup reduces first-request overhead",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3105",
+          "order": 10,
+          "title": "Measure percentile latency under realistic concurrency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3106",
+          "order": 11,
+          "title": "Select CPU, GPU or specialized accelerator by workload",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3107",
+          "order": 12,
+          "title": "Manage model versions and input schema compatibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3108",
+          "order": 13,
+          "title": "Fallback on unsupported or uncertain requests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3109",
+          "order": 14,
+          "title": "Evaluate cost, latency and output accuracy together",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-208",
+      "order": 8,
+      "title": "Edge and Production Deep Learning",
+      "cards": [
+        {
+          "id": "IC-3110",
+          "order": 1,
+          "title": "Device constraints define the deployment budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3111",
+          "order": 2,
+          "title": "Choose models that fit target memory and storage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3112",
+          "order": 3,
+          "title": "Measure inference on actual edge hardware",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3113",
+          "order": 4,
+          "title": "Local inference can reduce network dependence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3114",
+          "order": 5,
+          "title": "Cloud inference supports larger compute budgets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3115",
+          "order": 6,
+          "title": "Hybrid inference delegates selected requests to the cloud",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3116",
+          "order": 7,
+          "title": "Monitor input distribution and prediction quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3117",
+          "order": 8,
+          "title": "Detect degradation across relevant user groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3118",
+          "order": 9,
+          "title": "Track preprocessing and model version together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3119",
+          "order": 10,
+          "title": "Collect feedback with privacy safeguards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3120",
+          "order": 11,
+          "title": "Use staged rollout and rollback procedures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3121",
+          "order": 12,
+          "title": "Update model artifacts without breaking the client contract",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3122",
+          "order": 13,
+          "title": "Design a production acceptance checklist",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
