@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-16",
+  "domainId": "DOM-AI",
+  "slug": "large-language-models",
+  "title": "Large Language Models",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-192",
+      "order": 1,
+      "title": "Large Language Model Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-193",
+      "order": 2,
+      "title": "Text Data, Corpus Preparation and Tokenization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-194",
+      "order": 3,
+      "title": "Transformer Architecture for Language Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-195",
+      "order": 4,
+      "title": "Attention Mechanisms, Positional Encoding and Context",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-196",
+      "order": 5,
+      "title": "Pretraining Objectives and Scaling Laws",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-197",
+      "order": 6,
+      "title": "Data Mixtures, Curriculum and Training Quality",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-198",
+      "order": 7,
+      "title": "Distributed LLM Training and Compute Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-199",
+      "order": 8,
+      "title": "Supervised Fine-Tuning and Instruction Tuning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-200",
+      "order": 9,
+      "title": "Parameter-Efficient Adaptation and LoRA",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-201",
+      "order": 10,
+      "title": "Preference Learning, RLHF and Alignment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-202",
+      "order": 11,
+      "title": "Autoregressive Inference and Decoding Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-203",
+      "order": 12,
+      "title": "KV Caching, Efficient Attention and Long Context",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-204",
+      "order": 13,
+      "title": "Quantization, Compression and Model Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-205",
+      "order": 14,
+      "title": "Prompting, In-Context Learning and Structured Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-206",
+      "order": 15,
+      "title": "Reasoning, Test-Time Compute and Verification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-207",
+      "order": 16,
+      "title": "Tool Use, Retrieval and External Knowledge Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-208",
+      "order": 17,
+      "title": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-209",
+      "order": 18,
+      "title": "Safety, Security, Privacy and Responsible LLM Development",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-210",
+      "order": 19,
+      "title": "LLM Serving, Monitoring and Cost Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-211",
+      "order": 20,
+      "title": "End-to-End Large Language Model Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
