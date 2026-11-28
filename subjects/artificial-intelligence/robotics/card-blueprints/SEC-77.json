@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-77",
+  "order": 8,
+  "title": "Robot Learning and Embodied Intelligence",
+  "chapters": [
+    {
+      "chapterId": "CH-493",
+      "order": 1,
+      "title": "Learning Robot Dynamics and Perception",
+      "cards": [
+        {
+          "id": "IC-6469",
+          "order": 1,
+          "title": "A physics model may omit friction, compliance and actuator delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6470",
+          "order": 2,
+          "title": "Collect synchronized state, action and next-state observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6471",
+          "order": 3,
+          "title": "Learn a residual correction to an analytical dynamics model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6472",
+          "order": 4,
+          "title": "Predict the uncertainty of learned state transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6473",
+          "order": 5,
+          "title": "Separate training trajectories from independent evaluation trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6474",
+          "order": 6,
+          "title": "Use visual encoders to represent task-relevant observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6475",
+          "order": 7,
+          "title": "Combine proprioception and exteroception in a learned representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6476",
+          "order": 8,
+          "title": "Compare one-step prediction with multi-step rollout accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6477",
+          "order": 9,
+          "title": "Detect unfamiliar states before trusting model predictions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6478",
+          "order": 10,
+          "title": "Use learned components inside explicit physical constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6479",
+          "order": 11,
+          "title": "Evaluate learned dynamics against a calibrated analytical baseline",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-494",
+      "order": 2,
+      "title": "Imitation Learning for Robotics",
+      "cards": [
+        {
+          "id": "IC-6480",
+          "order": 1,
+          "title": "Demonstrations encode examples of useful robot behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6481",
+          "order": 2,
+          "title": "Record observations and actions under a synchronized time reference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6482",
+          "order": 3,
+          "title": "Teleoperation provides one source of supervised demonstrations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6483",
+          "order": 4,
+          "title": "Behavior cloning minimizes errors against demonstrated actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6484",
+          "order": 5,
+          "title": "Small action errors can accumulate during autonomous execution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6485",
+          "order": 6,
+          "title": "Dataset aggregation adds examples from learner-visited states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6486",
+          "order": 7,
+          "title": "Action chunking predicts coherent short motion sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6487",
+          "order": 8,
+          "title": "Multimodal action distributions represent several valid behaviors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6488",
+          "order": 9,
+          "title": "Evaluate demonstrations for coverage rather than quantity alone",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6489",
+          "order": 10,
+          "title": "Use bounded simulated rollouts to inspect learned behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6490",
+          "order": 11,
+          "title": "Define intervention and abstention conditions for unfamiliar situations",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-495",
+      "order": 3,
+      "title": "Reinforcement Learning and Sim-to-Real",
+      "cards": [
+        {
+          "id": "IC-6491",
+          "order": 1,
+          "title": "A simulated robot can collect repeated interaction experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6492",
+          "order": 2,
+          "title": "Define observations and actions within physical limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6493",
+          "order": 3,
+          "title": "Specify task success independently of shaped rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6494",
+          "order": 4,
+          "title": "Penalize selected unsafe or undesirable states in the learning objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6495",
+          "order": 5,
+          "title": "Use randomized initial configurations to test coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6496",
+          "order": 6,
+          "title": "Randomize plausible mass, friction and sensor properties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6497",
+          "order": 7,
+          "title": "Simulation mismatch can invalidate a learned policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6498",
+          "order": 8,
+          "title": "Residual policies combine conventional control with learned corrections",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6499",
+          "order": 9,
+          "title": "Constrain the policy output before passing it to physical control",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6500",
+          "order": 10,
+          "title": "Compare against classical controllers with the same task budget",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6501",
+          "order": 11,
+          "title": "Validate transfer incrementally under supervised low-risk conditions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-496",
+      "order": 4,
+      "title": "Vision-Language-Action Models",
+      "cards": [
+        {
+          "id": "IC-6502",
+          "order": 1,
+          "title": "Language can express a task without specifying joint commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6503",
+          "order": 2,
+          "title": "Visual observations ground references to objects and regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6504",
+          "order": 3,
+          "title": "Proprioception describes the robot's current configuration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6505",
+          "order": 4,
+          "title": "A multimodal encoder aligns task instructions with observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6506",
+          "order": 5,
+          "title": "An action head predicts a suitable control representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6507",
+          "order": 6,
+          "title": "Action tokens and continuous vectors encode motion differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6508",
+          "order": 7,
+          "title": "A pretrained model may need task-specific robot demonstrations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6509",
+          "order": 8,
+          "title": "A language instruction can be ambiguous or physically impossible",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6510",
+          "order": 9,
+          "title": "Verify object and goal references before executing a plan",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6511",
+          "order": 10,
+          "title": "Use a separate safety layer to reject infeasible commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6512",
+          "order": 11,
+          "title": "Measure task success and failure recovery across held-out instructions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-497",
+      "order": 5,
+      "title": "Humanoid, Legged and Multi-Robot Systems",
+      "cards": [
+        {
+          "id": "IC-6513",
+          "order": 1,
+          "title": "A legged robot must coordinate changing ground contacts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6514",
+          "order": 2,
+          "title": "A support polygon approximates selected static balance conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6515",
+          "order": 3,
+          "title": "Center-of-mass motion affects dynamic stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6516",
+          "order": 4,
+          "title": "Gait patterns schedule contacts across multiple legs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6517",
+          "order": 5,
+          "title": "Whole-body control coordinates several competing motion objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6518",
+          "order": 6,
+          "title": "A humanoid's reachable actions depend on balance and joint constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6519",
+          "order": 7,
+          "title": "Multiple robots can share sensing or task assignments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6520",
+          "order": 8,
+          "title": "Communication delay affects coordinated decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6521",
+          "order": 9,
+          "title": "Distributed coordination reduces reliance on a central controller",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6522",
+          "order": 10,
+          "title": "Test cooperation and locomotion in controlled simulated environments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6523",
+          "order": 11,
+          "title": "Distinguish coordinated autonomy from independent robot operation",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
