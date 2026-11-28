@@ -1,0 +1,361 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-61",
+  "order": 3,
+  "title": "Speech Linguistics and Audio Data",
+  "chapters": [
+    {
+      "chapterId": "CH-412",
+      "order": 1,
+      "title": "Phonetics and Phonology for Speech Systems",
+      "cards": [
+        {
+          "id": "IC-5558",
+          "order": 1,
+          "title": "Phones describe realized speech sounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5559",
+          "order": 2,
+          "title": "Phonemes distinguish words within a language",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5560",
+          "order": 3,
+          "title": "Allophones vary without necessarily changing lexical meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5561",
+          "order": 4,
+          "title": "Vowel articulation changes vocal-tract resonances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5562",
+          "order": 5,
+          "title": "Consonants differ in place and manner of articulation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5563",
+          "order": 6,
+          "title": "Voicing distinguishes selected consonant contrasts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5564",
+          "order": 7,
+          "title": "Syllables organize speech into rhythmic units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5565",
+          "order": 8,
+          "title": "Stress changes prominence across syllables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5566",
+          "order": 9,
+          "title": "Tone can change lexical meaning in tonal languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5567",
+          "order": 10,
+          "title": "Pronunciation varies across dialects and speaking styles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5568",
+          "order": 11,
+          "title": "Choose phonetic units for the intended speech task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-413",
+      "order": 2,
+      "title": "Speech Segmentation and Alignment",
+      "cards": [
+        {
+          "id": "IC-5569",
+          "order": 1,
+          "title": "Speech boundaries are not marked by literal spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5570",
+          "order": 2,
+          "title": "Silence and pauses provide imperfect segmentation cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5571",
+          "order": 3,
+          "title": "Voice activity detection identifies speech-containing intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5572",
+          "order": 4,
+          "title": "Phoneme boundaries require time-aligned evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5573",
+          "order": 5,
+          "title": "Forced alignment maps a known transcript onto audio",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5574",
+          "order": 6,
+          "title": "Pronunciation variants complicate alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5575",
+          "order": 7,
+          "title": "Word timestamps depend on the chosen alignment method",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5576",
+          "order": 8,
+          "title": "Overlapping speakers create ambiguous segment boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5577",
+          "order": 9,
+          "title": "Annotate uncertain or inaudible intervals explicitly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5578",
+          "order": 10,
+          "title": "Evaluate timestamp accuracy with a defined tolerance",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-414",
+      "order": 3,
+      "title": "Audio Recording and Dataset Design",
+      "cards": [
+        {
+          "id": "IC-5579",
+          "order": 1,
+          "title": "Define the acoustic conditions the model should support",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5580",
+          "order": 2,
+          "title": "Microphone placement changes direct and reflected sound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5581",
+          "order": 3,
+          "title": "Recording rooms introduce distinct reverberation patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5582",
+          "order": 4,
+          "title": "Collect clean and noisy samples under documented conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5583",
+          "order": 5,
+          "title": "Record sample rate and channel configuration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5584",
+          "order": 6,
+          "title": "Maintain stable recording and segment identifiers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5585",
+          "order": 7,
+          "title": "Group recordings by speaker and session before splitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5586",
+          "order": 8,
+          "title": "Balance language, device and environment coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5587",
+          "order": 9,
+          "title": "Collect speech with consent and documented usage rights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5588",
+          "order": 10,
+          "title": "Audit corrupted, clipped and silent recordings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5589",
+          "order": 11,
+          "title": "Preserve original audio alongside derived features",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-415",
+      "order": 4,
+      "title": "Transcription and Audio Annotation",
+      "cards": [
+        {
+          "id": "IC-5590",
+          "order": 1,
+          "title": "Define whether transcription is verbatim or normalized",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5591",
+          "order": 2,
+          "title": "Mark disfluencies according to explicit annotation conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5592",
+          "order": 3,
+          "title": "Distinguish spoken punctuation from inferred punctuation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5593",
+          "order": 4,
+          "title": "Annotate non-speech events with a defined taxonomy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5594",
+          "order": 5,
+          "title": "Represent event start and end timestamps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5595",
+          "order": 6,
+          "title": "Use speaker labels scoped to a recording when needed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5596",
+          "order": 7,
+          "title": "Separate uncertain labels from confirmed labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5597",
+          "order": 8,
+          "title": "Measure annotation agreement for subjective audio events",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5598",
+          "order": 9,
+          "title": "Adjudicate conflicting transcripts consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5599",
+          "order": 10,
+          "title": "Version transcripts, timing labels and annotation guidelines",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-416",
+      "order": 5,
+      "title": "Audio Preprocessing and Augmentation",
+      "cards": [
+        {
+          "id": "IC-5600",
+          "order": 1,
+          "title": "Decode recordings to a consistent waveform representation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5601",
+          "order": 2,
+          "title": "Resample to the model's expected sample rate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5602",
+          "order": 3,
+          "title": "Normalize channels without accidentally discarding useful spatial cues",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5603",
+          "order": 4,
+          "title": "Pad variable-duration audio with explicit masks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5604",
+          "order": 5,
+          "title": "Crop clips without invalidating event labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5605",
+          "order": 6,
+          "title": "Mix representative noise at controlled signal-to-noise ratios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5606",
+          "order": 7,
+          "title": "Apply room impulse responses to simulate reverberation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5607",
+          "order": 8,
+          "title": "Change speaking speed with careful transcript alignment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5608",
+          "order": 9,
+          "title": "SpecAugment masks selected time-frequency regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5609",
+          "order": 10,
+          "title": "Keep validation audio independent of training augmentation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5610",
+          "order": 11,
+          "title": "Listen to representative transformed samples before training",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
