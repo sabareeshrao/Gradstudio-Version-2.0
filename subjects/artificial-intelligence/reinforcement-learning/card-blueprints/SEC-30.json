@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-30",
+  "order": 3,
+  "title": "Markov Decision Processes and Planning",
+  "chapters": [
+    {
+      "chapterId": "CH-229",
+      "order": 1,
+      "title": "Markov Property and State Representation",
+      "cards": [
+        {
+          "id": "IC-3390",
+          "order": 1,
+          "title": "A useful state preserves information needed for future decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3391",
+          "order": 2,
+          "title": "The Markov property conditions the future on the present state and action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3392",
+          "order": 3,
+          "title": "History may reveal missing state variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3393",
+          "order": 4,
+          "title": "Distinguish observations from latent environment states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3394",
+          "order": 5,
+          "title": "Augment state with relevant history",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3395",
+          "order": 6,
+          "title": "A finite state space enables tabular methods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3396",
+          "order": 7,
+          "title": "Continuous states require generalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3397",
+          "order": 8,
+          "title": "State abstraction merges similar situations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3398",
+          "order": 9,
+          "title": "Test whether an abstraction hides important dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3399",
+          "order": 10,
+          "title": "Identify partially observable decision problems",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-230",
+      "order": 2,
+      "title": "Markov Decision Processes",
+      "cards": [
+        {
+          "id": "IC-3400",
+          "order": 1,
+          "title": "Define the state and action spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3401",
+          "order": 2,
+          "title": "Transition probabilities describe stochastic dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3402",
+          "order": 3,
+          "title": "Reward functions assign transition outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3403",
+          "order": 4,
+          "title": "Represent a finite MDP as a transition table",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3404",
+          "order": 5,
+          "title": "Terminal states end episodic returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3405",
+          "order": 6,
+          "title": "Absorbing states simplify mathematical treatment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3406",
+          "order": 7,
+          "title": "A discount factor specifies future reward weighting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3407",
+          "order": 8,
+          "title": "A stationary policy induces a Markov chain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3408",
+          "order": 9,
+          "title": "Finite-horizon policies may depend on remaining time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3409",
+          "order": 10,
+          "title": "Build a small stochastic grid-world MDP",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3410",
+          "order": 11,
+          "title": "Differentiate a known model from sampled experience",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3411",
+          "order": 12,
+          "title": "Check that transition probabilities sum to one",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-231",
+      "order": 3,
+      "title": "State and Action Value Functions",
+      "cards": [
+        {
+          "id": "IC-3412",
+          "order": 1,
+          "title": "A state's worth depends on future behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3413",
+          "order": 2,
+          "title": "Define state value as expected return under a policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3414",
+          "order": 3,
+          "title": "Define action value after choosing an initial action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3415",
+          "order": 4,
+          "title": "Derive state value from policy-weighted action values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3416",
+          "order": 5,
+          "title": "Estimate values by averaging trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3417",
+          "order": 6,
+          "title": "Optimal value maximizes achievable expected return",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3418",
+          "order": 7,
+          "title": "Optimal action value identifies best first actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3419",
+          "order": 8,
+          "title": "Advantage measures improvement over a policy baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3420",
+          "order": 9,
+          "title": "Value estimates summarize long trajectories compactly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3421",
+          "order": 10,
+          "title": "Visualize a state-value heatmap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3422",
+          "order": 11,
+          "title": "Compare values under two policies",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-232",
+      "order": 4,
+      "title": "Bellman Equations",
+      "cards": [
+        {
+          "id": "IC-3423",
+          "order": 1,
+          "title": "A return splits into immediate reward and remaining return",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3424",
+          "order": 2,
+          "title": "Condition the remaining return on the next state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3425",
+          "order": 3,
+          "title": "Bellman expectation equation recursively defines policy value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3426",
+          "order": 4,
+          "title": "Expand the expectation over actions and transitions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3427",
+          "order": 5,
+          "title": "Action-value Bellman expectation equation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3428",
+          "order": 6,
+          "title": "Bellman optimality replaces policy averaging with maximization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3429",
+          "order": 7,
+          "title": "Solve a two-state Bellman system by hand",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3430",
+          "order": 8,
+          "title": "Bellman backup updates a local value estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3431",
+          "order": 9,
+          "title": "Discounted Bellman operators are contractions under standard assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3432",
+          "order": 10,
+          "title": "Distinguish a recursive equality from a sampled update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3433",
+          "order": 11,
+          "title": "Measure Bellman residual on a known MDP",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3434",
+          "order": 12,
+          "title": "Recover a greedy policy from optimal action values",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-233",
+      "order": 5,
+      "title": "Dynamic Programming and Policy Iteration",
+      "cards": [
+        {
+          "id": "IC-3435",
+          "order": 1,
+          "title": "Known dynamics allow planning without real interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3436",
+          "order": 2,
+          "title": "Initialize a value table for policy evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3437",
+          "order": 3,
+          "title": "Perform an expected Bellman backup for every state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3438",
+          "order": 4,
+          "title": "Iterate until policy evaluation stabilizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3439",
+          "order": 5,
+          "title": "Exact policy evaluation solves a linear system",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3440",
+          "order": 6,
+          "title": "Improve a policy by greedily selecting actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3441",
+          "order": 7,
+          "title": "Policy improvement can preserve or increase value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3442",
+          "order": 8,
+          "title": "Alternate evaluation and improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3443",
+          "order": 9,
+          "title": "Stop when the policy is stable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3444",
+          "order": 10,
+          "title": "Modified policy iteration uses partial evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3445",
+          "order": 11,
+          "title": "Compare synchronous and in-place backups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3446",
+          "order": 12,
+          "title": "Trace policy iteration on a small grid",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-234",
+      "order": 6,
+      "title": "Value Iteration and Planning Limits",
+      "cards": [
+        {
+          "id": "IC-3447",
+          "order": 1,
+          "title": "Combine improvement and evaluation in one optimality backup",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3448",
+          "order": 2,
+          "title": "Initialize candidate optimal values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3449",
+          "order": 3,
+          "title": "Sweep over states using a maximum over actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3450",
+          "order": 4,
+          "title": "Track maximum value change across sweeps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3451",
+          "order": 5,
+          "title": "Extract a greedy policy after convergence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3452",
+          "order": 6,
+          "title": "A discounted error bound guides stopping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3453",
+          "order": 7,
+          "title": "Asynchronous value iteration updates selected states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3454",
+          "order": 8,
+          "title": "Prioritize states with large Bellman residuals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3455",
+          "order": 9,
+          "title": "Compare value iteration and policy iteration costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3456",
+          "order": 10,
+          "title": "Large state spaces make exact sweeps impractical",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3457",
+          "order": 11,
+          "title": "Unknown dynamics prevent direct expected backups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3458",
+          "order": 12,
+          "title": "Use a model-based planner as a benchmark",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
