@@ -1,0 +1,373 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-78",
+  "order": 9,
+  "title": "ROS, Simulation and Robotics Software",
+  "chapters": [
+    {
+      "chapterId": "CH-498",
+      "order": 1,
+      "title": "ROS 2 Architecture",
+      "cards": [
+        {
+          "id": "IC-6524",
+          "order": 1,
+          "title": "A robotics application can be divided into communicating nodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6525",
+          "order": 2,
+          "title": "Topics transport asynchronous streams of messages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6526",
+          "order": 3,
+          "title": "Publishers and subscribers share typed data through topics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6527",
+          "order": 4,
+          "title": "Services implement bounded request-response interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6528",
+          "order": 5,
+          "title": "Actions represent long-running tasks with feedback and cancellation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6529",
+          "order": 6,
+          "title": "Parameters configure node behavior without recompiling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6530",
+          "order": 7,
+          "title": "DDS discovery connects compatible participants",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6531",
+          "order": 8,
+          "title": "Quality-of-service policies trade delivery reliability against latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6532",
+          "order": 9,
+          "title": "Namespaces distinguish components and robot instances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6533",
+          "order": 10,
+          "title": "Inspect node graphs to understand system communication",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6534",
+          "order": 11,
+          "title": "Design a small ROS 2 application with explicit interface contracts",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-499",
+      "order": 2,
+      "title": "Robot Description and Transform Management",
+      "cards": [
+        {
+          "id": "IC-6535",
+          "order": 1,
+          "title": "URDF describes robot links, joints and geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6536",
+          "order": 2,
+          "title": "Visual geometry can differ from collision geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6537",
+          "order": 3,
+          "title": "Inertial properties affect simulated dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6538",
+          "order": 4,
+          "title": "Joint types and limits constrain model movement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6539",
+          "order": 5,
+          "title": "Xacro reduces repetition in robot descriptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6540",
+          "order": 6,
+          "title": "Joint-state messages report configuration measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6541",
+          "order": 7,
+          "title": "Robot state publishing computes link transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6542",
+          "order": 8,
+          "title": "TF2 manages time-dependent coordinate relationships",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6543",
+          "order": 9,
+          "title": "Static transforms describe fixed sensor or tool mounting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6544",
+          "order": 10,
+          "title": "RViz displays robot geometry and sensor data in common frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6545",
+          "order": 11,
+          "title": "Validate the robot model against intended geometry and frame conventions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-500",
+      "order": 3,
+      "title": "Physics Simulation and Digital Twins",
+      "cards": [
+        {
+          "id": "IC-6546",
+          "order": 1,
+          "title": "A simulation approximates selected aspects of a physical robot",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6547",
+          "order": 2,
+          "title": "A numerical integrator advances state through discrete time steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6548",
+          "order": 3,
+          "title": "Collision geometry determines simulated contact candidates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6549",
+          "order": 4,
+          "title": "Contact solvers approximate interaction forces and constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6550",
+          "order": 5,
+          "title": "Friction and compliance parameters change simulated behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6551",
+          "order": 6,
+          "title": "Simulated sensors can include controlled noise and latency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6552",
+          "order": 7,
+          "title": "Gazebo and other simulators expose different modeling capabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6553",
+          "order": 8,
+          "title": "A digital twin relates a model to a particular physical system",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6554",
+          "order": 9,
+          "title": "Record repeatable initial conditions and simulation parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6555",
+          "order": 10,
+          "title": "Compare simulated motion with independent measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6556",
+          "order": 11,
+          "title": "Identify which physical effects the chosen simulator does not represent",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-501",
+      "order": 4,
+      "title": "Navigation and Manipulation Software Stacks",
+      "cards": [
+        {
+          "id": "IC-6557",
+          "order": 1,
+          "title": "A navigation stack separates map, localization, planning and control responsibilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6558",
+          "order": 2,
+          "title": "Nav2 organizes mobile robot navigation around configurable components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6559",
+          "order": 3,
+          "title": "Planner plugins produce candidate global paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6560",
+          "order": 4,
+          "title": "Controller plugins generate local motion commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6561",
+          "order": 5,
+          "title": "Behavior-tree execution coordinates navigation and recovery",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6562",
+          "order": 6,
+          "title": "A manipulation framework maintains robot and scene geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6563",
+          "order": 7,
+          "title": "MoveIt plans motions using robot models and collision information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6564",
+          "order": 8,
+          "title": "Planning groups specify which joints participate in a task",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6565",
+          "order": 9,
+          "title": "Execution interfaces connect validated trajectories to controllers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6566",
+          "order": 10,
+          "title": "Verify frame names, joint limits and controller compatibility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6567",
+          "order": 11,
+          "title": "Test integration on virtual robots before supervised physical trials",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-502",
+      "order": 5,
+      "title": "Robot Testing, Logging and Debugging",
+      "cards": [
+        {
+          "id": "IC-6568",
+          "order": 1,
+          "title": "Unit tests verify individual numerical and software components",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6569",
+          "order": 2,
+          "title": "Integration tests verify message and coordinate contracts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6570",
+          "order": 3,
+          "title": "Record timestamped messages for later replay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6571",
+          "order": 4,
+          "title": "Bag replay reproduces selected observed inputs without physical motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6572",
+          "order": 5,
+          "title": "Visualize state, command and sensor streams together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6573",
+          "order": 6,
+          "title": "Track message age to detect stale observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6574",
+          "order": 7,
+          "title": "Separate timing failures from algorithmic failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6575",
+          "order": 8,
+          "title": "Use deterministic seeds for repeatable simulated scenarios",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6576",
+          "order": 9,
+          "title": "Fault injection tests sensor dropout and communication loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6577",
+          "order": 10,
+          "title": "Define regression scenarios for previously observed failures",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6578",
+          "order": 11,
+          "title": "Document test coverage and unsupported operating conditions",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
