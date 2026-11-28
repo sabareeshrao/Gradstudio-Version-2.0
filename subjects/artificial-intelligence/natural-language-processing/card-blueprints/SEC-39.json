@@ -1,0 +1,476 @@
+{
+  "subjectId": "SUB-4",
+  "sectionId": "SEC-39",
+  "order": 2,
+  "title": "Text Processing and Tokenization",
+  "chapters": [
+    {
+      "chapterId": "CH-283",
+      "order": 1,
+      "title": "Unicode and Text Normalization",
+      "cards": [
+        {
+          "id": "IC-4026",
+          "order": 1,
+          "title": "Bytes encode characters rather than meanings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4027",
+          "order": 2,
+          "title": "UTF-8 represents variable-length code points",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4028",
+          "order": 3,
+          "title": "Code points differ from user-perceived characters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4029",
+          "order": 4,
+          "title": "Canonical equivalents can have distinct byte sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4030",
+          "order": 5,
+          "title": "NFC and NFD normalize canonical forms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4031",
+          "order": 6,
+          "title": "Compatibility normalization may remove distinctions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4032",
+          "order": 7,
+          "title": "Case folding differs from simple lowercasing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4033",
+          "order": 8,
+          "title": "Whitespace normalization changes offsets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4034",
+          "order": 9,
+          "title": "Zero-width characters can affect token boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4035",
+          "order": 10,
+          "title": "Preserve original text for span reconstruction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4036",
+          "order": 11,
+          "title": "Normalize only distinctions irrelevant to the task",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-284",
+      "order": 2,
+      "title": "Text Cleaning and Document Extraction",
+      "cards": [
+        {
+          "id": "IC-4037",
+          "order": 1,
+          "title": "Raw text may contain formatting and metadata",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4038",
+          "order": 2,
+          "title": "Separate markup parsing from text cleaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4039",
+          "order": 3,
+          "title": "Extract readable content from structured documents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4040",
+          "order": 4,
+          "title": "Remove boilerplate without deleting useful context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4041",
+          "order": 5,
+          "title": "Decode HTML entities consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4042",
+          "order": 6,
+          "title": "Identify duplicate and near-duplicate documents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4043",
+          "order": 7,
+          "title": "Recognize corrupted encodings and replacement characters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4044",
+          "order": 8,
+          "title": "Handle URLs, mentions and hashtags deliberately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4045",
+          "order": 9,
+          "title": "Keep punctuation when it signals meaning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4046",
+          "order": 10,
+          "title": "Redact sensitive data with auditable rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4047",
+          "order": 11,
+          "title": "Test cleaning on diverse language samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4048",
+          "order": 12,
+          "title": "Maintain provenance through preprocessing",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-285",
+      "order": 3,
+      "title": "Sentence and Word Segmentation",
+      "cards": [
+        {
+          "id": "IC-4049",
+          "order": 1,
+          "title": "Sentence boundaries are not just periods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4050",
+          "order": 2,
+          "title": "Abbreviations and decimals create false boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4051",
+          "order": 3,
+          "title": "Quotations and punctuation complicate splitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4052",
+          "order": 4,
+          "title": "Whitespace tokenization works unevenly across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4053",
+          "order": 5,
+          "title": "Rule-based tokenizers use language conventions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4054",
+          "order": 6,
+          "title": "Statistical segmentation handles ambiguous boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4055",
+          "order": 7,
+          "title": "Chinese and Japanese segmentation need different assumptions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4056",
+          "order": 8,
+          "title": "Contractions and hyphenated words create choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4057",
+          "order": 9,
+          "title": "Token offsets connect analysis to source characters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4058",
+          "order": 10,
+          "title": "Compare segmentation against annotated examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4059",
+          "order": 11,
+          "title": "Select granularity according to downstream needs",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-286",
+      "order": 4,
+      "title": "Stemming, Lemmatization and Stopwords",
+      "cards": [
+        {
+          "id": "IC-4060",
+          "order": 1,
+          "title": "Surface word forms share underlying lexical information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4061",
+          "order": 2,
+          "title": "Suffix removal produces approximate stems",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4062",
+          "order": 3,
+          "title": "Porter-style stemming applies ordered rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4063",
+          "order": 4,
+          "title": "Overstemming merges unrelated terms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4064",
+          "order": 5,
+          "title": "Understemming leaves related forms separate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4065",
+          "order": 6,
+          "title": "Lemmatization uses vocabulary and grammatical context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4066",
+          "order": 7,
+          "title": "Irregular forms need lexical knowledge",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4067",
+          "order": 8,
+          "title": "Stopwords are frequent but not always unimportant",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4068",
+          "order": 9,
+          "title": "Negation can disappear under careless stopword removal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4069",
+          "order": 10,
+          "title": "Compare retrieval and classification effects of normalization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4070",
+          "order": 11,
+          "title": "Preserve both original and normalized forms when needed",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-287",
+      "order": 5,
+      "title": "Subword Tokenization",
+      "cards": [
+        {
+          "id": "IC-4071",
+          "order": 1,
+          "title": "Fixed word vocabularies miss rare words",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4072",
+          "order": 2,
+          "title": "Character units avoid unknown words but increase sequence length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4073",
+          "order": 3,
+          "title": "Subwords balance vocabulary coverage and sequence length",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4074",
+          "order": 4,
+          "title": "Byte pair encoding merges frequent symbol pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4075",
+          "order": 5,
+          "title": "Train BPE merges on a small corpus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4076",
+          "order": 6,
+          "title": "WordPiece selects subwords using a vocabulary criterion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4077",
+          "order": 7,
+          "title": "Unigram tokenization models alternative segmentations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4078",
+          "order": 8,
+          "title": "SentencePiece learns from raw text without requiring whitespace tokenization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4079",
+          "order": 9,
+          "title": "Byte-level tokenization represents arbitrary encoded text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4080",
+          "order": 10,
+          "title": "Vocabulary size controls fragmentation and parameter cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4081",
+          "order": 11,
+          "title": "Special tokens mark model-specific boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4082",
+          "order": 12,
+          "title": "Compare tokenization fertility across languages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4083",
+          "order": 13,
+          "title": "Decode token IDs back into text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4084",
+          "order": 14,
+          "title": "Verify tokenizer and model vocabulary compatibility",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-288",
+      "order": 6,
+      "title": "Text Preprocessing Pipelines",
+      "cards": [
+        {
+          "id": "IC-4085",
+          "order": 1,
+          "title": "Declare the transformation order before processing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4086",
+          "order": 2,
+          "title": "Apply normalization consistently between training and serving",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4087",
+          "order": 3,
+          "title": "Fit vocabulary on training documents only",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4088",
+          "order": 4,
+          "title": "Map unknown tokens according to the chosen tokenizer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4089",
+          "order": 5,
+          "title": "Preserve start and end offsets for span tasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4090",
+          "order": 6,
+          "title": "Represent sequence lengths before padding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4091",
+          "order": 7,
+          "title": "Truncate text according to task-relevant context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4092",
+          "order": 8,
+          "title": "Build attention masks for padded tokens",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4093",
+          "order": 9,
+          "title": "Track preprocessing versions with datasets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4094",
+          "order": 10,
+          "title": "Write regression tests for difficult Unicode examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4095",
+          "order": 11,
+          "title": "Compare transformations through controlled ablation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-4096",
+          "order": 12,
+          "title": "Avoid silently discarding meaningful text",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
