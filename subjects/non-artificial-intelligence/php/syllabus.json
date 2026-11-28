@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-42",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "php",
+  "title": "PHP",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-683",
+      "order": 1,
+      "title": "PHP Foundations and Server-Side Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-684",
+      "order": 2,
+      "title": "Variables, Types, Operators and Type Declarations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-685",
+      "order": 3,
+      "title": "Control Flow and Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-686",
+      "order": 4,
+      "title": "Arrays, Strings and Data Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-687",
+      "order": 5,
+      "title": "Classes, Objects and Encapsulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-688",
+      "order": 6,
+      "title": "Inheritance, Interfaces, Traits and Enumerations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-689",
+      "order": 7,
+      "title": "Namespaces, Autoloading and Composer",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-690",
+      "order": 8,
+      "title": "Exceptions, Error Handling and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-691",
+      "order": 9,
+      "title": "Functional Patterns, Iterators and Generators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-692",
+      "order": 10,
+      "title": "HTTP Requests, Responses and Forms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-693",
+      "order": 11,
+      "title": "Cookies, Sessions and Authentication Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-694",
+      "order": 12,
+      "title": "Files, Streams and Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-695",
+      "order": 13,
+      "title": "Database Access, PDO and Transactions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-696",
+      "order": 14,
+      "title": "Templating, Routing and MVC Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-697",
+      "order": 15,
+      "title": "REST APIs, JSON and External Service Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-698",
+      "order": 16,
+      "title": "PHP Security and Input Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-699",
+      "order": 17,
+      "title": "Testing, Static Analysis and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-700",
+      "order": 18,
+      "title": "PHP Runtime, OPcache and Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-701",
+      "order": 19,
+      "title": "Framework Integration and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-702",
+      "order": 20,
+      "title": "End-to-End PHP Web Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
