@@ -1,0 +1,397 @@
+{
+  "subjectId": "SUB-6",
+  "sectionId": "SEC-62",
+  "order": 4,
+  "title": "Automatic Speech Recognition",
+  "chapters": [
+    {
+      "chapterId": "CH-417",
+      "order": 1,
+      "title": "Classical Speech Recognition",
+      "cards": [
+        {
+          "id": "IC-5611",
+          "order": 1,
+          "title": "Transcription requires both acoustic and linguistic evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5612",
+          "order": 2,
+          "title": "An acoustic model scores speech units given features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5613",
+          "order": 3,
+          "title": "A pronunciation lexicon connects words to phones",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5614",
+          "order": 4,
+          "title": "A language model scores candidate word sequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5615",
+          "order": 5,
+          "title": "Hidden Markov states describe temporal speech progression",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5616",
+          "order": 6,
+          "title": "Gaussian mixtures model acoustic feature distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5617",
+          "order": 7,
+          "title": "Viterbi decoding searches for a likely state sequence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5618",
+          "order": 8,
+          "title": "Weighted finite-state transducers compose recognition constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5619",
+          "order": 9,
+          "title": "Out-of-vocabulary words expose lexicon limits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5620",
+          "order": 10,
+          "title": "Compare acoustic uncertainty with language-model influence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5621",
+          "order": 11,
+          "title": "Inspect errors in a miniature decoding graph",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-418",
+      "order": 2,
+      "title": "Connectionist Temporal Classification",
+      "cards": [
+        {
+          "id": "IC-5622",
+          "order": 1,
+          "title": "Audio frames outnumber transcript symbols",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5623",
+          "order": 2,
+          "title": "Unknown frame-to-symbol alignment complicates supervision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5624",
+          "order": 3,
+          "title": "CTC adds a blank symbol to the output alphabet",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5625",
+          "order": 4,
+          "title": "Repeated labels and blanks collapse into a transcript",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5626",
+          "order": 5,
+          "title": "Several alignment paths can produce the same target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5627",
+          "order": 6,
+          "title": "Sum valid path probabilities using dynamic programming",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5628",
+          "order": 7,
+          "title": "Compute CTC loss for a tiny example",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5629",
+          "order": 8,
+          "title": "Greedy decoding collapses the most likely frame labels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5630",
+          "order": 9,
+          "title": "Prefix beam search combines equivalent partial transcripts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5631",
+          "order": 10,
+          "title": "External language models can guide prefix ranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5632",
+          "order": 11,
+          "title": "CTC assumes conditional independence of frame outputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5633",
+          "order": 12,
+          "title": "Visualize alignment failures on repeated sounds",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-419",
+      "order": 3,
+      "title": "Attention and Transducer Speech Recognition",
+      "cards": [
+        {
+          "id": "IC-5634",
+          "order": 1,
+          "title": "An encoder compresses acoustic frames into contextual features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5635",
+          "order": 2,
+          "title": "An attention decoder generates transcript tokens from acoustic evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5636",
+          "order": 3,
+          "title": "Cross-attention aligns language outputs with audio regions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5637",
+          "order": 4,
+          "title": "Teacher forcing supplies earlier target tokens during training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5638",
+          "order": 5,
+          "title": "A transducer combines acoustic and prediction networks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5639",
+          "order": 6,
+          "title": "The joint network scores blank or token emissions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5640",
+          "order": 7,
+          "title": "A transducer alignment can emit several tokens for an acoustic frame",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5641",
+          "order": 8,
+          "title": "Dynamic programming marginalizes admissible transducer paths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5642",
+          "order": 9,
+          "title": "Compare CTC, attention and transducer decoding constraints",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5643",
+          "order": 10,
+          "title": "Monotonic attention supports incremental processing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5644",
+          "order": 11,
+          "title": "Evaluate recognition latency alongside transcription quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5645",
+          "order": 12,
+          "title": "Choose an architecture based on streaming requirements",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-420",
+      "order": 4,
+      "title": "Modern Speech Encoders and Pretraining",
+      "cards": [
+        {
+          "id": "IC-5646",
+          "order": 1,
+          "title": "Raw waveforms can supply unlabeled speech-learning objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5647",
+          "order": 2,
+          "title": "A convolutional front end reduces temporal resolution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5648",
+          "order": 3,
+          "title": "Contextual encoders model information across acoustic frames",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5649",
+          "order": 4,
+          "title": "Wav2vec 2.0 masks latent speech representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5650",
+          "order": 5,
+          "title": "Quantized latent targets support contrastive pretraining",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5651",
+          "order": 6,
+          "title": "HuBERT predicts clustered hidden speech units",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5652",
+          "order": 7,
+          "title": "Conformer blocks combine local convolution with global attention",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5653",
+          "order": 8,
+          "title": "Large supervised speech-to-text corpora enable multilingual encoder-decoder models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5654",
+          "order": 9,
+          "title": "Fine-tune a pretrained encoder for a new language or domain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5655",
+          "order": 10,
+          "title": "Parameter-efficient adaptation can reduce training resource needs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5656",
+          "order": 11,
+          "title": "Compare frozen acoustic representations with full fine-tuning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5657",
+          "order": 12,
+          "title": "Audit pretraining overlap with evaluation recordings",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-421",
+      "order": 5,
+      "title": "Streaming ASR and Recognition Evaluation",
+      "cards": [
+        {
+          "id": "IC-5658",
+          "order": 1,
+          "title": "A streaming recognizer receives only audio recorded so far",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5659",
+          "order": 2,
+          "title": "Chunking divides audio into bounded processing windows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5660",
+          "order": 3,
+          "title": "Lookahead trades responsiveness for acoustic context",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5661",
+          "order": 4,
+          "title": "Encoder caches reuse information from previous chunks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5662",
+          "order": 5,
+          "title": "Partial transcripts can change as evidence arrives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5663",
+          "order": 6,
+          "title": "Endpoint detection decides when an utterance has ended",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5664",
+          "order": 7,
+          "title": "Language-model biasing can favor expected domain vocabulary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5665",
+          "order": 8,
+          "title": "Word error rate counts substitutions, deletions and insertions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5666",
+          "order": 9,
+          "title": "Character error rate suits selected writing systems",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5667",
+          "order": 10,
+          "title": "Normalization conventions influence measured recognition errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5668",
+          "order": 11,
+          "title": "Measure partial-result latency and finalization delay separately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-5669",
+          "order": 12,
+          "title": "Evaluate accents, noise and overlapping speech under matched protocols",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
