@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-77",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "data-structures-and-algorithms",
+  "title": "Data Structures and Algorithms",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 24,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1378",
+      "order": 1,
+      "title": "Algorithmic Thinking, Problem Decomposition and Correctness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1379",
+      "order": 2,
+      "title": "Time Complexity, Space Complexity and Asymptotic Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1380",
+      "order": 3,
+      "title": "Arrays, Strings and Sequential Data Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1381",
+      "order": 4,
+      "title": "Linked Lists and Pointer-Based Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1382",
+      "order": 5,
+      "title": "Stacks, Queues and Deques",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1383",
+      "order": 6,
+      "title": "Hash Tables, Hashing and Collision Resolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1384",
+      "order": 7,
+      "title": "Recursion, Recurrence Relations and Backtracking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1385",
+      "order": 8,
+      "title": "Searching and Binary Search Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1386",
+      "order": 9,
+      "title": "Sorting Algorithms and Order Statistics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1387",
+      "order": 10,
+      "title": "Trees, Binary Search Trees and Balanced Trees",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1388",
+      "order": 11,
+      "title": "Heaps, Priority Queues and Selection Algorithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1389",
+      "order": 12,
+      "title": "Tries and String Matching Algorithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1390",
+      "order": 13,
+      "title": "Graphs, Representations and Traversal",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1391",
+      "order": 14,
+      "title": "Shortest Paths, Minimum Spanning Trees and Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1392",
+      "order": 15,
+      "title": "Disjoint Set Union and Dynamic Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1393",
+      "order": 16,
+      "title": "Greedy Algorithms and Exchange Arguments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1394",
+      "order": 17,
+      "title": "Dynamic Programming and State-Space Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1395",
+      "order": 18,
+      "title": "Divide and Conquer and Recursive Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1396",
+      "order": 19,
+      "title": "Range Queries, Segment Trees and Fenwick Trees",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1397",
+      "order": 20,
+      "title": "Bit Manipulation and Combinatorial Algorithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1398",
+      "order": 21,
+      "title": "Advanced Graph Algorithms and Network Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1399",
+      "order": 22,
+      "title": "Amortized Analysis, Randomized Algorithms and Lower Bounds",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1400",
+      "order": 23,
+      "title": "Algorithm Testing, Benchmarking and Problem-Solving Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1401",
+      "order": 24,
+      "title": "End-to-End Algorithmic Design Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
