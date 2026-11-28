@@ -1,0 +1,640 @@
+{
+  "subjectId": "SUB-2",
+  "sectionId": "SEC-22",
+  "order": 7,
+  "title": "Representation Learning and Self-Supervision",
+  "chapters": [
+    {
+      "chapterId": "CH-169",
+      "order": 1,
+      "title": "Embeddings and Representation Spaces",
+      "cards": [
+        {
+          "id": "IC-2608",
+          "order": 1,
+          "title": "Categorical IDs carry no useful geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2609",
+          "order": 2,
+          "title": "Map each discrete item to a trainable vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2610",
+          "order": 3,
+          "title": "An embedding table as a parameter matrix",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2611",
+          "order": 4,
+          "title": "Look up a row without constructing one-hot inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2612",
+          "order": 5,
+          "title": "Similar items may acquire nearby vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2613",
+          "order": 6,
+          "title": "Dot product versus cosine similarity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2614",
+          "order": 7,
+          "title": "Embedding dimension controls capacity and cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2615",
+          "order": 8,
+          "title": "Train embeddings jointly with a prediction objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2616",
+          "order": 9,
+          "title": "Inspect nearest neighbors in representation space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2617",
+          "order": 10,
+          "title": "Unknown and rare items need handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2618",
+          "order": 11,
+          "title": "Shared embeddings connect related tasks",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-170",
+      "order": 2,
+      "title": "Autoencoders",
+      "cards": [
+        {
+          "id": "IC-2619",
+          "order": 1,
+          "title": "Learn to reconstruct an input rather than predict a label",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2620",
+          "order": 2,
+          "title": "An encoder compresses the input",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2621",
+          "order": 3,
+          "title": "A latent bottleneck restricts information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2622",
+          "order": 4,
+          "title": "A decoder reconstructs from latent coordinates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2623",
+          "order": 5,
+          "title": "Reconstruction loss measures information loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2624",
+          "order": 6,
+          "title": "A linear autoencoder relates to PCA",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2625",
+          "order": 7,
+          "title": "Nonlinear encoders capture curved structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2626",
+          "order": 8,
+          "title": "Undercomplete versus overcomplete representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2627",
+          "order": 9,
+          "title": "Denoising autoencoders recover clean inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2628",
+          "order": 10,
+          "title": "Sparse autoencoders constrain activation patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2629",
+          "order": 11,
+          "title": "Contractive penalties encourage local stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2630",
+          "order": 12,
+          "title": "Reconstruction errors can reveal anomalies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2631",
+          "order": 13,
+          "title": "Visualize latent interpolation and reconstruction failure",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-171",
+      "order": 3,
+      "title": "Contrastive Learning",
+      "cards": [
+        {
+          "id": "IC-2632",
+          "order": 1,
+          "title": "Create different views of the same observation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2633",
+          "order": 2,
+          "title": "A positive pair should have related representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2634",
+          "order": 3,
+          "title": "Negative pairs distinguish unrelated observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2635",
+          "order": 4,
+          "title": "A similarity function scores embedding pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2636",
+          "order": 5,
+          "title": "Temperature controls the sharpness of comparison",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2637",
+          "order": 6,
+          "title": "InfoNCE converts similarities into a classification objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2638",
+          "order": 7,
+          "title": "A batch provides many comparison pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2639",
+          "order": 8,
+          "title": "False negatives can harm representation quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2640",
+          "order": 9,
+          "title": "A projection head separates representation from training space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2641",
+          "order": 10,
+          "title": "SimCLR learns from augmented image pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2642",
+          "order": 11,
+          "title": "Memory banks expand the comparison pool",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2643",
+          "order": 12,
+          "title": "Momentum encoders stabilize target representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2644",
+          "order": 13,
+          "title": "Evaluate embeddings with retrieval and linear probes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-172",
+      "order": 4,
+      "title": "Noncontrastive Self-Supervision",
+      "cards": [
+        {
+          "id": "IC-2645",
+          "order": 1,
+          "title": "Identical embeddings solve naive matching objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2646",
+          "order": 2,
+          "title": "Collapse removes discriminative information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2647",
+          "order": 3,
+          "title": "Stop-gradient creates asymmetric learning",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2648",
+          "order": 4,
+          "title": "A predictor maps one view toward another",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2649",
+          "order": 5,
+          "title": "BYOL uses a slowly updated target encoder",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2650",
+          "order": 6,
+          "title": "SimSiam studies asymmetric prediction without negatives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2651",
+          "order": 7,
+          "title": "Variance constraints keep feature dimensions active",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2652",
+          "order": 8,
+          "title": "Covariance penalties reduce redundancy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2653",
+          "order": 9,
+          "title": "Barlow Twins matches cross-correlation structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2654",
+          "order": 10,
+          "title": "Compare collapse-prevention mechanisms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2655",
+          "order": 11,
+          "title": "Measure representation diversity and downstream usefulness",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-173",
+      "order": 5,
+      "title": "Masked Representation Learning",
+      "cards": [
+        {
+          "id": "IC-2656",
+          "order": 1,
+          "title": "Hide part of an input to create a learning signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2657",
+          "order": 2,
+          "title": "Choose a masking ratio and pattern",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2658",
+          "order": 3,
+          "title": "Encode only visible information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2659",
+          "order": 4,
+          "title": "Predict missing tokens or features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2660",
+          "order": 5,
+          "title": "Reconstruct pixels versus learned targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2661",
+          "order": 6,
+          "title": "Masked autoencoders use asymmetric encoder-decoder designs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2662",
+          "order": 7,
+          "title": "Patch masking in vision",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2663",
+          "order": 8,
+          "title": "Span masking in text",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2664",
+          "order": 9,
+          "title": "Avoid shortcuts from predictable mask boundaries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2665",
+          "order": 10,
+          "title": "Compare reconstruction quality with downstream utility",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2666",
+          "order": 11,
+          "title": "Evaluate learned representations under limited labels",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-174",
+      "order": 6,
+      "title": "Transfer Learning and Fine-Tuning",
+      "cards": [
+        {
+          "id": "IC-2667",
+          "order": 1,
+          "title": "Start from pretrained representations instead of random weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2668",
+          "order": 2,
+          "title": "Identify transferable layers and task-specific heads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2669",
+          "order": 3,
+          "title": "Freeze an encoder to train a new head",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2670",
+          "order": 4,
+          "title": "Unfreeze progressively as data permits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2671",
+          "order": 5,
+          "title": "Use smaller learning rates for reused weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2672",
+          "order": 6,
+          "title": "Discriminative learning rates across layers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2673",
+          "order": 7,
+          "title": "Normalization statistics can change during adaptation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2674",
+          "order": 8,
+          "title": "Full fine-tuning versus feature extraction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2675",
+          "order": 9,
+          "title": "Adapters insert small trainable modules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2676",
+          "order": 10,
+          "title": "Low-rank updates modify existing weight matrices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2677",
+          "order": 11,
+          "title": "Parameter-efficient tuning reduces optimizer memory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2678",
+          "order": 12,
+          "title": "Detect negative transfer under domain mismatch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2679",
+          "order": 13,
+          "title": "Compare adaptation methods under a fixed label budget",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-175",
+      "order": 7,
+      "title": "Metric Learning",
+      "cards": [
+        {
+          "id": "IC-2680",
+          "order": 1,
+          "title": "A similarity score can be learned from examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2681",
+          "order": 2,
+          "title": "Build pairs with matching and nonmatching identities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2682",
+          "order": 3,
+          "title": "Siamese networks share encoder weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2683",
+          "order": 4,
+          "title": "Contrastive margin separates negative pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2684",
+          "order": 5,
+          "title": "Triplets compare anchor, positive and negative samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2685",
+          "order": 6,
+          "title": "Hard negative mining identifies informative mistakes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2686",
+          "order": 7,
+          "title": "Semi-hard negatives avoid extreme ambiguity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2687",
+          "order": 8,
+          "title": "Normalize embeddings onto a unit sphere",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2688",
+          "order": 9,
+          "title": "Angular margin losses separate identities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2689",
+          "order": 10,
+          "title": "Recall at k measures retrieval quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2690",
+          "order": 11,
+          "title": "Evaluate verification with ROC and error rates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2691",
+          "order": 12,
+          "title": "Prevent identities from leaking across dataset splits",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-176",
+      "order": 8,
+      "title": "Multimodal Representation Alignment",
+      "cards": [
+        {
+          "id": "IC-2692",
+          "order": 1,
+          "title": "Different modalities encode the same underlying event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2693",
+          "order": 2,
+          "title": "Separate encoders produce modality-specific vectors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2694",
+          "order": 3,
+          "title": "Project representations into a shared space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2695",
+          "order": 4,
+          "title": "Paired image and text examples supply alignment signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2696",
+          "order": 5,
+          "title": "Contrastive alignment retrieves matching pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2697",
+          "order": 6,
+          "title": "Symmetric image-to-text and text-to-image objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2698",
+          "order": 7,
+          "title": "CLIP-style zero-shot classification from text prompts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2699",
+          "order": 8,
+          "title": "Cross-attention supports richer modality interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2700",
+          "order": 9,
+          "title": "Early versus late fusion of representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2701",
+          "order": 10,
+          "title": "Missing modalities require explicit handling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2702",
+          "order": 11,
+          "title": "Evaluate alignment with bidirectional retrieval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-2703",
+          "order": 12,
+          "title": "Dataset pairing quality shapes learned associations",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
