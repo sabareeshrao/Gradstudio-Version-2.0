@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 5,
-    "section": 48,
-    "chapter": 335,
-    "ideaCard": 4654,
+    "subject": 6,
+    "section": 59,
+    "chapter": 402,
+    "ideaCard": 5448,
     "simulation": 1
   },
   "subjects": [
@@ -54,6 +54,18 @@
       "ideaCardIdRange": {
         "first": "IC-3957",
         "last": "IC-4653",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-5",
+      "domainId": "DOM-AI",
+      "slug": "computer-vision",
+      "title": "Computer Vision",
+      "syllabus": "artificial-intelligence/computer-vision/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-4654",
+        "last": "IC-5447",
         "status": "allocated"
       }
     }
