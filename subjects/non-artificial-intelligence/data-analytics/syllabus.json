@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-76",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "data-analytics",
+  "title": "Data Analytics",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1360",
+      "order": 1,
+      "title": "Data Analytics Foundations and Analytical Problem Framing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1361",
+      "order": 2,
+      "title": "Data Collection, Sources and Measurement Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1362",
+      "order": 3,
+      "title": "Data Cleaning, Missing Values and Data Quality",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1363",
+      "order": 4,
+      "title": "Spreadsheet Analysis and Tabular Data Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1364",
+      "order": 5,
+      "title": "SQL for Data Exploration and Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1365",
+      "order": 6,
+      "title": "Python and Data Analysis Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1366",
+      "order": 7,
+      "title": "Exploratory Data Analysis and Descriptive Statistics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1367",
+      "order": 8,
+      "title": "Probability, Sampling and Statistical Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1368",
+      "order": 9,
+      "title": "Hypothesis Testing and Experiment Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1369",
+      "order": 10,
+      "title": "Business Metrics, KPIs and Cohort Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1370",
+      "order": 11,
+      "title": "Time Series, Trends and Forecasting Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1371",
+      "order": 12,
+      "title": "Data Visualization and Chart Selection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1372",
+      "order": 13,
+      "title": "Dashboard Design and Business Intelligence Tools",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1373",
+      "order": 14,
+      "title": "Data Storytelling and Stakeholder Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1374",
+      "order": 15,
+      "title": "Analytical Data Modeling and Reporting Pipelines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1375",
+      "order": 16,
+      "title": "Reproducibility, Validation and Responsible Analytics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1376",
+      "order": 17,
+      "title": "Privacy, Governance and Ethical Data Use",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1377",
+      "order": 18,
+      "title": "End-to-End Data Analytics Case Studies and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
