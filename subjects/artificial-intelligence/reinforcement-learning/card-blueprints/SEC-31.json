@@ -1,0 +1,452 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-31",
+  "order": 4,
+  "title": "Model-Free Tabular Learning",
+  "chapters": [
+    {
+      "chapterId": "CH-235",
+      "order": 1,
+      "title": "Monte Carlo Prediction",
+      "cards": [
+        {
+          "id": "IC-3459",
+          "order": 1,
+          "title": "Unknown dynamics prevent exact expected backups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3460",
+          "order": 2,
+          "title": "Complete episodes supply sampled returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3461",
+          "order": 3,
+          "title": "Estimate state value from observed returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3462",
+          "order": 4,
+          "title": "First-visit Monte Carlo counts the first state occurrence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3463",
+          "order": 5,
+          "title": "Every-visit Monte Carlo uses all occurrences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3464",
+          "order": 6,
+          "title": "Compute returns backward through an episode",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3465",
+          "order": 7,
+          "title": "Incremental mean updates replace stored histories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3466",
+          "order": 8,
+          "title": "Rare states receive fewer estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3467",
+          "order": 9,
+          "title": "Monte Carlo targets avoid bootstrapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3468",
+          "order": 10,
+          "title": "High return variance slows prediction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3469",
+          "order": 11,
+          "title": "Compare estimated values with a known grid-world solution",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-236",
+      "order": 2,
+      "title": "Monte Carlo Control",
+      "cards": [
+        {
+          "id": "IC-3470",
+          "order": 1,
+          "title": "Action values allow policy improvement without a model",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3471",
+          "order": 2,
+          "title": "Collect episodes with an exploratory policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3472",
+          "order": 3,
+          "title": "Estimate state-action returns from completed episodes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3473",
+          "order": 4,
+          "title": "Exploring starts ensure initial state-action coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3474",
+          "order": 5,
+          "title": "Epsilon-soft policies maintain ongoing exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3475",
+          "order": 6,
+          "title": "Generalized policy iteration alternates learning and improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3476",
+          "order": 7,
+          "title": "Off-policy control learns from another behavior policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3477",
+          "order": 8,
+          "title": "Importance sampling corrects action-distribution differences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3478",
+          "order": 9,
+          "title": "Ordinary versus weighted importance sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3479",
+          "order": 10,
+          "title": "Long trajectories can produce extreme importance weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3480",
+          "order": 11,
+          "title": "Evaluate a learned policy without training exploration",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-237",
+      "order": 3,
+      "title": "Temporal-Difference Prediction",
+      "cards": [
+        {
+          "id": "IC-3481",
+          "order": 1,
+          "title": "Learning need not wait for an episode to finish",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3482",
+          "order": 2,
+          "title": "Bootstrap a target from the next state's estimated value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3483",
+          "order": 3,
+          "title": "Compute the one-step TD error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3484",
+          "order": 4,
+          "title": "Move the current estimate toward the TD target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3485",
+          "order": 5,
+          "title": "Terminal transitions have no future bootstrap",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3486",
+          "order": 6,
+          "title": "TD updates combine sampling and bootstrapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3487",
+          "order": 7,
+          "title": "Monte Carlo and TD differ in bias and variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3488",
+          "order": 8,
+          "title": "Trace TD learning on a random walk",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3489",
+          "order": 9,
+          "title": "Constant step size tracks changing estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3490",
+          "order": 10,
+          "title": "Compare sample efficiency against Monte Carlo",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-238",
+      "order": 4,
+      "title": "SARSA",
+      "cards": [
+        {
+          "id": "IC-3491",
+          "order": 1,
+          "title": "Learn the value of the policy actually being followed",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3492",
+          "order": 2,
+          "title": "Collect a state-action-reward-next-state transition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3493",
+          "order": 3,
+          "title": "Choose the next action under the behavior policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3494",
+          "order": 4,
+          "title": "Use the chosen next action in the bootstrap target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3495",
+          "order": 5,
+          "title": "Update the five-element SARSA transition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3496",
+          "order": 6,
+          "title": "Terminal targets omit the next action value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3497",
+          "order": 7,
+          "title": "Epsilon-greedy SARSA learns with exploration in mind",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3498",
+          "order": 8,
+          "title": "Compare exploratory routes through a cliff grid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3499",
+          "order": 9,
+          "title": "Decay exploration and learning rates deliberately",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3500",
+          "order": 10,
+          "title": "Expected SARSA averages over possible next actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3501",
+          "order": 11,
+          "title": "Compare SARSA and Expected SARSA under noisy rewards",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-239",
+      "order": 5,
+      "title": "Q-Learning",
+      "cards": [
+        {
+          "id": "IC-3502",
+          "order": 1,
+          "title": "Learn greedy action values while following an exploratory policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3503",
+          "order": 2,
+          "title": "Replace the next chosen action by a maximum over action values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3504",
+          "order": 3,
+          "title": "Build a one-step off-policy target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3505",
+          "order": 4,
+          "title": "Update a table entry using the TD error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3506",
+          "order": 5,
+          "title": "Trace a numeric Q-learning update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3507",
+          "order": 6,
+          "title": "Exploration still determines which entries receive updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3508",
+          "order": 7,
+          "title": "Handle terminal transitions without bootstrapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3509",
+          "order": 8,
+          "title": "Greedy evaluation extracts the learned policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3510",
+          "order": 9,
+          "title": "A maximum over noisy estimates can overestimate value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3511",
+          "order": 10,
+          "title": "Double Q-learning separates selection from evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3512",
+          "order": 11,
+          "title": "Convergence requires sufficient coverage and suitable step sizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3513",
+          "order": 12,
+          "title": "Compare Q-learning and SARSA on a shared environment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-240",
+      "order": 6,
+      "title": "Multi-Step Returns and Eligibility Traces",
+      "cards": [
+        {
+          "id": "IC-3514",
+          "order": 1,
+          "title": "One-step targets propagate rewards slowly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3515",
+          "order": 2,
+          "title": "Accumulate rewards for n steps before bootstrapping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3516",
+          "order": 3,
+          "title": "Construct a multi-step return at a terminal boundary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3517",
+          "order": 4,
+          "title": "Longer returns trade bootstrap bias for sampling variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3518",
+          "order": 5,
+          "title": "Lambda-return averages multiple backup lengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3519",
+          "order": 6,
+          "title": "Eligibility traces mark recently visited states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3520",
+          "order": 7,
+          "title": "Accumulating traces versus replacing traces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3521",
+          "order": 8,
+          "title": "Decay trace strength over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3522",
+          "order": 9,
+          "title": "TD-lambda updates multiple previous estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3523",
+          "order": 10,
+          "title": "Forward-view and backward-view intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3524",
+          "order": 11,
+          "title": "Watkins Q-lambda handles exploratory actions differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3525",
+          "order": 12,
+          "title": "Compare credit propagation across trace settings",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
