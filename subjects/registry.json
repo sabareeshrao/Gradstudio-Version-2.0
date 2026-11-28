@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
+  "nextIds": {
+    "subject": 2,
+    "section": 16,
+    "chapter": 121,
+    "ideaCard": 1,
+    "simulation": 1
+  },
+  "subjects": [
+    {
+      "id": "SUB-1",
+      "domainId": "DOM-AI",
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "syllabus": "artificial-intelligence/machine-learning/syllabus.json"
+    }
+  ],
+  "reservedIds": {
+    "ideaCard": [],
+    "simulation": []
+  }
+}
