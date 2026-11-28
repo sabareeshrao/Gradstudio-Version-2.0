@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 31,
-    "section": 453,
+    "subject": 36,
+    "section": 556,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -275,6 +275,51 @@
       "slug": "ai-safety-security-and-alignment",
       "title": "AI Safety, Security and Alignment",
       "syllabus": "artificial-intelligence/ai-safety-security-and-alignment/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-31",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "python",
+      "title": "Python",
+      "syllabus": "non-artificial-intelligence/python/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-32",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "java",
+      "title": "Java",
+      "syllabus": "non-artificial-intelligence/java/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-33",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "javascript",
+      "title": "JavaScript",
+      "syllabus": "non-artificial-intelligence/javascript/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-34",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "typescript",
+      "title": "TypeScript",
+      "syllabus": "non-artificial-intelligence/typescript/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-35",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "c",
+      "title": "C",
+      "syllabus": "non-artificial-intelligence/c/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
