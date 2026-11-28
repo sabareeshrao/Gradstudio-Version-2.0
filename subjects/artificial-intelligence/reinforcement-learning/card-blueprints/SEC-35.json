@@ -1,0 +1,464 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-35",
+  "order": 8,
+  "title": "Advanced Reinforcement Learning Paradigms",
+  "chapters": [
+    {
+      "chapterId": "CH-259",
+      "order": 1,
+      "title": "Partial Observability and POMDPs",
+      "cards": [
+        {
+          "id": "IC-3741",
+          "order": 1,
+          "title": "An observation may hide the true environment state",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3742",
+          "order": 2,
+          "title": "Identical observations can require different actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3743",
+          "order": 3,
+          "title": "A POMDP separates latent dynamics from observation likelihoods",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3744",
+          "order": 4,
+          "title": "A belief state represents uncertainty about hidden states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3745",
+          "order": 5,
+          "title": "Bayesian filtering updates beliefs after actions and observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3746",
+          "order": 6,
+          "title": "A belief policy chooses actions from the updated distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3747",
+          "order": 7,
+          "title": "Observation histories provide additional evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3748",
+          "order": 8,
+          "title": "Recurrent policies summarize useful history",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3749",
+          "order": 9,
+          "title": "Frame stacking offers a finite-memory baseline",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3750",
+          "order": 10,
+          "title": "Actions can gather information instead of immediate reward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3751",
+          "order": 11,
+          "title": "Evaluate performance under different observation noise levels",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3752",
+          "order": 12,
+          "title": "Distinguish partial observability from ordinary stochasticity",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-260",
+      "order": 2,
+      "title": "Hierarchical Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3753",
+          "order": 1,
+          "title": "Long tasks may contain reusable subtasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3754",
+          "order": 2,
+          "title": "Temporal abstraction groups primitive actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3755",
+          "order": 3,
+          "title": "An option has initiation conditions, a policy and termination conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3756",
+          "order": 4,
+          "title": "Semi-Markov decision processes allow variable-duration actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3757",
+          "order": 5,
+          "title": "A high-level policy selects a skill",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3758",
+          "order": 6,
+          "title": "A low-level controller executes the chosen skill",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3759",
+          "order": 7,
+          "title": "Subgoal rewards support decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3760",
+          "order": 8,
+          "title": "Option-critic learns components of options",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3761",
+          "order": 9,
+          "title": "Skill discovery can operate without manually specified subtasks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3762",
+          "order": 10,
+          "title": "Poor subgoal boundaries can block useful behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3763",
+          "order": 11,
+          "title": "Compare hierarchical and flat agents on long-horizon tasks",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-261",
+      "order": 3,
+      "title": "Multi-Agent Reinforcement Learning",
+      "cards": [
+        {
+          "id": "IC-3764",
+          "order": 1,
+          "title": "Several learning agents share one environment",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3765",
+          "order": 2,
+          "title": "Joint actions determine transition outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3766",
+          "order": 3,
+          "title": "Cooperative rewards align team objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3767",
+          "order": 4,
+          "title": "Competitive rewards create opposing incentives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3768",
+          "order": 5,
+          "title": "Mixed settings combine shared and individual interests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3769",
+          "order": 6,
+          "title": "Other agents make the learning environment nonstationary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3770",
+          "order": 7,
+          "title": "Independent learners ignore changing teammate policies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3771",
+          "order": 8,
+          "title": "Centralized training can use joint information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3772",
+          "order": 9,
+          "title": "Decentralized execution limits each agent to available observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3773",
+          "order": 10,
+          "title": "Value decomposition assigns team-value structure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3774",
+          "order": 11,
+          "title": "Self-play generates improving opponents",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3775",
+          "order": 12,
+          "title": "Evaluate against held-out partners and opponents",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-262",
+      "order": 4,
+      "title": "Exploration Bonuses and Intrinsic Motivation",
+      "cards": [
+        {
+          "id": "IC-3776",
+          "order": 1,
+          "title": "Sparse external rewards leave many actions indistinguishable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3777",
+          "order": 2,
+          "title": "Count-based bonuses reward rarely visited states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3778",
+          "order": 3,
+          "title": "Pseudo-counts extend novelty to large observation spaces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3779",
+          "order": 4,
+          "title": "Prediction error can act as a curiosity signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3780",
+          "order": 5,
+          "title": "Unpredictable noise can trap prediction-error exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3781",
+          "order": 6,
+          "title": "Random network distillation measures unfamiliar observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3782",
+          "order": 7,
+          "title": "Learning-progress bonuses favor useful discoveries",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3783",
+          "order": 8,
+          "title": "Episodic novelty distinguishes within-episode revisits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3784",
+          "order": 9,
+          "title": "Combine intrinsic and extrinsic rewards with explicit scales",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3785",
+          "order": 10,
+          "title": "Disable or separate intrinsic objectives at evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3786",
+          "order": 11,
+          "title": "Compare coverage and downstream task success",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-263",
+      "order": 5,
+      "title": "Goal-Conditioned and Transfer RL",
+      "cards": [
+        {
+          "id": "IC-3787",
+          "order": 1,
+          "title": "One policy can act toward different desired goals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3788",
+          "order": 2,
+          "title": "Represent the goal as an additional policy input",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3789",
+          "order": 3,
+          "title": "Goal-conditioned values depend on state, action and goal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3790",
+          "order": 4,
+          "title": "Sparse success signals make goal learning difficult",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3791",
+          "order": 5,
+          "title": "Hindsight experience replay relabels achieved outcomes as goals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3792",
+          "order": 6,
+          "title": "Sample alternative goals from collected trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3793",
+          "order": 7,
+          "title": "Universal value functions share learning across goals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3794",
+          "order": 8,
+          "title": "Domain randomization varies simulator conditions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3795",
+          "order": 9,
+          "title": "Fine-tune policies when target dynamics differ",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3796",
+          "order": 10,
+          "title": "Successor features separate reusable dynamics from linear reward weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3797",
+          "order": 11,
+          "title": "Test transfer on goals and environments excluded from training",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-264",
+      "order": 6,
+      "title": "Risk-Sensitive and Constrained RL",
+      "cards": [
+        {
+          "id": "IC-3798",
+          "order": 1,
+          "title": "Maximizing mean return can hide severe downside outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3799",
+          "order": 2,
+          "title": "Return variance measures dispersion but not all risk",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3800",
+          "order": 3,
+          "title": "Lower-tail quantiles describe unfavorable returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3801",
+          "order": 4,
+          "title": "CVaR averages outcomes in a selected worst tail",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3802",
+          "order": 5,
+          "title": "Constrained MDPs represent reward and separate cost signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3803",
+          "order": 6,
+          "title": "Expected-cost constraints differ from per-trajectory guarantees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3804",
+          "order": 7,
+          "title": "Lagrangian methods trade reward against constraint violations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3805",
+          "order": 8,
+          "title": "Safety shields block actions violating known rules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3806",
+          "order": 9,
+          "title": "Uncertainty-aware abstention can defer risky decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3807",
+          "order": 10,
+          "title": "Stress-test constraints under distribution shift",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3808",
+          "order": 11,
+          "title": "Distinguish empirical safety from formal guarantees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3809",
+          "order": 12,
+          "title": "Report reward and violation rates separately",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
