@@ -1,0 +1,810 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-4",
+  "chapters": [
+    {
+      "chapterId": "CH-29",
+      "title": "Model Parameters and Hyperparameters",
+      "cards": [
+        {
+          "id": "IC-400",
+          "order": 1,
+          "title": "Learned weights versus externally chosen settings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-401",
+          "order": 2,
+          "title": "Intercepts and biases as parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-402",
+          "order": 3,
+          "title": "Parameter counts and model capacity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-403",
+          "order": 4,
+          "title": "Initial parameter values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-404",
+          "order": 5,
+          "title": "Hyperparameters define training choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-405",
+          "order": 6,
+          "title": "Examples of tunable settings across model families",
+          "status": "planned"
+        },
+        {
+          "id": "IC-406",
+          "order": 7,
+          "title": "Selecting settings without touching test data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-407",
+          "order": 8,
+          "title": "Record parameters and settings for reproducibility",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-30",
+      "title": "Objective Functions and Loss Functions",
+      "cards": [
+        {
+          "id": "IC-408",
+          "order": 1,
+          "title": "A prediction needs a measure of wrongness",
+          "status": "planned"
+        },
+        {
+          "id": "IC-409",
+          "order": 2,
+          "title": "Residuals as signed errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-410",
+          "order": 3,
+          "title": "Absolute error penalizes distance linearly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-411",
+          "order": 4,
+          "title": "Squared error magnifies large misses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-412",
+          "order": 5,
+          "title": "Mean squared error across examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-413",
+          "order": 6,
+          "title": "Huber loss blends quadratic and linear penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-414",
+          "order": 7,
+          "title": "Quantile loss values asymmetric errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-415",
+          "order": 8,
+          "title": "Binary cross entropy penalizes confident mistakes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-416",
+          "order": 9,
+          "title": "Categorical cross entropy for multiple classes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-417",
+          "order": 10,
+          "title": "Hinge loss encourages a margin",
+          "status": "planned"
+        },
+        {
+          "id": "IC-418",
+          "order": 11,
+          "title": "Log loss and negative likelihood",
+          "status": "planned"
+        },
+        {
+          "id": "IC-419",
+          "order": 12,
+          "title": "Ranking loss compares pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-420",
+          "order": 13,
+          "title": "Loss reduction across a batch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-421",
+          "order": 14,
+          "title": "Sample weighting changes the objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-422",
+          "order": 15,
+          "title": "Regularization adds a complexity cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-423",
+          "order": 16,
+          "title": "Differentiability guides optimizer choice",
+          "status": "planned"
+        },
+        {
+          "id": "IC-424",
+          "order": 17,
+          "title": "Surrogate losses versus business metrics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-425",
+          "order": 18,
+          "title": "Select a loss for the actual error cost",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-31",
+      "title": "Empirical Risk Minimization",
+      "cards": [
+        {
+          "id": "IC-426",
+          "order": 1,
+          "title": "From population risk to finite examples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-427",
+          "order": 2,
+          "title": "Unknown data-generating distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-428",
+          "order": 3,
+          "title": "Define expected loss mathematically",
+          "status": "planned"
+        },
+        {
+          "id": "IC-429",
+          "order": 4,
+          "title": "Estimate risk using sample averages",
+          "status": "planned"
+        },
+        {
+          "id": "IC-430",
+          "order": 5,
+          "title": "Empirical risk as a training objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-431",
+          "order": 6,
+          "title": "Function classes and candidate predictors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-432",
+          "order": 7,
+          "title": "The empirical minimizer",
+          "status": "planned"
+        },
+        {
+          "id": "IC-433",
+          "order": 8,
+          "title": "Why minimum training risk may mislead",
+          "status": "planned"
+        },
+        {
+          "id": "IC-434",
+          "order": 9,
+          "title": "Finite-sample estimation error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-435",
+          "order": 10,
+          "title": "Adding a regularized risk term",
+          "status": "planned"
+        },
+        {
+          "id": "IC-436",
+          "order": 11,
+          "title": "Validation as a separate risk estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-437",
+          "order": 12,
+          "title": "Compare empirical and unseen risk in a small dataset",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-32",
+      "title": "Gradient Descent",
+      "cards": [
+        {
+          "id": "IC-438",
+          "order": 1,
+          "title": "Searching a landscape of possible weights",
+          "status": "planned"
+        },
+        {
+          "id": "IC-439",
+          "order": 2,
+          "title": "Represent error as a function of one weight",
+          "status": "planned"
+        },
+        {
+          "id": "IC-440",
+          "order": 3,
+          "title": "Calculate a local slope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-441",
+          "order": 4,
+          "title": "Move against the slope",
+          "status": "planned"
+        },
+        {
+          "id": "IC-442",
+          "order": 5,
+          "title": "The update rule emerges",
+          "status": "planned"
+        },
+        {
+          "id": "IC-443",
+          "order": 6,
+          "title": "Step size controls displacement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-444",
+          "order": 7,
+          "title": "Repeat updates over iterations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-445",
+          "order": 8,
+          "title": "Plot the loss trajectory",
+          "status": "planned"
+        },
+        {
+          "id": "IC-446",
+          "order": 9,
+          "title": "A two-weight loss surface",
+          "status": "planned"
+        },
+        {
+          "id": "IC-447",
+          "order": 10,
+          "title": "Read contour lines",
+          "status": "planned"
+        },
+        {
+          "id": "IC-448",
+          "order": 11,
+          "title": "Gradient components update together",
+          "status": "planned"
+        },
+        {
+          "id": "IC-449",
+          "order": 12,
+          "title": "Starting points change trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-450",
+          "order": 13,
+          "title": "Large steps can overshoot",
+          "status": "planned"
+        },
+        {
+          "id": "IC-451",
+          "order": 14,
+          "title": "Small steps can stall",
+          "status": "planned"
+        },
+        {
+          "id": "IC-452",
+          "order": 15,
+          "title": "Gradient near a stationary point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-453",
+          "order": 16,
+          "title": "Convex quadratic convergence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-454",
+          "order": 17,
+          "title": "Nonconvex local minima",
+          "status": "planned"
+        },
+        {
+          "id": "IC-455",
+          "order": 18,
+          "title": "Saddle regions and plateaus",
+          "status": "planned"
+        },
+        {
+          "id": "IC-456",
+          "order": 19,
+          "title": "Feature scaling changes the landscape",
+          "status": "planned"
+        },
+        {
+          "id": "IC-457",
+          "order": 20,
+          "title": "Momentum as accumulated direction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-458",
+          "order": 21,
+          "title": "Compare momentum with plain descent",
+          "status": "planned"
+        },
+        {
+          "id": "IC-459",
+          "order": 22,
+          "title": "Numerically verify a gradient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-460",
+          "order": 23,
+          "title": "Implement one descent loop from scratch",
+          "status": "planned"
+        },
+        {
+          "id": "IC-461",
+          "order": 24,
+          "title": "Diagnose a failed optimization run",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-33",
+      "title": "Stochastic and Mini-Batch Gradient Descent",
+      "cards": [
+        {
+          "id": "IC-462",
+          "order": 1,
+          "title": "Full-data gradient computation costs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-463",
+          "order": 2,
+          "title": "A single example estimates a gradient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-464",
+          "order": 3,
+          "title": "Why individual estimates fluctuate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-465",
+          "order": 4,
+          "title": "Stochastic gradient update rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-466",
+          "order": 5,
+          "title": "Shuffle observations to avoid ordering bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-467",
+          "order": 6,
+          "title": "Mini-batches average noisy estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-468",
+          "order": 7,
+          "title": "Batch size controls noise and throughput",
+          "status": "planned"
+        },
+        {
+          "id": "IC-469",
+          "order": 8,
+          "title": "Epochs versus update steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-470",
+          "order": 9,
+          "title": "Remainder batches and sample coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-471",
+          "order": 10,
+          "title": "Unbiased gradient estimates under random sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-472",
+          "order": 11,
+          "title": "Gradient variance at different batch sizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-473",
+          "order": 12,
+          "title": "Learning-rate interaction with batch size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-474",
+          "order": 13,
+          "title": "Vectorized mini-batch computation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-475",
+          "order": 14,
+          "title": "Memory limits on batch size",
+          "status": "planned"
+        },
+        {
+          "id": "IC-476",
+          "order": 15,
+          "title": "Compare three optimization trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-477",
+          "order": 16,
+          "title": "Select batch strategy under a compute budget",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-34",
+      "title": "Learning Rate and Convergence",
+      "cards": [
+        {
+          "id": "IC-478",
+          "order": 1,
+          "title": "Learning rate as an update multiplier",
+          "status": "planned"
+        },
+        {
+          "id": "IC-479",
+          "order": 2,
+          "title": "Overshooting a minimum",
+          "status": "planned"
+        },
+        {
+          "id": "IC-480",
+          "order": 3,
+          "title": "Oscillating around a solution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-481",
+          "order": 4,
+          "title": "Slow progress with tiny steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-482",
+          "order": 5,
+          "title": "Read loss curves across learning rates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-483",
+          "order": 6,
+          "title": "Constant step sizes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-484",
+          "order": 7,
+          "title": "Step decay schedules",
+          "status": "planned"
+        },
+        {
+          "id": "IC-485",
+          "order": 8,
+          "title": "Exponential decay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-486",
+          "order": 9,
+          "title": "Warmup intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-487",
+          "order": 10,
+          "title": "Cosine annealing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-488",
+          "order": 11,
+          "title": "Adaptive per-parameter steps",
+          "status": "planned"
+        },
+        {
+          "id": "IC-489",
+          "order": 12,
+          "title": "Stopping criteria based on improvement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-490",
+          "order": 13,
+          "title": "Distinguish convergence from stagnation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-491",
+          "order": 14,
+          "title": "Tune schedules using a validation run",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-35",
+      "title": "Regularization",
+      "cards": [
+        {
+          "id": "IC-492",
+          "order": 1,
+          "title": "An accurate fit can be unnecessarily complicated",
+          "status": "planned"
+        },
+        {
+          "id": "IC-493",
+          "order": 2,
+          "title": "Large coefficients amplify sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-494",
+          "order": 3,
+          "title": "Penalize squared parameter magnitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-495",
+          "order": 4,
+          "title": "L2 shrinks weights smoothly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-496",
+          "order": 5,
+          "title": "Penalize absolute parameter magnitude",
+          "status": "planned"
+        },
+        {
+          "id": "IC-497",
+          "order": 6,
+          "title": "L1 encourages exact zeros",
+          "status": "planned"
+        },
+        {
+          "id": "IC-498",
+          "order": 7,
+          "title": "Elastic net blends penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-499",
+          "order": 8,
+          "title": "The constrained optimization perspective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-500",
+          "order": 9,
+          "title": "Penalty strength controls complexity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-501",
+          "order": 10,
+          "title": "Weight scaling affects penalties",
+          "status": "planned"
+        },
+        {
+          "id": "IC-502",
+          "order": 11,
+          "title": "Regularizing intercepts versus coefficients",
+          "status": "planned"
+        },
+        {
+          "id": "IC-503",
+          "order": 12,
+          "title": "Early stopping as implicit regularization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-504",
+          "order": 13,
+          "title": "Noise injection as a constraint",
+          "status": "planned"
+        },
+        {
+          "id": "IC-505",
+          "order": 14,
+          "title": "Data augmentation as inductive bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-506",
+          "order": 15,
+          "title": "Regularizing tree depth",
+          "status": "planned"
+        },
+        {
+          "id": "IC-507",
+          "order": 16,
+          "title": "Validation curves across penalty strengths",
+          "status": "planned"
+        },
+        {
+          "id": "IC-508",
+          "order": 17,
+          "title": "When regularization causes underfitting",
+          "status": "planned"
+        },
+        {
+          "id": "IC-509",
+          "order": 18,
+          "title": "Choose a penalty for sparsity or stability",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-36",
+      "title": "Bias–Variance Tradeoff",
+      "cards": [
+        {
+          "id": "IC-510",
+          "order": 1,
+          "title": "Prediction error across hypothetical training samples",
+          "status": "planned"
+        },
+        {
+          "id": "IC-511",
+          "order": 2,
+          "title": "Systematic error from restricted models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-512",
+          "order": 3,
+          "title": "Variance from sensitivity to sampled data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-513",
+          "order": 4,
+          "title": "Irreducible noise in targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-514",
+          "order": 5,
+          "title": "Expected squared-error decomposition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-515",
+          "order": 6,
+          "title": "Estimate bias using repeated fits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-516",
+          "order": 7,
+          "title": "Estimate variance across resampled fits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-517",
+          "order": 8,
+          "title": "Simple models and high bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-518",
+          "order": 9,
+          "title": "Flexible models and high variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-519",
+          "order": 10,
+          "title": "Complexity curves for training and validation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-520",
+          "order": 11,
+          "title": "Sample size changes variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-521",
+          "order": 12,
+          "title": "Regularization trades flexibility for stability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-522",
+          "order": 13,
+          "title": "Bagging reduces variance of unstable models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-523",
+          "order": 14,
+          "title": "Boosting can reduce systematic error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-524",
+          "order": 15,
+          "title": "Limits of the classical tradeoff picture",
+          "status": "planned"
+        },
+        {
+          "id": "IC-525",
+          "order": 16,
+          "title": "Diagnose which error source dominates",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
