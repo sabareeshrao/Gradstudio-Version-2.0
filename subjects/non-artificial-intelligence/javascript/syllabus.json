@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-33",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "javascript",
+  "title": "JavaScript",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-497",
+      "order": 1,
+      "title": "JavaScript Foundations and Execution Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-498",
+      "order": 2,
+      "title": "Variables, Types, Coercion and Equality",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-499",
+      "order": 3,
+      "title": "Operators, Expressions and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-500",
+      "order": 4,
+      "title": "Functions, Scope, Hoisting and Closures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-501",
+      "order": 5,
+      "title": "Objects, Arrays and Data Manipulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-502",
+      "order": 6,
+      "title": "Prototypes, Classes and Object Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-503",
+      "order": 7,
+      "title": "Strings, Numbers, Dates and Regular Expressions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-504",
+      "order": 8,
+      "title": "Iterators, Generators and Modern Syntax",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-505",
+      "order": 9,
+      "title": "Modules and Dependency Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-506",
+      "order": 10,
+      "title": "Errors, Exceptions and Defensive Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-507",
+      "order": 11,
+      "title": "Event Loop, Call Stack and Task Queues",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-508",
+      "order": 12,
+      "title": "Promises, Async-Await and Asynchronous Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-509",
+      "order": 13,
+      "title": "Browser DOM, Events and Rendering Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-510",
+      "order": 14,
+      "title": "Web APIs, Fetch and Network Requests",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-511",
+      "order": 15,
+      "title": "Storage, Workers and Browser Capabilities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-512",
+      "order": 16,
+      "title": "Node.js Runtime and Server-Side JavaScript Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-513",
+      "order": 17,
+      "title": "Tooling, Package Management and Build Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-514",
+      "order": 18,
+      "title": "Testing, Debugging and Performance Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-515",
+      "order": 19,
+      "title": "JavaScript Security and Reliable Application Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-516",
+      "order": 20,
+      "title": "End-to-End JavaScript Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
