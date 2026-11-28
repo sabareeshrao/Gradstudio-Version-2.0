@@ -1,0 +1,506 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-33",
+  "order": 6,
+  "title": "Policy Gradients and Actor–Critic Methods",
+  "chapters": [
+    {
+      "chapterId": "CH-247",
+      "order": 1,
+      "title": "Direct Policy Optimization",
+      "cards": [
+        {
+          "id": "IC-3597",
+          "order": 1,
+          "title": "A value function is not required to represent a policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3598",
+          "order": 2,
+          "title": "Parameterize a stochastic policy directly",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3599",
+          "order": 3,
+          "title": "Discrete policies output action probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3600",
+          "order": 4,
+          "title": "Continuous policies can output distribution parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3601",
+          "order": 5,
+          "title": "Define expected trajectory return as the objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3602",
+          "order": 6,
+          "title": "The environment dynamics need not be differentiable",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3603",
+          "order": 7,
+          "title": "The log-derivative trick differentiates action probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3604",
+          "order": 8,
+          "title": "Weight the policy score by observed return",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3605",
+          "order": 9,
+          "title": "Increase probability of actions associated with better outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3606",
+          "order": 10,
+          "title": "Policy gradient estimates can have high variance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3607",
+          "order": 11,
+          "title": "Compare direct policy search with greedy value-based control",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-248",
+      "order": 2,
+      "title": "REINFORCE",
+      "cards": [
+        {
+          "id": "IC-3608",
+          "order": 1,
+          "title": "Sample a complete trajectory from the current policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3609",
+          "order": 2,
+          "title": "Compute a reward-to-go for each sampled action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3610",
+          "order": 3,
+          "title": "Use log probabilities to build a Monte Carlo policy loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3611",
+          "order": 4,
+          "title": "Reward-to-go avoids crediting earlier rewards to later actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3612",
+          "order": 5,
+          "title": "Multiply each action log probability by its return estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3613",
+          "order": 6,
+          "title": "Apply gradient ascent or an equivalent negative loss",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3614",
+          "order": 7,
+          "title": "Average gradients across independent trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3615",
+          "order": 8,
+          "title": "Subtract an action-independent baseline without changing expected gradient",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3616",
+          "order": 9,
+          "title": "Normalize advantages cautiously across batches",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3617",
+          "order": 10,
+          "title": "Entropy bonuses encourage diverse action choices",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3618",
+          "order": 11,
+          "title": "Implement a minimal REINFORCE update",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3619",
+          "order": 12,
+          "title": "Inspect variance across independent training seeds",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-249",
+      "order": 3,
+      "title": "Actor–Critic",
+      "cards": [
+        {
+          "id": "IC-3620",
+          "order": 1,
+          "title": "An actor proposes actions and a critic evaluates consequences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3621",
+          "order": 2,
+          "title": "The critic approximates a state or action value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3622",
+          "order": 3,
+          "title": "Use TD errors as short-horizon advantage estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3623",
+          "order": 4,
+          "title": "Update the critic with a bootstrap target",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3624",
+          "order": 5,
+          "title": "Update the actor using critic-derived feedback",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3625",
+          "order": 6,
+          "title": "Detach critic targets where appropriate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3626",
+          "order": 7,
+          "title": "Separate actor and critic parameter groups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3627",
+          "order": 8,
+          "title": "Shared representations can couple the two losses",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3628",
+          "order": 9,
+          "title": "A poorly trained critic biases actor updates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3629",
+          "order": 10,
+          "title": "On-policy actor-critic learns from recent trajectories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3630",
+          "order": 11,
+          "title": "Off-policy actor-critic reuses historical data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3631",
+          "order": 12,
+          "title": "Trace one actor-critic training cycle",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-250",
+      "order": 4,
+      "title": "Advantage Estimation and A2C",
+      "cards": [
+        {
+          "id": "IC-3632",
+          "order": 1,
+          "title": "Relative action quality matters more than raw state value",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3633",
+          "order": 2,
+          "title": "Subtract the value baseline from observed returns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3634",
+          "order": 3,
+          "title": "Estimate advantages with one-step TD errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3635",
+          "order": 4,
+          "title": "Sum discounted TD errors to construct GAE",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3636",
+          "order": 5,
+          "title": "GAE lambda trades variance against bootstrap bias",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3637",
+          "order": 6,
+          "title": "Compute advantages backward over a rollout",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3638",
+          "order": 7,
+          "title": "Bootstrap at a time-limit truncation when valid",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3639",
+          "order": 8,
+          "title": "A2C collects synchronized rollouts across environments",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3640",
+          "order": 9,
+          "title": "Asynchronous workers motivate the A3C design",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3641",
+          "order": 10,
+          "title": "Normalize and batch advantages consistently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3642",
+          "order": 11,
+          "title": "Combine policy, value and entropy objectives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3643",
+          "order": 12,
+          "title": "Compare advantage estimates at different horizons",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-251",
+      "order": 5,
+      "title": "TRPO and Proximal Policy Optimization",
+      "cards": [
+        {
+          "id": "IC-3644",
+          "order": 1,
+          "title": "A large policy update can destroy previously useful behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3645",
+          "order": 2,
+          "title": "Measure policy change with KL divergence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3646",
+          "order": 3,
+          "title": "TRPO constrains updates to a trust region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3647",
+          "order": 4,
+          "title": "Importance ratios compare new and old action probabilities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3648",
+          "order": 5,
+          "title": "A surrogate objective reuses recent rollouts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3649",
+          "order": 6,
+          "title": "PPO clips ratios to discourage overly large changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3650",
+          "order": 7,
+          "title": "Positive and negative advantages affect clipping differently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3651",
+          "order": 8,
+          "title": "Collect rollouts under a frozen old policy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3652",
+          "order": 9,
+          "title": "Compute advantages and value targets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3653",
+          "order": 10,
+          "title": "Perform several mini-batch optimization epochs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3654",
+          "order": 11,
+          "title": "Monitor approximate KL and clipping fraction",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3655",
+          "order": 12,
+          "title": "Value loss and entropy regularization complement the actor objective",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3656",
+          "order": 13,
+          "title": "PPO clipping does not guarantee a strict trust region",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3657",
+          "order": 14,
+          "title": "Compare update stability across clipping and epoch settings",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-252",
+      "order": 6,
+      "title": "Continuous Control with DDPG, TD3 and SAC",
+      "cards": [
+        {
+          "id": "IC-3658",
+          "order": 1,
+          "title": "Continuous actions cannot be enumerated efficiently",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3659",
+          "order": 2,
+          "title": "A deterministic actor outputs a continuous action vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3660",
+          "order": 3,
+          "title": "A critic evaluates state-action pairs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3661",
+          "order": 4,
+          "title": "DDPG differentiates the critic with respect to actor actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3662",
+          "order": 5,
+          "title": "Exploration noise perturbs deterministic actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3663",
+          "order": 6,
+          "title": "Replay and target networks support off-policy training",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3664",
+          "order": 7,
+          "title": "TD3 uses twin critics to reduce overestimation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3665",
+          "order": 8,
+          "title": "Delayed actor updates allow critic refinement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3666",
+          "order": 9,
+          "title": "Target policy smoothing reduces sharp value errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3667",
+          "order": 10,
+          "title": "SAC maximizes return plus policy entropy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3668",
+          "order": 11,
+          "title": "A squashed Gaussian policy respects bounded actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3669",
+          "order": 12,
+          "title": "Reparameterization enables differentiable action sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3670",
+          "order": 13,
+          "title": "Entropy temperature controls exploration incentives",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3671",
+          "order": 14,
+          "title": "Automatic temperature tuning targets policy entropy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3672",
+          "order": 15,
+          "title": "Compare algorithms on sample efficiency and control stability",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
