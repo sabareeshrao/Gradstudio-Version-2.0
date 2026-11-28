@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 46,
-    "section": 762,
+    "subject": 56,
+    "section": 956,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -410,6 +410,96 @@
       "slug": "react",
       "title": "React",
       "syllabus": "non-artificial-intelligence/react/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-46",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "angular",
+      "title": "Angular",
+      "syllabus": "non-artificial-intelligence/angular/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-47",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "vuejs",
+      "title": "Vue.js",
+      "syllabus": "non-artificial-intelligence/vuejs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-48",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "nextjs",
+      "title": "Next.js",
+      "syllabus": "non-artificial-intelligence/nextjs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-49",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "nodejs",
+      "title": "Node.js",
+      "syllabus": "non-artificial-intelligence/nodejs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-50",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "spring-boot",
+      "title": "Spring Boot",
+      "syllabus": "non-artificial-intelligence/spring-boot/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-51",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "django",
+      "title": "Django",
+      "syllabus": "non-artificial-intelligence/django/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-52",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "fastapi",
+      "title": "FastAPI",
+      "syllabus": "non-artificial-intelligence/fastapi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-53",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "dotnet",
+      "title": ".NET",
+      "syllabus": "non-artificial-intelligence/dotnet/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-54",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "flutter",
+      "title": "Flutter",
+      "syllabus": "non-artificial-intelligence/flutter/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-55",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "aws",
+      "title": "AWS",
+      "syllabus": "non-artificial-intelligence/aws/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
