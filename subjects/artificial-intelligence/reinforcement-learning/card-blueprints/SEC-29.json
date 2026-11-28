@@ -1,0 +1,428 @@
+{
+  "subjectId": "SUB-3",
+  "sectionId": "SEC-29",
+  "order": 2,
+  "title": "Bandits and Decision Under Uncertainty",
+  "chapters": [
+    {
+      "chapterId": "CH-223",
+      "order": 1,
+      "title": "Multi-Armed Bandit Problem",
+      "cards": [
+        {
+          "id": "IC-3327",
+          "order": 1,
+          "title": "Remove state transitions to isolate action choice",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3328",
+          "order": 2,
+          "title": "Each arm has an unknown reward distribution",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3329",
+          "order": 3,
+          "title": "Repeated pulls produce noisy evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3330",
+          "order": 4,
+          "title": "Expected reward determines the best stationary arm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3331",
+          "order": 5,
+          "title": "Estimate an arm mean from observed rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3332",
+          "order": 6,
+          "title": "Distinguish realized reward from expected reward",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3333",
+          "order": 7,
+          "title": "Regret measures opportunity cost",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3334",
+          "order": 8,
+          "title": "Cumulative regret grows over rounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3335",
+          "order": 9,
+          "title": "Simulate a stationary bandit with several arms",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3336",
+          "order": 10,
+          "title": "Why bandits are simpler than sequential RL",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-224",
+      "order": 2,
+      "title": "Greedy and Epsilon-Greedy Bandits",
+      "cards": [
+        {
+          "id": "IC-3337",
+          "order": 1,
+          "title": "Initialize action-value estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3338",
+          "order": 2,
+          "title": "Choose the arm with the largest estimate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3339",
+          "order": 3,
+          "title": "A lucky early reward can bias greedy behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3340",
+          "order": 4,
+          "title": "Explore with fixed probability epsilon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3341",
+          "order": 5,
+          "title": "Update an estimate using an incremental sample mean",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3342",
+          "order": 6,
+          "title": "A constant step size emphasizes recent evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3343",
+          "order": 7,
+          "title": "Optimistic initialization encourages initial coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3344",
+          "order": 8,
+          "title": "Compare fixed and decaying epsilon",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3345",
+          "order": 9,
+          "title": "Plot cumulative reward and regret over independent trials",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3346",
+          "order": 10,
+          "title": "Choose a baseline exploration policy",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-225",
+      "order": 3,
+      "title": "Upper Confidence Bound",
+      "cards": [
+        {
+          "id": "IC-3347",
+          "order": 1,
+          "title": "An estimate needs a measure of uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3348",
+          "order": 2,
+          "title": "Rarely sampled arms deserve wider confidence bounds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3349",
+          "order": 3,
+          "title": "An exploration bonus increases uncertain-arm scores",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3350",
+          "order": 4,
+          "title": "Construct the UCB action-selection rule",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3351",
+          "order": 5,
+          "title": "Sample each arm before applying the bound",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3352",
+          "order": 6,
+          "title": "Confidence bonus shrinks with pull count",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3353",
+          "order": 7,
+          "title": "Time-dependent bonuses maintain exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3354",
+          "order": 8,
+          "title": "Compare UCB with epsilon-greedy on stationary rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3355",
+          "order": 9,
+          "title": "Recognize assumptions behind regret guarantees",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3356",
+          "order": 10,
+          "title": "Modify confidence estimates for changing rewards",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-226",
+      "order": 4,
+      "title": "Thompson Sampling",
+      "cards": [
+        {
+          "id": "IC-3357",
+          "order": 1,
+          "title": "Represent uncertainty as a probability distribution over arm quality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3358",
+          "order": 2,
+          "title": "Choose a Beta prior for a Bernoulli arm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3359",
+          "order": 3,
+          "title": "Update posterior counts after a success or failure",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3360",
+          "order": 4,
+          "title": "Sample a plausible reward rate per arm",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3361",
+          "order": 5,
+          "title": "Choose the arm with the largest sampled rate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3362",
+          "order": 6,
+          "title": "Posterior uncertainty naturally induces exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3363",
+          "order": 7,
+          "title": "Visualize posterior concentration over repeated pulls",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3364",
+          "order": 8,
+          "title": "Compare Bayesian sampling with optimism-based selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3365",
+          "order": 9,
+          "title": "Prior choice matters when evidence is limited",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3366",
+          "order": 10,
+          "title": "Extend the idea to non-Bernoulli reward models",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-227",
+      "order": 5,
+      "title": "Contextual Bandits",
+      "cards": [
+        {
+          "id": "IC-3367",
+          "order": 1,
+          "title": "An action may be better for one context than another",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3368",
+          "order": 2,
+          "title": "Represent context as a feature vector",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3369",
+          "order": 3,
+          "title": "Observe context before selecting an action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3370",
+          "order": 4,
+          "title": "Estimate conditional reward for each action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3371",
+          "order": 5,
+          "title": "A linear reward model shares evidence across contexts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3372",
+          "order": 6,
+          "title": "LinUCB adds context-dependent uncertainty",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3373",
+          "order": 7,
+          "title": "Contextual Thompson sampling draws model parameters",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3374",
+          "order": 8,
+          "title": "Log action propensities during data collection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3375",
+          "order": 9,
+          "title": "Inverse propensity weighting evaluates logged decisions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3376",
+          "order": 10,
+          "title": "Doubly robust estimation combines reward and propensity models",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3377",
+          "order": 11,
+          "title": "Recognize missing support in historical action logs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3378",
+          "order": 12,
+          "title": "Distinguish contextual bandits from full RL",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-228",
+      "order": 6,
+      "title": "Nonstationary Bandits and Evaluation",
+      "cards": [
+        {
+          "id": "IC-3379",
+          "order": 1,
+          "title": "Arm reward distributions can change over time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3380",
+          "order": 2,
+          "title": "Sample averages retain outdated observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3381",
+          "order": 3,
+          "title": "Constant-step updates emphasize recent rewards",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3382",
+          "order": 4,
+          "title": "Sliding windows forget older evidence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3383",
+          "order": 5,
+          "title": "Discounted counts adapt confidence estimates",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3384",
+          "order": 6,
+          "title": "Change-point detection can trigger renewed exploration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3385",
+          "order": 7,
+          "title": "Track dynamic rather than fixed-arm regret",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3386",
+          "order": 8,
+          "title": "Separate exploration cost from adaptation delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3387",
+          "order": 9,
+          "title": "Simulate abrupt and gradual reward shifts",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3388",
+          "order": 10,
+          "title": "Compare algorithms across matched random seeds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-3389",
+          "order": 11,
+          "title": "Evaluate delayed feedback and limited observation cases",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
