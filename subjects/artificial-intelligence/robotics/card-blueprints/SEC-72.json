@@ -1,0 +1,403 @@
+{
+  "subjectId": "SUB-7",
+  "sectionId": "SEC-72",
+  "order": 3,
+  "title": "Robot Dynamics and Feedback Control",
+  "chapters": [
+    {
+      "chapterId": "CH-468",
+      "order": 1,
+      "title": "Robot Dynamics and Forces",
+      "cards": [
+        {
+          "id": "IC-6188",
+          "order": 1,
+          "title": "Kinematics describes motion without explaining its causes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6189",
+          "order": 2,
+          "title": "Mass and inertia resist changes in motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6190",
+          "order": 3,
+          "title": "Forces and torques produce linear and angular acceleration",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6191",
+          "order": 4,
+          "title": "Gravity generates configuration-dependent joint loads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6192",
+          "order": 5,
+          "title": "Kinetic energy depends on configuration and joint velocities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6193",
+          "order": 6,
+          "title": "Potential energy describes conservative loads",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6194",
+          "order": 7,
+          "title": "Lagrangian mechanics derives equations from energy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6195",
+          "order": 8,
+          "title": "A mass matrix couples joint accelerations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6196",
+          "order": 9,
+          "title": "Coriolis and centrifugal terms depend on motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6197",
+          "order": 10,
+          "title": "Friction and damping affect required actuator effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6198",
+          "order": 11,
+          "title": "External contact forces act through robot geometry",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6199",
+          "order": 12,
+          "title": "Compare simplified dynamics against measured or simulated motion",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-469",
+      "order": 2,
+      "title": "Feedback and Control-System Foundations",
+      "cards": [
+        {
+          "id": "IC-6200",
+          "order": 1,
+          "title": "Open-loop commands assume the plant behaves as expected",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6201",
+          "order": 2,
+          "title": "A sensor reports a measured output",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6202",
+          "order": 3,
+          "title": "A reference specifies desired behavior",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6203",
+          "order": 4,
+          "title": "Control error compares reference and measurement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6204",
+          "order": 5,
+          "title": "A controller maps error into an actuator command",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6205",
+          "order": 6,
+          "title": "A plant evolves according to physical dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6206",
+          "order": 7,
+          "title": "Disturbances change behavior despite identical commands",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6207",
+          "order": 8,
+          "title": "Feedback can reject selected disturbances",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6208",
+          "order": 9,
+          "title": "Sampling introduces discrete update intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6209",
+          "order": 10,
+          "title": "Delay reduces available feedback information",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6210",
+          "order": 11,
+          "title": "Stability differs from tracking accuracy",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6211",
+          "order": 12,
+          "title": "Inspect the closed-loop response to a reference change",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-470",
+      "order": 3,
+      "title": "PID Control",
+      "cards": [
+        {
+          "id": "IC-6212",
+          "order": 1,
+          "title": "Proportional action responds to current error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6213",
+          "order": 2,
+          "title": "Integral action accumulates persistent error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6214",
+          "order": 3,
+          "title": "Derivative action responds to changing error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6215",
+          "order": 4,
+          "title": "A proportional controller may leave steady-state error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6216",
+          "order": 5,
+          "title": "Integral windup occurs when commands saturate",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6217",
+          "order": 6,
+          "title": "Anti-windup limits harmful integral accumulation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6218",
+          "order": 7,
+          "title": "Measurement noise can amplify derivative action",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6219",
+          "order": 8,
+          "title": "Filter derivative estimates without excessive delay",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6220",
+          "order": 9,
+          "title": "Tune gains using a controlled low-risk simulation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6221",
+          "order": 10,
+          "title": "Compare overshoot, settling time and steady-state error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6222",
+          "order": 11,
+          "title": "Discrete PID depends on the sampling interval",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6223",
+          "order": 12,
+          "title": "Test performance under load and reference changes",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-471",
+      "order": 4,
+      "title": "State-Space and Model-Based Control",
+      "cards": [
+        {
+          "id": "IC-6224",
+          "order": 1,
+          "title": "A state vector summarizes the dynamic condition of a system",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6225",
+          "order": 2,
+          "title": "State equations describe how inputs affect future states",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6226",
+          "order": 3,
+          "title": "Output equations describe observable measurements",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6227",
+          "order": 4,
+          "title": "Linearization approximates nonlinear dynamics near an operating point",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6228",
+          "order": 5,
+          "title": "Controllability describes which states inputs can influence",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6229",
+          "order": 6,
+          "title": "Observability describes which states measurements can reveal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6230",
+          "order": 7,
+          "title": "State feedback combines estimates into control actions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6231",
+          "order": 8,
+          "title": "Pole placement shapes selected closed-loop dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6232",
+          "order": 9,
+          "title": "LQR trades state error against control effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6233",
+          "order": 10,
+          "title": "Feedforward control uses predicted required actuator effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6234",
+          "order": 11,
+          "title": "Computed-torque control compensates modeled robot dynamics",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6235",
+          "order": 12,
+          "title": "Model predictive control optimizes a constrained future trajectory",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-472",
+      "order": 5,
+      "title": "Trajectory Tracking and Contact Control",
+      "cards": [
+        {
+          "id": "IC-6236",
+          "order": 1,
+          "title": "A path specifies geometry while a trajectory specifies timing",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6237",
+          "order": 2,
+          "title": "Position control aims to follow a reference pose",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6238",
+          "order": 3,
+          "title": "Velocity control regulates rate of motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6239",
+          "order": 4,
+          "title": "Torque control regulates actuator effort",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6240",
+          "order": 5,
+          "title": "Force control adjusts motion to maintain desired interaction forces",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6241",
+          "order": 6,
+          "title": "Impedance control shapes the relationship between motion and force",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6242",
+          "order": 7,
+          "title": "Admittance control maps measured force into desired motion",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6243",
+          "order": 8,
+          "title": "Hybrid force-position control separates selected task directions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6244",
+          "order": 9,
+          "title": "Actuator saturation limits achievable tracking performance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6245",
+          "order": 10,
+          "title": "Compliant contact reduces sensitivity to small geometry errors",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6246",
+          "order": 11,
+          "title": "Monitor contact force and abort unsafe interactions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-6247",
+          "order": 12,
+          "title": "Evaluate tracking and contact stability using bounded simulated tests",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
