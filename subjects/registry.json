@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 61,
-    "section": 1068,
+    "subject": 66,
+    "section": 1161,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -545,6 +545,51 @@
       "slug": "terraform",
       "title": "Terraform",
       "syllabus": "non-artificial-intelligence/terraform/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-61",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "jenkins",
+      "title": "Jenkins",
+      "syllabus": "non-artificial-intelligence/jenkins/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-62",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "github-actions",
+      "title": "GitHub Actions",
+      "syllabus": "non-artificial-intelligence/github-actions/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-63",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "ansible",
+      "title": "Ansible",
+      "syllabus": "non-artificial-intelligence/ansible/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-64",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "linux",
+      "title": "Linux",
+      "syllabus": "non-artificial-intelligence/linux/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-65",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "bash",
+      "title": "Bash",
+      "syllabus": "non-artificial-intelligence/bash/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
