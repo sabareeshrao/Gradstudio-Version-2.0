@@ -1,0 +1,870 @@
+{
+  "subjectId": "SUB-1",
+  "sectionId": "SEC-3",
+  "chapters": [
+    {
+      "chapterId": "CH-19",
+      "title": "Data Types and Dataset Structures",
+      "cards": [
+        {
+          "id": "IC-266",
+          "order": 1,
+          "title": "Rows as observations and columns as variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-267",
+          "order": 2,
+          "title": "Numeric continuous and discrete features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-268",
+          "order": 3,
+          "title": "Nominal versus ordinal categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-269",
+          "order": 4,
+          "title": "Dates and temporal variables",
+          "status": "planned"
+        },
+        {
+          "id": "IC-270",
+          "order": 5,
+          "title": "Text and unstructured inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-271",
+          "order": 6,
+          "title": "Target types and output shapes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-272",
+          "order": 7,
+          "title": "Tabular versus sequence data",
+          "status": "planned"
+        },
+        {
+          "id": "IC-273",
+          "order": 8,
+          "title": "Sparse versus dense representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-274",
+          "order": 9,
+          "title": "Primary keys and observation grain",
+          "status": "planned"
+        },
+        {
+          "id": "IC-275",
+          "order": 10,
+          "title": "Dataset schema and type validation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-20",
+      "title": "Data Collection and Sampling",
+      "cards": [
+        {
+          "id": "IC-276",
+          "order": 1,
+          "title": "Define the population of interest",
+          "status": "planned"
+        },
+        {
+          "id": "IC-277",
+          "order": 2,
+          "title": "Choose an observation unit",
+          "status": "planned"
+        },
+        {
+          "id": "IC-278",
+          "order": 3,
+          "title": "Instrument a measurable event",
+          "status": "planned"
+        },
+        {
+          "id": "IC-279",
+          "order": 4,
+          "title": "Design labels from observable outcomes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-280",
+          "order": 5,
+          "title": "Random sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-281",
+          "order": 6,
+          "title": "Stratified sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-282",
+          "order": 7,
+          "title": "Cluster sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-283",
+          "order": 8,
+          "title": "Systematic sampling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-284",
+          "order": 9,
+          "title": "Selection bias and nonresponse",
+          "status": "planned"
+        },
+        {
+          "id": "IC-285",
+          "order": 10,
+          "title": "Coverage gaps in data sources",
+          "status": "planned"
+        },
+        {
+          "id": "IC-286",
+          "order": 11,
+          "title": "Measurement error",
+          "status": "planned"
+        },
+        {
+          "id": "IC-287",
+          "order": 12,
+          "title": "Label noise and annotator disagreement",
+          "status": "planned"
+        },
+        {
+          "id": "IC-288",
+          "order": 13,
+          "title": "Consent and data minimization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-289",
+          "order": 14,
+          "title": "Document collection provenance",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-21",
+      "title": "Exploratory Data Analysis",
+      "cards": [
+        {
+          "id": "IC-290",
+          "order": 1,
+          "title": "Start with a data dictionary",
+          "status": "planned"
+        },
+        {
+          "id": "IC-291",
+          "order": 2,
+          "title": "Check dataset size and cardinality",
+          "status": "planned"
+        },
+        {
+          "id": "IC-292",
+          "order": 3,
+          "title": "Inspect random representative rows",
+          "status": "planned"
+        },
+        {
+          "id": "IC-293",
+          "order": 4,
+          "title": "Identify duplicate records",
+          "status": "planned"
+        },
+        {
+          "id": "IC-294",
+          "order": 5,
+          "title": "Summarize numeric columns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-295",
+          "order": 6,
+          "title": "Inspect category frequencies",
+          "status": "planned"
+        },
+        {
+          "id": "IC-296",
+          "order": 7,
+          "title": "Inspect missingness patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-297",
+          "order": 8,
+          "title": "Compare target distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-298",
+          "order": 9,
+          "title": "Examine pairwise correlations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-299",
+          "order": 10,
+          "title": "Explore conditional distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-300",
+          "order": 11,
+          "title": "Compare subgroups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-301",
+          "order": 12,
+          "title": "Identify temporal patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-302",
+          "order": 13,
+          "title": "Find unusual observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-303",
+          "order": 14,
+          "title": "Test suspected leakage signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-304",
+          "order": 15,
+          "title": "Separate exploratory hypotheses from confirmed findings",
+          "status": "planned"
+        },
+        {
+          "id": "IC-305",
+          "order": 16,
+          "title": "Turn exploration into preprocessing decisions",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-22",
+      "title": "Data Visualization",
+      "cards": [
+        {
+          "id": "IC-306",
+          "order": 1,
+          "title": "Choose an encoding for a variable type",
+          "status": "planned"
+        },
+        {
+          "id": "IC-307",
+          "order": 2,
+          "title": "Histograms reveal numeric distributions",
+          "status": "planned"
+        },
+        {
+          "id": "IC-308",
+          "order": 3,
+          "title": "Box plots summarize spread",
+          "status": "planned"
+        },
+        {
+          "id": "IC-309",
+          "order": 4,
+          "title": "Bar charts compare categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-310",
+          "order": 5,
+          "title": "Scatter plots reveal associations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-311",
+          "order": 6,
+          "title": "Line charts preserve time order",
+          "status": "planned"
+        },
+        {
+          "id": "IC-312",
+          "order": 7,
+          "title": "Heatmaps reveal matrix patterns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-313",
+          "order": 8,
+          "title": "Small multiples compare subgroups",
+          "status": "planned"
+        },
+        {
+          "id": "IC-314",
+          "order": 9,
+          "title": "Log axes reveal multiplicative variation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-315",
+          "order": 10,
+          "title": "Overplotting and transparency",
+          "status": "planned"
+        },
+        {
+          "id": "IC-316",
+          "order": 11,
+          "title": "Misleading scales and aggregation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-317",
+          "order": 12,
+          "title": "Visualize uncertainty alongside estimates",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-23",
+      "title": "Missing Values and Imputation",
+      "cards": [
+        {
+          "id": "IC-318",
+          "order": 1,
+          "title": "Missingness as an information signal",
+          "status": "planned"
+        },
+        {
+          "id": "IC-319",
+          "order": 2,
+          "title": "Missing completely at random",
+          "status": "planned"
+        },
+        {
+          "id": "IC-320",
+          "order": 3,
+          "title": "Missing at random",
+          "status": "planned"
+        },
+        {
+          "id": "IC-321",
+          "order": 4,
+          "title": "Missing not at random",
+          "status": "planned"
+        },
+        {
+          "id": "IC-322",
+          "order": 5,
+          "title": "Distinguish missing from zero",
+          "status": "planned"
+        },
+        {
+          "id": "IC-323",
+          "order": 6,
+          "title": "Drop rows only with justified coverage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-324",
+          "order": 7,
+          "title": "Mean imputation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-325",
+          "order": 8,
+          "title": "Median and mode imputation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-326",
+          "order": 9,
+          "title": "Group-based imputation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-327",
+          "order": 10,
+          "title": "Model-based imputation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-328",
+          "order": 11,
+          "title": "Missing indicators",
+          "status": "planned"
+        },
+        {
+          "id": "IC-329",
+          "order": 12,
+          "title": "Fit imputers only on training data",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-24",
+      "title": "Outlier Detection and Treatment",
+      "cards": [
+        {
+          "id": "IC-330",
+          "order": 1,
+          "title": "Outlier versus rare valid observation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-331",
+          "order": 2,
+          "title": "Measurement mistakes versus genuine extremes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-332",
+          "order": 3,
+          "title": "IQR fences",
+          "status": "planned"
+        },
+        {
+          "id": "IC-333",
+          "order": 4,
+          "title": "Z-score thresholds",
+          "status": "planned"
+        },
+        {
+          "id": "IC-334",
+          "order": 5,
+          "title": "Robust median absolute deviation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-335",
+          "order": 6,
+          "title": "Univariate versus multivariate outliers",
+          "status": "planned"
+        },
+        {
+          "id": "IC-336",
+          "order": 7,
+          "title": "Isolation in feature space",
+          "status": "planned"
+        },
+        {
+          "id": "IC-337",
+          "order": 8,
+          "title": "Visual inspection of extremes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-338",
+          "order": 9,
+          "title": "Domain constraints identify invalid values",
+          "status": "planned"
+        },
+        {
+          "id": "IC-339",
+          "order": 10,
+          "title": "Capping and winsorization",
+          "status": "planned"
+        },
+        {
+          "id": "IC-340",
+          "order": 11,
+          "title": "Robust estimators reduce sensitivity",
+          "status": "planned"
+        },
+        {
+          "id": "IC-341",
+          "order": 12,
+          "title": "Evaluate treatment without discarding valuable rare cases",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-25",
+      "title": "Categorical Data Encoding",
+      "cards": [
+        {
+          "id": "IC-342",
+          "order": 1,
+          "title": "Why models need numeric representations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-343",
+          "order": 2,
+          "title": "Ordinal encoding preserves rank",
+          "status": "planned"
+        },
+        {
+          "id": "IC-344",
+          "order": 3,
+          "title": "One-hot encoding separates categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-345",
+          "order": 4,
+          "title": "Reference levels and redundant columns",
+          "status": "planned"
+        },
+        {
+          "id": "IC-346",
+          "order": 5,
+          "title": "High-cardinality categories",
+          "status": "planned"
+        },
+        {
+          "id": "IC-347",
+          "order": 6,
+          "title": "Rare category grouping",
+          "status": "planned"
+        },
+        {
+          "id": "IC-348",
+          "order": 7,
+          "title": "Frequency encoding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-349",
+          "order": 8,
+          "title": "Target encoding intuition",
+          "status": "planned"
+        },
+        {
+          "id": "IC-350",
+          "order": 9,
+          "title": "Out-of-fold target encoding",
+          "status": "planned"
+        },
+        {
+          "id": "IC-351",
+          "order": 10,
+          "title": "Hashing categories into buckets",
+          "status": "planned"
+        },
+        {
+          "id": "IC-352",
+          "order": 11,
+          "title": "Unknown categories at inference",
+          "status": "planned"
+        },
+        {
+          "id": "IC-353",
+          "order": 12,
+          "title": "Choose encoding for the model family",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-26",
+      "title": "Normalization and Standardization",
+      "cards": [
+        {
+          "id": "IC-354",
+          "order": 1,
+          "title": "Scale disparities change distance",
+          "status": "planned"
+        },
+        {
+          "id": "IC-355",
+          "order": 2,
+          "title": "Min-max scaling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-356",
+          "order": 3,
+          "title": "Standardization using mean and deviation",
+          "status": "planned"
+        },
+        {
+          "id": "IC-357",
+          "order": 4,
+          "title": "Robust scaling with quantiles",
+          "status": "planned"
+        },
+        {
+          "id": "IC-358",
+          "order": 5,
+          "title": "Unit-norm scaling",
+          "status": "planned"
+        },
+        {
+          "id": "IC-359",
+          "order": 6,
+          "title": "Log transforms for skew",
+          "status": "planned"
+        },
+        {
+          "id": "IC-360",
+          "order": 7,
+          "title": "Power transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-361",
+          "order": 8,
+          "title": "Scaling sparse matrices safely",
+          "status": "planned"
+        },
+        {
+          "id": "IC-362",
+          "order": 9,
+          "title": "Algorithms sensitive to feature scale",
+          "status": "planned"
+        },
+        {
+          "id": "IC-363",
+          "order": 10,
+          "title": "Tree models and monotonic transformations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-364",
+          "order": 11,
+          "title": "Fit scaling on training data only",
+          "status": "planned"
+        },
+        {
+          "id": "IC-365",
+          "order": 12,
+          "title": "Invert scaling for interpretation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-27",
+      "title": "Feature Engineering",
+      "cards": [
+        {
+          "id": "IC-366",
+          "order": 1,
+          "title": "Transform observations into useful signals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-367",
+          "order": 2,
+          "title": "Domain knowledge suggests candidate features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-368",
+          "order": 3,
+          "title": "Ratios expose relative quantities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-369",
+          "order": 4,
+          "title": "Differences capture changes",
+          "status": "planned"
+        },
+        {
+          "id": "IC-370",
+          "order": 5,
+          "title": "Interactions express combined effects",
+          "status": "planned"
+        },
+        {
+          "id": "IC-371",
+          "order": 6,
+          "title": "Polynomial features create curvature",
+          "status": "planned"
+        },
+        {
+          "id": "IC-372",
+          "order": 7,
+          "title": "Binning creates intervals",
+          "status": "planned"
+        },
+        {
+          "id": "IC-373",
+          "order": 8,
+          "title": "Cyclical encoding for periodic time",
+          "status": "planned"
+        },
+        {
+          "id": "IC-374",
+          "order": 9,
+          "title": "Date components and calendar features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-375",
+          "order": 10,
+          "title": "Lagged observations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-376",
+          "order": 11,
+          "title": "Rolling aggregates without future leakage",
+          "status": "planned"
+        },
+        {
+          "id": "IC-377",
+          "order": 12,
+          "title": "Aggregating event histories to entities",
+          "status": "planned"
+        },
+        {
+          "id": "IC-378",
+          "order": 13,
+          "title": "Text count and frequency features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-379",
+          "order": 14,
+          "title": "Image descriptors as features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-380",
+          "order": 15,
+          "title": "Geographic distance features",
+          "status": "planned"
+        },
+        {
+          "id": "IC-381",
+          "order": 16,
+          "title": "Missingness as a feature",
+          "status": "planned"
+        },
+        {
+          "id": "IC-382",
+          "order": 17,
+          "title": "Feature freshness and availability",
+          "status": "planned"
+        },
+        {
+          "id": "IC-383",
+          "order": 18,
+          "title": "Ablation tests verify feature utility",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "chapterId": "CH-28",
+      "title": "Feature Selection",
+      "cards": [
+        {
+          "id": "IC-384",
+          "order": 1,
+          "title": "Why fewer features may generalize better",
+          "status": "planned"
+        },
+        {
+          "id": "IC-385",
+          "order": 2,
+          "title": "Redundant versus irrelevant inputs",
+          "status": "planned"
+        },
+        {
+          "id": "IC-386",
+          "order": 3,
+          "title": "Variance threshold screening",
+          "status": "planned"
+        },
+        {
+          "id": "IC-387",
+          "order": 4,
+          "title": "Correlation-based redundancy checks",
+          "status": "planned"
+        },
+        {
+          "id": "IC-388",
+          "order": 5,
+          "title": "Mutual information scoring",
+          "status": "planned"
+        },
+        {
+          "id": "IC-389",
+          "order": 6,
+          "title": "Univariate statistical tests",
+          "status": "planned"
+        },
+        {
+          "id": "IC-390",
+          "order": 7,
+          "title": "Filter method limitations",
+          "status": "planned"
+        },
+        {
+          "id": "IC-391",
+          "order": 8,
+          "title": "Forward feature selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-392",
+          "order": 9,
+          "title": "Backward elimination",
+          "status": "planned"
+        },
+        {
+          "id": "IC-393",
+          "order": 10,
+          "title": "Recursive feature elimination",
+          "status": "planned"
+        },
+        {
+          "id": "IC-394",
+          "order": 11,
+          "title": "Embedded L1 selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-395",
+          "order": 12,
+          "title": "Tree-based feature ranking",
+          "status": "planned"
+        },
+        {
+          "id": "IC-396",
+          "order": 13,
+          "title": "Permutation-based feature screening",
+          "status": "planned"
+        },
+        {
+          "id": "IC-397",
+          "order": 14,
+          "title": "Stability across data splits",
+          "status": "planned"
+        },
+        {
+          "id": "IC-398",
+          "order": 15,
+          "title": "Nested validation for selection",
+          "status": "planned"
+        },
+        {
+          "id": "IC-399",
+          "order": 16,
+          "title": "Trade off accuracy, cost and interpretability",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}
