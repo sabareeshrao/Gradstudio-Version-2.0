@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (6)
+## Approved subject themes (7)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | Computer Architecture | **Sage** | Technical illustration | Sage/olive ground, dark forest ink, muted gold and terracotta, flat technical components. | [Source](../subjects/non-artificial-intelligence/computer-architecture/thumbnails/domain-cover.svg) |
 | Data Structures and Algorithms | **Bauhaus** | Technical design | Warm paper, charcoal typography, muted primary red, blue and yellow geometric forms. | [Source](../subjects/non-artificial-intelligence/data-structures-and-algorithms/thumbnails/domain-cover.svg) |
 | Distributed Systems | **Architectural Isometric** | Spatial infrastructure design | Pale architectural paper, muted teal and slate-blue, isometric infrastructure platforms, layered compute nodes and communication paths. | [Source](../subjects/non-artificial-intelligence/distributed-systems/thumbnails/domain-cover.svg) |
+| Databases | **Terracotta Press** | Sculptural storage | Modernist editorial typography, ivory background (#ECEBE0), flat terracotta top (#B56744) and red-brown cylinder body (#91432B); preserve the approved reference palette and use original section-specific data illustrations. | [Source](../subjects/non-artificial-intelligence/databases/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -26,4 +27,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Six approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** Seven approved title-card themes. Section thumbnails are not created or marked published by this registry.
