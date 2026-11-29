@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (23)
+## A. Published main domain title cards (24)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | Edge AI | Embedded Inference Microarchitecture | Porcelain and copper circuitry, embedded accelerator, sensor signal and INT8 weights | [Source](../subjects/artificial-intelligence/edge-ai/thumbnails/domain-cover.svg) |
 | CUDA Programming | Copperplate Parallel Execution | Graphite and copper execution grid, thread blocks, 32-thread warp and shared memory | [Source](../subjects/artificial-intelligence/cuda-programming/thumbnails/domain-cover.svg) |
 | PyTorch | Bauhaus Tensor Mechanics | Warm off-white, primary red/blue/yellow, bold black typography, stacked tensors and computational graph; no side margin; approved PyTorch mark | [Source](../subjects/artificial-intelligence/pytorch/thumbnails/domain-cover.svg) |
+| TensorFlow | Swiss Modular Dataflow | Asymmetric Swiss typography, open ivory field, orange and charcoal computational graph | [Source](../subjects/artificial-intelligence/tensorflow/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -67,9 +68,9 @@ Multimodal AI and Speech and Audio AI have both a published title card and a sec
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| TensorFlow | Swiss Modular Dataflow | Awaiting owner approval; chat preview only |
+| Hugging Face | Open Model Library — Editorial Collage | Awaiting owner approval; chat preview only |
 
-TensorFlow preview uses a light Swiss International Typographic Style composition with an asymmetric title column and a large orange-and-charcoal dataflow illustration on an open white field. No side bars, decorative dividers or redrawn brand logos. Do not publish it until approved; preserve the exact preview when approval arrives.
+Hugging Face preview uses a bright paper-like lemon, cobalt and charcoal editorial collage, a central model repository volume with branching model, dataset and application artifacts. No redrawn brand logo, black side margins or repeated split-panel layout. Do not publish it until approved; preserve the exact preview when approval arrives.
 
 ## Maintenance
 
