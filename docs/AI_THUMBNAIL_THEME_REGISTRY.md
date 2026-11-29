@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (20)
+## A. Published main domain title cards (21)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | Automated Planning and Scheduling | Temporal Constraint Architecture | State-space planning and resource scheduling | [Source](../subjects/artificial-intelligence/automated-planning-and-scheduling/thumbnails/domain-cover.svg) |
 | Probabilistic AI | Bayesian Probability Landscape | Bayesian distributions and probabilistic networks | [Source](../subjects/artificial-intelligence/probabilistic-ai/thumbnails/domain-cover.svg) |
 | Neuro-Symbolic AI | Neural–Symbolic Fusion Architecture | Lavender neural layers, jade symbolic inference, hybrid grounding interface | [Source](../subjects/artificial-intelligence/neuro-symbolic-ai/thumbnails/domain-cover.svg) |
+| Edge AI | Embedded Inference Microarchitecture | Porcelain and copper circuitry, embedded accelerator, sensor signal and INT8 weights | [Source](../subjects/artificial-intelligence/edge-ai/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -64,9 +65,9 @@ Multimodal AI and Speech and Audio AI have both a published title card and a sec
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| Edge AI | Embedded Inference Microarchitecture | Awaiting owner approval; chat preview only |
+| CUDA Programming | Copperplate Parallel Execution | Awaiting owner approval; chat preview only |
 
-Edge AI preview uses a light porcelain and copper-toned engineering palette, an isometric embedded accelerator board, local sensor input, quantized inference and device-level output. Do not publish it until approved; preserve the exact preview when approval arrives.
+CUDA Programming preview uses a light graphite-and-copper editorial palette, a grid of thread blocks, a highlighted warp, and a shared-memory tile. Do not publish it until approved; preserve the exact preview when approval arrives.
 
 ## Maintenance
 
