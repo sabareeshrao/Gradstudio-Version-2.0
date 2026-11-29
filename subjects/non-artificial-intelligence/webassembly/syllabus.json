@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-121",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "webassembly",
+  "title": "WebAssembly",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2228",
+      "order": 1,
+      "title": "WebAssembly Foundations and Portable Binary Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2229",
+      "order": 2,
+      "title": "Modules, Functions and the WebAssembly Text Format",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2230",
+      "order": 3,
+      "title": "Value Types, Instructions and Stack-Based Computation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2231",
+      "order": 4,
+      "title": "Linear Memory, Tables and Reference Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2232",
+      "order": 5,
+      "title": "Imports, Exports and Host Environment Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2233",
+      "order": 6,
+      "title": "Compilation from C, C++ and Rust",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2234",
+      "order": 7,
+      "title": "JavaScript Interoperability and Browser Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2235",
+      "order": 8,
+      "title": "Memory Management, Strings and Data Exchange",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2236",
+      "order": 9,
+      "title": "WASI and Standalone WebAssembly Runtimes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2237",
+      "order": 10,
+      "title": "Components, Interface Types and Cross-Language Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2238",
+      "order": 11,
+      "title": "SIMD, Threads and Parallel Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2239",
+      "order": 12,
+      "title": "Streaming Compilation and Module Loading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2240",
+      "order": 13,
+      "title": "Sandboxing, Capability Boundaries and Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2241",
+      "order": 14,
+      "title": "Debugging, Profiling and Performance Measurement",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2242",
+      "order": 15,
+      "title": "Build Toolchains, Packaging and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2243",
+      "order": 16,
+      "title": "Edge Computing and Server-Side WebAssembly",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2244",
+      "order": 17,
+      "title": "End-to-End WebAssembly Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
