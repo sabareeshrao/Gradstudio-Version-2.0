@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-98",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "web-accessibility",
+  "title": "Web Accessibility",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1804",
+      "order": 1,
+      "title": "Web Accessibility Foundations and Inclusive Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1805",
+      "order": 2,
+      "title": "Disability, Assistive Technologies and User Needs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1806",
+      "order": 3,
+      "title": "WCAG Principles and Conformance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1807",
+      "order": 4,
+      "title": "Semantic HTML and Accessible Document Structure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1808",
+      "order": 5,
+      "title": "Keyboard Navigation, Focus and Interaction Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1809",
+      "order": 6,
+      "title": "Accessible Names, Labels and ARIA",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1810",
+      "order": 7,
+      "title": "Accessible Forms, Validation and Error Messages",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1811",
+      "order": 8,
+      "title": "Color Contrast, Typography and Visual Perception",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1812",
+      "order": 9,
+      "title": "Images, Alternative Text and Complex Graphics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1813",
+      "order": 10,
+      "title": "Accessible Audio, Video and Captions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1814",
+      "order": 11,
+      "title": "Responsive Design, Zoom and Reflow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1815",
+      "order": 12,
+      "title": "Reduced Motion and Sensory Accessibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1816",
+      "order": 13,
+      "title": "Accessible Dialogs, Menus, Tabs and Dynamic Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1817",
+      "order": 14,
+      "title": "Screen Readers and Live Region Announcements",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1818",
+      "order": 15,
+      "title": "Accessibility in JavaScript Frameworks and Single-Page Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1819",
+      "order": 16,
+      "title": "Automated and Manual Accessibility Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1820",
+      "order": 17,
+      "title": "Accessibility Audits, Remediation and Development Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1821",
+      "order": 18,
+      "title": "End-to-End Accessible Web Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
