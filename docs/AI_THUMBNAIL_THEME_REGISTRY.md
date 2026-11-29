@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (27)
+## A. Published main domain title cards (28)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@
 | Hugging Face | Modernist Model Atlas | Ivory, muted blue and gold, layered repository core and orbiting model weights, datasets, tokenizers and inference | [Source](../subjects/artificial-intelligence/hugging-face/thumbnails/domain-cover.svg) |
 | LangChain | Transit Map of Language Workflows | Light metropolitan map, emerald application route, cobalt retrieval, coral tool execution and dashed state route | [Source](../subjects/artificial-intelligence/langchain/thumbnails/domain-cover.svg) |
 | Machine Learning | Bauhaus × Statistical Modernism | Exact registered section-gallery palette, bold Arial typography and regression, classification and clustering geometry | [Source](../subjects/artificial-intelligence/machine-learning/thumbnails/domain-cover.svg) |
+| Deep Learning | Chromatic Neural Field | Owner-approved title-only redesign; light cobalt, violet and vermilion multilayer network, input pixels, predictions and gradient propagation | [Source](../subjects/artificial-intelligence/deep-learning/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -65,15 +66,15 @@
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
 
-Machine Learning, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other eight entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Do not count section thumbnails as main title cards.
+Machine Learning, Deep Learning, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other seven entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Pending title-card preview (not published)
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| Deep Learning | Neo-Futurism × Architectural Isomorphism | Awaiting owner approval; chat preview only; existing section theme |
+| Reinforcement Learning | Isometric Decision Worlds | Awaiting owner approval; chat preview only; existing section theme |
 
-Deep Learning preview reuses the registered section gallery's titanium-blue architectural isomorphism, precise engineering grid, asymmetric Arial typography and layered neural architecture. The light titanium background and contrast-adjusted ink preserve the owner's light-theme requirement. No new theme has been selected. Do not publish until approved; preserve the exact preview when approval arrives.
+Reinforcement Learning preview adapts the existing Isometric Decision Worlds gallery to a light ivory and teal field with gold reward accents, Georgia typography, an isometric grid-world, policy trajectory and reward objective. Preserve the exact preview when approved; do not publish before approval.
 
 ## Maintenance
 
