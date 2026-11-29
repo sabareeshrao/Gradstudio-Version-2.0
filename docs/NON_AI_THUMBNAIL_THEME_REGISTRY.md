@@ -1,0 +1,28 @@
+# GradStudio non-AI thumbnail theme registry
+
+**Required reading before designing any non-AI subject title card or section thumbnail.** Each published main cover establishes its subject's default visual identity for subsequent section thumbnails. The committed SVG is the visual source of truth.
+
+- [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
+- [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
+
+## Approved subject themes (5)
+
+| Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
+| --- | --- | --- | --- | --- |
+| Computer Networking | **Porcelain** | Minimal architectural design | Porcelain white, sapphire linework, oversized editorial title, fine architectural curves and restrained shadows. | [Source](../subjects/non-artificial-intelligence/computer-networking/thumbnails/domain-cover.svg) |
+| Computer Hardware | **Modernist** | Geometric industrial design | Warm ivory, muted sage, terracotta and gold; bold geometry, grid and industrial component artwork. | [Source](../subjects/non-artificial-intelligence/computer-hardware/thumbnails/domain-cover.svg) |
+| Operating Systems | **Ultramarine** | Technical poster | Ultramarine ground, cream typography, muted gold and pale blue technical layers. | [Source](../subjects/non-artificial-intelligence/operating-systems/thumbnails/domain-cover.svg) |
+| Computer Architecture | **Sage** | Technical illustration | Sage/olive ground, dark forest ink, muted gold and terracotta, flat technical components. | [Source](../subjects/non-artificial-intelligence/computer-architecture/thumbnails/domain-cover.svg) |
+| Data Structures and Algorithms | **Bauhaus** | Technical design | Warm paper, charcoal typography, muted primary red, blue and yellow geometric forms. | [Source](../subjects/non-artificial-intelligence/data-structures-and-algorithms/thumbnails/domain-cover.svg) |
+
+## Section thumbnail authoring rules
+
+1. Identify the exact subject slug and read its syllabus for the requested sections.
+2. Consult this registry and inspect the actual linked approved main title SVG before selecting a theme. Use the registered palette, typography, geometry, visual language and spacing for that subject's section thumbnails unless the owner explicitly selects another theme. The design name alone is insufficient.
+3. Develop distinct, technically meaningful compositions for individual sections; do not duplicate the title card or reuse a diagram with only text changes. Preserve the subject's visual identity while adapting to the specific section.
+4. Use handcrafted static SVG, 16:9, clear margins, and non-overlapping typography and paths. No generated raster artwork. Inspect rendered artwork before claiming visual QA.
+5. Keep main title cards and section galleries separate. Do not create sections merely because a title card is approved. Publish only requested and approved work; preserve existing artwork and unrelated files.
+6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
+7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
+
+**Status:** Five approved title-card themes. Section thumbnails are not created or marked published by this registry.
