@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-81",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "computer-architecture",
+  "title": "Computer Architecture",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 22,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1467",
+      "order": 1,
+      "title": "Computer Architecture Foundations and the Stored-Program Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1468",
+      "order": 2,
+      "title": "Digital Logic, Boolean Algebra and Combinational Circuits",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1469",
+      "order": 3,
+      "title": "Sequential Logic, Registers and Finite State Machines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1470",
+      "order": 4,
+      "title": "Binary Representation, Arithmetic and Floating-Point Formats",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1471",
+      "order": 5,
+      "title": "Instruction Set Architecture and Machine Instructions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1472",
+      "order": 6,
+      "title": "Assembly Language, Addressing Modes and Instruction Encoding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1473",
+      "order": 7,
+      "title": "Datapaths, Control Units and Instruction Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1474",
+      "order": 8,
+      "title": "Single-Cycle, Multi-Cycle and Pipelined Processors",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1475",
+      "order": 9,
+      "title": "Pipeline Hazards, Forwarding and Branch Prediction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1476",
+      "order": 10,
+      "title": "Superscalar Execution, Out-of-Order Processing and Speculation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1477",
+      "order": 11,
+      "title": "Memory Hierarchy, Locality and Cache Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1478",
+      "order": 12,
+      "title": "Cache Policies, Coherence and Consistency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1479",
+      "order": 13,
+      "title": "Virtual Memory, Address Translation and TLBs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1480",
+      "order": 14,
+      "title": "Main Memory, DRAM and Memory Controllers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1481",
+      "order": 15,
+      "title": "Interrupts, Exceptions, Privilege and I/O Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1482",
+      "order": 16,
+      "title": "Bus Architecture, Interconnects and DMA",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1483",
+      "order": 17,
+      "title": "Multicore Processors, SIMD and Parallel Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1484",
+      "order": 18,
+      "title": "GPU and Specialized Accelerator Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1485",
+      "order": 19,
+      "title": "RISC, CISC, RISC-V and Architectural Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1486",
+      "order": 20,
+      "title": "Performance Metrics, Benchmarking and Power Efficiency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1487",
+      "order": 21,
+      "title": "Hardware-Software Interfaces and Architectural Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1488",
+      "order": 22,
+      "title": "End-to-End Computer Architecture Simulations and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
