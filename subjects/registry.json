@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 101,
-    "section": 1855,
+    "subject": 111,
+    "section": 2047,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -905,6 +905,96 @@
       "slug": "xml",
       "title": "XML",
       "syllabus": "non-artificial-intelligence/xml/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-101",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "json",
+      "title": "JSON",
+      "syllabus": "non-artificial-intelligence/json/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-102",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "data-science",
+      "title": "Data Science",
+      "syllabus": "non-artificial-intelligence/data-science/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-103",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "numpy",
+      "title": "NumPy",
+      "syllabus": "non-artificial-intelligence/numpy/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-104",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "pandas",
+      "title": "Pandas",
+      "syllabus": "non-artificial-intelligence/pandas/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-105",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "scipy",
+      "title": "SciPy",
+      "syllabus": "non-artificial-intelligence/scipy/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-106",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "matplotlib",
+      "title": "Matplotlib",
+      "syllabus": "non-artificial-intelligence/matplotlib/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-107",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "statistics",
+      "title": "Statistics",
+      "syllabus": "non-artificial-intelligence/statistics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-108",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "mathematics",
+      "title": "Mathematics",
+      "syllabus": "non-artificial-intelligence/mathematics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-109",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "microsoft-excel",
+      "title": "Microsoft Excel",
+      "syllabus": "non-artificial-intelligence/microsoft-excel/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-110",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "power-bi",
+      "title": "Power BI",
+      "syllabus": "non-artificial-intelligence/power-bi/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
