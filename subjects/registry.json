@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 81,
-    "section": 1467,
+    "subject": 91,
+    "section": 1684,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -725,6 +725,96 @@
       "slug": "operating-systems",
       "title": "Operating Systems",
       "syllabus": "non-artificial-intelligence/operating-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-81",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-architecture",
+      "title": "Computer Architecture",
+      "syllabus": "non-artificial-intelligence/computer-architecture/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-82",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-hardware",
+      "title": "Computer Hardware",
+      "syllabus": "non-artificial-intelligence/computer-hardware/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-83",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "distributed-systems",
+      "title": "Distributed Systems",
+      "syllabus": "non-artificial-intelligence/distributed-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-84",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "microservices",
+      "title": "Microservices",
+      "syllabus": "non-artificial-intelligence/microservices/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-85",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "api-engineering",
+      "title": "API Engineering",
+      "syllabus": "non-artificial-intelligence/api-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-86",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "cybersecurity",
+      "title": "Cybersecurity",
+      "syllabus": "non-artificial-intelligence/cybersecurity/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-87",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "software-testing",
+      "title": "Software Testing",
+      "syllabus": "non-artificial-intelligence/software-testing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-88",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "git-and-github",
+      "title": "Git & GitHub",
+      "syllabus": "non-artificial-intelligence/git-and-github/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-89",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "site-reliability-engineering",
+      "title": "Site Reliability Engineering (SRE)",
+      "syllabus": "non-artificial-intelligence/site-reliability-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-90",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "software-architecture",
+      "title": "Software Architecture",
+      "syllabus": "non-artificial-intelligence/software-architecture/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
