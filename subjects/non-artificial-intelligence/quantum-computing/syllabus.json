@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-125",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "quantum-computing",
+  "title": "Quantum Computing",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2302",
+      "order": 1,
+      "title": "Quantum Computing Foundations and Classical Computing Contrasts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2303",
+      "order": 2,
+      "title": "Complex Numbers, Linear Algebra and Quantum State Notation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2304",
+      "order": 3,
+      "title": "Qubits, Superposition and Bloch Sphere Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2305",
+      "order": 4,
+      "title": "Quantum Measurement and Probability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2306",
+      "order": 5,
+      "title": "Single-Qubit Gates and Unitary Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2307",
+      "order": 6,
+      "title": "Multi-Qubit Systems, Tensor Products and Entanglement",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2308",
+      "order": 7,
+      "title": "Controlled Gates and Quantum Circuit Construction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2309",
+      "order": 8,
+      "title": "Quantum Interference and Reversible Computation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2310",
+      "order": 9,
+      "title": "Quantum Teleportation and Information Protocols",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2311",
+      "order": 10,
+      "title": "Quantum Fourier Transform and Phase Estimation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2312",
+      "order": 11,
+      "title": "Grover Search and Quantum Amplitude Amplification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2313",
+      "order": 12,
+      "title": "Shor Algorithm and Factoring Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2314",
+      "order": 13,
+      "title": "Variational Quantum Algorithms and Hybrid Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2315",
+      "order": 14,
+      "title": "Quantum Noise, Decoherence and Error Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2316",
+      "order": 15,
+      "title": "Quantum Error Correction and Fault Tolerance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2317",
+      "order": 16,
+      "title": "Quantum Hardware Architectures and Physical Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2318",
+      "order": 17,
+      "title": "Quantum Programming Frameworks and Circuit Simulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2319",
+      "order": 18,
+      "title": "Resource Estimation, Benchmarking and Quantum Advantage",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2320",
+      "order": 19,
+      "title": "Quantum Cryptography and Post-Quantum Security Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2321",
+      "order": 20,
+      "title": "End-to-End Quantum Computing Simulations and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
