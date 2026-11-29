@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 121,
-    "section": 2228,
+    "subject": 131,
+    "section": 2422,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -1085,6 +1085,96 @@
       "slug": "cuda-programming",
       "title": "CUDA Programming",
       "syllabus": "artificial-intelligence/cuda-programming/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-121",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "webassembly",
+      "title": "WebAssembly",
+      "syllabus": "non-artificial-intelligence/webassembly/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-122",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "internet-of-things",
+      "title": "Internet of Things (IoT)",
+      "syllabus": "non-artificial-intelligence/internet-of-things/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-123",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "embedded-systems",
+      "title": "Embedded Systems",
+      "syllabus": "non-artificial-intelligence/embedded-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-124",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "blockchain",
+      "title": "Blockchain",
+      "syllabus": "non-artificial-intelligence/blockchain/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-125",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "quantum-computing",
+      "title": "Quantum Computing",
+      "syllabus": "non-artificial-intelligence/quantum-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-126",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "cryptography",
+      "title": "Cryptography",
+      "syllabus": "non-artificial-intelligence/cryptography/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-127",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "ui-ux-design",
+      "title": "UI/UX Design",
+      "syllabus": "non-artificial-intelligence/ui-ux-design/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-128",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "game-development",
+      "title": "Game Development",
+      "syllabus": "non-artificial-intelligence/game-development/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-129",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "parallel-computing",
+      "title": "Parallel Computing",
+      "syllabus": "non-artificial-intelligence/parallel-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-130",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "high-performance-computing",
+      "title": "High-Performance Computing (HPC)",
+      "syllabus": "non-artificial-intelligence/high-performance-computing/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
