@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-111",
+  "domainId": "DOM-NON-AI",
+  "category": "Business Intelligence and Productivity",
+  "slug": "google-sheets",
+  "title": "Google Sheets",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2047",
+      "order": 1,
+      "title": "Google Sheets Foundations and Collaborative Workbooks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2048",
+      "order": 2,
+      "title": "Cells, Ranges, Data Types and Formatting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2049",
+      "order": 3,
+      "title": "Formulas, Operators and Relative and Absolute References",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2050",
+      "order": 4,
+      "title": "Logical, Numeric, Text and Date Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2051",
+      "order": 5,
+      "title": "Lookup, Reference and Array Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2052",
+      "order": 6,
+      "title": "Sorting, Filtering and Data Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2053",
+      "order": 7,
+      "title": "QUERY, FILTER and Dynamic Data Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2054",
+      "order": 8,
+      "title": "Pivot Tables, Charts and Dashboard Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2055",
+      "order": 9,
+      "title": "Import Functions and External Data Sources",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2056",
+      "order": 10,
+      "title": "Data Cleaning and Cross-Sheet Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2057",
+      "order": 11,
+      "title": "Conditional Formatting and Interactive Reporting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2058",
+      "order": 12,
+      "title": "Sharing, Permissions and Protected Ranges",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2059",
+      "order": 13,
+      "title": "Google Apps Script and Spreadsheet Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2060",
+      "order": 14,
+      "title": "Triggers, Forms and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2061",
+      "order": 15,
+      "title": "Large Spreadsheet Performance and Error Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2062",
+      "order": 16,
+      "title": "End-to-End Collaborative Spreadsheet Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
