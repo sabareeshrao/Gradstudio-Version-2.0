@@ -1,0 +1,72 @@
+# GradStudio AI thumbnail theme registry
+
+**Read before designing any AI domain title card or section thumbnail.** This is the durable record of selected themes, not a list of interchangeable suggestions. Snapshot: 2026-11-29. Source of truth for approved artwork is the committed SVG or section gallery linked below.
+
+- [Published domain title-card catalog](../subjects/artificial-intelligence/title-cards/index.html) · [Live catalog](https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/artificial-intelligence/title-cards/)
+- [Original design reference catalog](../templates/subject-thumbnails/internet/index.html)
+
+## Theme selection rules
+
+1. Identify the exact domain slug and whether the request concerns the **main subject title card** or **section thumbnails**. These are separate deliverables.
+2. If a theme is registered for that deliverable, reuse its visual identity. Open the linked SVG/gallery and inspect actual typography, palette, geometry, stroke treatment, composition and spacing. The theme name alone is not sufficient.
+3. If only the other deliverable has a registered theme, use it as the visual identity starting point, adapting the composition to the new content and current user requirements. Existing dark galleries are historical references, not authorization to create new dark artwork; new artwork defaults to light unless the user explicitly chooses otherwise.
+4. For a domain with no registered theme, choose a distinct, subject-specific visual identity; show one main title-card preview in chat for approval. Do not randomly reuse another domain's theme, except when the user explicitly selects a reference (e.g., Multi-Agent Systems).
+5. Preserve original static SVG, 640 × 360 viewBox (16:9), readable titles, safe margins, deliberate composition, and technically meaningful, non-repetitive artwork. Do not let paths cross text or overlap unrelated objects. Inspect renderings before claiming visual QA. Do not replace approved artwork silently.
+6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
+7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
+
+## A. Published main domain title cards (19)
+
+| Domain | Selected visual identity | Design cue | Approved SVG |
+| --- | --- | --- | --- |
+| Multimodal AI | Prismatic Semantic Architecture | Prismatic semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/domain-cover.svg) |
+| Speech and Audio AI | Spectral Chromatography | Spectral/acoustic visual language | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/domain-cover.svg) |
+| AI Engineering | Precision Systems Cutaway | Engineering systems cutaway | [Source](../subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg) |
+| AI Infrastructure and Accelerated Computing | Parallel Compute Fabric | Parallel compute fabric | [Source](../subjects/artificial-intelligence/ai-infrastructure-and-accelerated-computing/thumbnails/domain-cover.svg) |
+| MLOps | Continuous Lifecycle Cartography | Lifecycle cartography | [Source](../subjects/artificial-intelligence/mlops/thumbnails/domain-cover.svg) |
+| LLMOps | Language Model Observability Atlas | Prompt registry, request traces and evaluation | [Source](../subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg) |
+| AI Safety, Security and Alignment | Assurance Boundary Architecture | Layered safety and security boundaries | [Source](../subjects/artificial-intelligence/ai-safety-security-and-alignment/thumbnails/domain-cover.svg) |
+| Explainable AI | Analytical Transparency & Attribution | Optical inspection and signed feature attribution | [Source](../subjects/artificial-intelligence/explainable-ai/thumbnails/domain-cover.svg) |
+| Artificial General Intelligence | Cognitive Convergence Atlas | Cognitive convergence and generalization | [Source](../subjects/artificial-intelligence/artificial-general-intelligence/thumbnails/domain-cover.svg) |
+| Embodied AI | Sensorimotor Spatial Architecture | Isometric physical agent and sensorimotor environment | [Source](../subjects/artificial-intelligence/embodied-ai/thumbnails/domain-cover.svg) |
+| Robotics | Mechanical Kinematics Blueprint | Mechanical arm and kinematics blueprint | [Source](../subjects/artificial-intelligence/robotics/thumbnails/domain-cover.svg) |
+| Multi-Agent Systems | Arctic Sapphire Glass | Sapphire glass gradient and distributed agent coordination | [Source](../subjects/artificial-intelligence/multi-agent-systems/thumbnails/domain-cover.svg) |
+| Computational Intelligence | Bio-Inspired Optimization Topography | Swarm topography, fuzzy reasoning and adaptive search | [Source](../subjects/artificial-intelligence/computational-intelligence/thumbnails/domain-cover.svg) |
+| Evolutionary Computing | Genetic Lineage & Adaptive Selection | Genetic lineage, crossover, mutation and selection | [Source](../subjects/artificial-intelligence/evolutionary-computing/thumbnails/domain-cover.svg) |
+| Fuzzy Logic | Chromatic Membership Geometry | Chromatic fuzzy membership functions | [Source](../subjects/artificial-intelligence/fuzzy-logic/thumbnails/domain-cover.svg) |
+| Expert Systems | Knowledge Inference Manuscript | Knowledge manuscript, inference engine and rule trace | [Source](../subjects/artificial-intelligence/expert-systems/thumbnails/domain-cover.svg) |
+| Knowledge Representation and Reasoning | Semantic Cartography & Logical Geometry | Semantic graph and formal inference | [Source](../subjects/artificial-intelligence/knowledge-representation-and-reasoning/thumbnails/domain-cover.svg) |
+| Automated Planning and Scheduling | Temporal Constraint Architecture | State-space planning and resource scheduling | [Source](../subjects/artificial-intelligence/automated-planning-and-scheduling/thumbnails/domain-cover.svg) |
+| Probabilistic AI | Bayesian Probability Landscape | Bayesian distributions and probabilistic networks | [Source](../subjects/artificial-intelligence/probabilistic-ai/thumbnails/domain-cover.svg) |
+
+**Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
+
+## B. Existing approved section-thumbnail galleries (11 domains, 160 thumbnails)
+
+| Domain | Selected section theme | Count | Visual cue | Gallery |
+| --- | --- | ---: | --- | --- |
+| Machine Learning | Bauhaus × Statistical Modernism | 15 | Geometric statistical editorial | [Source](../subjects/artificial-intelligence/machine-learning/thumbnails/index.html) |
+| Deep Learning | Neo-Futurism × Architectural Isomorphism | 12 | Spatial neural architecture | [Source](../subjects/artificial-intelligence/deep-learning/thumbnails/index.html) |
+| Natural Language Processing | Constructivism × Computational Editorial | 10 | Typographic computational composition | [Source](../subjects/artificial-intelligence/natural-language-processing/thumbnails/index.html) |
+| Large Language Models | Academic Luxury Editorial | 20 | Refined journal typography | [Source](../subjects/artificial-intelligence/large-language-models/thumbnails/index.html) |
+| Retrieval-Augmented Generation | Cinematic Knowledge Architecture | 19 | Knowledge retrieval and grounding | [Source](../subjects/artificial-intelligence/retrieval-augmented-generation/thumbnails/index.html) |
+| Agentic AI | Computational Infrastructure | 17 | Agent execution and infrastructure | [Source](../subjects/artificial-intelligence/agentic-ai/thumbnails/index.html) |
+| Computer Vision | Optical Semiconductor Design | 11 | Optical and numerical visual processing | [Source](../subjects/artificial-intelligence/computer-vision/thumbnails/index.html) |
+| Generative AI | Computational Alchemy | 17 | Generative transformation | [Source](../subjects/artificial-intelligence/generative-ai/thumbnails/index.html) |
+| Reinforcement Learning | Isometric Decision Worlds | 10 | Decision environments and feedback | [Source](../subjects/artificial-intelligence/reinforcement-learning/thumbnails/index.html) |
+| Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
+| Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
+
+Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other nine entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Do not count section thumbnails as main title cards.
+
+## C. Pending title-card preview (not published)
+
+| Domain | Proposed visual identity | Status |
+| --- | --- | --- |
+| Neuro-Symbolic AI | Neural–Symbolic Fusion Architecture | Awaiting owner approval; chat preview only |
+
+Neuro-Symbolic AI preview uses a light ivory/gray foundation, lavender neural components, jade symbolic components and a hybrid symbol-grounding interface. Do not recreate or publish it until approved; preserve the exact preview when approval arrives.
+
+## Maintenance
+
+Keep this registry updated on every subsequent theme selection/approval, with explicit status and actual source link. Prefer the registered visual identity over a new one when working on a previously covered domain. This document does not replace the lesson authoring standard or override user-selected visual styles.
