@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-96",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "svg",
+  "title": "SVG",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1770",
+      "order": 1,
+      "title": "SVG Foundations and the Vector Graphics Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1771",
+      "order": 2,
+      "title": "SVG Documents, Viewports and Coordinate Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1772",
+      "order": 3,
+      "title": "Basic Shapes, Lines and Polylines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1773",
+      "order": 4,
+      "title": "Paths, Bézier Curves and Arc Commands",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1774",
+      "order": 5,
+      "title": "Fill, Stroke, Colors and Opacity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1775",
+      "order": 6,
+      "title": "Transforms, Grouping and Nested Coordinate Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1776",
+      "order": 7,
+      "title": "Text, Typography and Text Along Paths",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1777",
+      "order": 8,
+      "title": "Gradients, Patterns and Reusable Definitions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1778",
+      "order": 9,
+      "title": "Clipping, Masking and Compositing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1779",
+      "order": 10,
+      "title": "Filters, Lighting and Visual Effects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1780",
+      "order": 11,
+      "title": "Symbols, Use Elements and Component Reuse",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1781",
+      "order": 12,
+      "title": "CSS Styling, Responsive SVG and Presentation Attributes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1782",
+      "order": 13,
+      "title": "Animation, Transitions and Interactive SVG",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1783",
+      "order": 14,
+      "title": "DOM Manipulation, Events and JavaScript Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1784",
+      "order": 15,
+      "title": "Accessibility, Optimization and Secure SVG Embedding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1785",
+      "order": 16,
+      "title": "Charts, Diagrams and Data Visualization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1786",
+      "order": 17,
+      "title": "End-to-End SVG Graphics Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
