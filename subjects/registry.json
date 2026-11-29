@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 111,
-    "section": 2047,
+    "subject": 121,
+    "section": 2228,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -995,6 +995,96 @@
       "slug": "power-bi",
       "title": "Power BI",
       "syllabus": "non-artificial-intelligence/power-bi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-111",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "google-sheets",
+      "title": "Google Sheets",
+      "syllabus": "non-artificial-intelligence/google-sheets/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-112",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "raspberry-pi",
+      "title": "Raspberry Pi",
+      "syllabus": "non-artificial-intelligence/raspberry-pi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-113",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "playwright",
+      "title": "Playwright",
+      "syllabus": "non-artificial-intelligence/playwright/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-114",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "pytorch",
+      "title": "PyTorch",
+      "syllabus": "artificial-intelligence/pytorch/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-115",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "tensorflow",
+      "title": "TensorFlow",
+      "syllabus": "artificial-intelligence/tensorflow/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-116",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "hugging-face",
+      "title": "Hugging Face",
+      "syllabus": "artificial-intelligence/hugging-face/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-117",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "langchain",
+      "title": "LangChain",
+      "syllabus": "artificial-intelligence/langchain/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-118",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "vector-databases",
+      "title": "Vector Databases",
+      "syllabus": "non-artificial-intelligence/vector-databases/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-119",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "graph-databases",
+      "title": "Graph Databases",
+      "syllabus": "non-artificial-intelligence/graph-databases/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-120",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "cuda-programming",
+      "title": "CUDA Programming",
+      "syllabus": "artificial-intelligence/cuda-programming/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
