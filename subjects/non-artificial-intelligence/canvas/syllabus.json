@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-97",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "canvas",
+  "title": "Canvas",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1787",
+      "order": 1,
+      "title": "HTML Canvas Foundations and Raster Rendering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1788",
+      "order": 2,
+      "title": "Canvas Element, Rendering Context and Pixel Coordinates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1789",
+      "order": 3,
+      "title": "Shapes, Paths, Lines and Curves",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1790",
+      "order": 4,
+      "title": "Colors, Gradients, Patterns and Stroke Styles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1791",
+      "order": 5,
+      "title": "Text Rendering and Typography",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1792",
+      "order": 6,
+      "title": "Transforms, Coordinate Systems and Drawing State",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1793",
+      "order": 7,
+      "title": "Image Loading, Drawing and Sprite Rendering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1794",
+      "order": 8,
+      "title": "Pixel Manipulation and Image Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1795",
+      "order": 9,
+      "title": "Clipping, Compositing and Transparency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1796",
+      "order": 10,
+      "title": "Animation Loops, Timing and Frame Updates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1797",
+      "order": 11,
+      "title": "Pointer Events, Hit Testing and Interactive Graphics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1798",
+      "order": 12,
+      "title": "Canvas-Based Charts and Data Visualization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1799",
+      "order": 13,
+      "title": "Game Loops, Collision Detection and Scene Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1800",
+      "order": 14,
+      "title": "High-DPI Rendering and Responsive Canvas",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1801",
+      "order": 15,
+      "title": "OffscreenCanvas, Workers and Rendering Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1802",
+      "order": 16,
+      "title": "Accessibility, Export and Security Considerations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1803",
+      "order": 17,
+      "title": "End-to-End Canvas Graphics Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}
