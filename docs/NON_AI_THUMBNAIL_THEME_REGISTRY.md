@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (8)
+## Approved subject themes (9)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | Distributed Systems | **Architectural Isometric** | Spatial infrastructure design | Pale architectural paper, muted teal and slate-blue, isometric infrastructure platforms, layered compute nodes and communication paths. | [Source](../subjects/non-artificial-intelligence/distributed-systems/thumbnails/domain-cover.svg) |
 | Databases | **Terracotta Press** | Sculptural storage | Modernist editorial typography, ivory background (#ECEBE0), flat terracotta top (#B56744) and red-brown cylinder body (#91432B); preserve the approved reference palette and use original section-specific data illustrations. | [Source](../subjects/non-artificial-intelligence/databases/thumbnails/domain-cover.svg) |
 | Cybersecurity | **Cyber Defense — Mission Control** | Security operations dashboard | Deep navy (#151925), slate panels (#1E2432), oversized pale typography (#E5E8EF), mint (#91CBB1) for normal activity and muted coral (#DC9A83) for suspicious activity; layered defense, threat monitoring and telemetry, with precise section-specific graphics. | [Source](../subjects/non-artificial-intelligence/cybersecurity/thumbnails/domain-cover.svg) |
+| Software Architecture | **Architectural Blueprint** | Layered software design | Deep blueprint blue (#15314F, #244A72), fine drafting grid and pale technical linework (#91B9D8), teal (#79B7B9), muted gold (#D2C59C), pale typography (#EDF2F6); exploded architectural layers and precise component/dependency diagrams. | [Source](../subjects/non-artificial-intelligence/software-architecture/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -28,4 +29,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Eight approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** Nine approved title-card themes. Section thumbnails are not created or marked published by this registry.
