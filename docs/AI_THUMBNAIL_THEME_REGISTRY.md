@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (19)
+## A. Published main domain title cards (20)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | Knowledge Representation and Reasoning | Semantic Cartography & Logical Geometry | Semantic graph and formal inference | [Source](../subjects/artificial-intelligence/knowledge-representation-and-reasoning/thumbnails/domain-cover.svg) |
 | Automated Planning and Scheduling | Temporal Constraint Architecture | State-space planning and resource scheduling | [Source](../subjects/artificial-intelligence/automated-planning-and-scheduling/thumbnails/domain-cover.svg) |
 | Probabilistic AI | Bayesian Probability Landscape | Bayesian distributions and probabilistic networks | [Source](../subjects/artificial-intelligence/probabilistic-ai/thumbnails/domain-cover.svg) |
+| Neuro-Symbolic AI | Neural–Symbolic Fusion Architecture | Lavender neural layers, jade symbolic inference, hybrid grounding interface | [Source](../subjects/artificial-intelligence/neuro-symbolic-ai/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -63,9 +64,9 @@ Multimodal AI and Speech and Audio AI have both a published title card and a sec
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| Neuro-Symbolic AI | Neural–Symbolic Fusion Architecture | Awaiting owner approval; chat preview only |
+| Edge AI | Embedded Inference Microarchitecture | Awaiting owner approval; chat preview only |
 
-Neuro-Symbolic AI preview uses a light ivory/gray foundation, lavender neural components, jade symbolic components and a hybrid symbol-grounding interface. Do not recreate or publish it until approved; preserve the exact preview when approval arrives.
+Edge AI preview uses a light porcelain and copper-toned engineering palette, an isometric embedded accelerator board, local sensor input, quantized inference and device-level output. Do not publish it until approved; preserve the exact preview when approval arrives.
 
 ## Maintenance
 
