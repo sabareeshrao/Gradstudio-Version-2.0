@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (25)
+## A. Published main domain title cards (26)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | PyTorch | Bauhaus Tensor Mechanics | Warm off-white, primary red/blue/yellow, bold black typography, stacked tensors and computational graph; no side margin; approved PyTorch mark | [Source](../subjects/artificial-intelligence/pytorch/thumbnails/domain-cover.svg) |
 | TensorFlow | Swiss Modular Dataflow | Asymmetric Swiss typography, open ivory field, orange and charcoal computational graph | [Source](../subjects/artificial-intelligence/tensorflow/thumbnails/domain-cover.svg) |
 | Hugging Face | Modernist Model Atlas | Ivory, muted blue and gold, layered repository core and orbiting model weights, datasets, tokenizers and inference | [Source](../subjects/artificial-intelligence/hugging-face/thumbnails/domain-cover.svg) |
+| LangChain | Transit Map of Language Workflows | Light metropolitan map, emerald application route, cobalt retrieval, coral tool execution and dashed state route | [Source](../subjects/artificial-intelligence/langchain/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -69,9 +70,9 @@ Multimodal AI and Speech and Audio AI have both a published title card and a sec
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| LangChain | Transit Map of Language Workflows | Awaiting owner approval; chat preview only |
+| Machine Learning | Bauhaus × Statistical Modernism | Awaiting owner approval; chat preview only; existing section theme |
 
-LangChain preview uses a light metropolitan transit-map visual identity: white field, charcoal typography, emerald main route, cobalt retrieval branch and coral tool branch, with distinct station glyphs and a graph-based orchestration composition. No redrawn logo, heavy side bars or repeated panel arrangement. Do not publish it until approved; preserve the exact preview when approval arrives.
+Machine Learning preview reuses the registered section gallery's exact palette (#ede6d5, #282d26, #d9b64b, #b84935, #315784), bold Arial typography and flat statistical geometry. The cover depicts classification, regression and clustering in a single new composition; do not publish it until approved. Preserve the exact preview when approval arrives.
 
 ## Maintenance
 
