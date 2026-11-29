@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 91,
-    "section": 1684,
+    "subject": 101,
+    "section": 1855,
     "chapter": 513,
     "ideaCard": 6690,
     "simulation": 1
@@ -815,6 +815,96 @@
       "slug": "software-architecture",
       "title": "Software Architecture",
       "syllabus": "non-artificial-intelligence/software-architecture/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-91",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "r",
+      "title": "R",
+      "syllabus": "non-artificial-intelligence/r/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-92",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "dart",
+      "title": "Dart",
+      "syllabus": "non-artificial-intelligence/dart/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-93",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "bootstrap",
+      "title": "Bootstrap",
+      "syllabus": "non-artificial-intelligence/bootstrap/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-94",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "sass",
+      "title": "Sass",
+      "syllabus": "non-artificial-intelligence/sass/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-95",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "jquery",
+      "title": "jQuery",
+      "syllabus": "non-artificial-intelligence/jquery/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-96",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "svg",
+      "title": "SVG",
+      "syllabus": "non-artificial-intelligence/svg/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-97",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "canvas",
+      "title": "Canvas",
+      "syllabus": "non-artificial-intelligence/canvas/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-98",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "web-accessibility",
+      "title": "Web Accessibility",
+      "syllabus": "non-artificial-intelligence/web-accessibility/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-99",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "sqlite",
+      "title": "SQLite",
+      "syllabus": "non-artificial-intelligence/sqlite/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-100",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "xml",
+      "title": "XML",
+      "syllabus": "non-artificial-intelligence/xml/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
