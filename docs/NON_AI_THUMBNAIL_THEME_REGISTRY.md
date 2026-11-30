@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (17)
+## Approved subject themes (18)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | Docker | **Bento** | Modular Cloud Architecture | Light gray (#F0F3F7), white and pale-blue panels, rounded modular layout, navy typography (#183D66), blue accents (#2496ED), and the approved classic Docker whale SVG logo; original section-specific image-layer, runtime, registry and workflow illustrations. | [Source](../subjects/non-artificial-intelligence/docker/thumbnails/domain-cover.svg) |
 | Kubernetes | **Cobalt Orchestration Atlas** | Cluster topology and technical atlas | Light porcelain-blue ground (#FAFBFE, #E5EBF7), navy typography (#203456), Kubernetes cobalt (#326CE5), muted teal health accents (#51A18B), original Kubernetes vector mark, fine drafting grid and precise topology paths; adapt control-plane, scheduling, pod, worker-node and reconciliation illustrations to each section. | [Source](../subjects/non-artificial-intelligence/kubernetes/thumbnails/domain-cover.svg) |
 | API Engineering | **Architectural Terracotta** | Sculptural infrastructure and isometric technical illustration | Warm ivory (#F6F4EA, #E1DECE), charcoal typography (#302E25), muted copper and terracotta (#C7A479, #95663F), sage (#A1AC92, #75886E), fine concentric construction lines, isometric stone platforms and client/gateway/resource architecture; adapt request/response, contracts, endpoints, integration and gateway illustrations to each section. | [Source](../subjects/non-artificial-intelligence/api-engineering/thumbnails/domain-cover.svg) |
+| Data Engineering | **Industrial Data Modernism** | Geometric data pipelines | Warm sage-white ground (#E5E8DE), deep forest typography (#253C33), muted sage (#748D7D, #A7BAAA), pale storage panels (#C8D0C1), ochre highlights (#BD893C), bold modernist typography and precise geometric data flows; adapt ingestion, transformation, batch and stream processing, storage and serving motifs to each section. | [Source](../subjects/non-artificial-intelligence/data-engineering/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -37,4 +38,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Seventeen approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** Eighteen approved title-card themes. Section thumbnails are not created or marked published by this registry.
