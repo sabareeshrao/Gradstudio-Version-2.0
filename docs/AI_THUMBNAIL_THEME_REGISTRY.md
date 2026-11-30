@@ -1,6 +1,6 @@
 # GradStudio AI thumbnail theme registry
 
-**Read before designing any AI domain title card or section thumbnail.** This is the durable record of selected themes, not a list of interchangeable suggestions. Snapshot: 2026-11-29. Source of truth for approved artwork is the committed SVG or section gallery linked below.
+**Read before designing any AI domain title card or section thumbnail.** This is the durable record of selected themes, not a list of interchangeable suggestions. Snapshot: 2026-11-30. Source of truth for approved artwork is the committed SVG or section gallery linked below.
 
 - [Published domain title-card catalog](../subjects/artificial-intelligence/title-cards/index.html) · [Live catalog](https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/artificial-intelligence/title-cards/)
 - [Original design reference catalog](../templates/subject-thumbnails/internet/index.html)
@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (34)
+## A. Published main domain title cards (35)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | Large Language Models | Academic Luxury Editorial | Warm paper, refined Georgia typography, muted journal palette; causal attention and illustrative next-token probabilities | [Source](../subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg) |
 | Generative AI | Computational Alchemy | Light ivory and teal edition; gold, violet and gemstone geometry, latent particle field and text/image/audio synthesis | [Source](../subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg) |
 | Retrieval-Augmented Generation | Cinematic Knowledge Architecture | Light mint and steel-blue edition; layered documents, evidence retrieval, context assembly and cited answer | [Source](../subjects/artificial-intelligence/retrieval-augmented-generation/thumbnails/domain-cover.svg) |
+| Agentic AI | Computational Infrastructure | Light titanium-white and steel-blue edition; engineered orchestration core, goal input, memory, tool execution, verification and feedback | [Source](../subjects/artificial-intelligence/agentic-ai/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -72,15 +73,11 @@
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
 
-Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision, Large Language Models, Generative AI, Retrieval-Augmented Generation, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. Agentic AI has a section gallery but its main title card is not yet published in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
+All eleven domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
-## C. Pending title-card preview (not published)
+## C. Title-card collection status
 
-| Domain | Proposed visual identity | Status |
-| --- | --- | --- |
-| Agentic AI | Computational Infrastructure | Awaiting owner approval; chat preview only; existing section theme |
-
-Agentic AI preview adapts the registered Computational Infrastructure gallery to a light titanium-white and steel-blue field, retaining the #101d2b ink, #547c9f metal, #9ad9ff signal accents and #a9e6cb feedback accents, Arial typography, engineered isometric modules and illuminated paths. The new main-cover composition depicts an agent orchestration core, goal input, memory, tools, verification and a closed execution-feedback loop. Preserve the exact preview when approved; do not publish before approval.
+Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 11 section galleries (160 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
