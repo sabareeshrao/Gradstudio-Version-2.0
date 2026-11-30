@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (37)
+## Approved subject themes (38)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -46,6 +46,7 @@
 | Go | **Kinetic Concurrency Atlas** | Concurrent execution and transport-map information design | Glacial white (#F4F9FA), ice blue (#D5EBF0), Go cyan (#00ACD7), marine teal (#3190A5), coral (#ED987B), deep ocean (#173A49), authentic Go wordmark paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/go/go-original-wordmark.svg), flowing goroutine execution paths, buffered channels and concurrency syntax. Adapt language, scheduling, networking and concurrent programming to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/go/thumbnails/domain-cover.svg) |
 | Rust | **Oxide Letterpress** | Industrial letterpress and ownership timeline | Antique ivory (#F3EBDD), parchment (#E9DDC9), iron oxide (#A74529), copper (#B89B79), sage (#637965), carbon (#302B26), original Rust gear vector path from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/rust.svg), full-width industrial instrumentation timelines, oversized letterpress typography, horizontal labels and subtle paper texture. Adapt ownership, borrowing, lifetimes, traits, concurrency and memory safety into distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/rust/thumbnails/domain-cover.svg) |
 | HTML | **Terracotta Web Architecture** | Architectural editorial and semantic document structure | Porcelain (#FDFBF6, #EFEBE1), sandstone (#E8D9C6), terracotta (#BC7859), HTML orange (#E44D26), mineral sage (#899587), charcoal (#302F2B), authentic HTML5 emblem paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg), architectural grid, DOM hierarchy and semantic markup mapped to browser page regions. Adapt forms, tables, document structure, accessibility and semantic elements to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/html/thumbnails/domain-cover.svg) |
+| CSS | **Botanical Editorial Atelier** | Botanical editorial and responsive visual composition | Warm cream (#F7F5EB), forest (#354A35), olive (#83965B), citrus (#DCE3A4), coral (#CC856C), sand (#E5D59C), original CSS community logo vector geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/css.svg) recolored in forest green, oversized editorial serif typography, organic gradients, modular grids, box model and responsive layout studies. No blue, purple or violet. Adapt cascade, selectors, Flexbox, Grid, typography, animation and responsive design into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/css/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -57,4 +58,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 37 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 38 approved title-card themes. Section thumbnails are not created or marked published by this registry.
