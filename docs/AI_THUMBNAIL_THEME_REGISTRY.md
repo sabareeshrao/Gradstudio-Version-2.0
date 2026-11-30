@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (31)
+## A. Published main domain title cards (32)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
 | Reinforcement Learning | Isometric Decision Worlds | Light ivory and teal adaptation of registered gallery; isometric grid-world, policy trajectory, reward objective and illustrative training curve | [Source](../subjects/artificial-intelligence/reinforcement-learning/thumbnails/domain-cover.svg) |
 | Natural Language Processing | Constructivism × Computational Editorial | Registered paper, brick-red and petroleum-blue palette; token sequence, syntactic arcs and contextual representation matrix | [Source](../subjects/artificial-intelligence/natural-language-processing/thumbnails/domain-cover.svg) |
 | Computer Vision | Optical Semiconductor Design | Light optical-white edition; navy, cyan, violet, peach and semiconductor-green accents; lens assembly, RGB sensor and illustrative object localization | [Source](../subjects/artificial-intelligence/computer-vision/thumbnails/domain-cover.svg) |
+| Large Language Models | Academic Luxury Editorial | Warm paper, refined Georgia typography, muted journal palette; causal attention and illustrative next-token probabilities | [Source](../subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -69,15 +70,15 @@
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
 
-Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other four entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
+Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision, Large Language Models, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other three entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Pending title-card preview (not published)
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| Large Language Models | Academic Luxury Editorial | Awaiting owner approval; chat preview only; existing section theme |
+| Generative AI | Computational Alchemy | Awaiting owner approval; chat preview only; existing section theme |
 
-Large Language Models preview reuses the registered Academic Luxury Editorial gallery's warm paper (#f1eee7), ink (#30332f), slate blue (#526c81), bronze (#886c54), and sage (#536e65), refined Georgia serif typography, and journal-style figure labeling. The new cover illustrates causal attention and autoregressive next-token prediction. All numerical values are illustrative. Preserve the exact preview when approved; do not publish before approval.
+Generative AI preview adapts the registered Computational Alchemy gallery to a light ivory and pale teal field, retaining its gold, teal, violet and gemstone geometry, Georgia typography, and computational grid. The main cover depicts a latent particle field, faceted generative transformation, and text, image and audio outputs. Preserve the exact preview when approved; do not publish before approval.
 
 ## Maintenance
 
