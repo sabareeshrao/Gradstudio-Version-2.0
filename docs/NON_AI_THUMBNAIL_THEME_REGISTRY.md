@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (23)
+## Approved subject themes (24)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | High-Performance Computing | **Spectral Supercomputing Atlas** | Precision scientific visualization | Optical-white and pale steel-blue gradient (#FCFDFF, #E8EDF5), deep indigo typography (#202D4B), cobalt (#3456A4), violet (#6576BF), teal (#259AAB), amber (#D7A052), chromatic compute fabric, parallel rack cluster and high-speed interconnect, workload decomposition and illustrative scaling curves. Adapt parallel algorithms, memory, accelerators, communication and performance analysis to section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/high-performance-computing/thumbnails/domain-cover.svg) |
 | Vector Databases | **Semantic Geometry Atlas** | Mathematical cartography and semantic search | Warm porcelain (#FAF9F5, #EEEEE9), deep aubergine (#302B40), lilac (#E2DEEE), mineral violet (#7164A4), jade (#4C927D), amber (#C39A63), restrained grid and separate typography regions; illustrative vector representation, cosine similarity, clustered semantic space, query neighbors and top-k retrieval. Adapt indexing, distance metrics, ANN search, filtering and retrieval to unique section illustrations. | [Source](../subjects/non-artificial-intelligence/vector-databases/thumbnails/domain-cover.svg) |
 | Data Science | **Bauhaus Quantitative Constructivism** | Statistical constructivism | Ivory (#F3EEE2), vermilion (#BF4434), ultramarine (#315484), golden yellow (#E0B33C), steel blue (#C6D2DD), charcoal (#292D29); bold typography and illustrative structured data, distributions and regression. Adapt statistical and computational motifs to each section without copying the cover. | [Source](../subjects/non-artificial-intelligence/data-science/thumbnails/domain-cover.svg) |
+| Data Analytics | **Quantitative Editorial** | Analytical publication and statistical visualization | Warm ivory (#F5F2E9), deep ink (#243C40), petrol blue (#28646A), mineral teal (#89A6A1), pale sage (#C1D2C9), copper (#B66C46), Georgia editorial typography and precisely spaced comparative, trend and composition charts. Adapt descriptive analytics, KPIs, segmentation, dashboards and interpretation to distinct section-specific diagrams. | [Source](../subjects/non-artificial-intelligence/data-analytics/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -43,4 +44,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Twenty-three approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 24 approved title-card themes. Section thumbnails are not created or marked published by this registry.
