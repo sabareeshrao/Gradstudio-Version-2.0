@@ -1,30 +1,33 @@
-<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="DSPy computational editorial poster">
-<rect width="360" height="480" fill="#EDE8F2"/>
-<text x="24" y="30" font-size="9" font-weight="700" letter-spacing="1.6" fill="#584B65">LANGUAGE MODEL PROGRAMMING</text>
-<text x="336" y="30" text-anchor="end" font-size="11" fill="#584B65">11</text>
-<path d="M24 46H336" stroke="#AA9EB7"/>
-<text x="19" y="151" font-size="105" font-weight="800" letter-spacing="-6" fill="#30243B">DSPy.</text>
-<text x="26" y="176" font-size="12" fill="#584B65">Program language models. Optimize behavior.</text>
-<rect x="24" y="197" width="312" height="80" rx="3" fill="#30243B"/>
-<text x="38" y="215" font-size="8" font-weight="700" letter-spacing="1.5" fill="#B8A8CA">01 / DECLARATIVE SIGNATURE</text>
-<text x="38" y="241" font-family="monospace" font-size="13" fill="#E5F36A">question → answer</text>
-<text x="38" y="259" font-family="monospace" font-size="10" fill="#F3EDF8">dspy.Predict(signature)</text>
-<path d="M180 277V291M175 286L180 291L185 286" fill="none" stroke="#584B65" stroke-width="1.5"/>
-<rect x="24" y="291" width="144" height="98" rx="3" fill="#D9CDE4"/>
-<text x="35" y="309" font-size="8" font-weight="700" letter-spacing="1" fill="#584B65">02 / OPTIMIZE</text>
-<rect x="37" y="349" width="17" height="19" fill="#A493B6"/>
-<rect x="61" y="339" width="17" height="29" fill="#A493B6"/>
-<rect x="85" y="344" width="17" height="24" fill="#A493B6"/>
-<rect x="109" y="326" width="17" height="42" fill="#A493B6"/>
-<rect x="133" y="317" width="17" height="51" fill="#30243B"/>
-<text x="35" y="380" font-size="8" fill="#584B65">Illustrative evaluation scores</text>
-<rect x="176" y="291" width="160" height="98" rx="3" fill="#E5F36A"/>
-<text x="188" y="309" font-size="8" font-weight="700" letter-spacing="1" fill="#30243B">03 / COMPILE</text>
-<circle cx="256" cy="345" r="23" fill="none" stroke="#30243B" stroke-width="1.5"/>
-<path d="M245 345L253 353L268 337" fill="none" stroke="#30243B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="256" y="380" text-anchor="middle" font-size="9" font-weight="700" fill="#30243B">Optimized program</text>
-<path d="M24 409H336" stroke="#AA9EB7"/>
-<text x="24" y="438" font-size="22" font-weight="750" letter-spacing="-.6" fill="#30243B">Programs, not just prompts.</text>
-<text x="24" y="461" font-size="9" font-weight="600" letter-spacing="1" fill="#584B65">SIGNATURES · MODULES · OPTIMIZERS</text>
-<rect x="323" y="450" width="13" height="13" fill="#30243B"/>
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="DSPy programming and optimization poster">
+<rect width="360" height="480" fill="#F0EBF5"/>
+<rect x="24" y="25" width="9" height="9" fill="#6B468E"/>
+<text x="43" y="33" font-size="9" font-weight="700" letter-spacing="1.4" fill="#59456C">LLM PROGRAMMING</text>
+<text x="336" y="33" text-anchor="end" font-size="11" fill="#59456C">11</text>
+<path d="M24 49H336" stroke="#BEB1CA"/>
+<text x="22" y="132" font-size="90" font-weight="800" letter-spacing="-5" fill="#30203E">DSPy.</text>
+<text x="26" y="156" font-size="12" fill="#59456C">Program. Evaluate. Optimize.</text>
+<rect x="24" y="180" width="312" height="79" rx="3" fill="#30203E"/>
+<text x="39" y="199" font-size="9" font-weight="700" letter-spacing="1" fill="#C9B6DC">01 / SIGNATURE</text>
+<rect x="39" y="215" width="110" height="28" rx="3" fill="#59436E"/>
+<rect x="211" y="215" width="110" height="28" rx="3" fill="#DDF177"/>
+<path d="M163 229H196M190 223L196 229L190 235" stroke="#DDF177" stroke-width="1.5" fill="none"/>
+<text x="94" y="233" text-anchor="middle" font-size="11" fill="#FFFFFF">Question</text>
+<text x="266" y="233" text-anchor="middle" font-size="11" font-weight="700" fill="#30203E">Answer</text>
+<rect x="24" y="275" width="150" height="119" rx="3" fill="#DED3E8"/>
+<text x="37" y="295" font-size="9" font-weight="700" letter-spacing="1" fill="#59456C">02 / EVALUATE</text>
+<path d="M38 309V366H160" stroke="#A394B1" stroke-width="1" fill="none"/>
+<rect x="44" y="352" width="15" height="14" fill="#AB97BE"/>
+<rect x="67" y="341" width="15" height="25" fill="#AB97BE"/>
+<rect x="90" y="345" width="15" height="21" fill="#AB97BE"/>
+<rect x="113" y="332" width="15" height="34" fill="#AB97BE"/>
+<rect x="136" y="322" width="15" height="44" fill="#6B468E"/>
+<text x="99" y="383" text-anchor="middle" font-size="9" fill="#59456C">Example scores</text>
+<rect x="186" y="275" width="150" height="119" rx="3" fill="#DDF177"/>
+<text x="199" y="295" font-size="9" font-weight="700" letter-spacing="1" fill="#30203E">03 / OPTIMIZE</text>
+<circle cx="261" cy="337" r="22" fill="#30203E"/>
+<path d="M250 337L258 345L272 329" stroke="#DDF177" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="261" y="383" text-anchor="middle" font-size="9" font-weight="700" fill="#30203E">Improved program</text>
+<path d="M24 414H336" stroke="#BEB1CA"/>
+<text x="24" y="440" font-size="20" font-weight="700" letter-spacing="-.5" fill="#30203E">Beyond manual prompting.</text>
+<text x="24" y="461" font-size="9" letter-spacing=".8" fill="#59456C">SIGNATURES · MODULES · OPTIMIZERS</text>
 </svg>
