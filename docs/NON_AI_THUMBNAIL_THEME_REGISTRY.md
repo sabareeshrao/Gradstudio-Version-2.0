@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (15)
+## Approved subject themes (16)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | Linux | **Modern Developer Terminal** | Terminal and kernel architecture | Near-black background (#111219), monospace typography, terminal panels (#181B23), green (#8BD74C) shell accents, blue (#9BBAFA) and lavender (#C8A4F1) technical details; use subject-specific command output and system illustrations. | [Source](../subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg) |
 | Microservices | **Swiss Editorial** | Modular service typography | Ivory ground (#EEEEE4), oversized charcoal typography (#242820), precise Swiss grid, brick red (#934C3C), indigo (#57568D), forest green (#396B55), independent modular service illustrations and clean paths. | [Source](../subjects/non-artificial-intelligence/microservices/thumbnails/domain-cover.svg) |
 | Docker | **Bento** | Modular Cloud Architecture | Light gray (#F0F3F7), white and pale-blue panels, rounded modular layout, navy typography (#183D66), blue accents (#2496ED), and the approved classic Docker whale SVG logo; original section-specific image-layer, runtime, registry and workflow illustrations. | [Source](../subjects/non-artificial-intelligence/docker/thumbnails/domain-cover.svg) |
+| Kubernetes | **Cobalt Orchestration Atlas** | Cluster topology and technical atlas | Light porcelain-blue ground (#FAFBFE, #E5EBF7), navy typography (#203456), Kubernetes cobalt (#326CE5), muted teal health accents (#51A18B), original Kubernetes vector mark, fine drafting grid and precise topology paths; adapt control-plane, scheduling, pod, worker-node and reconciliation illustrations to each section. | [Source](../subjects/non-artificial-intelligence/kubernetes/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -35,4 +36,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Fifteen approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** Sixteen approved title-card themes. Section thumbnails are not created or marked published by this registry.
