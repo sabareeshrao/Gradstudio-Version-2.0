@@ -118,6 +118,27 @@ jobs:
           cp -R github-timestamps _site/github-timestamps
           cp -R "Telugu Translation" "_site/Telugu Translation"
           cp -R archive _site/archive
+          # Include the non-AI title-card catalog and its referenced SVG assets.
+          # Keep the existing lesson checks and build unchanged.
+          catalog="subjects/non-artificial-intelligence/title-cards"
+          mkdir -p "_site/$catalog"
+          cp "$catalog/index.html" "_site/$catalog/index.html"
+          node --input-type=module -e '
+            import {readFileSync,existsSync,mkdirSync,copyFileSync} from "node:fs";
+            import {dirname,join,normalize} from "node:path";
+            const root="subjects/non-artificial-intelligence";
+            const html=readFileSync(root+"/title-cards/index.html","utf8");
+            const links=[...html.matchAll(/<img\b[^>]*\bsrc="(\.\.\/[^"]+\/thumbnails\/domain-cover\.svg)"/g)].map(m=>m[1]);
+            if(!links.length)throw Error("Non-AI title catalog has no cover links");
+            for(const link of links){
+              const src=normalize(join(root,"title-cards",link));
+              if(!src.startsWith(root+"/")||!existsSync(src))throw Error("Missing or invalid title cover: "+src);
+              const dest=join("_site",src);
+              mkdirSync(dirname(dest),{recursive:true});
+              copyFileSync(src,dest);
+            }
+            console.log("Packaged "+links.length+" non-AI title cards");
+          '
           mkdir -p _site/lessons
           node study-engine/build-current-lesson-redirects.mjs _site
           touch _site/.nojekyll
