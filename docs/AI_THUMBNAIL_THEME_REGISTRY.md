@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (32)
+## A. Published main domain title cards (33)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -51,6 +51,7 @@
 | Natural Language Processing | Constructivism × Computational Editorial | Registered paper, brick-red and petroleum-blue palette; token sequence, syntactic arcs and contextual representation matrix | [Source](../subjects/artificial-intelligence/natural-language-processing/thumbnails/domain-cover.svg) |
 | Computer Vision | Optical Semiconductor Design | Light optical-white edition; navy, cyan, violet, peach and semiconductor-green accents; lens assembly, RGB sensor and illustrative object localization | [Source](../subjects/artificial-intelligence/computer-vision/thumbnails/domain-cover.svg) |
 | Large Language Models | Academic Luxury Editorial | Warm paper, refined Georgia typography, muted journal palette; causal attention and illustrative next-token probabilities | [Source](../subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg) |
+| Generative AI | Computational Alchemy | Light ivory and teal edition; gold, violet and gemstone geometry, latent particle field and text/image/audio synthesis | [Source](../subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
@@ -70,15 +71,15 @@
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
 
-Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision, Large Language Models, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other three entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
+Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision, Large Language Models, Generative AI, Multimodal AI and Speech and Audio AI have both a published title card and a section gallery. The other two entries in this table have section galleries but are not yet present in the dedicated title-card catalog. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Pending title-card preview (not published)
 
 | Domain | Proposed visual identity | Status |
 | --- | --- | --- |
-| Generative AI | Computational Alchemy | Awaiting owner approval; chat preview only; existing section theme |
+| Retrieval-Augmented Generation | Cinematic Knowledge Architecture | Awaiting owner approval; chat preview only; existing section theme |
 
-Generative AI preview adapts the registered Computational Alchemy gallery to a light ivory and pale teal field, retaining its gold, teal, violet and gemstone geometry, Georgia typography, and computational grid. The main cover depicts a latent particle field, faceted generative transformation, and text, image and audio outputs. Preserve the exact preview when approved; do not publish before approval.
+Retrieval-Augmented Generation preview adapts the registered Cinematic Knowledge Architecture gallery to an optical-white and pale mint field, retaining deep navy ink, mint and steel-blue paper gradients, architectural document layers, and illuminated evidence paths. The composition depicts query-guided retrieval, selected evidence, context assembly and cited generation. Preserve the exact preview when approved; do not publish before approval.
 
 ## Maintenance
 
