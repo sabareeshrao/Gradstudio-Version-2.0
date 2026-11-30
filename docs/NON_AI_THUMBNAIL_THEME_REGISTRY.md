@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (34)
+## Approved subject themes (35)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -43,6 +43,7 @@
 | JavaScript | **Chromatic Runtime Modernism** | Asymmetric modernist runtime architecture | Warm ivory (#F5F2E9), JavaScript yellow (#F0DB4F), graphite (#30312D), violet (#8881B1), cobalt (#395D86), original JavaScript vector logo paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg), asymmetric headline and yellow typographic band, call stack, host APIs, event loop and task queue. Adapt syntax, functions, objects, DOM, asynchronous execution, promises and modules into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/javascript/thumbnails/domain-cover.svg) |
 | C | **Industrial Memory Modernism** | Industrial technical illustration and memory architecture | Industrial ivory (#F2F1EB), silver (#E1E5E5), pale steel (#C6D2D9), steel blue (#536D84), copper (#AC7950), graphite (#26343E), oversized letterform and C emblem vector paths from [Logos](https://github.com/gilbarbara/logos/blob/main/logos/c.svg), pointer code, illustrative memory addresses and native compilation diagrams. Adapt memory management, types, pointers, functions, compilation and systems programming to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/c/thumbnails/domain-cover.svg) |
 | TypeScript | **Cobalt Type Architecture** | Exploded architectural type-system illustration | Porcelain (#FCFDFE, #E6EDF5), glacial blue (#E7EEF6, #C9DDF1), TypeScript blue (#007ACC), navy (#213A5A), champagne (#C3A15A), original TypeScript vector logo paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg), separated horizontal labels, exploded translucent architectural layers, fine drafting lines and type contract/checking/output motifs. Adapt interfaces, generics, narrowing, structural typing, type inference and compilation into distinct section-specific artwork; avoid perspective-distorted lettering. | [Source](../subjects/non-artificial-intelligence/typescript/thumbnails/domain-cover.svg) |
+| Go | **Kinetic Concurrency Atlas** | Concurrent execution and transport-map information design | Glacial white (#F4F9FA), ice blue (#D5EBF0), Go cyan (#00ACD7), marine teal (#3190A5), coral (#ED987B), deep ocean (#173A49), authentic Go wordmark paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/go/go-original-wordmark.svg), flowing goroutine execution paths, buffered channels and concurrency syntax. Adapt language, scheduling, networking and concurrent programming to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/go/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -54,4 +55,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 34 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 35 approved title-card themes. Section thumbnails are not created or marked published by this registry.
