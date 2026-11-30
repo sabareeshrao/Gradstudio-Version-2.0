@@ -40,4 +40,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** Nineteen approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** Twenty approved title-card themes. Section thumbnails are not created or marked published by this registry.
