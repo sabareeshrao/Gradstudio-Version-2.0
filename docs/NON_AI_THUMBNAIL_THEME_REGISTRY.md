@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (29)
+## Approved subject themes (30)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | Power BI | **Golden Intelligence Modernism** | Modernist business intelligence dashboard architecture | Ivory (#FFFDF5, #F1EEE3), champagne (#F9E589), power yellow (#F6D751), gold (#E6AD10), amber (#C87E0E), graphite (#30332E), original Power BI emblem vector geometry sourced from [Logos](https://github.com/gilbarbara/logos/blob/main/logos/microsoft-power-bi.svg), separated semantic model, DAX and reporting diagrams, balanced 13-unit semantic-model edge insets and orthogonal connectors. Adapt data preparation, relationships, DAX, reports and dashboards to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/power-bi/thumbnails/domain-cover.svg) |
 | SQL | **Relational Swiss Modernism** | Swiss relational query architecture | Porcelain (#F5F4EE), pale steel (#E6E9EB), deep indigo (#27364C, #344762), slate (#788CA2), muted amber (#B88B43), oversized sans-serif lettering, monospace syntax, relational tables, primary and foreign keys, orthogonal connectors and query results. Adapt selection, filtering, joins, aggregation, subqueries, window functions and query optimization to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/sql/thumbnails/domain-cover.svg) |
 | Git & GitHub | **Version Control Bauhaus** | Geometric version history and collaboration | Warm ivory (#F2EEE4), parchment (#E7E3D8), Git vermilion (#F05033), cobalt (#365B80), ochre (#C79D43), charcoal (#24292F), original Git and GitHub vector logo paths from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/develop/icons), oversized Bauhaus sans-serif typography, color-coded commit histories, branch and merge curves, and working tree/staging/repository illustrations. Adapt commits, branches, merges, rebasing, remotes, pull requests and collaboration into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/git-and-github/thumbnails/domain-cover.svg) |
+| Software Testing | **Precision Verification Modernism** | Engineering inspection and quality verification | Porcelain (#F5F6F2), mineral mist (#E6ECE6), silver sage (#A6BCAE), emerald (#377B64), vermilion (#B45F4B), graphite (#283632), oversized sans-serif typography, precision verification emblem, test execution matrix, behavior assertion and illustrative code coverage. Adapt test design, automation, regression, integration, performance and quality assurance to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/software-testing/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -49,4 +50,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 29 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 30 approved title-card themes. Section thumbnails are not created or marked published by this registry.
