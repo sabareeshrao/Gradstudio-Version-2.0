@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (27)
+## Approved subject themes (28)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | Statistics | **Scientific Editorial** | Scientific publication and statistical illustration | Ivory (#F8F7F2), mist (#E9EDF1), glacial blue (#9FB6D4), cobalt (#34598A), vermilion (#AC4C3C), scientific ink (#252E3A), Georgia serif headline, fine editorial dividers, mathematical notation and distinct illustrative plots for normal distribution, correlation and confidence intervals. Adapt probability, distributions, sampling, estimation and inference into section-specific scientific figures with clear label spacing. | [Source](../subjects/non-artificial-intelligence/statistics/thumbnails/domain-cover.svg) |
 | Microsoft Excel | **Emerald Grid Modernism** | Swiss spreadsheet editorial and analytical workbook | Ivory (#F7F7F0), pale sage (#E8EFE5), deep forest (#173E30), Excel greens (#21A366, #217346, #185C37), sage (#A6CDB5), oversized sans-serif typography, handcrafted Excel-style emblem, workbook grid, formula bar, selected cells and quarterly revenue chart. Adapt formulas, functions, tables, pivot tables, data cleaning, dashboards and analysis to distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/microsoft-excel/thumbnails/domain-cover.svg) |
 | Power BI | **Golden Intelligence Modernism** | Modernist business intelligence dashboard architecture | Ivory (#FFFDF5, #F1EEE3), champagne (#F9E589), power yellow (#F6D751), gold (#E6AD10), amber (#C87E0E), graphite (#30332E), original Power BI emblem vector geometry sourced from [Logos](https://github.com/gilbarbara/logos/blob/main/logos/microsoft-power-bi.svg), separated semantic model, DAX and reporting diagrams, balanced 13-unit semantic-model edge insets and orthogonal connectors. Adapt data preparation, relationships, DAX, reports and dashboards to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/power-bi/thumbnails/domain-cover.svg) |
+| SQL | **Relational Swiss Modernism** | Swiss relational query architecture | Porcelain (#F5F4EE), pale steel (#E6E9EB), deep indigo (#27364C, #344762), slate (#788CA2), muted amber (#B88B43), oversized sans-serif lettering, monospace syntax, relational tables, primary and foreign keys, orthogonal connectors and query results. Adapt selection, filtering, joins, aggregation, subqueries, window functions and query optimization to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/sql/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -47,4 +48,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 27 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 28 approved title-card themes. Section thumbnails are not created or marked published by this registry.
