@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (19)
+## Approved subject themes (20)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | API Engineering | **Architectural Terracotta** | Sculptural infrastructure and isometric technical illustration | Warm ivory (#F6F4EA, #E1DECE), charcoal typography (#302E25), muted copper and terracotta (#C7A479, #95663F), sage (#A1AC92, #75886E), fine concentric construction lines, isometric stone platforms and client/gateway/resource architecture; adapt request/response, contracts, endpoints, integration and gateway illustrations to each section. | [Source](../subjects/non-artificial-intelligence/api-engineering/thumbnails/domain-cover.svg) |
 | Data Engineering | **Industrial Data Modernism** | Geometric data pipelines | Warm sage-white ground (#E5E8DE), deep forest typography (#253C33), muted sage (#748D7D, #A7BAAA), pale storage panels (#C8D0C1), ochre highlights (#BD893C), bold modernist typography and precise geometric data flows; adapt ingestion, transformation, batch and stream processing, storage and serving motifs to each section. | [Source](../subjects/non-artificial-intelligence/data-engineering/thumbnails/domain-cover.svg) |
 | Embedded Systems | **Swiss International** | Swiss typographic grid and microcontroller architecture | Porcelain (#F5F5F0), silver (#E8EAE6), steel (#ADB3B3), charcoal (#25282A), Swiss red (#D52E36), oversized sans-serif typography, precise signal and chip diagrams, explicit dark labels for SENSE, PROCESS and ACTUATE. Adapt MCU, firmware, peripherals and real-time control illustrations to each section. | [Source](../subjects/non-artificial-intelligence/embedded-systems/thumbnails/domain-cover.svg) |
+| Internet of Things (IoT) | **Midnight Technical Editorial** | Connected device constellation | Midnight navy gradient (#10131E, #1B2538), pale editorial typography (#EDF1F6), muted blue-gray technical lines (#698198, #8BA9C4), luminous pale-blue device icons (#BED3E6), fine spherical grids and orbital network connections; adapt sensor, edge, cloud, device, actuator and physical-to-digital illustrations to each section. | [Source](../subjects/non-artificial-intelligence/internet-of-things/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
