@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (86)
+## Approved subject themes (90)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -95,6 +95,10 @@
 | SVG | **Modernist IV · Vector Geometry** | Modernist IV geometric drafting and vector construction | Parchment (#E9E1D2), sage (#C9D3BE), terracotta (#A94E38), forest (#526959), graphite (#333A31), oversized sans-serif typography, custom leaf Bézier construction with anchors and control handles, scaling specimens and legend. Adapt paths, coordinates, viewBox, shapes, transforms, gradients and SVG rendering into distinct compositions. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/svg/thumbnails/domain-cover.svg) |
 | Web Accessibility | **Modernist IV** | Modernist IV inclusive interface architecture | Sage (#C9D3BE), botanical green (#304739, #3B5645), warm ivory (#E3E6D4), ochre (#E3C891), visible focus ring, universal access figure, semantic heading tree and contrast specimen. Adapt semantic HTML, keyboard navigation, assistive technology, contrast and accessible interaction into unique section-specific compositions. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/web-accessibility/thumbnails/domain-cover.svg) |
 | UI/UX Design | **Modernist IV** | Modernist IV research-to-prototype editorial | Ochre (#E6C67C), warm ivory (#F2E4C1), burnt sienna (#9E573C), sage (#667C59), charcoal (#37382C), bold sans-serif typography, flat rectangular research, wireframe and high-fidelity prototype stages. Adapt research, information architecture, interaction design, visual design, prototyping and usability testing into unique section-specific compositions. Separate from UI/UX Developer. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/ui-ux-design/thumbnails/domain-cover.svg) |
+| Sass | **Swiss International** | Swiss typography and stylesheet token composition | Paper white (#F8F8F5), concrete (#EAEAE5, #D9DAD4), graphite (#373936), signal red (#C83C2C), neutral gray (#777A74); asymmetric typography, oversized language tokens, SCSS and CSS compilation specimens. Adapt variables, mixins, nesting, modules and stylesheet compilation into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/sass/thumbnails/domain-cover.svg) |
+| jQuery | **Olive Archive · Layered Records and Query Selection** | Archival olive document layers and matched DOM elements | Ivory (#F5F3EA), archival olive (#E5E6D9, #D4DBC8, #ACB39A, #788064), dark olive (#535D46); stacked documents, selector index and highlighted matched elements. Adapt selectors, traversal, events, manipulation, AJAX and effects into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/jquery/thumbnails/domain-cover.svg) |
+| JSON | **Forest Green Package Editorial** | Forest-green package manifest and dependency geometry | Porcelain (#F5F7F4), mint (#E2EBE5, #BCD8C7), eucalyptus (#80B296), emerald (#367657), forest green (#215C43, #174B36); corrected title spacing, separate lower caption, package.json specimen, dependency records and data type tokens. Adapt JSON syntax, objects, arrays, serialization, parsing, schemas and API payloads into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/json/thumbnails/domain-cover.svg) |
+| XML | **Modernist IV** | Vermilion modernist typography and hierarchical markup | Paper (#F7F5F1), warm neutral (#EDE8DF, #D6CFC1), muted terracotta (#D9AC99), gray (#9D9589), vermilion (#C44C37); bold title block, markup specimen and labeled document tree. Adapt elements, attributes, namespaces, schemas, XPath and document processing into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -106,4 +110,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 86 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 90 approved title-card themes. Section thumbnails are not created or marked published by this registry.
