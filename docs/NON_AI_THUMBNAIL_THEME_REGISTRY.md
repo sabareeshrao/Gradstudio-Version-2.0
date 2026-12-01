@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (71)
+## Approved subject themes (72)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -80,6 +80,7 @@
 | Matplotlib | **Bauhaus Statistical Geometry** | Bauhaus geometric abstraction and statistical plot composition | Ivory (#F4EFE2), warm paper (#E9E0CC), mustard (#DDAE36), vermilion (#C64A32), olive (#728052), warm umber (#594936), geometric emblem, Cartesian line plot, histogram and radial polar chart. Adapt figures, axes, artists, styling, plot types, annotations, subplots and scientific visualization into distinct section-specific compositions. No blue, black or purple; self-contained vector artwork. | [Source](../subjects/non-artificial-intelligence/matplotlib/thumbnails/domain-cover.svg) |
 | Graph Databases | **Botanical Network Cartography** | Organic network atlas and property graph relationships | Ivory (#F6F3E9), botanical sage (#E9EDDF, #B9C7A5), antique gold (#D4BC82), moss (#83936F), burnt copper (#BB7248), forest green (#40543A), organic graph topology, corrected boundary-aligned arrowheads, highlighted traversal and Cypher query specimen. Adapt nodes, edges, properties, graph models, indexing, pattern matching, traversal and graph algorithms into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/graph-databases/thumbnails/domain-cover.svg) |
 | SQLite | **Copperplate Storage Anatomy** | Copperplate technical illustration of embedded database engine and page storage | Porcelain (#F8F3E8), parchment (#EAE0CD), antique brass (#DFC39B, #C99B66), copper (#AE784B), olive (#89956D), walnut (#75553C), original SQLite feather geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/sqlite.svg) recolored in copper, in-process library, single database file, fixed-size pages, B-tree indexing and SQL console. Adapt transactions, journaling, WAL, query planning, indexes, page storage and embedded deployment into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/sqlite/thumbnails/domain-cover.svg) |
+| Mathematics | **Skyblue Geometric Atelier** | Classical academic typography and sky-blue geometric drafting | Frost white (#F2F9FD), sky blue (#63B6E1), ice cyan (#C5E9FA), cerulean (#418FB9), glacial teal (#4C9A9F), slate blue (#315C77), classical serif typography, mathematical manuscript texture, calculus curve and integral, compass-based symmetry construction and three-dimensional coordinate geometry. Preserve the explicitly approved sky-blue light palette. Adapt algebra, geometry, calculus, trigonometry, probability, statistics, linear algebra and mathematical structures into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/mathematics/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -91,4 +92,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 71 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 72 approved title-card themes. Section thumbnails are not created or marked published by this registry.
