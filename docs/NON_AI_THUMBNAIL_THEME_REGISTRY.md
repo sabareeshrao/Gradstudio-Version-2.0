@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (83)
+## Approved subject themes (86)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,9 @@
 | WebAssembly | **Amber Binary Mechanics** | Engraved silicon and binary execution pipeline | Ivory (#F9F5EB), amber (#F2D38B, #C09238), olive (#657058), graphite (#4B483A), [Simple Icons WebAssembly emblem](https://github.com/simple-icons/simple-icons/blob/develop/icons/webassembly.svg) recolored amber, compiler, binary module and runtime memory. Adapt bytecode, modules, linear memory, compilation and runtimes into unique compositions. | [Source](../subjects/non-artificial-intelligence/webassembly/thumbnails/domain-cover.svg) |
 | Bootstrap | **Terracotta Responsive Editorial** | Swiss responsive layout and architectural grids | Ivory (#FAF4ED), terracotta (#DC987C, #B96A4D), warm stone (#D9CDC0), cocoa (#62483C), [Simple Icons Bootstrap emblem](https://github.com/simple-icons/simple-icons/blob/develop/icons/bootstrap.svg) recolored terracotta, desktop/tablet/mobile layout illustration. Adapt grids, breakpoints, components, utilities and responsive design into unique compositions. | [Source](../subjects/non-artificial-intelligence/bootstrap/thumbnails/domain-cover.svg) |
 | Bash | **Modern Developer Terminal** | Linux-inspired dark terminal typography and shell workspace | Explicit owner-approved dark-theme exception; near-black (#111219), terminal panels (#181B23), text (#E8EBF4), shell green (#8BD74C), accent blue (#9BBAFA), syntax lilac (#C8A4F1), monospace typography, command sequences, working-directory tree and status strip. Inherit the Linux Modern Developer Terminal visual identity while adapting shell commands, pipes, redirection, variables, scripting, functions and automation into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/bash/thumbnails/domain-cover.svg) |
+| SVG | **Modernist IV · Vector Geometry** | Modernist IV geometric drafting and vector construction | Parchment (#E9E1D2), sage (#C9D3BE), terracotta (#A94E38), forest (#526959), graphite (#333A31), oversized sans-serif typography, custom leaf Bézier construction with anchors and control handles, scaling specimens and legend. Adapt paths, coordinates, viewBox, shapes, transforms, gradients and SVG rendering into distinct compositions. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/svg/thumbnails/domain-cover.svg) |
+| Web Accessibility | **Modernist IV** | Modernist IV inclusive interface architecture | Sage (#C9D3BE), botanical green (#304739, #3B5645), warm ivory (#E3E6D4), ochre (#E3C891), visible focus ring, universal access figure, semantic heading tree and contrast specimen. Adapt semantic HTML, keyboard navigation, assistive technology, contrast and accessible interaction into unique section-specific compositions. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/web-accessibility/thumbnails/domain-cover.svg) |
+| UI/UX Design | **Modernist IV** | Modernist IV research-to-prototype editorial | Ochre (#E6C67C), warm ivory (#F2E4C1), burnt sienna (#9E573C), sage (#667C59), charcoal (#37382C), bold sans-serif typography, flat rectangular research, wireframe and high-fidelity prototype stages. Adapt research, information architecture, interaction design, visual design, prototyping and usability testing into unique section-specific compositions. Separate from UI/UX Developer. Reference: [Modernist IV](../templates/subject-thumbnails/internet/index.html#linux-modernist-4). | [Source](../subjects/non-artificial-intelligence/ui-ux-design/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -103,4 +106,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 83 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 86 approved title-card themes. Section thumbnails are not created or marked published by this registry.
