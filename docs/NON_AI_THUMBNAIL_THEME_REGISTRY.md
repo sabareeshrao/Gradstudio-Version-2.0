@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (57)
+## Approved subject themes (58)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -66,6 +66,7 @@
 | Snowflake | **Glacial Cloud Architecture** | Crystalline cloud architecture and independent compute scaling | Glacial white (#F5FAFC), ice blue (#E5F2F7, #C0E4F1), cyan (#82D6EF, #29B5E8), ocean blue (#479CBF, #17445D), original Snowflake emblem from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/snowflake.svg) embedded as vector paths, exploded cloud services, virtual warehouses and shared storage, elastic compute size specimens. Adapt micro-partitions, Snowpipe, Time Travel, data sharing, streams, tasks and query optimization into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/snowflake/thumbnails/domain-cover.svg) |
 | Apache Spark | **Solar Computational Architecture** | Solar-inspired axonometric distributed computation platform | Ivory (#FAF6EE), Spark orange (#E25A1C), solar amber (#E9A358), apricot (#F6D8AC), sandstone (#CDB89D), espresso (#493A30), original Apache Spark star vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/apachespark.svg), solar computational platform, layered isometric executors, DAG scheduling and result aggregation. Adapt DataFrames, RDDs, partitions, transformations, actions, shuffle, memory and cluster execution into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/apache-spark/thumbnails/domain-cover.svg) |
 | Ansible | **Monochrome Orchestration Bureau** | Swiss administrative graphics and agentless infrastructure control plan | Porcelain (#F7F6F2), carbon (#252825), crimson (#BA393C), graphite (#777D73), silver (#CDD0C7), sage (#688568), original Ansible logo vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/ansible.svg), monochrome editorial typography, control node, SSH routing, managed host status and YAML specimen. Adapt playbooks, inventories, roles, modules, variables, handlers and idempotency into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/ansible/thumbnails/domain-cover.svg) |
+| Jenkins | **Crimson Delivery Workshop** | Industrial assembly line and continuous delivery editorial | Ivory (#F7F3EB), crimson (#C44947), steel blue (#748D98), brass (#C99C58), sage (#78917A), espresso (#493D37), original Jenkins mascot vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/jenkins.svg), rising industrial assembly line, checkout/build/test/deploy stage illustrations and Jenkinsfile specimen. Adapt pipelines, agents, build artifacts, triggers, plugins, credentials and CI/CD workflows into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/jenkins/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -77,4 +78,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 57 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 58 approved title-card themes. Section thumbnails are not created or marked published by this registry.
