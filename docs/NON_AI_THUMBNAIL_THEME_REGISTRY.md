@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (46)
+## Approved subject themes (47)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | Swift | **Kinetic Cupertino Modernism** | Cupertino editorial and flowing native execution illustration | Warm porcelain (#FAF8F4), parchment (#F4EEE7), apricot (#F5D2B7, #FFAC54), vermilion (#F37043, #F05138), graphite (#2F2927), handcrafted Swift bird emblem, kinetic gradient ribbon, source editor, type-checking and native-code illustrations, mobile interface and precision typography. Adapt optionals, protocols, generics, closures, concurrency and SwiftUI to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/swift/thumbnails/domain-cover.svg) |
 | PHP | **Indigo Publishing House** | Editorial publishing and dynamic document generation | Ivory (#F6F2E9), indigo (#777BB3), periwinkle (#B6B5D0), brass (#C7A175), linen (#D8D0C5), ink (#393951), original PHP oval vector geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/php.svg), restrained serif headline with dedicated whitespace gutter, warm paper texture, source/execution/response illustrations and typesetting details. Adapt PHP syntax, requests, responses, sessions, database access, templating, object-oriented programming and web application architecture into distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/php/thumbnails/domain-cover.svg) |
 | Angular | **Red Swiss International** | Swiss typography and modular component architecture | Swiss white (#FAF9F6), warm gray (#F0EEEA), crimson (#D50027, #DD0031, #C3002F), pale rose (#EAB0B9), carbon black (#191919), classic Angular shield emblem, Helvetica-style typography, asymmetric grids, component hierarchy, shared services and reactive data flow. Adapt templates, signals, dependency injection, routing, forms, services and application architecture into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/angular/thumbnails/domain-cover.svg) |
+| Node.js | **Verdant Signal Architecture** | Asynchronous network switchboard and signal routing | Porcelain (#F5F7EF), Node green (#539E43), pistachio (#BDD2AC), sage (#7D9F69), brass (#B79756), forest ink (#263B30), original Node.js hexagonal logo vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/nodedotjs.svg), full-width signal-routing illustrations, dedicated logo and headline areas, color-coded concurrent I/O connections and completion events. Adapt event loops, streams, modules, networking, asynchronous I/O and server-side execution into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/nodejs/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -66,4 +67,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 46 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 47 approved title-card themes. Section thumbnails are not created or marked published by this registry.
