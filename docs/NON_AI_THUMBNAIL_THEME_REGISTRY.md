@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (52)
+## Approved subject themes (53)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@
 | MongoDB | **Emerald Document Archive** | Isometric archival collection and flexible document structures | Porcelain (#F3F5ED), emerald (#00684A), fern (#80AD85), celadon (#B8CCB6), antique gold (#A67F43), deep forest (#173F32), original MongoDB leaf vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/mongodb.svg), serif typography, layered archival documents, isometric collection geometry, nested fields and arrays. Adapt BSON, collections, queries, indexing, aggregation, replication and sharding into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/mongodb/thumbnails/domain-cover.svg) |
 | PostgreSQL | **Cobalt Relational Atlas** | Architectural database storage and transaction atlas | Porcelain (#F5F7F8), pale steel (#E1ECF3, #B3CAD9), steel blue (#779DB7, #336791), deep blue (#244B6B), jade (#83AC9D), original PostgreSQL emblem from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/postgresql.svg) embedded as vector paths, B-tree key lookup, heap pages and MVCC version visibility. Adapt indexing, WAL, VACUUM, transactions, replication and query optimization into distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/postgresql/thumbnails/domain-cover.svg) |
 | UI/UX Developer | **Editorial Design Atelier** | Design studio editorial and interface composition | Ivory (#F8F5EF), warm gray (#EDE9DF), coral (#E78E77), champagne (#E8C881), pistachio (#ADC39D), forest (#52654D), charcoal (#30362F), typography specimens, design tokens, spatial grids, wireframes, high-fidelity dashboard, component library and usability feedback. Adapt research, accessibility, interaction design, responsive layouts, prototyping and frontend implementation into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/ui-ux-developer/thumbnails/domain-cover.svg) |
+| MySQL | **Maritime Relational Modernism** | Nautical cartography and relational schema geometry | Porcelain (#F6F7F2), ocean blue (#00758F), sea glass (#9DBEC3), sea mist (#D2E2E3), amber (#D58B24), marine ink (#244E5A), MySQL dolphin and wordmark geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/mysql.svg), wide relational schema illustration, primary/foreign key color coding, B-tree index geometry and nautical grid. Adapt SQL queries, transactions, indexing, InnoDB storage, replication and relational design into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/mysql/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -72,4 +73,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 52 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 53 approved title-card themes. Section thumbnails are not created or marked published by this registry.
