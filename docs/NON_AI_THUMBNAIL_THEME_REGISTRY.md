@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (69)
+## Approved subject themes (70)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -78,6 +78,7 @@
 | Flutter | **Apricot Material Atelier** | Warm material design and adaptive widget composition | Porcelain (#FBF5EB), peach (#F7D7B7, #E8AB83), apricot (#E9A273), terracotta (#D48560, #A85E45), pistachio (#DEE0C9), cocoa (#69463C), Flutter emblem geometry from [Devicon](https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg) recolored in warm tones, widget hierarchy, mobile and tablet interfaces, shared rendering and hot reload. Adapt Dart, widgets, layout, state management, navigation, rendering, animations and platform integration into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/flutter/thumbnails/domain-cover.svg) |
 | Vue.js | **Jade Reactive Origami** | Japanese paper engineering and reactive single-file component anatomy | Ivory paper (#F7F7F0), Vue green (#41B883), deep jade (#26825C), celadon (#99BBA0), parchment (#E7DFC7), forest ink (#29493A), original Vue.js logo from [Devicon](https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg), folded-paper template/script/style geometry, rendered browser interface and dotted reactive feedback. Preserve light jade palette; avoid violet, purple and blue design accents outside authentic logo. Adapt components, reactive state, templates, composition API, routing and state management into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/vuejs/thumbnails/domain-cover.svg) |
 | Matplotlib | **Bauhaus Statistical Geometry** | Bauhaus geometric abstraction and statistical plot composition | Ivory (#F4EFE2), warm paper (#E9E0CC), mustard (#DDAE36), vermilion (#C64A32), olive (#728052), warm umber (#594936), geometric emblem, Cartesian line plot, histogram and radial polar chart. Adapt figures, axes, artists, styling, plot types, annotations, subplots and scientific visualization into distinct section-specific compositions. No blue, black or purple; self-contained vector artwork. | [Source](../subjects/non-artificial-intelligence/matplotlib/thumbnails/domain-cover.svg) |
+| Graph Databases | **Botanical Network Cartography** | Organic network atlas and property graph relationships | Ivory (#F6F3E9), botanical sage (#E9EDDF, #B9C7A5), antique gold (#D4BC82), moss (#83936F), burnt copper (#BB7248), forest green (#40543A), organic graph topology, corrected boundary-aligned arrowheads, highlighted traversal and Cypher query specimen. Adapt nodes, edges, properties, graph models, indexing, pattern matching, traversal and graph algorithms into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/graph-databases/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -89,4 +90,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 69 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 70 approved title-card themes. Section thumbnails are not created or marked published by this registry.
