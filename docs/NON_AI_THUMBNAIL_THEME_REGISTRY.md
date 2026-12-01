@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (64)
+## Approved subject themes (65)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -73,6 +73,7 @@
 | R | **Scandinavian Statistical Modernism** | Nordic scientific editorial and statistical graphics | Nordic white (#F6F7F4), R blue (#276DC3), fjord blue (#99B9CC), silver mist (#E7ECEC), amber (#C18A4E), slate ink (#263C4C), original multicolor R logo from [Devicon](https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg), asymmetric scientific editorial layout, density distributions, regression and box plots. Adapt vectors, data frames, statistical inference, models, packages and visualization into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/r/thumbnails/domain-cover.svg) |
 | FastAPI | **Kinetic Signal Modernism** | Signal engineering and asynchronous API architecture | Porcelain (#F7F6EF), mint (#E6EDE2, #CFE5D5), emerald teal (#049688), antique gold (#B9A36C), deep green (#33594A, #263D35), original FastAPI emblem from [Devicon](https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-original.svg) embedded as vector paths, dedicated title clearance, type validation, asynchronous endpoint, ASGI event loop, JSON response and OpenAPI documentation. Adapt routing, Pydantic schemas, dependencies, security, concurrency, middleware and deployment into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/fastapi/thumbnails/domain-cover.svg) |
 | Google Cloud Platform | **Chromatic Global Atlas** | Material-inspired global network cartography and cloud services | Cloud white (#F8FAFC), Google blue (#4285F4), red (#EA4335), yellow (#FBBC05), green (#34A853), slate ink (#344054), original multicolor Google Cloud vector from [Devicon](https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg), global network atlas, connected regions and four service disciplines. Adapt compute, storage, VPC networking, BigQuery, identity and cloud services into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/google-cloud-platform/thumbnails/domain-cover.svg) |
+| .NET | **Champagne Titanium Modernism** | Exploded metallic runtime architecture and neutral editorial design | Ivory (#F8F5EE), champagne (#E5D1A9), bronze (#AC8952), titanium (#B8B7AF), pewter (#898B85), charcoal (#343832), original .NET wordmark geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/dotnet.svg), metallic exploded runtime layers, application icons, libraries and cross-platform foundation. Preserve neutral light palette without violet, purple or blue. Adapt CLR, JIT, garbage collection, libraries, languages and application development into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/dotnet/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -84,4 +85,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 64 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 65 approved title-card themes. Section thumbnails are not created or marked published by this registry.
