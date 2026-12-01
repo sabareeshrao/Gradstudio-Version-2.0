@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (91)
+## Approved subject themes (92)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -100,6 +100,7 @@
 | JSON | **Forest Green Package Editorial** | Forest-green package manifest and dependency geometry | Porcelain (#F5F7F4), mint (#E2EBE5, #BCD8C7), eucalyptus (#80B296), emerald (#367657), forest green (#215C43, #174B36); corrected title spacing, separate lower caption, package.json specimen, dependency records and data type tokens. Adapt JSON syntax, objects, arrays, serialization, parsing, schemas and API payloads into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/json/thumbnails/domain-cover.svg) |
 | XML | **Modernist IV** | Vermilion modernist typography and hierarchical markup | Paper (#F7F5F1), warm neutral (#EDE8DF, #D6CFC1), muted terracotta (#D9AC99), gray (#9D9589), vermilion (#C44C37); bold title block, markup specimen and labeled document tree. Adapt elements, attributes, namespaces, schemas, XPath and document processing into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg) |
 | Redis | **Swiss International** | Full-width Swiss typography and in-memory data architecture | Porcelain (#F5F5F0), silver (#E8EAE6), steel (#ADB3B3), Redis red (#D82C20), crimson (#A41E11), charcoal (#25282A), original Redis vector from [Devicon](https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg), flat horizontal command-to-memory architecture and data structure illustrations. No sidebar or outer side margins. Adapt keys, data types, caching, persistence, pub/sub, replication and clustering into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/redis/thumbnails/domain-cover.svg) |
+| Elasticsearch | **Chromatic Search Atlas** | Elastic brand accents, inverted-index geometry and ranked retrieval | Porcelain (#F7F9FA), frosted gray (#EAF0F1), aquamarine (#C6E9E5), teal (#459E98, #00BFB3), signature yellow (#FEC514), graphite (#343741); original [Elasticsearch emblem](https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg), document collection, inverted-index postings and illustrative ranked search results. Adapt indexing, analyzers, mappings, Query DSL, relevance, shards, replicas and aggregations into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/elasticsearch/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -111,4 +112,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 91 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 92 approved title-card themes. Section thumbnails are not created or marked published by this registry.
