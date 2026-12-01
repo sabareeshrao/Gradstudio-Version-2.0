@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (39)
+## Approved subject themes (40)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@
 | HTML | **Terracotta Web Architecture** | Architectural editorial and semantic document structure | Porcelain (#FDFBF6, #EFEBE1), sandstone (#E8D9C6), terracotta (#BC7859), HTML orange (#E44D26), mineral sage (#899587), charcoal (#302F2B), authentic HTML5 emblem paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg), architectural grid, DOM hierarchy and semantic markup mapped to browser page regions. Adapt forms, tables, document structure, accessibility and semantic elements to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/html/thumbnails/domain-cover.svg) |
 | CSS | **Botanical Editorial Atelier** | Botanical editorial and responsive visual composition | Warm cream (#F7F5EB), forest (#354A35), olive (#83965B), citrus (#DCE3A4), coral (#CC856C), sand (#E5D59C), original CSS community logo vector geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/css.svg) recolored in forest green, oversized editorial serif typography, organic gradients, modular grids, box model and responsive layout studies. No blue, purple or violet. Adapt cascade, selectors, Flexbox, Grid, typography, animation and responsive design into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/css/thumbnails/domain-cover.svg) |
 | React | **Orbital Component Architecture** | Orbital scientific illustration and modular component systems | Glacier white (#FAFCFD, #E2F3F7), ice cyan (#CCE9F0), React cyan (#61DAFB), ocean teal (#3096AF), ultraviolet (#8177BD), deep navy (#193444), authentic React emblem paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg), orbital geometry, component hierarchy and state-driven rendering sequence. Adapt JSX, props, state, hooks, composition and rendering to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/react/thumbnails/domain-cover.svg) |
+| Spring Boot | **Botanical Systems Architecture** | Botanical editorial and isometric application architecture | Porcelain (#F7F8F1), pale botanical greens (#E7EFE0, #C9E0BA, #A2D37D), Spring green (#6DB33F), forest (#508C34, #203C2A), hexagonal power emblem, isometric application layers, startup code and runtime lifecycle. Adapt starters, auto-configuration, dependency injection, web APIs, embedded servers, data access, testing and Actuator to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/spring-boot/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -59,4 +60,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 39 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 40 approved title-card themes. Section thumbnails are not created or marked published by this registry.
