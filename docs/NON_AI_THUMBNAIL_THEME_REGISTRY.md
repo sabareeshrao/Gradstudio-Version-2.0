@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (92)
+## Approved subject themes (95)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -101,6 +101,9 @@
 | XML | **Modernist IV** | Vermilion modernist typography and hierarchical markup | Paper (#F7F5F1), warm neutral (#EDE8DF, #D6CFC1), muted terracotta (#D9AC99), gray (#9D9589), vermilion (#C44C37); bold title block, markup specimen and labeled document tree. Adapt elements, attributes, namespaces, schemas, XPath and document processing into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg) |
 | Redis | **Swiss International** | Full-width Swiss typography and in-memory data architecture | Porcelain (#F5F5F0), silver (#E8EAE6), steel (#ADB3B3), Redis red (#D82C20), crimson (#A41E11), charcoal (#25282A), original Redis vector from [Devicon](https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg), flat horizontal command-to-memory architecture and data structure illustrations. No sidebar or outer side margins. Adapt keys, data types, caching, persistence, pub/sub, replication and clustering into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/redis/thumbnails/domain-cover.svg) |
 | Elasticsearch | **Chromatic Search Atlas** | Elastic brand accents, inverted-index geometry and ranked retrieval | Porcelain (#F7F9FA), frosted gray (#EAF0F1), aquamarine (#C6E9E5), teal (#459E98, #00BFB3), signature yellow (#FEC514), graphite (#343741); original [Elasticsearch emblem](https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg), document collection, inverted-index postings and illustrative ranked search results. Adapt indexing, analyzers, mappings, Query DSL, relevance, shards, replicas and aggregations into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/elasticsearch/thumbnails/domain-cover.svg) |
+| NumPy | **Isometric Array Mechanics** | Isometric multidimensional array geometry and native NumPy brand accents | Ice white (#F7F8F9), glacier (#E6EDF4), cyan (#4DABCF, #80C2DA), cornflower (#4C75CF), slate (#314C77); original [NumPy emblem](https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original.svg), exploded array layers, axes and shape notation, array code specimen. Adapt broadcasting, indexing, strides, reductions, vectorization and linear algebra into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/numpy/thumbnails/domain-cover.svg) |
+| pandas | **Relational Data Editorial** | Editorial DataFrame typography and categorical aggregation | Porcelain (#FBF8F5), linen (#EFE7E6), dusty raspberry (#D88AA8), antique brass (#C4A064), mulberry (#71515F, #49313E); original [pandas emblem](https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg), highlighted DataFrame categories and grouped sales bars. Adapt series, indexing, missing data, joins, grouping and time series into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/pandas/thumbnails/domain-cover.svg) |
+| SciPy | **Scientific Instrument Modernism** | Scientific contour instrumentation and numerical integration | Scientific paper (#F8F6F1), limestone (#EAE9E2), steel blue (#89AFC6, #346C9E), copper (#BE724A), slate (#2E4C66); original [SciPy emblem geometry](https://github.com/simple-icons/simple-icons/blob/develop/icons/scipy.svg), optimization contours, illustrative convergence and numerical integration. Adapt optimization, integration, interpolation, signal processing, statistics and scientific algorithms into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/scipy/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -112,4 +115,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 92 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 95 approved title-card themes. Section thumbnails are not created or marked published by this registry.
