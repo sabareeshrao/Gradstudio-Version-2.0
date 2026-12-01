@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (41)
+## Approved subject themes (42)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
 | React | **Orbital Component Architecture** | Orbital scientific illustration and modular component systems | Glacier white (#FAFCFD, #E2F3F7), ice cyan (#CCE9F0), React cyan (#61DAFB), ocean teal (#3096AF), ultraviolet (#8177BD), deep navy (#193444), authentic React emblem paths from [Devicon](https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg), orbital geometry, component hierarchy and state-driven rendering sequence. Adapt JSX, props, state, hooks, composition and rendering to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/react/thumbnails/domain-cover.svg) |
 | Spring Boot | **Botanical Systems Architecture** | Botanical editorial and isometric application architecture | Porcelain (#F7F8F1), pale botanical greens (#E7EFE0, #C9E0BA, #A2D37D), Spring green (#6DB33F), forest (#508C34, #203C2A), hexagonal power emblem, isometric application layers, startup code and runtime lifecycle. Adapt starters, auto-configuration, dependency injection, web APIs, embedded servers, data access, testing and Actuator to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/spring-boot/thumbnails/domain-cover.svg) |
 | C++ | **Titanium Precision Mechanics** | Radial precision engineering and native performance | Porcelain (#F0F1ED), titanium (#B7C1BD), copper (#BE6335), jade (#557868), steel (#536778), graphite (#2D3E37), original C++ vector logo and colors from [Devicon](https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg), radial machined-metal assemblies, fine instrument graduations, brushed-metal textures and precise engineering illustrations. Adapt templates, RAII, resource ownership, object lifetimes, polymorphism, STL, concurrency and native execution to distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/cpp/thumbnails/domain-cover.svg) |
+| C# | **Amethyst Computational Modernism** | Exploded managed execution and computational modernism | Platinum (#F8F7FA), lavender (#E9E3F1, #C6B5E4), amethyst (#AC88DE, #8754C5, #65389F), deep violet (#45236E), geometric typography, handcrafted hexagonal C# emblem, exploded source/CIL/CLR layers and fine computational grid. Adapt types, object-oriented programming, generics, LINQ, async/await, memory management and .NET runtime to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/csharp/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -61,4 +62,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 41 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 42 approved title-card themes. Section thumbnails are not created or marked published by this registry.
