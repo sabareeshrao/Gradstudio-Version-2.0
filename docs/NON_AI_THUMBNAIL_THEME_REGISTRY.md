@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (45)
+## Approved subject themes (46)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@
 | Kotlin | **Prism Editorial Modernism** | Faceted prism illustration and modern editorial typography | Ivory (#F7F5F0), apricot (#F5A675), coral (#DC647A), orchid (#C7AEDC), amethyst (#896AC3), ink (#29252D), original Kotlin logo gradient and vector geometry from [Devicon](https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-original.svg), dedicated logo area with generous headline clearance, horizontal annotations, faceted prism geometry and concise code specimens. Adapt null safety, data classes, extensions, functional composition, coroutines and multiplatform development into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/kotlin/thumbnails/domain-cover.svg) |
 | Swift | **Kinetic Cupertino Modernism** | Cupertino editorial and flowing native execution illustration | Warm porcelain (#FAF8F4), parchment (#F4EEE7), apricot (#F5D2B7, #FFAC54), vermilion (#F37043, #F05138), graphite (#2F2927), handcrafted Swift bird emblem, kinetic gradient ribbon, source editor, type-checking and native-code illustrations, mobile interface and precision typography. Adapt optionals, protocols, generics, closures, concurrency and SwiftUI to distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/swift/thumbnails/domain-cover.svg) |
 | PHP | **Indigo Publishing House** | Editorial publishing and dynamic document generation | Ivory (#F6F2E9), indigo (#777BB3), periwinkle (#B6B5D0), brass (#C7A175), linen (#D8D0C5), ink (#393951), original PHP oval vector geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/php.svg), restrained serif headline with dedicated whitespace gutter, warm paper texture, source/execution/response illustrations and typesetting details. Adapt PHP syntax, requests, responses, sessions, database access, templating, object-oriented programming and web application architecture into distinct section-specific illustrations. | [Source](../subjects/non-artificial-intelligence/php/thumbnails/domain-cover.svg) |
+| Angular | **Red Swiss International** | Swiss typography and modular component architecture | Swiss white (#FAF9F6), warm gray (#F0EEEA), crimson (#D50027, #DD0031, #C3002F), pale rose (#EAB0B9), carbon black (#191919), classic Angular shield emblem, Helvetica-style typography, asymmetric grids, component hierarchy, shared services and reactive data flow. Adapt templates, signals, dependency injection, routing, forms, services and application architecture into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/angular/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -65,4 +66,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 45 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 46 approved title-card themes. Section thumbnails are not created or marked published by this registry.
