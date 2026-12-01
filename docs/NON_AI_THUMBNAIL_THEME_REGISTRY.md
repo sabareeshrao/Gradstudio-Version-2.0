@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (49)
+## Approved subject themes (50)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -58,6 +58,7 @@
 | Node.js | **Verdant Signal Architecture** | Asynchronous network switchboard and signal routing | Porcelain (#F5F7EF), Node green (#539E43), pistachio (#BDD2AC), sage (#7D9F69), brass (#B79756), forest ink (#263B30), original Node.js hexagonal logo vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/nodedotjs.svg), full-width signal-routing illustrations, dedicated logo and headline areas, color-coded concurrent I/O connections and completion events. Adapt event loops, streams, modules, networking, asynchronous I/O and server-side execution into distinct section-specific artwork. | [Source](../subjects/non-artificial-intelligence/nodejs/thumbnails/domain-cover.svg) |
 | Selenium | **Optical Verification Atelier** | Optical inspection and precision browser automation | Porcelain (#F7F6EE), jade (#348755), celadon (#A7BFA9), sea glass (#DDE9D9), champagne (#B59E68), forest ink (#243D32), original Selenium logo vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/selenium.svg), precision optical inspection lenses, magnified DOM targets, locator markings and WebDriver command specimens. Adapt locators, WebDriver, waits, browser interactions, assertions, windows, frames and automated verification into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/selenium/thumbnails/domain-cover.svg) |
 | Big Data & Hadoop | **Industrial Data Cartography** | Industrial editorial and distributed data-processing cartography | Ivory (#F8F7EF), industrial yellow (#E3BF29), glacier blue (#D1DFE1, #71A7BC), muted sage (#ABC7B7), steel (#557680), graphite (#263F4A), asymmetric editorial typography, isometric distributed cluster, HDFS metadata and replicated blocks, MapReduce shuffle and analytical output. No Hadoop mascot or external images; use self-contained original SVG geometry. Adapt HDFS, YARN, MapReduce, partitioning, replication, fault tolerance and large-scale analytics into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/big-data-and-hadoop/thumbnails/domain-cover.svg) |
+| MongoDB | **Emerald Document Archive** | Isometric archival collection and flexible document structures | Porcelain (#F3F5ED), emerald (#00684A), fern (#80AD85), celadon (#B8CCB6), antique gold (#A67F43), deep forest (#173F32), original MongoDB leaf vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/mongodb.svg), serif typography, layered archival documents, isometric collection geometry, nested fields and arrays. Adapt BSON, collections, queries, indexing, aggregation, replication and sharding into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/mongodb/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -69,4 +70,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 49 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 50 approved title-card themes. Section thumbnails are not created or marked published by this registry.
