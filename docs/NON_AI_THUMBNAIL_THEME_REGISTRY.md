@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (67)
+## Approved subject themes (68)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@
 | .NET | **Champagne Titanium Modernism** | Exploded metallic runtime architecture and neutral editorial design | Ivory (#F8F5EE), champagne (#E5D1A9), bronze (#AC8952), titanium (#B8B7AF), pewter (#898B85), charcoal (#343832), original .NET wordmark geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/dotnet.svg), metallic exploded runtime layers, application icons, libraries and cross-platform foundation. Preserve neutral light palette without violet, purple or blue. Adapt CLR, JIT, garbage collection, libraries, languages and application development into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/dotnet/thumbnails/domain-cover.svg) |
 | Next.js | **Sandstone Editorial Modernism** | Warm editorial architecture and server-client component boundaries | Ivory (#F6F1E7), sandstone (#EDE5D6, #EADCC6), tan (#C5A77E), muted olive (#939C74), burnt sienna (#AD6242), warm brown (#78533D), original Next.js emblem geometry from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/nextdotjs.svg) recolored in burnt sienna, flat contained geometry, project structure, server-client component tree and rendered product interface. No black, blue or purple. Adapt App Router, layouts, rendering, server and client components, caching, data fetching and deployment into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/nextjs/thumbnails/domain-cover.svg) |
 | Flutter | **Apricot Material Atelier** | Warm material design and adaptive widget composition | Porcelain (#FBF5EB), peach (#F7D7B7, #E8AB83), apricot (#E9A273), terracotta (#D48560, #A85E45), pistachio (#DEE0C9), cocoa (#69463C), Flutter emblem geometry from [Devicon](https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg) recolored in warm tones, widget hierarchy, mobile and tablet interfaces, shared rendering and hot reload. Adapt Dart, widgets, layout, state management, navigation, rendering, animations and platform integration into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/flutter/thumbnails/domain-cover.svg) |
+| Vue.js | **Jade Reactive Origami** | Japanese paper engineering and reactive single-file component anatomy | Ivory paper (#F7F7F0), Vue green (#41B883), deep jade (#26825C), celadon (#99BBA0), parchment (#E7DFC7), forest ink (#29493A), original Vue.js logo from [Devicon](https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg), folded-paper template/script/style geometry, rendered browser interface and dotted reactive feedback. Preserve light jade palette; avoid violet, purple and blue design accents outside authentic logo. Adapt components, reactive state, templates, composition API, routing and state management into unique section-specific compositions. | [Source](../subjects/non-artificial-intelligence/vuejs/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -87,4 +88,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 67 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 68 approved title-card themes. Section thumbnails are not created or marked published by this registry.
