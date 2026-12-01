@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (60)
+## Approved subject themes (61)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@
 | Jenkins | **Crimson Delivery Workshop** | Industrial assembly line and continuous delivery editorial | Ivory (#F7F3EB), crimson (#C44947), steel blue (#748D98), brass (#C99C58), sage (#78917A), espresso (#493D37), original Jenkins mascot vector from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/jenkins.svg), rising industrial assembly line, checkout/build/test/deploy stage illustrations and Jenkinsfile specimen. Adapt pipelines, agents, build artifacts, triggers, plugins, credentials and CI/CD workflows into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/jenkins/thumbnails/domain-cover.svg) |
 | Terraform | **Terracotta Architectural Constructivism** | Warm architectural drafting and declarative infrastructure construction | Limestone (#F7F3E9), sandstone (#EAE3D3, #DEA980), burnt terracotta (#AC593B, #783F2D), olive (#8F9A72, #626C4C), charcoal (#363A2E), Terraform emblem geometry from [Devicon](https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original.svg) recolored in terracotta at owner request, dedicated full-width title area, HCL declaration, execution plan, isometric cloud infrastructure and state synchronization. No blue or purple. Adapt providers, modules, variables, state management, remote backends, dependencies and infrastructure lifecycle into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/terraform/thumbnails/domain-cover.svg) |
 | Microsoft Azure | **Fluent Cloud Metropolitan** | Fluent architectural cloud service landscape | Ice white (#F1F7FC), Azure blue (#0078D4), sky cyan (#3CCBF4), glacial glass (#82BEDF), cloud mist (#C1DCEA), deep Azure (#114A8B), original Azure gradient vector from [Devicon](https://github.com/devicons/devicon/blob/master/icons/azure/azure-original.svg), translucent architectural service landscape, grounded storage foundation, virtual network platform and Fluent-inspired typography. Adapt compute, storage, networking, identity, regions, application services and cloud infrastructure into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/azure/thumbnails/domain-cover.svg) |
+| Django | **Forest Editorial Architecture** | Botanical editorial and web request lifecycle architecture | Ivory (#F6F5EB), sage (#E6EBDD, #B3BFA0, #91A786), antique brass (#B49B65), forest green (#285A3E, #092E20), original Django emblem from [Devicon](https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg) embedded as vector paths, dedicated headline spacing, URL routing, view logic, model and template specimens and rendered application. Adapt ORM, migrations, middleware, forms, authentication, admin and deployment into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/django/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
@@ -80,4 +81,4 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 60 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 61 approved title-card themes. Section thumbnails are not created or marked published by this registry.
