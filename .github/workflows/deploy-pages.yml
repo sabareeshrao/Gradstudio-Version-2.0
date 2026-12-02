@@ -118,6 +118,11 @@ jobs:
           cp -R github-timestamps _site/github-timestamps
           cp -R "Telugu Translation" "_site/Telugu Translation"
           cp -R archive _site/archive
+          # Publish the approved discovery UI, subject workspaces, playground and lesson assets.
+          cp -R templates _site/templates
+          cp -R subjects _site/subjects
+          cp -R content _site/content
+          cp -R content-pipeline _site/content-pipeline
           # Include the non-AI title-card catalog and its referenced SVG assets.
           # Keep the existing lesson checks and build unchanged.
           catalog="subjects/non-artificial-intelligence/title-cards"
@@ -143,6 +148,14 @@ jobs:
           node study-engine/build-current-lesson-redirects.mjs _site
           touch _site/.nojekyll
           test -s _site/index.html
+          test -s _site/templates/homepage-coverflow/index.html
+          test -s _site/subjects/explore-intelligence/index.html
+          test -s _site/subjects/explore-engineering/index.html
+          test -s _site/subjects/learning/playground/index.html
+          test -s _site/subjects/learning/playground/sw.js
+          test -s _site/subjects/learning/playground/site/templates/homepage-coverflow/index.html
+          test -s _site/subjects/learning/workspace/index.html
+          test -s _site/content/artificial-intelligence/deep-learning/chapters/CH-121/index.html
           test -s _site/study-engine/index.html
           test -s _site/study-engine/modules/index.json
           test -s _site/lessons/01-transformer.html
