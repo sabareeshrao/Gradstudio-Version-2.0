@@ -57,7 +57,7 @@
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
-## B. Existing approved section-thumbnail galleries (16 domains, 225 thumbnails)
+## B. Existing approved section-thumbnail galleries (17 domains, 241 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -78,11 +78,13 @@
 | Probabilistic AI | Bayesian Probability Landscape | 15 | Approved light porcelain, muted periwinkle and steel-blue palette; SEC-132–146, standalone 720 × 405 SVGs; distributions, graphical models, inference and uncertainty; chapter allocation pending | [Source](../subjects/artificial-intelligence/probabilistic-ai/thumbnails/index.html) |
 | Computational Intelligence | Bio-Inspired Optimization Topography | 14 | Approved light ivory, sage, olive and sandstone palette; SEC-161–174, standalone 720 × 405 SVGs; adaptive search, swarm behavior, hybrid optimization and benchmarking; chapter allocation pending | [Source](../subjects/artificial-intelligence/computational-intelligence/thumbnails/index.html) |
 
+| Embodied AI | Sensorimotor Spatial Architecture | 16 | Approved light ivory, sage, brushed metal and muted copper palette; SEC-314–329, standalone 640 × 360 SVGs; physical interaction, spatial perception, motor skills, control and safety; chapter and card allocation pending | [Source](../subjects/artificial-intelligence/embodied-ai/thumbnails/index.html) |
+
 All registered domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 16 section galleries (225 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 17 section galleries (241 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
