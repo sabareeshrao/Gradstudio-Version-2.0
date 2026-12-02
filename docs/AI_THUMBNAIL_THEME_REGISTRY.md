@@ -69,7 +69,7 @@
 | Agentic AI | Computational Infrastructure | 17 | Agent execution and infrastructure | [Source](../subjects/artificial-intelligence/agentic-ai/thumbnails/index.html) |
 | Computer Vision | Optical Semiconductor Design | 11 | Optical and numerical visual processing | [Source](../subjects/artificial-intelligence/computer-vision/thumbnails/index.html) |
 | Generative AI | Computational Alchemy | 17 | Generative transformation | [Source](../subjects/artificial-intelligence/generative-ai/thumbnails/index.html) |
-| Reinforcement Learning | Isometric Decision Worlds | 10 | Decision environments and feedback | [Source](../subjects/artificial-intelligence/reinforcement-learning/thumbnails/index.html) |
+| Reinforcement Learning | Isometric Decision Worlds | 10 | Approved light ivory, teal and gold adaptation; SEC-28–37, standalone 720 × 405 SVGs; decision environments and feedback | [Source](../subjects/artificial-intelligence/reinforcement-learning/thumbnails/index.html) |
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
 
