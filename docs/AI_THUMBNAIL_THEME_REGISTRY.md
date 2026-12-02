@@ -57,7 +57,7 @@
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
-## B. Existing approved section-thumbnail galleries (11 domains, 160 thumbnails)
+## B. Existing approved section-thumbnail galleries (12 domains, 171 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -72,12 +72,13 @@
 | Reinforcement Learning | Isometric Decision Worlds | 10 | Approved light ivory, teal and gold adaptation; SEC-28–37, standalone 720 × 405 SVGs; decision environments and feedback | [Source](../subjects/artificial-intelligence/reinforcement-learning/thumbnails/index.html) |
 | Multimodal AI | Prismatic Semantic Architecture | 18 | Cross-modal semantic fusion | [Source](../subjects/artificial-intelligence/multimodal-ai/thumbnails/index.html) |
 | Speech and Audio AI | Spectral Chromatography | 11 | Acoustic spectra and signal visualization | [Source](../subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/index.html) |
+| Robotics | Mechanical Kinematics Blueprint | 11 | Approved light steel-blue, ivory and brass palette; SEC-70–80, standalone 720 × 405 SVGs; mechanisms, kinematics, perception and control | [Source](../subjects/artificial-intelligence/robotics/thumbnails/index.html) |
 
-All eleven domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
+All twelve domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 11 section galleries (160 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 12 section galleries (171 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
