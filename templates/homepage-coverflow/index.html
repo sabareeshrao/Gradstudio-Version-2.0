@@ -432,7 +432,8 @@ if(frames.length!==2)return;
 const WIDTH=1280,HEIGHT=804,SPEED=180,SLIDE=900,INTRO=3000,END_HOLD=650,TOP_HOLD=450;
 const ready=[false,false],names=["Explore Intelligence","Explore Engineering"],slugs=["explore-intelligence","explore-engineering"];
 let current=0,target=1,phase="intro",elapsed=0,position=0,last=0,visible=false,raf=0;
-const fit=()=>{const {width:w,height:h}=view.getBoundingClientRect();if(w&&h){const scale=Math.min(w/WIDTH,h/HEIGHT);view.style.setProperty("--notebook-scale",String(scale));frames.forEach(f=>f.style.setProperty("left",Math.max(0,(w-WIDTH*scale)/2)+"px","important"))}};
+// Use unzoomed layout dimensions: getBoundingClientRect includes the homepage's 115% CSS zoom.
+const fit=()=>{const layout=getComputedStyle(view),w=parseFloat(layout.width)||view.clientWidth,h=parseFloat(layout.height)||view.clientHeight;if(w>0&&h>0){const scale=Math.min(w/WIDTH,h/HEIGHT);view.style.setProperty("--notebook-scale",String(scale));frames.forEach(f=>{f.style.setProperty("left",Math.max(0,(w-WIDTH*scale)/2)+"px","important");f.style.setProperty("top","0px","important")});view.dataset.previewFit=String(scale)}};
 function root(i){try{return frames[i].contentDocument?.scrollingElement}catch(e){return null}}
 function limit(i){const el=root(i);return el?Math.max(0,el.scrollHeight-el.clientHeight):0}
 function scroll(i,y){const el=root(i);if(el)el.scrollTop=y}
