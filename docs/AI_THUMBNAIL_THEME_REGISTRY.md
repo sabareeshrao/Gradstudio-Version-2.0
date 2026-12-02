@@ -57,7 +57,7 @@
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
-## B. Existing approved section-thumbnail galleries (15 domains, 211 thumbnails)
+## B. Existing approved section-thumbnail galleries (16 domains, 225 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -76,12 +76,13 @@
 | Expert Systems | Knowledge Inference Manuscript | 12 | Approved ivory parchment, muted sage and antique bronze; SEC-81–92, standalone 720 × 405 SVGs; knowledge, inference, rule traces and validation; chapter allocation pending | [Source](../subjects/artificial-intelligence/expert-systems/thumbnails/index.html) |
 | Evolutionary Computing | Genetic Lineage & Adaptive Selection | 13 | Approved ivory, muted lavender, sage and champagne palette; SEC-107–119, standalone 720 × 405 SVGs; chapter allocation pending | [Source](../subjects/artificial-intelligence/evolutionary-computing/thumbnails/index.html) |
 | Probabilistic AI | Bayesian Probability Landscape | 15 | Approved light porcelain, muted periwinkle and steel-blue palette; SEC-132–146, standalone 720 × 405 SVGs; distributions, graphical models, inference and uncertainty; chapter allocation pending | [Source](../subjects/artificial-intelligence/probabilistic-ai/thumbnails/index.html) |
+| Computational Intelligence | Bio-Inspired Optimization Topography | 14 | Approved light ivory, sage, olive and sandstone palette; SEC-161–174, standalone 720 × 405 SVGs; adaptive search, swarm behavior, hybrid optimization and benchmarking; chapter allocation pending | [Source](../subjects/artificial-intelligence/computational-intelligence/thumbnails/index.html) |
 
 All registered domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 15 section galleries (211 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 16 section galleries (225 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
