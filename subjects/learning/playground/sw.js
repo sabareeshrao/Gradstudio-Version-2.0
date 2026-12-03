@@ -24,6 +24,15 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 </script>`;
 function ui08For(path,request){return request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:explore-intelligence|explore-engineering|learning\/workspace)\/index\.html|subjects\/artificial-intelligence\/machine-learning\/sections\.html)$/.test(path)?ui08:'';}
+/* UI-09: one gentle entrance per section heading; never hide content or animate carousels. */
+const ui09 = `<style id="gs-dev-ui09-entrance">
+@keyframes gs-ui09-enter{from{translate:0 4px}to{translate:0 0}}
+@media(prefers-reduced-motion:no-preference){.gs-ui09-enter{animation:gs-ui09-enter 220ms cubic-bezier(.22,.72,.25,1) both}}
+</style><script id="gs-dev-ui09-entrance-js">
+(()=>{function start(){if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const selectors="#explore-now > h2,#explore-title,#gs-depth-title,#join-title,#showcase-title,.collection .sectionhead";const nodes=[...document.querySelectorAll(selectors)];const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;observer.unobserve(e.target);e.target.classList.add("gs-ui09-enter");e.target.addEventListener("animationend",()=>e.target.classList.remove("gs-ui09-enter"),{once:true})}},{threshold:.2});nodes.forEach(n=>observer.observe(n))}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start()})();
+</script>`;
+function ui09For(path,request){return request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/explore-(?:intelligence|engineering)\/index\.html)$/.test(path)?ui09:'';}
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -44,7 +53,7 @@ async function serve(request){
    let html=rewrite(await response.text());
    if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage);
    else html=isolateStorage+html;
-   const loadingUI=ui08For(path,request);
+   const loadingUI=ui08For(path,request)+ui09For(path,request);
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }
