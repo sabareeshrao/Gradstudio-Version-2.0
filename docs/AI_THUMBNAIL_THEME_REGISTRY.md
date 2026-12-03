@@ -24,7 +24,7 @@
 | AI Engineering | Precision Systems Cutaway | Engineering systems cutaway | [Source](../subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg) · [19 section SVGs](../subjects/artificial-intelligence/ai-engineering/thumbnails/) |
 | AI Infrastructure and Accelerated Computing | Parallel Compute Fabric | Parallel compute fabric | [Source](../subjects/artificial-intelligence/ai-infrastructure-and-accelerated-computing/thumbnails/domain-cover.svg) |
 | MLOps | Continuous Lifecycle Cartography | Lifecycle cartography | [Source](../subjects/artificial-intelligence/mlops/thumbnails/domain-cover.svg) |
-| LLMOps | Language Model Observability Atlas | Prompt registry, request traces and evaluation | [Source](../subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg) |
+| LLMOps | Language Model Observability Atlas | Prompt registry, request traces and evaluation | [Source](../subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg) · [17 section SVGs](../subjects/artificial-intelligence/llmops/thumbnails/) |
 | AI Safety, Security and Alignment | Assurance Boundary Architecture | Layered safety and security boundaries | [Source](../subjects/artificial-intelligence/ai-safety-security-and-alignment/thumbnails/domain-cover.svg) |
 | Explainable AI | Analytical Transparency & Attribution | Optical inspection and signed feature attribution | [Source](../subjects/artificial-intelligence/explainable-ai/thumbnails/domain-cover.svg) |
 | Artificial General Intelligence | Cognitive Convergence Atlas | Cognitive convergence and generalization | [Source](../subjects/artificial-intelligence/artificial-general-intelligence/thumbnails/domain-cover.svg) |
