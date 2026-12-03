@@ -21,7 +21,7 @@ Do not introduce, rename, blend, or substitute other themes without explicit use
 - Show SVG previews in chat and obtain explicit approval before publishing. Preserve approved artwork.
 
 ## Permanent IDs and duplicate prevention
-Before designing new Shorts, inspect this registry and the existing index.html for any newer entries. Never recreate an existing or reserved keyword, including equivalent synonyms. Never renumber, recycle, or overwrite an assigned ID. Append new approved Shorts starting at SHORT-015 or the next unused ID after the highest assigned ID. Update the registry below when adding or reserving IDs.
+Before designing new Shorts, inspect this registry and the existing index.html for any newer entries. Never recreate an existing or reserved keyword, including equivalent synonyms. Never renumber, recycle, or overwrite an assigned ID. Append new approved Shorts starting at SHORT-025 or the next unused ID after the highest assigned ID. Update the registry below when adding or reserving IDs.
 
 | ID | Keyword | Status |
 |---|---|---|
@@ -39,5 +39,15 @@ Before designing new Shorts, inspect this registry and the existing index.html f
 | SHORT-012 | Embedding | Committed |
 | SHORT-013 | Attention | Committed |
 | SHORT-014 | Parallel Processing | Committed |
+| SHORT-015 | Backpropagation | Committed |
+| SHORT-016 | Deadlock | Committed |
+| SHORT-017 | Hashing | Committed |
+| SHORT-018 | Vector Database | Committed |
+| SHORT-019 | Garbage Collection | Committed |
+| SHORT-020 | TCP Handshake | Committed |
+| SHORT-021 | Virtual Memory | Committed |
+| SHORT-022 | Convolution | Committed |
+| SHORT-023 | Sharding | Committed |
+| SHORT-024 | Event Loop | Committed |
 
 Keep changes scoped to subjects/shorts/ unless the user requests integration elsewhere.
