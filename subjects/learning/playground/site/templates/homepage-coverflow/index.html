@@ -537,21 +537,19 @@ main#top>#subjects.intro p{font-size:clamp(14px,1.3vw,17px);line-height:1.55;col
 @media(max-width:900px) and (min-width:701px){main#top>.hero.gs-hero-ui03.alpha-ready{grid-template-columns:minmax(0,43fr) minmax(0,57fr);column-gap:20px}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{font-size:clamp(37px,5.5vw,50px)}}
 @media(max-width:700px){main#top>.hero.gs-hero-ui03.alpha-ready{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;padding:28px 8px 22px;row-gap:18px;column-gap:0}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy{align-items:center;grid-column:1;grid-row:1;text-align:center}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{font-size:clamp(42px,10vw,62px)}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-tagline{margin-top:9px;font-size:11px;letter-spacing:.16em}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-rule{margin-top:15px;width:30px}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro{max-width:410px;margin-top:13px;font-size:14px;line-height:1.5}main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro strong{font-size:20px;margin-bottom:6px}main#top>.hero.gs-hero-ui03.alpha-ready>img{grid-column:1;grid-row:2;width:min(100%,540px)}main#top>#subjects.intro{padding:4px 8px 0!important}main#top>#subjects.intro h2{font-size:25px}}
 </style><style id="gs-dev-ui03-scale-v2">
-/* Enlarge the UI-03 title and image by 20%, recovering outer gutters rather than overlapping the text. */
+/* Enlarge the UI-03 title and image by 20%, compressing internal spacing within the main content boundary. */
 main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy{container-type:inline-size}
 main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{font-size:clamp(48px,6.72vw,98.4px);font-size:min(clamp(48px,6.72vw,98.4px),20.8cqw)}
 @media(min-width:901px){
 main#top>.hero.gs-hero-ui03.alpha-ready{
---gs-original-gutter:clamp(12px,3.5vw,52px);
---gs-original-inner:clamp(4px,1.5vw,20px);
---gs-original-gap:clamp(20px,3vw,48px);
-width:calc(100% + 2 * var(--gs-original-gutter));
-max-width:none;margin-inline:calc(-1 * var(--gs-original-gutter));
-padding-inline:0;column-gap:clamp(12px,1.6vw,24px);
-grid-template-columns:minmax(0,1fr) minmax(0,calc(72% - .72 * (2 * var(--gs-original-gutter) + 2 * var(--gs-original-inner) + var(--gs-original-gap))));
+box-sizing:border-box;
+width:100%;max-width:100%;margin-inline:0;
+padding-inline:0;column-gap:clamp(0px,.45vw,8px);
+grid-template-columns:minmax(0,39fr) minmax(0,61fr);
 }
-main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy{padding-left:clamp(12px,1.4vw,24px)}
-main#top>.hero.gs-hero-ui03.alpha-ready>img{width:100%;height:auto;max-width:100%;object-fit:contain}
+main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy{padding-left:0;min-width:0;max-width:100%;box-sizing:border-box}
+main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{max-width:100%;letter-spacing:-.065em;white-space:nowrap}
+main#top>.hero.gs-hero-ui03.alpha-ready>img{width:100%;height:auto;max-width:100%;min-width:0;object-fit:contain;justify-self:end}
 }
 @media(min-width:701px) and (max-width:900px){
 main#top>.hero.gs-hero-ui03.alpha-ready{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;row-gap:18px;padding:26px 8px 24px}
@@ -564,12 +562,9 @@ main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{font-size:min(clamp(5
 main#top>.hero.gs-hero-ui03.alpha-ready>img{width:min(100%,648px);height:auto}
 }
 </style><style id="gs-dev-ui03-copy-width-v3">
-/* Use the available space between the hero copy and the inset artwork. */
+/* Allow copy to use the entire left column, never the artwork column. */
 @media(min-width:901px){
-main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro{max-width:none;width:100%;margin-right:0}
-}
-@media(min-width:1100px){
-main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro{width:min(590px,calc(100% + clamp(32px,8.5vw,125px)));max-width:none}
+main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro{max-width:100%;width:100%;margin-right:0}
 }
 </style><link rel="stylesheet" href="carousel-ui04.css?v=ui04"><link rel="stylesheet" href="thumbnail-hover-ui06.css?v=ui06"><style id="gs-shorts-fan-css">
 #gs-shorts-fan{box-sizing:border-box;background:#fff;color:#1d1d1f;width:100%;max-width:1280px;margin:0 auto;padding:52px 28px 42px;scroll-margin-top:80px}
