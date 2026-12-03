@@ -168,13 +168,18 @@ body.learning :focus-visible{outline-color:var(--studio-accent)}
 .learn-scroll .learn-group .learn-section .studio-num{background:var(--number-tint);border-color:var(--section-border);color:#515761}
 .learn-scroll .learn-group .learn-section:hover{filter:brightness(.98)}
 .learn-scroll .learn-group .learn-section[aria-expanded=true]:not([data-current-section=true]){border-color:#aeb7c3}
-.learn-scroll .learn-group .learn-section[data-current-section=true]{background:#fff0e4;border-color:#e66b24;color:#71390e}
-.learn-scroll .learn-group .learn-section[data-current-section=true] .studio-num{background:#c65310;border-color:#c65310;color:#fff}
-.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-name{color:#71390e;font-weight:650}
-.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-chevron{color:#ad4a11}
-.learn-scroll .learn-group .learn-chapter[aria-current=true]{background:#ffead8;color:#71390e;box-shadow:inset 3px 0 #e66b24;font-weight:650}
-.learn-scroll .learn-group .learn-chapter[aria-current=true]:before{background:#c65310;border-color:#c65310}
-.learn-scroll .learn-group .learn-section:focus-visible,.learn-scroll .learn-group .learn-chapter:focus-visible{outline:2px solid #8b5a2b;outline-offset:-2px}
+.learn-scroll .learn-group .learn-section[data-current-section=true]{background:#fff4eb;border:1px solid #e5a16e;color:#292321;box-shadow:none;padding:12px 10px;align-items:center;border-radius:12px;filter:none}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .studio-num{background:#d66a20;border:1px solid #d66a20;color:#fff;font-weight:500;border-radius:7px}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-name{color:#302b28;font-size:13px;font-weight:500;line-height:1.5}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-meta{color:#77716d;font-weight:400}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-chevron{color:#bc6a36}
+.learn-scroll .learn-group .learn-children{margin:8px 0 12px 22px;padding-left:10px;border-left:1px solid #e0e0e0}
+.learn-scroll .learn-group .learn-children:has(.learn-chapter[aria-current=true]){border-left-color:transparent}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]{display:block;position:relative;background:#fff3e8;color:#302b28;box-shadow:none;border:0;border-radius:9px;padding:12px 13px;font-size:13px;font-weight:500;line-height:1.55;overflow-wrap:break-word;filter:none}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]>span{display:block;font-weight:500;color:inherit}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]:before{content:"";position:absolute;left:-11px;top:0;bottom:0;width:2px;height:auto;margin:0;border:0;border-radius:2px;background:#e28a45}
+.learn-scroll .learn-group .learn-section:focus-visible,.learn-scroll .learn-group .learn-chapter:focus-visible{outline:1px solid #dc884d;outline-offset:2px}
+.learn-scroll .learn-group .learn-section:focus:not(:focus-visible),.learn-scroll .learn-group .learn-chapter:focus:not(:focus-visible){outline:none}
 @media(prefers-reduced-motion:reduce){.learn-scroll .learn-group .learn-section{transition:none}}
 </style></head><body data-gs-ui06="workspace"><nav><a class="brand" href="../../../templates/homepage-coverflow/">GradStudio</a><a class="back" href="../../explore-intelligence/">← Explore Intelligence</a></nav><main><div id="overview" hidden><div class="crumb"><a href="../../explore-intelligence/">Explore Intelligence</a><span aria-hidden="true">/</span><span id="crumb-subject"></span></div><header class="hero"><div><div class="eyebrow" id="subject-id"></div><h1 id="subject-title"></h1><p id="subject-description">Choose a section to see its lessons.</p><div class="stats"><div class="stat"><strong>15</strong><span>Sections</span></div><div class="stat"><strong>120</strong><span>Chapters</span></div><div class="stat"><strong>2,049</strong><span>Planned idea cards</span></div></div></div><img class="cover" alt="" width="640" height="360"></header><hr class="rule"><div class="toolbar"><div><h2>Sections</h2><p id="result-count" aria-live="polite">15 sections · Choose any topic</p></div><label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Find a section" aria-label="Search Machine Learning sections"></label></div><section class="grid" aria-label="Subject sections"></section><p id="empty" class="empty" hidden>No matching sections.</p></div><div id="detail" hidden></div><p id="workspace-loading" role="status" style="padding:24px 0;color:#666">Loading subject…</p><footer class="foot"><a href="../../explore-intelligence/">← Explore Intelligence</a><a id="syllabus-link" href="#">Full syllabus ↗</a></footer></main><script>
 
