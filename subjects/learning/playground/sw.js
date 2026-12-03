@@ -33,6 +33,14 @@ const ui09 = `<style id="gs-dev-ui09-entrance">
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start()})();
 </script>`;
 function ui09For(path,request){return request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/explore-(?:intelligence|engineering)\/index\.html)$/.test(path)?ui09:'';}
+/* UI-11/12/13: local personal library, top-level discovery and subject pages only. */
+function personalLibraryFor(path,request){
+ if(request.mode!=='navigate'||request.destination!=='document')return '';
+ if(!/^(?:templates\/homepage-coverflow\/index\.html|subjects\/learning\/workspace\/index\.html|subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
+ const css=new URL('templates/homepage-coverflow/personal-library-ui11-13.css?v=ui13',site).href;
+ const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=ui13',site).href;
+ return '<link id="gs-dev-personal-library-css" rel="stylesheet" href="'+css+'"><script id="gs-dev-personal-library-js" src="'+js+'"><'+'/script>';
+}
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -53,7 +61,7 @@ async function serve(request){
    let html=rewrite(await response.text());
    if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage);
    else html=isolateStorage+html;
-   const loadingUI=ui08For(path,request)+ui09For(path,request);
+   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request);
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }
