@@ -57,7 +57,7 @@
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
 
-## B. Existing approved section-thumbnail galleries (20 domains, 290 thumbnails)
+## B. Existing approved section-thumbnail galleries (21 domains, 309 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -86,11 +86,13 @@
 
 | Edge AI | Embedded Inference Microarchitecture | 17 | Approved light porcelain, copper circuitry, mineral teal and silicon; SEC-398–414, standalone 640 × 360 SVGs; two-column gallery; embedded inference, compression, runtimes, connectivity, optimization and secure fleets; chapter and card allocation pending | [Source](../subjects/artificial-intelligence/edge-ai/thumbnails/index.html) |
 
+| AI Safety, Security and Alignment | Assurance Boundary Architecture | 19 | Approved light ivory, mineral sage, champagne sandstone and muted terracotta; SEC-434–452, standalone 640 × 360 SVGs; two-column gallery; risk, alignment, security, privacy, evaluation, oversight and governance; chapter and card allocation pending | [Source](../subjects/artificial-intelligence/ai-safety-security-and-alignment/thumbnails/index.html) |
+
 All registered domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 20 section galleries (290 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 21 section galleries (309 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
