@@ -192,16 +192,16 @@ if(initial){
  let syllabusPromise;function syllabusDoc(){if(!syllabusPromise)syllabusPromise=fetch("index.html").then(r=>{if(!r.ok)throw Error("Syllabus unavailable");return r.text()}).then(html=>new DOMParser().parseFromString(html,"text/html")).catch(()=>null);return syllabusPromise}
  async function load(section,chapter){
   const ticket=++request;status.textContent="Loading lesson…";locationLabel.textContent=section.title+" / "+chapter.id;document.title=chapter.title+" · GradStudio";frame.title=chapter.title+" — chapter content";
-  frame.removeAttribute("src");frame.srcdoc=page(chapter.title,"<div class='eyebrow'>"+escapeHtml(section.id+" / "+chapter.id)+"</div><h1>"+escapeHtml(chapter.title)+"</h1><p>Loading chapter…</p><div id='gs-ui08-lesson-skeleton' aria-hidden='true' style='display:grid;gap:16px;margin-top:28px'><div style='height:12px;width:64%;border-radius:6px;background:currentColor;opacity:.09'></div><div style='height:12px;width:88%;border-radius:6px;background:currentColor;opacity:.07'></div><div style='height:12px;width:77%;border-radius:6px;background:currentColor;opacity:.07'></div><div style='height:clamp(100px,22vw,220px);border-radius:12px;background:currentColor;opacity:.05'></div></div>");
+  // Keep the current lesson visible until the requested lesson route is resolved.
   const url="../../../content/artificial-intelligence/machine-learning/chapters/"+encodeURIComponent(chapter.id)+"/index.html";
   let published=false;try{const res=await fetch(url,{method:"GET",cache:"no-cache"});published=res.ok&&/text\/html/i.test(res.headers.get("content-type")||"");if(published){const html=await res.text();published=/<html[\s>]/i.test(html)&&!/<title>\s*(?:404|Page not found)/i.test(html)}}catch{}
   if(ticket!==request)return;
-  if(published){frame.removeAttribute("srcdoc");frame.src=url;status.textContent="Published lesson";return}
+  if(published){frame.src=url;frame.removeAttribute("srcdoc");status.textContent="Published lesson";return}
   // Demo only: reuse the existing published HTML chapters without copying or modifying them.
   const demoLessons=["../../../content/artificial-intelligence/deep-learning/chapters/CH-121/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-122/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-123/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-124/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-125/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-126/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-127/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-128/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-129/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-130/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-131/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-132/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-133/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-134/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-135/index.html"];
   const demoIndex=flat.findIndex(x=>x.chapter.id===chapter.id)%demoLessons.length;
   const demoUrl=demoLessons[demoIndex];
-  frame.removeAttribute("srcdoc");frame.src=demoUrl;
+  frame.src=demoUrl;frame.removeAttribute("srcdoc");
   frame.title="Demo lesson HTML — "+demoUrl.match(/CH-\d+/)[0];
   status.textContent="Demo · Deep Learning "+demoUrl.match(/CH-\d+/)[0];
   status.title="Existing published Deep Learning lesson used to demonstrate the workspace; not the selected Machine Learning chapter.";
