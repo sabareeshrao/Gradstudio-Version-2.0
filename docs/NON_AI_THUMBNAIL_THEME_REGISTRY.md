@@ -115,4 +115,11 @@
 6. For new subject covers, record the owner's chosen theme in this registry and the dedicated catalog upon approval and publication. Unknown themes are not approved; do not invent a registered assignment. Honor explicit owner overrides and document changes.
 7. Keep the non-AI registry independent of the AI theme registry. Do not alter AI themes or galleries during non-AI work.
 
-**Status:** 95 approved title-card themes. Section thumbnails are not created or marked published by this registry.
+**Status:** 95 approved title-card themes. Section-gallery approvals are recorded separately below.
+
+
+## Approved section-gallery additions
+
+| Subject | Theme | Section SVGs | Approved design and scope | Gallery source |
+| --- | --- | ---: | --- | --- |
+| Python | Bauhaus Programming Geometry | 20 | SEC-453–472; warm ivory, muted red, blue, mustard, charcoal; original Python emblem retained from approved cover; standalone 640 × 360 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/python/thumbnails/index.html) |
