@@ -123,3 +123,4 @@
 | Subject | Theme | Section SVGs | Approved design and scope | Gallery source |
 | --- | --- | ---: | --- | --- |
 | Python | Bauhaus Programming Geometry | 20 | SEC-453–472; warm ivory, muted red, blue, mustard, charcoal; original Python emblem retained from approved cover; standalone 640 × 360 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/python/thumbnails/index.html) |
+| JavaScript | Chromatic Runtime Modernism | 20 | SEC-497–516; warm ivory, JavaScript yellow, graphite, violet and cobalt; original JavaScript emblem retained from approved cover; standalone 640 × 360 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/javascript/thumbnails/index.html) |
