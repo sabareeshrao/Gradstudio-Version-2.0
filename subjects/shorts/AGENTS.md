@@ -21,7 +21,7 @@ Do not introduce, rename, blend, or substitute other themes without explicit use
 - Show SVG previews in chat and obtain explicit approval before publishing. Preserve approved artwork.
 
 ## Permanent IDs and duplicate prevention
-Before designing new Shorts, inspect this registry and the existing index.html for any newer entries. Never recreate an existing or reserved keyword, including equivalent synonyms. Never renumber, recycle, or overwrite an assigned ID. Append new approved Shorts starting at SHORT-025 or the next unused ID after the highest assigned ID. Update the registry below when adding or reserving IDs.
+Before designing new Shorts, inspect this registry and the existing index.html for any newer entries. Never recreate an existing or reserved keyword, including equivalent synonyms. Never renumber, recycle, or overwrite an assigned ID. Append new approved Shorts starting at SHORT-035 or the next unused ID after the highest assigned ID. Update the registry below when adding or reserving IDs.
 
 | ID | Keyword | Status |
 |---|---|---|
@@ -49,5 +49,15 @@ Before designing new Shorts, inspect this registry and the existing index.html f
 | SHORT-022 | Convolution | Committed |
 | SHORT-023 | Sharding | Committed |
 | SHORT-024 | Event Loop | Committed |
+| SHORT-025 | Binary Search | Committed |
+| SHORT-026 | Rate Limiting | Committed |
+| SHORT-027 | Bloom Filter | Committed |
+| SHORT-028 | Mutex | Committed |
+| SHORT-029 | Dropout | Committed |
+| SHORT-030 | Public Key Encryption | Committed |
+| SHORT-031 | Replication | Committed |
+| SHORT-032 | Circuit Breaker | Committed |
+| SHORT-033 | Database Normalization | Committed |
+| SHORT-034 | Quantization | Committed |
 
 Keep changes scoped to subjects/shorts/ unless the user requests integration elsewhere.
