@@ -7,6 +7,23 @@ const sourcePrefix = original.pathname;
 self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 const isolateStorage = `<script id="gs-dev-storage">(()=>{try{const p=Storage.prototype,g=p.getItem,s=p.setItem,r=p.removeItem,k=p.key;const prefix='gs-dev:';const key=x=>{x=String(x);return x.startsWith('gradstudio-playground-')||x.startsWith(prefix)?x:prefix+x};const scoped=x=>x&&(x.startsWith(prefix)||x.startsWith('gradstudio-playground-'));p.getItem=function(x){return g.call(this,key(x))};p.setItem=function(x,y){return s.call(this,key(x),y)};p.removeItem=function(x){return r.call(this,key(x))};p.clear=function(){const keys=[];for(let i=0;i<this.length;i++){const x=k.call(this,i);if(scoped(x))keys.push(x)}for(const x of keys)r.call(this,x)};}catch(e){console.warn('Playground storage isolation:',e)}})();</script>`;
+/* UI-08: loading paint only, scoped to existing artwork and subject loading states. */
+const ui08 = `<style id="gs-dev-ui08-skeleton">
+img.gs-ui08-pending{background-color:#e9e9eb;background-image:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.45) 47%,transparent 69%);background-size:220% 100%;animation:gs-ui08-loading 1.5s ease-in-out infinite}
+#workspace-loading.gs-ui08-pending:not([hidden])::after{content:"";display:block;width:min(100%,420px);height:48px;margin-top:14px;border-radius:8px;background:linear-gradient(110deg,#eee 25%,#f7f7f7 47%,#eee 69%);background-size:220% 100%;animation:gs-ui08-loading 1.5s ease-in-out infinite}
+@keyframes gs-ui08-loading{from{background-position:100% 0}to{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){img.gs-ui08-pending,#workspace-loading.gs-ui08-pending::after{animation:none;background-image:none;background-color:#e9e9eb}}
+</style><script id="gs-dev-ui08-skeleton-js">
+(()=>{const selector=".explore-thumb img,.explore-thumb:is(img),.section-card img,.hero-live-copy+img,.hero.gs-hero-ui03>img,.fan-card img,.cinema-motion-card img,.subject img,.eng-card img,.eng-fan-card img,.eng-full-card img,.eng-cloud-card img,.fw-poster img,.fw-detail-card img,.hw22-card img,#overview img.cover";
+const tracked=new WeakSet();function sync(img){img.classList.toggle("gs-ui08-pending",!img.complete&&Boolean(img.getAttribute("src")||img.getAttribute("srcset")))}
+function watch(img){if(!tracked.has(img)){tracked.add(img);img.addEventListener("load",()=>img.classList.remove("gs-ui08-pending"));img.addEventListener("error",()=>img.classList.remove("gs-ui08-pending"))}sync(img)}
+function scan(node){if(node.nodeType!==1)return;if(node.matches(selector))watch(node);node.querySelectorAll(selector).forEach(watch)}
+function start(){scan(document.body);const loading=document.getElementById("workspace-loading");if(loading){const update=()=>loading.classList.toggle("gs-ui08-pending",!loading.hidden&&/^Loading subject/.test(loading.textContent));update();new MutationObserver(update).observe(loading,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["hidden"]})}
+new MutationObserver(records=>{for(const m of records){if(m.type==="attributes"){if(m.target.matches(selector))watch(m.target)}else m.addedNodes.forEach(scan)}}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["src","srcset"]})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();
+</script>`;
+function ui08For(path,request){return request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:explore-intelligence|explore-engineering|learning\/workspace)\/index\.html|subjects\/artificial-intelligence\/machine-learning\/sections\.html)$/.test(path)?ui08:'';}
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -27,6 +44,8 @@ async function serve(request){
    let html=rewrite(await response.text());
    if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage);
    else html=isolateStorage+html;
+   const loadingUI=ui08For(path,request);
+   if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }
   if(response.ok&&/(?:javascript|text\/css)/i.test(type)){
