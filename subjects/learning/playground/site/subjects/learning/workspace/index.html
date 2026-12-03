@@ -212,7 +212,7 @@ if(initial){
  const refs=new Map(),chapterRefs=new Map();
  for(const section of sections){
   const group=el("div","learn-group"),head=el("button","learn-section"),label=el("span"),name=el("span","learn-section-name",section.title),meta=el("span","learn-section-meta",section.chapters[0]?.demo?"Chapters pending":section.chapters.length+" chapters"),chevron=el("span","learn-chevron","›"),children=el("div","learn-children");
-  head.type="button";children.id="chapters-"+section.id;head.setAttribute("aria-controls",children.id);chevron.setAttribute("aria-hidden","true");label.append(name,meta);head.append(el("span","studio-num",String(section.id.split("-")[1]).padStart(2,"0")),label,chevron);
+  head.type="button";children.id="chapters-"+section.id;head.setAttribute("aria-controls",children.id);chevron.setAttribute("aria-hidden","true");label.append(name,meta);head.append(el("span","studio-num",String(sections.indexOf(section)+1).padStart(2,"0")),label,chevron);
   head.onclick=()=>{expanded=expanded===section.id?null:section.id;if(filterInput.value){filterInput.value="";filterInput.dispatchEvent(new Event("input"))}paint()};
   for(const chapter of section.chapters){const b=el("button","learn-chapter");b.type="button";b.append(el("span","",chapter.title),el("small","",chapter.demo?"Demo content":chapter.id+" · "+chapter.count+" planned cards"));b.onclick=()=>choose(section,chapter,true,true);chapterRefs.set(chapter.id,b);children.append(b)}
   group.append(head,children);scroll.append(group);refs.set(section.id,{head,children,group})
