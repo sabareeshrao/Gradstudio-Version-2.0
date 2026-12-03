@@ -7,6 +7,18 @@ const sourcePrefix = original.pathname;
 self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 const isolateStorage = `<script id="gs-dev-storage">(()=>{try{const p=Storage.prototype,g=p.getItem,s=p.setItem,r=p.removeItem,k=p.key;const prefix='gs-dev:';const key=x=>{x=String(x);return x.startsWith('gradstudio-playground-')||x.startsWith(prefix)?x:prefix+x};const scoped=x=>x&&(x.startsWith(prefix)||x.startsWith('gradstudio-playground-'));p.getItem=function(x){return g.call(this,key(x))};p.setItem=function(x,y){return s.call(this,key(x),y)};p.removeItem=function(x){return r.call(this,key(x))};p.clear=function(){const keys=[];for(let i=0;i<this.length;i++){const x=k.call(this,i);if(scoped(x))keys.push(x)}for(const x of keys)r.call(this,x)};}catch(e){console.warn('Playground storage isolation:',e)}})();</script>`;
+/* UI-07: native, same-origin document navigation; no click interception or artificial delays. */
+const pageTransition = `<style id="gs-dev-ui07-page-transition">
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 180ms;
+    animation-timing-function: ease-in-out;
+  }
+}
+</style>`;
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -25,8 +37,10 @@ async function serve(request){
   if(type)headers.set('content-type',type);
   if(response.ok&&/text\/html/i.test(type)){
    let html=rewrite(await response.text());
-   if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage);
-   else html=isolateStorage+html;
+   // Opt in only for top-level playground documents. Iframes and lesson assets stay independent.
+   const navigationStyle=request.mode==='navigate'&&request.destination==='document'?pageTransition:'';
+   if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage+navigationStyle);
+   else html=isolateStorage+navigationStyle+html;
    return new Response(html,{status:response.status,headers});
   }
   if(response.ok&&/(?:javascript|text\/css)/i.test(type)){
