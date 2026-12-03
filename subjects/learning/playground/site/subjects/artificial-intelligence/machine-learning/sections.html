@@ -193,6 +193,7 @@ if(initial){
  async function load(section,chapter){
   const ticket=++request;status.textContent="Loading lesson…";locationLabel.textContent=section.title+" / "+chapter.id;document.title=chapter.title+" · GradStudio";frame.title=chapter.title+" — chapter content";
   // Keep the current lesson visible until the requested lesson route is resolved.
+  // UI-14: no intermediate title document; switch directly to the resolved lesson.
   const url="../../../content/artificial-intelligence/machine-learning/chapters/"+encodeURIComponent(chapter.id)+"/index.html";
   let published=false;try{const res=await fetch(url,{method:"GET",cache:"no-cache"});published=res.ok&&/text\/html/i.test(res.headers.get("content-type")||"");if(published){const html=await res.text();published=/<html[\s>]/i.test(html)&&!/<title>\s*(?:404|Page not found)/i.test(html)}}catch{}
   if(ticket!==request)return;
