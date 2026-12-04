@@ -41,6 +41,13 @@ function personalLibraryFor(path,request){
  const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=account-1',site).href;
  return '<link id="gs-dev-personal-library-css" rel="stylesheet" href="'+css+'"><script id="gs-dev-personal-library-js" src="'+js+'"><'+'/script>';
 }
+/* Shared subject section artwork (development namespace only). */
+function subjectArtworkFor(path,request){
+ if(request.mode!=='navigate'||request.destination!=='document'||!/^subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/index\.html$/.test(path))return '';
+ const css=new URL('templates/homepage-coverflow/subject-section-artwork.css?v=1',site).href;
+ const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=1',site).href;
+ return '<link id="gs-subject-art-css" rel="stylesheet" href="'+css+'"><script id="gs-subject-art-js" defer src="'+js+'"><'+'/script>';
+}
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -68,7 +75,7 @@ async function serve(request){
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
    }
-   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request);
+   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request);
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }
