@@ -48,6 +48,12 @@
           "subject": "API Design",
           "title": "What are APIs",
           "href": "../api-design/batch-2/index.html"
+        },
+        {
+          "id": "aws-2",
+          "subject": "AWS",
+          "title": "What Is Cloud Computing",
+          "href": "../aws/batch-2/index.html"
         }
       ]
     }
