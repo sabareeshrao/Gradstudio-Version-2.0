@@ -23,6 +23,12 @@
           "subject": "Linux",
           "title": "Navigation Basics",
           "href": "../linux/batch-1/index.html"
+        },
+        {
+          "id": "ai-agents-1",
+          "subject": "GPU",
+          "title": "GPU — Recreating the invention",
+          "href": "../ai-agents/batch-1/index.html"
         }
       ]
     }
