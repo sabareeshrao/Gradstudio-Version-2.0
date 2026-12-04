@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (95)
+## Approved subject themes (96)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -105,6 +105,8 @@
 | pandas | **Relational Data Editorial** | Editorial DataFrame typography and categorical aggregation | Porcelain (#FBF8F5), linen (#EFE7E6), dusty raspberry (#D88AA8), antique brass (#C4A064), mulberry (#71515F, #49313E); original [pandas emblem](https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg), highlighted DataFrame categories and grouped sales bars. Adapt series, indexing, missing data, joins, grouping and time series into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/pandas/thumbnails/domain-cover.svg) |
 | SciPy | **Scientific Instrument Modernism** | Scientific contour instrumentation and numerical integration | Scientific paper (#F8F6F1), limestone (#EAE9E2), steel blue (#89AFC6, #346C9E), copper (#BE724A), slate (#2E4C66); original [SciPy emblem geometry](https://github.com/simple-icons/simple-icons/blob/develop/icons/scipy.svg), optimization contours, illustrative convergence and numerical integration. Adapt optimization, integration, interpolation, signal processing, statistics and scientific algorithms into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/scipy/thumbnails/domain-cover.svg) |
 
+| Dart | **Crystalline Runtime Geometry** | Faceted runtime geometry and angular execution pathways | Glacial white (#F3F8F9), ice (#D4EDF2), turquoise (#00B4AB), marine blue (#0075BA), amber (#E8B36D), deep navy (#163746), custom Dart-inspired crystalline vector emblem and distinct technical illustrations. | [Source](../subjects/non-artificial-intelligence/dart/thumbnails/domain-cover.svg) · [18 section SVGs](../subjects/non-artificial-intelligence/dart/thumbnails/) |
+
 ## Section thumbnail authoring rules
 
 1. Identify the exact subject slug and read its syllabus for the requested sections.
@@ -133,3 +135,4 @@
 | Swift | Kinetic Cupertino Modernism | 21 | SEC-662–682; warm porcelain, parchment, apricot, vermilion, graphite, Swift bird emblem, kinetic gradients and native application illustrations; standalone 720 × 405 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/swift/thumbnails/index.html) |
 | PHP | Indigo Publishing House | 20 | SEC-683–702; ivory, indigo, periwinkle, brass, linen, serif titles and original PHP emblem; standalone 800 × 450 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/php/thumbnails/index.html) |
 | R | Scandinavian Statistical Modernism | 19 | SEC-1684–1702; Nordic white, silver mist, fjord blue, R blue, amber, slate ink, original R emblem and statistical graphics; standalone 720 × 405 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/r/thumbnails/index.html) |
+| Dart | Crystalline Runtime Geometry | 18 | SEC-1703–1720; glacial white, ice, turquoise, marine blue, amber, navy; standalone 800 × 450 SVGs, two-column gallery, no external captions; chapter and card allocations pending. | [Source](../subjects/non-artificial-intelligence/dart/thumbnails/index.html) |
