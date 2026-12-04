@@ -29,6 +29,12 @@
           "subject": "AI Agents",
           "title": "Basic Backend Development",
           "href": "../ai-agents/batch-1/index.html"
+        },
+        {
+          "id": "css-1",
+          "subject": "CSS",
+          "title": "Frontend Development",
+          "href": "../css/batch-1/index.html"
         }
       ]
     }
