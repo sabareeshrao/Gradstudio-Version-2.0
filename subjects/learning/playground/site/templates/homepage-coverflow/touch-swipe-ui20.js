@@ -1,7 +1,7 @@
 /* UI-20 — playground-only touch navigation. Native rails keep browser scrolling. */
 (()=>{"use strict";if(window.__gsUI20)return;window.__gsUI20=true;
 const style=document.createElement("style");style.id="gs-ui20-touch-css";style.textContent=`
-[data-gs-swipe-deck]{touch-action:pan-y pinch-zoom}
+[data-gs-swipe-deck]{touch-action:pan-y pinch-zoom!important}
 [data-gs-swipe-deck] [data-gs-swipe-card]{translate:var(--gs-swipe-offset,0px) 0}
 [data-gs-swipe-deck][data-gs-dragging=true] [data-gs-swipe-card]{transition:none!important;user-select:none;-webkit-user-select:none}
 [data-gs-swipe-deck][data-gs-settling=true] [data-gs-swipe-card]{transition:transform .42s cubic-bezier(.22,.72,.25,1),opacity .3s ease,translate .42s cubic-bezier(.22,.72,.25,1)}
@@ -19,7 +19,7 @@ function clearOffset(animate){clearTimeout(settleTimer);delete deck.dataset.gsDr
 function finish(e,cancel){if(!state||e.pointerId!==state.id)return;const s=state;state=null;if(s.axis!=="x"){clearOffset(false);return}const dx=e.clientX-s.x,dy=e.clientY-s.y,dir=cancel?0:direction(dx,dy,s.scale,s.width);blockUntil=performance.now()+500;clearOffset(true);if(dir)move(dir);try{if(deck.hasPointerCapture(s.id))deck.releasePointerCapture(s.id)}catch{}}
 deck.addEventListener("pointerdown",e=>{if(e.pointerType!=="touch"&&e.pointerType!=="pen")return;if(!e.isPrimary){if(state){state=null;clearOffset(false)}return}blockUntil=0;if(e.target.closest(exclude))return;clearOffset(false);const rect=deck.getBoundingClientRect();const zoom=window.visualViewport?.scale||1;state={id:e.pointerId,x:e.clientX,y:e.clientY,axis:null,scale:zoom,width:rect.width,localScale:rect.width/(deck.offsetWidth||rect.width)||1}});
 deck.addEventListener("pointermove",e=>{if(!state||e.pointerId!==state.id)return;const dx=e.clientX-state.x,dy=e.clientY-state.y;if(!state.axis){if(Math.hypot(dx,dy)<Math.max(6,5/state.scale))return;if(Math.abs(dy)>Math.abs(dx)*1.15){state.axis="y";return}if(Math.abs(dx)<Math.abs(dy)*1.2)return;state.axis="x";deck.dataset.gsDragging="true";try{deck.setPointerCapture(e.pointerId)}catch{}}if(state.axis!=="x")return;if(e.cancelable)e.preventDefault();const max=state.width*.3;const shift=Math.max(-max,Math.min(max,dx*.82))/state.localScale;deck.style.setProperty("--gs-swipe-offset",shift+"px")},{passive:false});
-deck.addEventListener("pointerup",e=>finish(e,false));deck.addEventListener("pointercancel",e=>finish(e,true));deck.addEventListener("lostpointercapture",e=>finish(e,true));deck.addEventListener("click",e=>{if(performance.now()<blockUntil&&e.detail!==0){e.preventDefault();e.stopImmediatePropagation();blockUntil=0}},true);
+deck.addEventListener("pointerup",e=>finish(e,false));deck.addEventListener("pointercancel",e=>finish(e,true));deck.addEventListener("lostpointercapture",e=>{if(e.target===deck)finish(e,true)});deck.addEventListener("click",e=>{if(performance.now()<blockUntil&&e.detail!==0){e.preventDefault();e.stopImmediatePropagation();blockUntil=0}},true);
 }
 function arrows(deck,cards,root,prev,next){if(!deck||!root)return;const l=root.querySelector(prev),r=root.querySelector(next);if(!l||!r)return;bind(deck,cards,dir=>{const button=dir<0?l:r;if(!button.disabled&&button.getAttribute("aria-disabled")!=="true")button.click()})}
 function mount(){
