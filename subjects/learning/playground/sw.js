@@ -63,7 +63,7 @@ async function serve(request){
    else html=isolateStorage+html;
    // View mode is top-level only; embedded lessons and laptop previews retain their own viewport.
    if(request.mode==='navigate'&&request.destination==='document'&&!html.includes('id="gs-dev-viewport-mode"')){
-    const viewTag='<script id="gs-dev-viewport-mode" src="'+new URL('viewport-mode.js?v=1',scope).href+'"><'+'/script>';
+    const viewTag='<script id="gs-dev-viewport-mode" src="'+new URL('viewport-mode.js?v=2',scope).href+'"><'+'/script>';
     const viewport=/<meta\b[^>]*\bname\s*=\s*["']viewport["'][^>]*>/i;
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
