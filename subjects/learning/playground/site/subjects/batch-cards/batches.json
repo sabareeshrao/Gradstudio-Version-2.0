@@ -26,8 +26,8 @@
         },
         {
           "id": "ai-agents-1",
-          "subject": "GPU",
-          "title": "GPU — Recreating the invention",
+          "subject": "AI Agents",
+          "title": "Basic Backend Development",
           "href": "../ai-agents/batch-1/index.html"
         }
       ]
