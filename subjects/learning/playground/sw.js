@@ -44,8 +44,8 @@ function personalLibraryFor(path,request){
 /* Shared subject section artwork (development namespace only). */
 function subjectArtworkFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document'||!/^subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/index\.html$/.test(path))return '';
- const css=new URL('templates/homepage-coverflow/subject-section-artwork.css?v=1',site).href;
- const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=1',site).href;
+ const css=new URL('templates/homepage-coverflow/subject-section-artwork.css?v=2',site).href;
+ const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=2',site).href;
  return '<link id="gs-subject-art-css" rel="stylesheet" href="'+css+'"><script id="gs-subject-art-js" defer src="'+js+'"><'+'/script>';
 }
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
