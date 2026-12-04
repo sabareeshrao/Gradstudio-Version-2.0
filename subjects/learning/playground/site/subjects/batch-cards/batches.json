@@ -37,6 +37,19 @@
           "href": "../css/batch-1/index.html"
         }
       ]
+    },
+    {
+      "id": 2,
+      "title": "Batch 2",
+      "expectedTopics": 5,
+      "lessons": [
+        {
+          "id": "api-design-2",
+          "subject": "API Design",
+          "title": "What are APIs",
+          "href": "../api-design/batch-2/index.html"
+        }
+      ]
     }
   ]
 }
