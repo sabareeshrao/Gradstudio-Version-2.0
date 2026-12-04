@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "batches": [
+    {
+      "id": 1,
+      "title": "Batch 1",
+      "expectedTopics": 5,
+      "lessons": [
+        {
+          "id": "api-design-1",
+          "subject": "API Design",
+          "title": "Learn the Basics of API Design",
+          "href": "../api-design/index.html"
+        },
+        {
+          "id": "aws-1",
+          "subject": "AWS",
+          "title": "Introduction",
+          "href": "../aws/index.html"
+        }
+      ]
+    }
+  ]
+}
