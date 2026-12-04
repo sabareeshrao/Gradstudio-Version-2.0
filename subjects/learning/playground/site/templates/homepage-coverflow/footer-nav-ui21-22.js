@@ -44,10 +44,10 @@ const css=`
 #gs-mobile-nav .gs-tab svg{flex:none;width:23px;height:23px}
 #gs-mobile-nav .gs-tab[aria-current=page]{color:#bd4c12;background:#fff2e8;font-weight:650}
 #gs-mobile-nav .gs-tab:active{background:#f0f0f3}
-#gs-mobile-nav .gs-tab-switchrow{display:flex;align-items:center;justify-content:flex-end;gap:7px;padding:0 3px 3px;color:#777;font-size:10px}
-#gs-mobile-nav .gs-tab-switchrow[hidden]{display:none!important}
-#gs-mobile-nav #gs-dev-view-switch{position:static!important;inset:auto!important;transform:none!important;box-shadow:none!important;border-radius:7px!important;padding:2px!important;gap:2px!important;font-size:10px!important;background:#f4f4f6!important;border:0!important}
-#gs-mobile-nav #gs-dev-view-switch button{font-size:10px!important;padding:4px 8px!important;border-radius:5px!important}
+
+
+
+
 #gs-mobile-nav :is(a,button):focus-visible,#gs-site-footer :is(a,button):focus-visible{outline:2px solid #e66b24;outline-offset:2px}
 @media(max-width:680px){#gs-site-footer .gs-footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}#gs-site-footer .gs-footer-inner{padding-top:25px}}
 `;
@@ -58,9 +58,9 @@ const end=el("div","gs-footer-bottom");end.append(el("span","","© 2026 GradStud
 const main=document.querySelector("main");const existing=main?.querySelector("footer.footer")|| (current==="library"?main?.querySelector("footer"):null);if(existing)existing.remove();if(main)main.after(footer);else document.body.append(footer);
 const touch=(navigator.maxTouchPoints||0)>0,coarse=matchMedia("(any-pointer: coarse)").matches,small=Math.min(screen.width||Infinity,screen.height||Infinity)<=1100;
 const isMobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||((touch||coarse)&&small);
-if(isMobile){const nav=el("div");nav.id="gs-mobile-nav";nav.setAttribute("role","navigation");nav.setAttribute("aria-label","Mobile navigation");const row=el("div","gs-tab-row"),switchrow=el("div","gs-tab-switchrow");switchrow.hidden=true;switchrow.append(el("span","","View"));for(const [key,label,p] of [["home","Home",home],["ai","Intelligence",routes.ai],["eng","Engineering",routes.eng],["library","Library",routes.library],["account","Account",account]]){const a=link(label,p);a.className="gs-tab";a.textContent="";a.innerHTML=svg(key);a.append(el("span","",label));if(key===current)a.setAttribute("aria-current","page");row.append(a)}nav.append(switchrow,row);document.body.append(nav);const spacer=el("div");spacer.setAttribute("aria-hidden","true");document.body.append(spacer);
-function moveSwitch(){const sw=document.getElementById("gs-dev-view-switch");if(sw&&!switchrow.contains(sw)){switchrow.append(sw);switchrow.hidden=false}}
-function sync(){moveSwitch();const v=window.visualViewport,scale=Math.max(.1,v?.scale||1),width=v?.width||innerWidth,height=v?.height||innerHeight;const keyboard=height*scale<Math.min(screen.height,screen.width)*.5&&document.activeElement?.matches("input,textarea,[contenteditable=true]");nav.hidden=!!document.fullscreenElement||!!keyboard;nav.style.setProperty("--gs-tab-width",width*scale+"px");nav.style.setProperty("--gs-tab-scale",String(1/scale));nav.style.setProperty("--gs-tab-left",(v?.offsetLeft||0)+"px");nav.style.setProperty("--gs-tab-top",((v?.offsetTop||0)+height)+"px");spacer.style.height=nav.hidden?"0px":nav.offsetHeight/scale+"px"}
+if(isMobile){const nav=el("div");nav.id="gs-mobile-nav";nav.setAttribute("role","navigation");nav.setAttribute("aria-label","Mobile navigation");const row=el("div","gs-tab-row");for(const [key,label,p] of [["home","Home",home],["ai","Intelligence",routes.ai],["eng","Engineering",routes.eng],["library","Library",routes.library],["account","Account",account]]){const a=link(label,p);a.className="gs-tab";a.textContent="";a.innerHTML=svg(key);a.append(el("span","",label));if(key===current)a.setAttribute("aria-current","page");row.append(a)}nav.append(row);document.body.append(nav);const spacer=el("div");spacer.setAttribute("aria-hidden","true");document.body.append(spacer);
+
+function sync(){const v=window.visualViewport,scale=Math.max(.1,v?.scale||1),width=v?.width||innerWidth,height=v?.height||innerHeight;const keyboard=height*scale<Math.min(screen.height,screen.width)*.5&&document.activeElement?.matches("input,textarea,[contenteditable=true]");nav.hidden=!!document.fullscreenElement||!!keyboard;nav.style.setProperty("--gs-tab-width",width*scale+"px");nav.style.setProperty("--gs-tab-scale",String(1/scale));nav.style.setProperty("--gs-tab-left",(v?.offsetLeft||0)+"px");nav.style.setProperty("--gs-tab-top",((v?.offsetTop||0)+height)+"px");spacer.style.height=nav.hidden?"0px":nav.offsetHeight/scale+"px"}
 sync();if("ResizeObserver"in window)new ResizeObserver(sync).observe(nav);window.addEventListener("resize",sync,{passive:true});window.visualViewport?.addEventListener("resize",sync,{passive:true});window.visualViewport?.addEventListener("scroll",sync,{passive:true});document.addEventListener("fullscreenchange",sync);window.addEventListener("pageshow",sync);
 }
 requestedAccount();window.addEventListener("pageshow",requestedAccount);
