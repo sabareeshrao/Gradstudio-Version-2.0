@@ -17,6 +17,12 @@
           "subject": "AWS",
           "title": "Introduction",
           "href": "../aws/index.html"
+        },
+        {
+          "id": "linux-1",
+          "subject": "Linux",
+          "title": "Navigation Basics",
+          "href": "../linux/batch-1/index.html"
         }
       ]
     }
