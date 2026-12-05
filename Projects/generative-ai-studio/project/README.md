@@ -118,3 +118,38 @@ Generation consumes only the current context window and stops at EOS or the toke
 Outputs under ignored `artifacts/transformer/`: checkpoint, vocabulary, metrics and
 samples. Keep the bigram baseline under `artifacts/text/` for comparison. The small
 synthetic corpus is an educational fixture, not a general-purpose language model.
+
+
+## Phase 7 — LLM integration
+
+Continue in the existing checkout. The default provider is an explicitly labeled offline mock.
+
+```sh
+python -m generative_ai_studio ask "Explain attention"
+python -m generative_ai_studio ask "a model" --provider local --max-output-tokens 32
+```
+
+The local adapter restores the trusted Phase 6 checkpoint and exact vocabulary. It
+only generates a continuation from the tiny educational model; it does not follow instructions.
+
+For optional hosted inference, install the SDK and configure OPENAI_API_KEY and
+OPENAI_MODEL in your shell environment (never commit a key). Explicitly select
+the hosted provider; a real request sends the prompt to OpenAI and may incur cost.
+
+```sh
+python -m pip install -e ".[llm]"
+python -m generative_ai_studio ask "Explain attention" --provider openai --instructions "Be concise" --max-output-tokens 128
+```
+
+The hosted adapter uses the Responses API, requests no response-object storage,
+and disables automatic retries. This does not guarantee zero provider-side retention.
+It handles incomplete results, missing token usage and no-text responses explicitly.
+Offline tests use injected fake clients; they never make a real hosted request.
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+Provider contract: LLMRequest carries prompt, optional instructions and output budget;
+LLMResult returns text, provider, model, status and optional usage. The future agent
+will depend on TextProvider rather than a particular external SDK.

@@ -1,5 +1,7 @@
 """Command-line interface for Generative AI Studio."""
 
+import os
+import sys
 import argparse
 
 from pathlib import Path
@@ -45,6 +47,14 @@ def main(argv: list[str] | None = None) -> int:
     transformer.add_argument("--batch-size", type=int, default=4)
     transformer.add_argument("--context-size", type=int, default=16)
     transformer.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    ask = commands.add_parser("ask", help="Generate text through a selected provider")
+    ask.add_argument("prompt")
+    ask.add_argument("--provider", choices=("mock", "local", "openai"), default="mock")
+    ask.add_argument("--model")
+    ask.add_argument("--instructions")
+    ask.add_argument("--max-output-tokens", type=int, default=128)
+    ask.add_argument("--artifact-dir", type=Path, default=Path("artifacts/transformer"))
+    ask.add_argument("--seed", type=int, default=DEFAULT_SEED)
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
@@ -89,6 +99,28 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} "
                   f"validation_ppl={entry['validation']['perplexity']:.2f}")
         print(f"Saved Transformer weights, vocabulary and samples to {args.output}")
+        return 0
+    if args.command == "ask":
+        from .llm import LLMError, LLMRequest, MockProvider
+
+        try:
+            request = LLMRequest(args.prompt, args.instructions, args.max_output_tokens)
+            if args.provider == "local":
+                from .local_provider import LocalTransformerProvider
+
+                provider = LocalTransformerProvider(args.artifact_dir, args.seed)
+            elif args.provider == "openai":
+                from .openai_provider import OpenAIProvider
+
+                provider = OpenAIProvider(args.model or os.environ.get("OPENAI_MODEL", ""))
+            else:
+                provider = MockProvider()
+            result = provider.generate(request)
+        except (ValueError, LLMError) as exc:
+            print(f"Generation error: {exc}", file=sys.stderr)
+            return 2
+        print(result.text)
+        print(f"[{result.provider} / {result.model} / {result.status}]", file=sys.stderr)
         return 0
     print("Generative AI Studio ready.")
     return 0
