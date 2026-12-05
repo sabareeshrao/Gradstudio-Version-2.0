@@ -1,4 +1,4 @@
-import {mentorNotes} from './mentor.js?v=mentor-1';
+import {mentorNotes} from './mentor.js?v=mentor-7';
 import {project} from './timeline.js?v=continuous-12';
 import {makeEngine} from './engine.js?v=incremental-9';
 const engine=makeEngine(project), $=id=>document.getElementById(id);
@@ -440,7 +440,7 @@ let stageRenderKey='';
 function refreshDetailText(id,value){
   const node=$(id);if(node.textContent!==value){node.textContent=value;node.scrollTop=0;}
 }
-function renderDetails(e,c){const mentor=e.mentor||mentorNotes[e.index+1]||'';
+function renderDetails(e,c){const mentor=mentorNotes[e.index+1]||e.mentor||'';
 refreshDetailText('mentorNote',mentor||'—');refreshDetailText('compactMentorNote',mentor||'—');
 $('mentorBlock').classList.toggle('no-note',!mentor);$('compactMentor').classList.toggle('no-note',!mentor);$('timelineProgress').textContent=Math.round((state.step+1)*100/engine.events.length)+'%';$('timelineProgress').title=(state.step+1)+' / '+engine.events.length+' actions';$('scrub').title='Action '+(state.step+1)+' of '+engine.events.length+' · '+e.stamp+' · '+engine.events[0].stamp+' – '+engine.events.at(-1).stamp;$('scrub').style.setProperty('--replay-progress',((state.step)/(engine.events.length-1)*100)+'%');refreshDetailText('detailStage',c.title);$('detailCount').textContent=`Action ${e.index-c.from+1} of ${c.to-c.from+1}`;$('detailProgress').style.width=((e.index-c.from+1)/(c.to-c.from+1)*100)+'%';refreshDetailText('detailAction',e.label||kindLabels[e.kind]||e.kind);$('detailKind').textContent=kindLabels[e.kind]||e.kind;$('detailTime').textContent=e.stamp;$('activeAction').textContent=e.label||'';$('statusFile').textContent=state.file||'No file selected';$('statusStage').textContent=`Phase ${c.id} of ${project.plannedPhaseCount} · ${engine.commitDetails.length} available`;$('actionHeadline').textContent=e.label||c.title;$('actionDescription').textContent=e.kind==='create'?'New file: '+e.file:'';$('actionDescription').hidden=e.kind!=='create';
 const chapter=activeChapterIndex(e.commit,state.step);
