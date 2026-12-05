@@ -41,3 +41,6 @@ button,a,input{ -webkit-tap-highlight-color:transparent }a{color:inherit;text-de
 .mobile-explorer-tabs{display:none}@media(max-width:790px){.mobile-explorer-tabs{display:flex;gap:5px;padding:7px;border-bottom:1px solid var(--border)}.mobile-explorer-tabs button{flex:1;padding:6px;border:1px solid var(--border);border-radius:4px;background:#151919;color:var(--muted)}.mobile-explorer-tabs button.active{background:#263436;color:#d5e4e7}.explorer #wideSidebar{display:none}}
 /* Superseded lines stay in the replay editor; a minus replaces the live line number. */
 .code-row.struck .line-num{color:#e49a98}.code-row.struck .code-text{opacity:.8}.code-row.struck.active .code-text{opacity:1}
+
+/* Contextual, action-specific mentor guidance. Avoid filler on formatting-only steps. */
+.mentor-block{margin-top:17px;padding:12px 0 0;border-top:1px solid var(--border)}.mentor-block[hidden]{display:none}.mentor-label{color:#a2c3cb;font-size:10px;letter-spacing:.07em}.mentor-note{margin:8px 0 0;color:#d2dddd;font-size:12.5px;line-height:1.65;overflow-wrap:anywhere}.simulated-label{font-size:10px!important;color:#8c979b!important;font-weight:400!important;margin-left:3px!important}
