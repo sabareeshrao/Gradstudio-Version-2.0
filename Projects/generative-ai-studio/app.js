@@ -6,7 +6,7 @@ const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>'
 const folderIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 7h6l2 2h11v10h-19z"/></svg>';
 const fileIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 2h10l5 5v15H5zM15 2v5h5M8 12h8M8 16h8"/></svg>';
 const glyphs={"files":"<path d=\"M7 3h10l4 4v12H7zM17 3v5h4M3 7v14h14\"/>","layers":"<path d=\"M3 7l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4\"/>","search":"<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/>","resize":"<path d=\"M4 12h16M7 9l-3 3 3 3m10-6 3 3-3 3\"/>","collapse":"<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M9 4v16m7-12-3 4 3 4\"/>","branch":"<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"18\" cy=\"7\" r=\"2\"/><circle cx=\"6\" cy=\"19\" r=\"2\"/><path d=\"M6 7v10m12-8c0 5-5 6-12 6\"/>","first":"<path d=\"M5 5v14M19 6l-9 6 9 6z\"/>","prev":"<path d=\"m15 6-6 6 6 6\"/>","next":"<path d=\"m9 6 6 6-6 6\"/>","play":"<path fill=\"currentColor\" stroke=\"none\" d=\"M8 5 20 12 8 19z\"/>","pause":"<path d=\"M9 5v14m6-14v14\" stroke-width=\"3\"/>","enter":"<path d=\"M19 5v8H5m5-5-5 5 5 5\"/>","copy":"<rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V4H4v12h4\"/>","download":"<path d=\"M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4\"/>","terminal":"<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"3\"/><path d=\"m7 9 3 3-3 3m6 0h4\"/>","expand":"<path d=\"M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6\"/>","code":"<path d=\"m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l4 2\"/>","check":"<path d=\"m5 12 4 4 10-10\"/>","folder":"<path d=\"M3 6h7l2 2h9v12H3z\"/>","chevron":"<path d=\"m9 6 6 6-6 6\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v6m0-10v.5\"/>"};const icon=name=>`<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${glyphs[name]}</svg>`;
-const state={step:0,file:null,playing:false,speed:4,wrap:true,only:false,override:null,sidebar:true,search:'',closed:new Set(),mode:'github',panel:'files'};
+const state={step:0,file:null,playing:false,speed:4,wrap:true,only:false,override:null,sidebar:true,search:'',closed:new Set(),mode:'editor',panel:'files'};
 state.file=engine.events[state.step].file||[...engine.snapshot(state.step).keys()].at(-1)||null;
 let playbackTimer=null,playbackGeneration=0,toastTimer=0;
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2300);}
@@ -36,11 +36,411 @@ if(wanted>terminalCount){root.insertAdjacentHTML('beforeend',terminalEvents.slic
 activeTerminal=root.lastElementChild?.dataset.event===String(state.step)?root.lastElementChild:null;activeTerminal?.classList.add('active');$('terminalStats').textContent=`${wanted} terminal / file actions`;if(changed||activeTerminal){const scroll=$('terminalScroll');scroll.scrollTop=scroll.scrollHeight;}}
 function renderToolbar(){const e=current(),c=engine.commitDetails[e.commit??0];$('filePath').textContent=state.file||'Repository';$('topTime').textContent=e.stamp;$('topStep').textContent=`Step ${String(e.index+1).padStart(3,'0')}`;const n=[...engine.snapshot(state.step).values()].reduce((sum,arr)=>sum+arr.length,0);$('topLines').textContent=`${n} lines`;$('scrub').value=state.step+1;$('day').value=e.day;$('clock').value=e.time;if(document.activeElement!==$('step'))$('step').value=e.index+1;syncPlayButton();$('first').disabled=$('prev').disabled=state.step===0;$('next').disabled=state.step===engine.events.length-1;$('commitTitle').textContent=c?`Phase ${String(c.id).padStart(2,'0')} · ${c.title}`:'Initialize project';$('commitMode').textContent=c?c.mode:'Terminal setup';$('commitPosition').textContent=c?`Phase ${c.id} / ${project.plannedPhaseCount}`:'Setup';const term=state.override===null?e.kind==='terminal'||e.kind==='create':state.override;$('terminalStage').hidden=!term;$('editor').hidden=term;$('switchView').textContent=term?'Code':'Terminal';$('showCode').classList.toggle('active',!term);$('showTerminal').classList.toggle('active',term);$('showCode').setAttribute('aria-pressed',String(!term));$('showTerminal').setAttribute('aria-pressed',String(term));renderDetails(e,c);}
 const kindLabels={terminal:'Shell command',create:'Create file',add:'Write source',insert:'Insert source',strike:'Review / strike out',remove:'Remove source'};
-let lastStage=-1;
-function renderDetails(e,c){const mentor=e.mentor||mentorNotes[e.index+1]||'';$('mentorNote').textContent=mentor;$('mentorBlock').hidden=!mentor;$('compactMentor').hidden=!mentor;$('compactMentorNote').textContent=mentor;$('timelineProgress').textContent='Action '+(state.step+1)+' / '+engine.events.length;$('detailStage').textContent=c.title;$('detailCount').textContent=`Action ${e.index-c.from+1} of ${c.to-c.from+1}`;$('detailProgress').style.width=((e.index-c.from+1)/(c.to-c.from+1)*100)+'%';$('detailAction').textContent=e.label||kindLabels[e.kind]||e.kind;$('detailKind').textContent=kindLabels[e.kind]||e.kind;$('detailTime').textContent=e.stamp;$('activeAction').textContent=e.label||'';$('statusFile').textContent=state.file||'No file selected';$('statusStage').textContent=`Phase ${c.id} of ${project.plannedPhaseCount} · ${engine.commitDetails.length} available`;$('actionHeadline').textContent=e.label||c.title;$('actionDescription').textContent=e.kind==='create'?'New file: '+e.file:'';$('actionDescription').hidden=e.kind!=='create';
-if(lastStage!==e.commit){lastStage=e.commit;renderStages();}}
-function renderStages(){ $('stageList').innerHTML=engine.commitDetails.map((c,i)=>`<button class="stage-item ${i===current().commit?'active':''}" data-stage="${c.from}" ${i===current().commit?'aria-current="step"':''}><span class="stage-number">${String(c.id).padStart(2,'0')}</span><span class="stage-name">${escape(c.title)}</span>${i<current().commit?icon('check'):''}</button>`).join('')+project.plannedPhases.slice(engine.commitDetails.length).map((title,i)=>`<button class="stage-item planned" disabled><span class="stage-number">${String(i+engine.commitDetails.length+1).padStart(2,'0')}</span><span class="stage-name">${escape(title)}</span><span class="stage-planned-label">Planned</span></button>`).join('');if(state.panel==='stages')$('stageList').querySelector('.active')?.scrollIntoView({block:'nearest'});}
-function setPanel(panel){state.panel=panel;const files=panel==='files';$('filetree').hidden=!files;$('stageList').hidden=files;$('branchRow').hidden=!files;$('searchToggle').hidden=!files;$('searchRow').hidden=true;$('explorerHeading').textContent=files?'Explorer':'Build phases';for(const [id,on] of [['railFiles',files],['railStages',!files],['mobileTabFiles',files],['mobileTabStages',!files]]){$(id).classList.toggle('active',on);$(id).setAttribute('aria-pressed',String(on))}setSidebar(true);if(files)renderTree();else renderStages();}
+// Chapter starts are one-based action numbers from the immutable project timeline.
+const chapterStarts={
+  "1": [
+    [
+      1,
+      "Workspace and Git initialization"
+    ],
+    [
+      9,
+      "Python virtual environment"
+    ],
+    [
+      13,
+      "Git ignore and package structure"
+    ],
+    [
+      26,
+      "Project metadata and documentation"
+    ],
+    [
+      71,
+      "Version and CLI entry point"
+    ],
+    [
+      103,
+      "Contract tests and version fix"
+    ],
+    [
+      139,
+      "Installation and first commit"
+    ]
+  ],
+  "2": [
+    [
+      150,
+      "Resume and inspect workspace"
+    ],
+    [
+      155,
+      "Synthetic text corpus"
+    ],
+    [
+      169,
+      "Deterministic dataset builder"
+    ],
+    [
+      265,
+      "Dataset integrity and regression tests"
+    ],
+    [
+      323,
+      "Fix split and label validation"
+    ],
+    [
+      346,
+      "CLI integration and dataset generation"
+    ],
+    [
+      380,
+      "Regression suite and commit"
+    ]
+  ],
+  "3": [
+    [
+      388,
+      "Inspect data and install PyTorch"
+    ],
+    [
+      397,
+      "Normalized image tensor loader"
+    ],
+    [
+      439,
+      "Encoder, latent variables and decoder"
+    ],
+    [
+      490,
+      "Reconstruction and KL loss tests"
+    ],
+    [
+      528,
+      "Correct logits and BCE mismatch"
+    ],
+    [
+      533,
+      "Training loop and checkpoints"
+    ],
+    [
+      633,
+      "CPU smoke run and CLI integration"
+    ],
+    [
+      673,
+      "Train, inspect artifacts and commit"
+    ]
+  ],
+  "4": [
+    [
+      704,
+      "Reuse dataset and VAE foundation"
+    ],
+    [
+      710,
+      "Generator and discriminator"
+    ],
+    [
+      782,
+      "Shape and gradient isolation tests"
+    ],
+    [
+      833,
+      "Fix discriminator gradient leak"
+    ],
+    [
+      838,
+      "Alternating training and validation"
+    ],
+    [
+      931,
+      "Smoke run and CLI integration"
+    ],
+    [
+      979,
+      "Train, compare artifacts and commit"
+    ]
+  ],
+  "5": [
+    [
+      1011,
+      "Inspect prepared text splits"
+    ],
+    [
+      1016,
+      "Tokenizer, vocabulary and token pairs"
+    ],
+    [
+      1096,
+      "Target alignment tests and correction"
+    ],
+    [
+      1129,
+      "Bigram model and iterative sampling"
+    ],
+    [
+      1201,
+      "Next-token loss and evaluation"
+    ],
+    [
+      1276,
+      "Smoke training and CLI tests"
+    ],
+    [
+      1318,
+      "Train, inspect continuations and commit"
+    ]
+  ],
+  "6": [
+    [
+      1349,
+      "Reuse vocabulary and text splits"
+    ],
+    [
+      1354,
+      "Padded causal sequence windows"
+    ],
+    [
+      1395,
+      "Decoder-only Transformer"
+    ],
+    [
+      1472,
+      "Attention and alignment regressions"
+    ],
+    [
+      1517,
+      "Fix future-token leakage"
+    ],
+    [
+      1550,
+      "Masked loss and training pipeline"
+    ],
+    [
+      1666,
+      "Regression suite and CLI integration"
+    ],
+    [
+      1685,
+      "Train, inspect checkpoint and commit"
+    ]
+  ],
+  "7": [
+    [
+      1716,
+      "Inspect local model artifacts"
+    ],
+    [
+      1720,
+      "Provider-independent request contract"
+    ],
+    [
+      1771,
+      "Local Transformer adapter"
+    ],
+    [
+      1823,
+      "Hosted provider adapter"
+    ],
+    [
+      1876,
+      "Provider tests and response correction"
+    ],
+    [
+      1945,
+      "Optional SDK and CLI integration"
+    ],
+    [
+      2009,
+      "Offline generation and configuration"
+    ],
+    [
+      2046,
+      "Regression review and commit"
+    ]
+  ],
+  "8": [
+    [
+      2090,
+      "Agent contracts and artifact overview"
+    ],
+    [
+      2094,
+      "Allowlisted tools and observations"
+    ],
+    [
+      2194,
+      "Bounded decide–act–observe loop"
+    ],
+    [
+      2310,
+      "Agent regression fixtures"
+    ],
+    [
+      2352,
+      "Fix decision-budget boundary"
+    ],
+    [
+      2424,
+      "Capability review and CLI integration"
+    ],
+    [
+      2480,
+      "Offline execution and final commit"
+    ]
+  ],
+  "9": [
+    [
+      2530,
+      "Inspect existing generation and agent APIs"
+    ],
+    [
+      2534,
+      "Transport-neutral application service"
+    ],
+    [
+      2597,
+      "Loopback HTTP server and JSON routes"
+    ],
+    [
+      2715,
+      "Browser workspace markup"
+    ],
+    [
+      2780,
+      "Responsive interface styling"
+    ],
+    [
+      2826,
+      "Browser request and agent controls"
+    ],
+    [
+      2965,
+      "Local run and request correction"
+    ],
+    [
+      2977,
+      "HTTP regressions and milestone"
+    ]
+  ],
+  "10": [
+    [
+      3114,
+      "Review schema and outbound privacy boundary"
+    ],
+    [
+      3119,
+      "Sensitive-input screening"
+    ],
+    [
+      3156,
+      "Dataset audit and fingerprint checks"
+    ],
+    [
+      3306,
+      "Validation and hosted input guard"
+    ],
+    [
+      3384,
+      "Data-audit regression fixtures"
+    ],
+    [
+      3465,
+      "Privacy regressions and documentation"
+    ],
+    [
+      3528,
+      "Inspect audit and commit"
+    ]
+  ],
+  "11": [
+    [
+      3534,
+      "Inspect the provider and artifact contracts"
+    ],
+    [
+      3540,
+      "Performance and output diagnostics"
+    ],
+    [
+      3730,
+      "Fix percentile rank indexing"
+    ],
+    [
+      3769,
+      "Evaluation regression fixtures"
+    ],
+    [
+      3898,
+      "Benchmark and artifact evaluation"
+    ],
+    [
+      3902,
+      "Final review and commit"
+    ]
+  ],
+  "12": [
+    [
+      3907,
+      "Inspect the existing service and metrics"
+    ],
+    [
+      3911,
+      "Aggregate dashboard reports"
+    ],
+    [
+      3945,
+      "Service and HTTP integration"
+    ],
+    [
+      3965,
+      "Dashboard markup and styling"
+    ],
+    [
+      4034,
+      "Browser controls and audit-state correction"
+    ],
+    [
+      4147,
+      "Dashboard and HTTP regressions"
+    ],
+    [
+      4221,
+      "Document final setup and verification"
+    ],
+    [
+      4271,
+      "Final tests and project handoff"
+    ]
+  ]
+};
+const phaseChapters=engine.commitDetails.map(phase=>(chapterStarts[phase.id]||[[phase.from+1,phase.title]]).map(([start,title],i,rows)=>({
+  from:start-1,to:i+1<rows.length?rows[i+1][0]-2:phase.to,
+  title,number:String(phase.id).padStart(2,'0')+'.'+String(i+1).padStart(2,'0')
+})));
+const expandedPhases=new Set();
+const activeChapterIndex=(commit,step)=>phaseChapters[commit].findIndex(ch=>step>=ch.from&&step<=ch.to);
+let lastStage=-1,lastChapter=-1;
+let stageRenderKey='';
+function renderDetails(e,c){const mentor=e.mentor||mentorNotes[e.index+1]||'';$('mentorNote').textContent=mentor;$('mentorBlock').hidden=!mentor;$('compactMentor').hidden=!mentor;$('compactMentorNote').textContent=mentor;$('timelineProgress').textContent=(state.step+1)+' / '+engine.events.length;$('scrub').title='Action '+(state.step+1)+' of '+engine.events.length+' · '+e.stamp+' · '+engine.events[0].stamp+' – '+engine.events.at(-1).stamp;$('scrub').style.setProperty('--replay-progress',((state.step)/(engine.events.length-1)*100)+'%');$('detailStage').textContent=c.title;$('detailCount').textContent=`Action ${e.index-c.from+1} of ${c.to-c.from+1}`;$('detailProgress').style.width=((e.index-c.from+1)/(c.to-c.from+1)*100)+'%';$('detailAction').textContent=e.label||kindLabels[e.kind]||e.kind;$('detailKind').textContent=kindLabels[e.kind]||e.kind;$('detailTime').textContent=e.stamp;$('activeAction').textContent=e.label||'';$('statusFile').textContent=state.file||'No file selected';$('statusStage').textContent=`Phase ${c.id} of ${project.plannedPhaseCount} · ${engine.commitDetails.length} available`;$('actionHeadline').textContent=e.label||c.title;$('actionDescription').textContent=e.kind==='create'?'New file: '+e.file:'';$('actionDescription').hidden=e.kind!=='create';
+const chapter=activeChapterIndex(e.commit,state.step);
+if(lastStage!==e.commit){expandedPhases.add(e.commit);lastStage=e.commit;lastChapter=chapter;renderStages(true);}
+else if(lastChapter!==chapter){lastChapter=chapter;renderStages(true);}}
+function renderStages(follow=false){
+  const commit=current().commit,chapter=activeChapterIndex(commit,state.step),root=$('stageList');
+  const key=JSON.stringify([commit,chapter,[...expandedPhases].sort((a,b)=>a-b)]);
+  if(stageRenderKey!==key){
+    stageRenderKey=key;
+    root.innerHTML=engine.commitDetails.map((c,i)=>{
+      const open=expandedPhases.has(i),chapters=phaseChapters[i],active=i===commit;
+      const children=chapters.map((ch,j)=>`<button type="button" class="chapter-item ${active&&chapter===j?'active':''}" data-chapter="${ch.from}" ${active&&chapter===j?'aria-current="step"':''} title="Actions ${ch.from+1}–${ch.to+1} · ${escape(engine.events[ch.from].stamp)}"><span class="chapter-number">${ch.number}</span><span class="chapter-title">${escape(ch.title)}</span></button>`).join('');
+      return `<div class="phase-group ${active?'current-phase':''}"><div class="phase-row"><button type="button" class="stage-item ${active?'active':''}" data-stage="${c.from}" data-phase-index="${i}" ${active?'aria-current="location"':''} title="Jump to Phase ${c.id}"><span class="stage-number">${String(c.id).padStart(2,'0')}</span><span class="stage-name"><span>${escape(c.title)}</span><small>${chapters.length} chapters</small></span>${i<commit?icon('check'):''}</button><button type="button" class="stage-toggle" data-expand="${i}" aria-expanded="${open}" aria-controls="phase-chapters-${i}" aria-label="${open?'Collapse':'Expand'} Phase ${c.id} chapters">${icon('chevron')}</button></div><div class="phase-chapters" id="phase-chapters-${i}" ${open?'':'hidden'}>${children}</div></div>`;
+    }).join('')+project.plannedPhases.slice(engine.commitDetails.length).map((title,i)=>`<button class="stage-item planned" disabled><span class="stage-number">${String(i+engine.commitDetails.length+1).padStart(2,'0')}</span><span class="stage-name">${escape(title)}</span><span class="stage-planned-label">Planned</span></button>`).join('');
+  }
+  if(follow&&state.panel==='stages') (root.querySelector('.chapter-item.active:not([hidden])')?.closest('[hidden]')?root.querySelector('.stage-item.active'):root.querySelector('.chapter-item.active')||root.querySelector('.stage-item.active'))?.scrollIntoView({block:'nearest'});
+}
+function setPanel(panel){state.panel=panel;const files=panel==='files';$('filetree').hidden=!files;$('stageList').hidden=files;$('branchRow').hidden=!files;$('searchToggle').hidden=!files;$('searchRow').hidden=true;$('explorerHeading').textContent=files?'Explorer':'Build phases';for(const [id,on] of [['railFiles',files],['railStages',!files],['mobileTabFiles',files],['mobileTabStages',!files]]){$(id).classList.toggle('active',on);$(id).setAttribute('aria-pressed',String(on))}setSidebar(true);if(files)renderTree();else renderStages(true);}
 function render(){renderToolbar();if(state.panel==='files')renderTree();if(!$('editor').hidden)renderCode();if(!$('terminalStage').hidden)renderTerminal();}
 function source(){return (engine.snapshot(state.step).get(state.file)||[]).filter(l=>l.struck===undefined).map(l=>l.text).join('\n');}
 function downloadText(text,name,mime='text/plain;charset=utf-8'){const url=URL.createObjectURL(new Blob([text],{type:mime}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
@@ -56,7 +456,7 @@ $('wrap').addEventListener('click',()=>{state.wrap=!state.wrap;$('editorViewport
 $('switchView').addEventListener('click',()=>{stop();state.override=$('terminalStage').hidden;render();});$('copy').addEventListener('click',copySource);$('download').addEventListener('click',()=>{if(!state.file)return;downloadText(source()+'\n',state.file.split('/').at(-1));});
 $('filetree').addEventListener('click',e=>{const f=e.target.closest('[data-file]'),d=e.target.closest('[data-dir]');if(f){stop();state.file=f.dataset.file;state.override=false;render();if(matchMedia('(max-width:790px)').matches)setSidebar(false);}else if(d){const key=d.dataset.dir;state.closed.has(key)?state.closed.delete(key):state.closed.add(key);renderTree();}});
 /* Source and terminal inspection never changes the replay time. */
-for(const b of document.querySelectorAll('[data-palette]'))b.addEventListener('click',()=>{document.body.dataset.palette=b.dataset.palette;document.querySelectorAll('[data-palette]').forEach(x=>x.classList.toggle('active',x===b));});
+for(const b of document.querySelectorAll('.palettes [data-palette]'))b.addEventListener('click',()=>{document.body.dataset.palette=b.dataset.palette;state.mode=b.dataset.palette;document.querySelectorAll('.palettes [data-palette]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});});
 $('searchToggle').addEventListener('click',()=>{$('searchRow').hidden=!$('searchRow').hidden;$('fileSearch').focus();});$('fileSearch').addEventListener('input',e=>{state.search=e.target.value;renderTree();});
 $('wideSidebar').addEventListener('click',()=>{const v=parseInt(getComputedStyle($('explorer')).width);$('layout').style.setProperty('--sidebar',v<380?'470px':'254px');});$('hideSidebar').addEventListener('click',()=>setSidebar(false));$('revealSidebar').addEventListener('click',()=>setSidebar(true));$('mobileFiles').addEventListener('click',()=>setSidebar(true));$('mobileVeil').addEventListener('click',()=>setSidebar(false));
 function resize(el,axis){let start=0,original=0;el.addEventListener('pointerdown',e=>{if(e.button!==0)return;start=axis==='x'?e.clientX:e.clientY;original=axis==='x'?$('explorer').getBoundingClientRect().width:$('terminalPanel').getBoundingClientRect().height;el.setPointerCapture(e.pointerId);el.classList.add('dragging');e.preventDefault();});el.addEventListener('pointermove',e=>{if(!el.hasPointerCapture(e.pointerId))return;const diff=(axis==='x'?e.clientX:e.clientY)-start;const value=Math.max(axis==='x'?150:90,Math.min(axis==='x'?680:$('terminalStage').clientHeight,original+diff));if(axis==='x')$('layout').style.setProperty('--sidebar',`${value}px`);else $('terminalPanel').style.height=`${value}px`;});el.addEventListener('pointerup',e=>{if(el.hasPointerCapture(e.pointerId))el.releasePointerCapture(e.pointerId);el.classList.remove('dragging');});el.addEventListener('dblclick',()=>{if(axis==='x')$('layout').style.removeProperty('--sidebar');else $('terminalPanel').style.height='62%';});}
@@ -75,7 +475,14 @@ document.addEventListener('keydown',e=>{
 
 for(const id of ['railFiles','mobileTabFiles'])$(id).addEventListener('click',()=>setPanel('files'));
 for(const id of ['railStages','mobileTabStages'])$(id).addEventListener('click',()=>setPanel('stages'));
-$('stageList').addEventListener('click',e=>{const b=e.target.closest('[data-stage]');if(!b)return;stop();seek(Number(b.dataset.stage));if(matchMedia('(max-width:790px)').matches)setSidebar(false)});
+$('stageList').addEventListener('click',e=>{
+  const toggle=e.target.closest('[data-expand]');
+  if(toggle){const i=Number(toggle.dataset.expand);expandedPhases.has(i)?expandedPhases.delete(i):expandedPhases.add(i);renderStages();$('stageList').querySelector('[data-expand="'+i+'"]')?.focus({preventScroll:true});return;}
+  const chapter=e.target.closest('[data-chapter]');
+  if(chapter){stop();seek(Number(chapter.dataset.chapter));if(matchMedia('(max-width:790px)').matches)setSidebar(false);return;}
+  const phase=e.target.closest('[data-stage]');
+  if(phase){stop();expandedPhases.add(Number(phase.dataset.phaseIndex));seek(Number(phase.dataset.stage));renderStages(true);}
+});
 $('showCode').addEventListener('click',()=>{stop();state.override=false;render()});$('showTerminal').addEventListener('click',()=>{stop();state.override=true;render()});
 for(const [id,axis] of [['sidebarGrip','x'],['terminalResize','y']])$(id).addEventListener('keydown',e=>{const dirs=axis==='x'?['ArrowLeft','ArrowRight']:['ArrowUp','ArrowDown'];if(!dirs.includes(e.key))return;e.preventDefault();e.stopPropagation();const diff=e.key===dirs[0]?-20:20;if(axis==='x')$('layout').style.setProperty('--sidebar',Math.max(150,Math.min(680,$('explorer').getBoundingClientRect().width+diff))+'px');else $('terminalPanel').style.height=Math.max(90,Math.min($('terminalStage').clientHeight,$('terminalPanel').getBoundingClientRect().height+diff))+'px'});
 const implemented=engine.commitDetails.length,planned=project.plannedPhaseCount;
