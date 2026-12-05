@@ -605,7 +605,7 @@ $('wideSidebar').addEventListener('click',()=>{const v=parseInt(getComputedStyle
 function resize(el,axis){let start=0,original=0;el.addEventListener('pointerdown',e=>{if(e.button!==0)return;start=axis==='x'?e.clientX:e.clientY;original=axis==='x'?$('explorer').getBoundingClientRect().width:$('terminalPanel').getBoundingClientRect().height;el.setPointerCapture(e.pointerId);el.classList.add('dragging');e.preventDefault();});el.addEventListener('pointermove',e=>{if(!el.hasPointerCapture(e.pointerId))return;const diff=(axis==='x'?e.clientX:e.clientY)-start;const value=Math.max(axis==='x'?150:90,Math.min(axis==='x'?680:$('terminalStage').clientHeight,original+diff));if(axis==='x')$('layout').style.setProperty('--sidebar',`${value}px`);else $('terminalPanel').style.height=`${value}px`;});el.addEventListener('pointerup',e=>{if(el.hasPointerCapture(e.pointerId))el.releasePointerCapture(e.pointerId);el.classList.remove('dragging');});el.addEventListener('dblclick',()=>{if(axis==='x')$('layout').style.removeProperty('--sidebar');else $('terminalPanel').style.height='62%';});}
 resize($('sidebarGrip'),'x');resize($('terminalResize'),'y');$('maximizeTerminal').addEventListener('click',()=>{$('terminalPanel').classList.toggle('maximized');});
 document.addEventListener('keydown',e=>{
-  if(e.defaultPrevented||e.isComposing||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+  if(!$('projectIntro').hidden||e.defaultPrevented||e.isComposing||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
   const target=e.target instanceof Element?e.target:null;
   if(target?.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[role="textbox"],[role="slider"]'))return;
   if(e.key===' '&&e.repeat){e.preventDefault();return;}
@@ -631,4 +631,33 @@ for(const [id,axis] of [['sidebarGrip','x'],['terminalResize','y']])$(id).addEve
 const implemented=engine.commitDetails.length,planned=project.plannedPhaseCount;
 $('projectProgress').innerHTML=Array.from({length:planned},(_,i)=>`<span class="${i<implemented?'complete':''}"></span>`).join('');
 $('projectProgress').setAttribute('aria-valuemax',String(planned));$('projectProgress').setAttribute('aria-valuenow',String(implemented));$('projectProgressText').textContent=`${implemented} of ${planned} implemented · ${Math.round(implemented/planned*100)}%`;
-const requestedPhase=new URLSearchParams(location.search).get('phase');const preferred=engine.commitDetails.find(c=>String(c.id)===requestedPhase)||engine.commitDetails.at(-1);seek(preferred.from);
+const query=new URLSearchParams(location.search),requestedPhase=query.get('phase');
+const requested=engine.commitDetails.find(c=>String(c.id)===requestedPhase);
+let replayVisited=Boolean(requested)&&query.get('intro')!=='1';
+const projectIntro=$('projectIntro'),workspace=$('layout'),overviewLink=$('showIntro');
+function setIntro(open,focus=true){
+  if(open){stop();closeReplayMenus();$('introResume').hidden=!replayVisited;projectIntro.scrollTop=0;}
+  projectIntro.hidden=!open;workspace.hidden=open;
+  document.querySelector('.statusbar').hidden=open;
+  $('app').classList.toggle('intro-open',open);
+  if(!open){replayVisited=true;if(focus)overviewLink.focus({preventScroll:true});}
+  else if(focus)$('introTitle').focus({preventScroll:true});
+}
+function enterReplay(action){
+  setIntro(false,false);
+  if(Number.isInteger(action)){stop();seek(action);}
+  else render(true);
+  overviewLink.focus({preventScroll:true});
+}
+overviewLink.addEventListener('click',()=>setIntro(true));
+$('introStart').addEventListener('click',()=>enterReplay(0));
+$('introFinal').addEventListener('click',()=>enterReplay(engine.events.length-1));
+$('introResume').addEventListener('click',()=>enterReplay());
+projectIntro.addEventListener('click',e=>{
+  const button=e.target.closest('[data-intro-phase]');
+  if(!button)return;
+  const phase=engine.commitDetails.find(c=>String(c.id)===button.dataset.introPhase);
+  if(phase)enterReplay(phase.from);
+});
+seek(requested?.from??0);
+setIntro(!requested||query.get('intro')==='1',false);
