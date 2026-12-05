@@ -2,7 +2,7 @@
 
 Part of [AI Agents · 20 Projects](../). One continuous workstation-setup replay, preceding twenty independent agent repositories.
 
-**Status: Phases 1–4 replay complete (4/10); actions 1–247, D01 09:00–13:06.** Primary path is Windows PowerShell; macOS/Linux equivalents are included in the reusable checklist. All replay outputs and timestamps are illustrative, not evidence of software installed on a learner's machine.
+**Status: Phases 1–5 replay complete (5/10); actions 1–318, D01 09:00–14:17.** Primary path is Windows PowerShell; macOS/Linux equivalents are included in the reusable checklist. All replay outputs and timestamps are illustrative, not evidence of software installed on a learner's machine.
 
 ## Phase plan
 
@@ -12,7 +12,7 @@ Part of [AI Agents · 20 Projects](../). One continuous workstation-setup replay
 | D0-P02 | Python & Dependency Management | Implemented | Python 3.12, uv, lockfiles and isolation |
 | D0-P03 | Git & GitHub | Implemented | Git, staging, commits, branch, merge, local remote, fresh clone and optional GitHub authentication/publication |
 | D0-P04 | Development Workspace | Implemented | VS Code, portable extension/test/debug configuration, notebook experiment and conditional kernel setup |
-| D0-P05 | Container Infrastructure | Planned | Docker, WSL and smoke container |
+| D0-P05 | Container Infrastructure | Implemented | Docker/WSL setup, smoke checks, Dockerfile, context allowlist, Compose and runtime-only fallback |
 | D0-P06 | Cloud AI Services | Planned | Provider keys, model names, Tavily, secret handling and spending controls |
 | D0-P07 | Observability & Local AI | Planned | LangSmith/Langfuse tracing, Ollama and embeddings |
 | D0-P08 | Supporting Toolchain | Planned | Node.js, FFmpeg and original 500-agents repository |
@@ -49,11 +49,20 @@ Part of [AI Agents · 20 Projects](../). One continuous workstation-setup replay
 - D0-P04-C5: Prepare a Jupyter experiment and handle missing dependencies — actions 212–241
 - D0-P04-C6: Review and commit the portable workspace — actions 242–247
 
+## Phase 5 chapters
+- D0-P05-C1: Check virtualization and Docker prerequisites — actions 248–254
+- D0-P05-C2: Install Docker Desktop and validate the engine — actions 255–263
+- D0-P05-C3: Define precisely what may enter the image — actions 264–272
+- D0-P05-C4: Build a reusable, non-root Python runtime image — actions 273–289
+- D0-P05-C5: Describe repeatable container runs with Compose — actions 290–304
+- D0-P05-C6: Verify source and production dependencies without fabricating Docker results — actions 305–313
+- D0-P05-C7: Commit the container foundation and hand off to cloud services — actions 314–318
+
 ## Deliverable and acceptance
 
-The original learning requirement is workstation inspection; supplementary topics are shell resolution, hardware capacity, privacy and workspace boundaries. The practical output is [workstation-checklist.md](project/workstation-checklist.md). Phase 1 is inspection only. Phase 2 creates [a runnable Python readiness lab](project/python-readiness/) using uv. Its metadata, Python pin, generated lock, readiness checker and tests are tracked; the virtual environment and secrets stay local. Phase 3 adds stronger ignore rules and a [run guide](project/python-readiness/README.md). The local Git demonstration uses a disposable bare remote; GitHub authentication and publishing are optional learner actions, not performed during authoring. The replay records cumulative authored files rather than emulating branch checkout file removal. Phase 4 adds portable `.vscode/extensions.json`, `.vscode/settings.json`, `.vscode/launch.json` and an unexecuted [readiness notebook](project/python-readiness/readiness.ipynb). The optional IPyKernel dependency could not be resolved in the authoring environment; the original lock is deliberately retained. On a connected workstation, run `uv add --dev ipykernel`, review and commit both changed dependency files after tests, then select the project `.venv` in the notebook kernel picker and run all cells. VS Code UI interactions are illustrative. No cloud credentials or external services are configured.
+The original learning requirement is workstation inspection; supplementary topics are shell resolution, hardware capacity, privacy and workspace boundaries. The practical output is [workstation-checklist.md](project/workstation-checklist.md). Phase 1 is inspection only. Phase 2 creates [a runnable Python readiness lab](project/python-readiness/) using uv. Its metadata, Python pin, generated lock, readiness checker and tests are tracked; the virtual environment and secrets stay local. Phase 3 adds stronger ignore rules and a [run guide](project/python-readiness/README.md). The local Git demonstration uses a disposable bare remote; GitHub authentication and publishing are optional learner actions, not performed during authoring. The replay records cumulative authored files rather than emulating branch checkout file removal. Phase 4 adds portable `.vscode/extensions.json`, `.vscode/settings.json`, `.vscode/launch.json` and an unexecuted [readiness notebook](project/python-readiness/readiness.ipynb). The optional IPyKernel dependency could not be resolved in the authoring environment; the original lock is deliberately retained. On a connected workstation, run `uv add --dev ipykernel`, review and commit both changed dependency files after tests, then select the project `.venv` in the notebook kernel picker and run all cells. VS Code UI interactions are illustrative. Phase 5 adds [Dockerfile](project/python-readiness/Dockerfile), `.dockerignore` and [compose.yaml](project/python-readiness/compose.yaml) for a non-root, read-only, network-free one-shot checker. Actual Docker build and execution require a working local Linux-container engine and registry access. The base image tag is not a digest and the pinned uv image tag still needs a successful pull. On a configured learner workstation, first run `docker run --rm hello-world`, then `docker compose -p day0-readiness config`, `docker compose -p day0-readiness build readiness`, and `docker compose -p day0-readiness run --rm --no-deps readiness`. Verify each exit status before continuing. No cloud credentials or external services are configured.
 
-The simulator uses the approved Generative AI Studio workbench and deterministic replay engine. 247 unique action IDs, 238 contextual mentor notes, 11836 narration words. The next phase must append actions from 248 (D01 13:07), not rewrite earlier history.
+The simulator uses the approved Generative AI Studio workbench and deterministic replay engine. 318 unique action IDs, 309 contextual mentor notes, 15339 narration words. The next phase must append actions from 319 (D01 14:18), not rewrite earlier history.
 
 ## Verification
 
@@ -62,6 +71,8 @@ Phase 2 verification on Linux: uv 0.13.9, CPython 3.12.16. Actual uv init, Pytho
 Phase 3 verification: Git 2.56.1; created the initial commit, documentation branch and merge commit (three total); pushed to a local bare remote, fetched and cloned it. The clone had seven committed files, no local override or virtual environment copied, and passed `uv sync --locked`, readiness execution and all four tests. GitHub-specific operations were not executed. No actual credentials were used. See [gh auth login](https://cli.github.com/manual/gh_auth_login) and [gh repo create](https://cli.github.com/manual/gh_repo_create) for learner-side instructions.
 
 Phase 4 verification: IPyKernel was unavailable offline and the package registry request timed out. After the attempt completed, both original dependency files were unchanged, `uv lock --check` and `uv sync --locked --offline` succeeded, the readiness check passed, and pytest collected and passed all four cases. All three VS Code JSON files parsed; the notebook has one Markdown and two unexecuted code cells with unique IDs and empty outputs. Both code cells executed successfully in a shared namespace using the locked Python runtime (not a Jupyter kernel). Created a real local workspace commit. VS Code and Jupyter GUI execution were not available in authoring. See [Python environments](https://code.visualstudio.com/docs/python/environments), [debugging](https://code.visualstudio.com/docs/python/debugging), [testing](https://code.visualstudio.com/docs/python/testing), and [Jupyter notebooks](https://code.visualstudio.com/docs/datascience/jupyter-notebooks).
+
+Phase 5 verification: Docker CLI, daemon socket and alternative container tools were unavailable in authoring. No container image was built, pulled, inspected or executed. The Compose YAML parsed and the specified build/runtime contract and explicit build-context allowlist passed source-level checks. In a fresh sibling directory containing only pyproject.toml, uv.lock, .python-version and main.py, `uv sync --locked --no-dev --offline --no-cache` succeeded, direct runtime execution reported Python 3.12, isolation True and readiness True, and pytest was absent. All four development tests also passed. This fallback is a dependency/runtime check, not container isolation. A local configuration commit was made. Consult [Docker Desktop Windows installation](https://docs.docker.com/desktop/setup/install/windows-install/), [uv in Docker](https://docs.astral.sh/uv/guides/integration/docker/) and [Docker build context](https://docs.docker.com/build/concepts/context/).
 
 To reproduce locally, install uv from its [official installation guide](https://docs.astral.sh/uv/getting-started/installation/), run `uv python install 3.12`, then in `project/python-readiness` run `uv sync --locked`, `uv run --locked python main.py` and `uv run --locked python -m pytest -q`. The lab is a disposable readiness exercise, not Day 1's agent.
 
@@ -74,3 +85,5 @@ Run `node verify.mjs` from this directory to check timeline continuity, full nar
 [Open Phase 3](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/ai-agents-20-projects/day-0/?phase=3)
 
 [Open Phase 4](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/ai-agents-20-projects/day-0/?phase=4)
+
+[Open Phase 5](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/ai-agents-20-projects/day-0/?phase=5)
