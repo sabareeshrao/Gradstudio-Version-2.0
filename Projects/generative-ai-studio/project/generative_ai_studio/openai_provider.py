@@ -1,8 +1,12 @@
 """Opt-in OpenAI Responses API integration."""
 
+
 import os
 
 from .llm import LLMError, LLMRequest, LLMResult
+
+
+from .privacy import require_safe_hosted_input
 
 
 class OpenAIProvider:
@@ -23,6 +27,7 @@ class OpenAIProvider:
         self.client = client
 
     def generate(self, request: LLMRequest) -> LLMResult:
+        require_safe_hosted_input(request.prompt, request.instructions)
         options = {
             "model": self.model,
             "input": request.prompt,

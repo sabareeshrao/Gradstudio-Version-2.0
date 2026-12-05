@@ -229,3 +229,34 @@ python -m unittest discover -s tests -v
 
 The interface regression fixtures use a disposable loopback server and the offline mock.
 They do not require a live model or make hosted inference calls.
+
+
+## Phase 10 — Data quality, bias and privacy
+
+Review prepared fixtures before relying on any training or validation result:
+
+```sh
+python -m generative_ai_studio audit-data --data artifacts/datasets
+```
+
+The audit is read-only. It validates JSONL schema, pixel ranges, IDs, content
+duplicates, train/validation overlap, manifest counts and recognized sensitive
+patterns. Only aggregate counts and issue codes are printed. Exit status 2
+indicates a failed audit; exit status 0 means no configured checks failed.
+
+Image label counts and the minority-to-majority ratio expose representation
+imbalances. Balanced synthetic labels do not establish demographic fairness.
+Duplicate fingerprints detect exact or normalized content, not semantic leakage.
+The tiny corpus has no representative demographic data; societal bias requires
+appropriate consented evaluation data and additional output-level analysis.
+
+The hosted adapter rejects recognizable email, credential, key and formatted
+phone patterns in prompt and instructions before invoking the SDK. This also
+covers agent-context requests. The detector is heuristic: it may miss sensitive
+information or block benign content. Never submit real private data. The local
+and mock providers remain offline. No raw matches are included in diagnostics.
+The audit does not claim anonymization, regulatory compliance or zero retention.
+
+Regression fixtures describe the intended failure and success paths using
+synthetic records and fake clients. No live hosted requests are necessary.
+

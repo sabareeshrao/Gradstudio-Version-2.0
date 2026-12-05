@@ -10,6 +10,9 @@ from .application import StudioService, create_service
 from .llm import LLMError
 
 
+from .privacy import PrivacyError
+
+
 ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
@@ -95,6 +98,9 @@ def make_handler(service: StudioService):
                 result = routes[path](payload)
             except (ValueError, UnicodeError):
                 self._json(400, {"error": "Invalid request; check fields and limits."})
+                return
+            except PrivacyError as exc:
+                self._json(400, {"error": str(exc)})
                 return
             except LLMError:
                 self._json(502, {"error": "Generation unavailable; check server configuration."})

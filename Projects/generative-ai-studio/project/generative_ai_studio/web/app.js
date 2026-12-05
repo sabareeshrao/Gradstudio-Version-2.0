@@ -103,7 +103,7 @@ async function initialize() {
     state.capabilities = await response.json();
     state.ready = true;
     $("backend").textContent = "Server provider: " + state.capabilities.provider;
-    $("providerNotice").textContent = state.capabilities.provider === "openai" ? "Prompts and selected observations are sent to the configured hosted model; charges may apply." : "Offline / local provider selected.";
+    $("providerNotice").textContent = state.capabilities.provider === "openai" ? "Prompts and selected observations leave this device; charges may apply. Recognizable sensitive patterns are blocked, but the screen is incomplete. Do not submit private data." : "Offline / local provider selected.";
   } catch (error) {
     $("backend").textContent = "Server unavailable";
     $("notice").textContent = "Start the local application server to continue.";

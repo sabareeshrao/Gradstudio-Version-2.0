@@ -20,6 +20,8 @@ def main(argv: list[str] | None = None) -> int:
     prepare = commands.add_parser("prepare-data", help="Create toy datasets")
     prepare.add_argument("--output", type=Path, default=Path("artifacts/datasets"))
     prepare.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    audit = commands.add_parser("audit-data", help="Inspect dataset quality and privacy")
+    audit.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
     vae = commands.add_parser("train-vae", help="Train a learning VAE")
     vae.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
     vae.add_argument("--output", type=Path, default=Path("artifacts/vae"))
@@ -75,6 +77,14 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{name}: {count}")
         print(f"Saved manifest to {args.output / 'manifest.json'}")
         return 0
+    if args.command == "audit-data":
+        import json
+
+        from .data_audit import audit_datasets
+
+        report = audit_datasets(args.data)
+        print(json.dumps(report, indent=2))
+        return 0 if report["passed"] else 2
     if args.command == "train-vae":
         from .train_vae import train_vae
 

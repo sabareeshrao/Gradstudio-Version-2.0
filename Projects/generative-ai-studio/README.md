@@ -1,7 +1,7 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–9 implemented. The remaining three phases are planned.
+**Current status:** Phases 1–10 implemented. The remaining two phases are planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
@@ -12,6 +12,8 @@
 - [Phase 7 — LLM Integration](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=7)
 - [Phase 8 — LLM-powered AI Agent](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=8)
 - [Phase 9 — Generative AI Application Interfaces](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=9)
+
+- [Phase 10 — Data Quality, Bias and Privacy](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=10)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -26,6 +28,7 @@ The default project link opens the latest implemented phase at its first action.
 | LLM integration | 1716–2089 (374 actions) | D02 04:36–D02 10:49 |
 | LLM-powered AI agent | 2090–2529 (440 actions) | D02 10:50–D02 18:09 |
 | Generative AI application interfaces | 2530–3113 (584 actions) | D02 18:10–D03 03:53 |
+| Data quality, bias and privacy | 3114–3533 (420 actions) | D03 03:54–D03 10:53 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -110,6 +113,14 @@ python -m generative_ai_studio serve --provider mock --port 8765
 
 Open http://127.0.0.1:8765 after running the source application locally.
 
+## Phase 10
+
+Add a read-only dataset audit with schema validation, duplicate-content detection, split leakage, manifest consistency, class support and heuristic privacy screening. Reports contain aggregate findings, not raw records. The hosted adapter rejects recognizable sensitive input before calling the SDK, including agent requests; the browser warns that this is not anonymous processing. Balance of synthetic labels is not evidence of demographic fairness. Regression fixtures are authored but not executed.
+
+```sh
+python -m generative_ai_studio audit-data --data artifacts/datasets
+```
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
@@ -121,7 +132,7 @@ Open http://127.0.0.1:8765 after running the source application locally.
 7. LLM integration — implemented
 8. LLM-powered AI agent — implemented
 9. Generative AI application interfaces — implemented
-10. Data quality, bias and privacy — planned
+10. Data quality, bias and privacy — implemented
 11. Computational performance, ethics and output evaluation — planned
 12. Integrated dashboard and final testing — planned
 
