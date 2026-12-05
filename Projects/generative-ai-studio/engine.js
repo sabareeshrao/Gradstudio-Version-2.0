@@ -11,9 +11,12 @@ export function makeEngine(project) {
     }
     commitDetails.push({id:stage.id,sha:'Step '+pad(stage.id),title:stage.title,mode:'Guided development',from,to:events.length-1});
   }
+  let cursor=-1,state=new Map(),history=new Map();
   function snapshot(at, includeRemoved = false){
-    const state=new Map(),history=new Map();
-    for(const e of events.slice(0,at+1)){
+    at=Math.max(-1,Math.min(events.length-1,Math.floor(at)));
+    if(at<cursor){cursor=-1;state=new Map();history=new Map();}
+    for(let i=cursor+1;i<=at;i++){
+      const e=events[i];
       if(e.kind==='create'){
         state.set(e.file,[]);
         history.set(e.file,[]);
@@ -32,6 +35,7 @@ export function makeEngine(project) {
         row.removedAt=e.index;
       }
     }
+    cursor=at;
     return includeRemoved?history:state;
   }
   function timeIndex(day,time){const [h,m]=time.split(':').map(Number);return (day-1)*1440+h*60+m-project.startMinute;}
