@@ -84,6 +84,32 @@ export const project = {
         150,
         "Prepare GitHub authentication and publication"
       ]
+    ],
+    "4": [
+      [
+        158,
+        "Open the existing Git repository in VS Code"
+      ],
+      [
+        164,
+        "Install and recommend the editor extensions"
+      ],
+      [
+        178,
+        "Align the editor, terminal and test runner"
+      ],
+      [
+        193,
+        "Configure a reproducible debugging session"
+      ],
+      [
+        212,
+        "Prepare a Jupyter experiment and handle missing dependencies"
+      ],
+      [
+        242,
+        "Review and commit the portable workspace"
+      ]
     ]
   },
   "stages": [
@@ -1223,6 +1249,608 @@ export const project = {
           "command": "git status -sb",
           "label": "Close the source-control milestone",
           "output": "(Observed locally: clean main tracking origin/main; optional GitHub publishing not performed.)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Development Workspace",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Location; git status -sb",
+          "label": "Confirm we are in the original readiness lab",
+          "output": "(Illustrative: python-readiness; clean main tracking origin/main.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command code -ErrorAction SilentlyContinue",
+          "label": "Discover the VS Code launcher",
+          "output": "(Illustrative: code.cmd when installed; no output if absent.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id Microsoft.VisualStudioCode",
+          "label": "Install VS Code only if missing",
+          "output": "(Illustrative conditional installation; not performed in authoring environment.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code --version",
+          "label": "Confirm the editor launcher is available",
+          "output": "(Illustrative: version, commit and architecture.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code .",
+          "label": "Open the current project folder",
+          "output": "(Illustrative: VS Code opens python-readiness.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Explorer → inspect project tree",
+          "label": "Recognize the existing files",
+          "output": "Illustrative editor interaction: main.py, pyproject.toml, uv.lock, tests/, README.md and .venv/ visible depending on settings."
+        },
+        {
+          "kind": "terminal",
+          "command": "code --list-extensions",
+          "label": "Inspect the installed extension IDs",
+          "output": "(Illustrative: installed extension IDs, if any.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code --install-extension ms-python.python",
+          "label": "Install Python language and test integration if missing",
+          "output": "(Illustrative: Microsoft Python extension installed or already present.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code --install-extension ms-python.debugpy",
+          "label": "Install the Python Debugger extension if missing",
+          "output": "(Illustrative: Python Debugger extension installed or already present.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code --install-extension ms-toolsai.jupyter",
+          "label": "Install Jupyter notebook support if missing",
+          "output": "(Illustrative: Microsoft Jupyter extension installed or already present.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "code --list-extensions | Select-String 'ms-python.python|ms-python.debugpy|ms-toolsai.jupyter'",
+          "label": "Verify the three required extension IDs",
+          "output": "(Illustrative: the three extension IDs are listed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "if (-not (Test-Path .vscode)) { New-Item -ItemType Directory -Path .vscode }",
+          "label": "Create a workspace configuration directory",
+          "output": "(Illustrative: .vscode directory created.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.vscode/extensions.json",
+          "language": "json",
+          "command": "if (-not (Test-Path '.vscode/extensions.json')) { New-Item -ItemType File -Path '.vscode/extensions.json' }",
+          "label": "Create extensions.json",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 0,
+          "text": "{",
+          "label": "Write extensions.json: {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 1,
+          "text": "  \"recommendations\": [",
+          "label": "Write extensions.json:   \"recommendations\": ["
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 2,
+          "text": "    \"ms-python.python\",",
+          "label": "Write extensions.json:     \"ms-python.python\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 3,
+          "text": "    \"ms-python.debugpy\",",
+          "label": "Write extensions.json:     \"ms-python.debugpy\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 4,
+          "text": "    \"ms-toolsai.jupyter\"",
+          "label": "Write extensions.json:     \"ms-toolsai.jupyter\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 5,
+          "text": "  ]",
+          "label": "Write extensions.json:   ]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/extensions.json",
+          "at": 6,
+          "text": "}",
+          "label": "Write extensions.json: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv sync --locked",
+          "label": "Reconfirm the existing locked Python environment",
+          "output": "(Observed in authoring environment: sync succeeded.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -c \"import sys; print(sys.executable); print(sys.version_info[:2]); print(sys.prefix != sys.base_prefix)\"",
+          "label": "Identify the exact interpreter to select",
+          "output": "(Illustrative Windows path: python-readiness\\.venv\\Scripts\\python.exe; observed Python (3, 12) and True.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Ctrl+Shift+P → Python: Select Interpreter → select the project .venv",
+          "label": "Select the uv-managed interpreter",
+          "output": "Illustrative editor interaction: Python 3.12 (.venv) selected; choose Enter interpreter path if needed."
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.vscode/settings.json",
+          "language": "json",
+          "command": "if (-not (Test-Path '.vscode/settings.json')) { New-Item -ItemType File -Path '.vscode/settings.json' }",
+          "label": "Create settings.json",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 0,
+          "text": "{",
+          "label": "Write settings.json: {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 1,
+          "text": "  \"python.defaultInterpreterPath\": \"${workspaceFolder}/.venv\",",
+          "label": "Write settings.json:   \"python.defaultInterpreterPath\": \"${workspaceFolder}/.venv\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 2,
+          "text": "  \"python.testing.pytestEnabled\": true,",
+          "label": "Write settings.json:   \"python.testing.pytestEnabled\": true,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 3,
+          "text": "  \"python.testing.unittestEnabled\": false,",
+          "label": "Write settings.json:   \"python.testing.unittestEnabled\": false,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 4,
+          "text": "  \"python.testing.pytestArgs\": [\"tests\"]",
+          "label": "Write settings.json:   \"python.testing.pytestArgs\": [\"tests\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/settings.json",
+          "at": 5,
+          "text": "}",
+          "label": "Write settings.json: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Terminal → New Terminal",
+          "label": "Open a terminal inside the project",
+          "output": "Illustrative editor interaction: A new integrated PowerShell terminal starts in the project root."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python main.py",
+          "label": "Execute the readiness lab in the integrated terminal",
+          "output": "Python 3.12\nVirtual environment: True\nReady: True\n(observed in authoring shell, editor action illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest --collect-only -q",
+          "label": "Check test discovery independently of the editor",
+          "output": "(Observed: 4 test cases collected.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Testing → Refresh Tests",
+          "label": "Discover the same pytest cases visually",
+          "output": "Illustrative editor interaction: test_main.py → four parameterized tests (illustrative)."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Testing → Run All Tests",
+          "label": "Run the existing tests through the editor",
+          "output": "Illustrative editor interaction: Expected four passed; visual execution not verified here."
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.vscode/launch.json",
+          "language": "json",
+          "command": "if (-not (Test-Path '.vscode/launch.json')) { New-Item -ItemType File -Path '.vscode/launch.json' }",
+          "label": "Create launch.json",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 0,
+          "text": "{",
+          "label": "Write launch.json: {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 1,
+          "text": "  \"version\": \"0.2.0\",",
+          "label": "Write launch.json:   \"version\": \"0.2.0\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 2,
+          "text": "  \"configurations\": [",
+          "label": "Write launch.json:   \"configurations\": ["
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 3,
+          "text": "    {",
+          "label": "Write launch.json:     {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 4,
+          "text": "      \"name\": \"Python: Readiness check\",",
+          "label": "Write launch.json:       \"name\": \"Python: Readiness check\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 5,
+          "text": "      \"type\": \"debugpy\",",
+          "label": "Write launch.json:       \"type\": \"debugpy\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 6,
+          "text": "      \"request\": \"launch\",",
+          "label": "Write launch.json:       \"request\": \"launch\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 7,
+          "text": "      \"program\": \"${workspaceFolder}/main.py\",",
+          "label": "Write launch.json:       \"program\": \"${workspaceFolder}/main.py\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 8,
+          "text": "      \"cwd\": \"${workspaceFolder}\",",
+          "label": "Write launch.json:       \"cwd\": \"${workspaceFolder}\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 9,
+          "text": "      \"console\": \"integratedTerminal\"",
+          "label": "Write launch.json:       \"console\": \"integratedTerminal\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 10,
+          "text": "    }",
+          "label": "Write launch.json:     }"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 11,
+          "text": "  ]",
+          "label": "Write launch.json:   ]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.vscode/launch.json",
+          "at": 12,
+          "text": "}",
+          "label": "Write launch.json: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Open main.py → click left gutter beside ready = is_ready(version, isolated)",
+          "label": "Set a breakpoint before the readiness decision",
+          "output": "Illustrative editor interaction: A breakpoint appears on line 13 of the existing file."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Run and Debug → Python: Readiness check → F5",
+          "label": "Start debugging the readiness checker",
+          "output": "Illustrative editor interaction: Expected: stops at ready = is_ready(version, isolated)."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Variables panel → inspect version and isolated",
+          "label": "Inspect the inputs to the decision",
+          "output": "Illustrative editor interaction: Expected version = (3, 12), isolated = True."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] F11 → step into is_ready; F10 → step over the return",
+          "label": "Trace the function's boolean expression",
+          "output": "Illustrative editor interaction: Expected: function receives (3, 12) and True; result True."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Shift+F11 if still inside is_ready → F5 to continue; remove breakpoint",
+          "label": "Finish the debugging session",
+          "output": "Illustrative editor interaction: Expected terminal: Ready: True; process exits successfully."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv add --dev ipykernel",
+          "label": "Attempt to add the notebook kernel as a locked development dependency",
+          "output": "Observed in authoring environment: Failed to fetch https://pypi.org/simple/ipykernel/ (operation timed out)."
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short; git diff -- pyproject.toml uv.lock",
+          "label": "Check whether the failed dependency operation changed tracked metadata",
+          "output": "(Observed after failed operation completed: no changes to pyproject.toml or uv.lock.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check; uv sync --locked",
+          "label": "Verify the prior lock and recover the stable environment",
+          "output": "Observed: original lock remains valid; sync succeeded."
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/readiness.ipynb",
+          "language": "json",
+          "command": "if (-not (Test-Path 'readiness.ipynb')) { New-Item -ItemType File -Path 'readiness.ipynb' }",
+          "label": "Create readiness.ipynb",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 0,
+          "text": "{",
+          "label": "Write readiness.ipynb: {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 1,
+          "text": "  \"cells\": [",
+          "label": "Write readiness.ipynb:   \"cells\": ["
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 2,
+          "text": "    {",
+          "label": "Write readiness.ipynb:     {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 3,
+          "text": "      \"cell_type\": \"markdown\",",
+          "label": "Write readiness.ipynb:       \"cell_type\": \"markdown\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 4,
+          "text": "      \"id\": \"readiness-intro\",",
+          "label": "Write readiness.ipynb:       \"id\": \"readiness-intro\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 5,
+          "text": "      \"metadata\": {},",
+          "label": "Write readiness.ipynb:       \"metadata\": {},"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 6,
+          "text": "      \"source\": [\"# Readiness experiment\\n\", \"Select the project Python 3.12 kernel, then run the cells in order.\"]",
+          "label": "Write readiness.ipynb:       \"source\": [\"# Readiness experiment\\n\", \"Select the project Python 3.12 kernel, then run the cells in order.\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 7,
+          "text": "    },",
+          "label": "Write readiness.ipynb:     },"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 8,
+          "text": "    {",
+          "label": "Write readiness.ipynb:     {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 9,
+          "text": "      \"cell_type\": \"code\", \"id\": \"runtime-check\",",
+          "label": "Write readiness.ipynb:       \"cell_type\": \"code\", \"id\": \"runtime-check\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 10,
+          "text": "      \"execution_count\": null, \"metadata\": {}, \"outputs\": [],",
+          "label": "Write readiness.ipynb:       \"execution_count\": null, \"metadata\": {}, \"outputs\": [],"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 11,
+          "text": "      \"source\": [\"import sys\\n\", \"from main import is_ready\\n\", \"version = sys.version_info[:2]\\n\", \"isolated = sys.prefix != sys.base_prefix\\n\", \"print(version, isolated)\"]",
+          "label": "Write readiness.ipynb:       \"source\": [\"import sys\\n\", \"from main import is_ready\\n\", \"version = sys.version_info[:2]\\n\", \"isolated = sys.prefix != sys.base_prefix\\n\", \"print(version, isolated)\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 12,
+          "text": "    },",
+          "label": "Write readiness.ipynb:     },"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 13,
+          "text": "    {",
+          "label": "Write readiness.ipynb:     {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 14,
+          "text": "      \"cell_type\": \"code\", \"id\": \"decision-check\",",
+          "label": "Write readiness.ipynb:       \"cell_type\": \"code\", \"id\": \"decision-check\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 15,
+          "text": "      \"execution_count\": null, \"metadata\": {}, \"outputs\": [],",
+          "label": "Write readiness.ipynb:       \"execution_count\": null, \"metadata\": {}, \"outputs\": [],"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 16,
+          "text": "      \"source\": [\"ready = is_ready(version, isolated)\\n\", \"print(f\\\"Ready: {ready}\\\")\\n\", \"assert ready, \\\"Select the isolated Python 3.12 kernel\\\"\"]",
+          "label": "Write readiness.ipynb:       \"source\": [\"ready = is_ready(version, isolated)\\n\", \"print(f\\\"Ready: {ready}\\\")\\n\", \"assert ready, \\\"Select the isolated Python 3.12 kernel\\\"\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 17,
+          "text": "    }",
+          "label": "Write readiness.ipynb:     }"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 18,
+          "text": "  ],",
+          "label": "Write readiness.ipynb:   ],"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 19,
+          "text": "  \"metadata\": {\"kernelspec\": {\"display_name\": \"Python 3\", \"language\": \"python\", \"name\": \"python3\"}, \"language_info\": {\"name\": \"python\"}},",
+          "label": "Write readiness.ipynb:   \"metadata\": {\"kernelspec\": {\"display_name\": \"Python 3\", \"language\": \"python\", \"name\": \"python3\"}, \"language_info\": {\"name\": \"python\"}},"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 20,
+          "text": "  \"nbformat\": 4, \"nbformat_minor\": 5",
+          "label": "Write readiness.ipynb:   \"nbformat\": 4, \"nbformat_minor\": 5"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/readiness.ipynb",
+          "at": 21,
+          "text": "}",
+          "label": "Write readiness.ipynb: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] Open readiness.ipynb → Select Kernel → Python Environments → project .venv",
+          "label": "Inspect the notebook and select a kernel when available",
+          "output": "Illustrative editor interaction: Expected notebook renders three cells; execution requires IPyKernel."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv add --dev ipykernel",
+          "label": "Retry kernel setup only on a connected learner workstation",
+          "output": "Conditional learner action: successful resolution should update pyproject.toml and uv.lock; not executed successfully here."
+        },
+        {
+          "kind": "terminal",
+          "command": "[VS Code UI] After a successful kernel install: Select Kernel → .venv → Restart Kernel → Run All",
+          "label": "Run the experiment from a clean kernel",
+          "output": "Illustrative editor interaction: Expected (3, 12) True; Ready: True. Conditional; not kernel-verified in authoring."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -c \"import json; from pathlib import Path; ns = {}; cells = json.loads(Path('readiness.ipynb').read_text(encoding='utf-8'))['cells']; [exec(''.join(c['source']), ns) for c in cells if c['cell_type'] == 'code']\"",
+          "label": "Validate the authored notebook's code cells using plain Python",
+          "output": "(Observed without Jupyter: (3, 12) True; Ready: True.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Re-run all four regression tests",
+          "output": ".... [100%]\n4 passed (observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Inspect the new files before staging",
+          "output": "?? .vscode/extensions.json\n?? .vscode/launch.json\n?? .vscode/settings.json\n?? readiness.ipynb"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- .vscode/extensions.json .vscode/settings.json .vscode/launch.json readiness.ipynb",
+          "label": "Stage the four portable workspace artifacts",
+          "output": "(Observed in authoring lab: staged four files.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only; git diff --cached",
+          "label": "Inspect the complete staged configuration and notebook",
+          "output": "(Illustrative: four paths and their JSON diffs; no notebook output or secrets.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Configure Python development workspace\"",
+          "label": "Record the portable editor milestone",
+          "output": "(Observed in authoring lab: commit created, four new source files.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Verify the milestone and hand off to Docker",
+          "output": "(Observed in authoring lab: clean working tree; workspace configuration commit.)"
         }
       ]
     }
