@@ -166,6 +166,32 @@ export const project = {
         461,
         "Commit the public contract and preserve the local security boundary"
       ]
+    ],
+    "7": [
+      [
+        466,
+        "Choose an observability boundary and prepare tracing configuration"
+      ],
+      [
+        486,
+        "Prepare Ollama and the two distinct local model roles"
+      ],
+      [
+        494,
+        "Build a traced local AI readiness command"
+      ],
+      [
+        578,
+        "Test the local trace and embedding contracts"
+      ],
+      [
+        623,
+        "Run the fixture and prepare the optional real local smoke check"
+      ],
+      [
+        628,
+        "Commit the observability and local AI foundation"
+      ]
     ]
   },
   "stages": [
@@ -3385,6 +3411,1155 @@ export const project = {
           "command": "git status -sb; git log -1 --oneline",
           "label": "Verify the clean working tree and hand off",
           "output": "(Observed: clean working tree with cloud readiness commit.)"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Observability & Local AI",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Location; git status -sb",
+          "label": "Resume the existing cloud-ready lab",
+          "output": "(Illustrative: python-readiness; clean main with cloud readiness commit.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Learner UI] Open LangSmith → review workspace, tracing usage, retention and privacy settings",
+          "label": "Choose LangSmith for hosted tracing",
+          "output": "(Illustrative, learner-only; no account or workstation changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Learner UI] Create one development agent/environment and a restricted API key",
+          "label": "Prepare the hosted trace destination",
+          "output": "(Illustrative, learner-only; no account or workstation changes made.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 5,
+          "text": "# Optional tracing: enable only after reviewing data and usage.",
+          "label": "Extend .env.example: # Optional tracing: enable only after reviewing data and usage."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 6,
+          "text": "LANGSMITH_TRACING=false",
+          "label": "Extend .env.example: LANGSMITH_TRACING=false"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 7,
+          "text": "LANGSMITH_API_KEY=",
+          "label": "Extend .env.example: LANGSMITH_API_KEY="
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 8,
+          "text": "LANGSMITH_AGENT_ID=",
+          "label": "Extend .env.example: LANGSMITH_AGENT_ID="
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 9,
+          "text": "LANGSMITH_AGENT_ENVIRONMENT=local",
+          "label": "Extend .env.example: LANGSMITH_AGENT_ENVIRONMENT=local"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 10,
+          "text": "LANGSMITH_HIDE_INPUTS=true",
+          "label": "Extend .env.example: LANGSMITH_HIDE_INPUTS=true"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 11,
+          "text": "LANGSMITH_HIDE_OUTPUTS=true",
+          "label": "Extend .env.example: LANGSMITH_HIDE_OUTPUTS=true"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 12,
+          "text": "# Ollama is reached only through the local loopback interface.",
+          "label": "Extend .env.example: # Ollama is reached only through the local loopback interface."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 13,
+          "text": "OLLAMA_MODEL=llama3.1:8b",
+          "label": "Extend .env.example: OLLAMA_MODEL=llama3.1:8b"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 14,
+          "text": "OLLAMA_EMBED_MODEL=nomic-embed-text",
+          "label": "Extend .env.example: OLLAMA_EMBED_MODEL=nomic-embed-text"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Local editor] Merge the new template fields into your existing ignored .env without replacing its contents",
+          "label": "Preserve existing provider configuration",
+          "output": "(Illustrative: add missing fields locally; never display keys.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv add --dev langsmith --offline",
+          "label": "Attempt the optional tracing SDK offline",
+          "output": "Observed: langsmith was not found in the offline cache; dependency resolution failed."
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff -- pyproject.toml uv.lock; uv lock --check",
+          "label": "Check that the failed SDK operation preserved the lock",
+          "output": "Observed: no dependency-file changes; locked dependency resolution succeeded."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv add --dev \"langsmith>=0.14.9\"",
+          "label": "Optional: install a compatible hosted-tracing SDK on a connected workstation",
+          "output": "(Conditional learner action; review actual dependency resolution and commit metadata/lock together.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Local editor] Set LANGSMITH_TRACING=true and fill the private key and agent ID only after review",
+          "label": "Enable hosted tracing explicitly when ready",
+          "output": "(Illustrative; do not print configuration values.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --env-file .env python -c \"from langsmith import Client, traceable; client = Client(); traceable(name='day0-safe-smoke', client=client)(lambda: {'status': 'ok'})(); client.flush()\"",
+          "label": "Optional: emit one synthetic hosted trace",
+          "output": "(Conditional learner-only call; no real SDK or hosted transmission verified.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Learner UI] LangSmith → selected agent/environment → inspect the synthetic trace; mask identifiers before screenshots",
+          "label": "Verify the optional hosted test and plan Day 1",
+          "output": "(Illustrative, learner-only; no account or workstation changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command ollama -ErrorAction SilentlyContinue",
+          "label": "Discover whether Ollama is already installed",
+          "output": "Observed: Ollama CLI unavailable in the authoring environment."
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-PSDrive -PSProvider FileSystem; Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory",
+          "label": "Review disk and memory capacity before model downloads",
+          "output": "(Illustrative workstation inventory; actual model sizes and memory needs vary.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Learner UI] Install Ollama from its official Windows download page if absent; start the app",
+          "label": "Install and start the local service conditionally",
+          "output": "(Illustrative, learner-only; no account or workstation changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ollama --version; ollama list",
+          "label": "Verify the client and discover installed models",
+          "output": "(Conditional illustrative: version and locally installed tags.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Test-NetConnection 127.0.0.1 -Port 11434",
+          "label": "Check the local server port",
+          "output": "(Illustrative: TcpTestSucceeded True when the expected local service is listening.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ollama pull llama3.1:8b",
+          "label": "Conditionally download the generation model",
+          "output": "(Illustrative learner-only download; size and time depend on model and machine.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ollama pull nomic-embed-text",
+          "label": "Conditionally download the embedding model",
+          "output": "(Illustrative learner-only download; no model weights downloaded during authoring.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ollama list",
+          "label": "Verify that both configured model tags are installed",
+          "output": "(Conditional expected: llama3.1:8b and nomic-embed-text, or the alternatives selected locally.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/local_ai_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'local_ai_readiness.py')) { New-Item -ItemType File -Path 'local_ai_readiness.py' }",
+          "label": "Create local_ai_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 0,
+          "text": "import argparse",
+          "label": "Write local_ai_readiness.py: import argparse"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 1,
+          "text": "import json",
+          "label": "Write local_ai_readiness.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 2,
+          "text": "import math",
+          "label": "Write local_ai_readiness.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 3,
+          "text": "import os",
+          "label": "Write local_ai_readiness.py: import os"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 4,
+          "text": "from time import perf_counter",
+          "label": "Write local_ai_readiness.py: from time import perf_counter"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 5,
+          "text": "from urllib.error import URLError",
+          "label": "Write local_ai_readiness.py: from urllib.error import URLError"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 6,
+          "text": "from urllib.request import ProxyHandler, Request, build_opener",
+          "label": "Write local_ai_readiness.py: from urllib.request import ProxyHandler, Request, build_opener"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 7,
+          "text": "from uuid import uuid4",
+          "label": "Write local_ai_readiness.py: from uuid import uuid4"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 8,
+          "text": "from cloud_readiness import NoRedirect",
+          "label": "Write local_ai_readiness.py: from cloud_readiness import NoRedirect"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 9,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 10,
+          "text": "def local_request(endpoint, payload):",
+          "label": "Write local_ai_readiness.py: def local_request(endpoint, payload):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 11,
+          "text": "    if endpoint not in (\"/api/generate\", \"/api/embed\"):",
+          "label": "Write local_ai_readiness.py:     if endpoint not in (\"/api/generate\", \"/api/embed\"):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 12,
+          "text": "        raise ValueError(\"unsupported local endpoint\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"unsupported local endpoint\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 13,
+          "text": "    request = Request(\"http://127.0.0.1:11434\" + endpoint,",
+          "label": "Write local_ai_readiness.py:     request = Request(\"http://127.0.0.1:11434\" + endpoint,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 14,
+          "text": "                      data=json.dumps(payload).encode(\"utf-8\"),",
+          "label": "Write local_ai_readiness.py:                       data=json.dumps(payload).encode(\"utf-8\"),"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 15,
+          "text": "                      headers={\"Content-Type\": \"application/json\"})",
+          "label": "Write local_ai_readiness.py:                       headers={\"Content-Type\": \"application/json\"})"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 16,
+          "text": "    with build_opener(ProxyHandler({}), NoRedirect()).open(request, timeout=60) as response:",
+          "label": "Write local_ai_readiness.py:     with build_opener(ProxyHandler({}), NoRedirect()).open(request, timeout=60) as response:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 17,
+          "text": "        raw = response.read(1_048_577)",
+          "label": "Write local_ai_readiness.py:         raw = response.read(1_048_577)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 18,
+          "text": "        if len(raw) > 1_048_576:",
+          "label": "Write local_ai_readiness.py:         if len(raw) > 1_048_576:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 19,
+          "text": "            raise ValueError(\"local response too large\")",
+          "label": "Write local_ai_readiness.py:             raise ValueError(\"local response too large\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 20,
+          "text": "        return json.loads(raw)",
+          "label": "Write local_ai_readiness.py:         return json.loads(raw)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 21,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 22,
+          "text": "def fixture_request(endpoint, payload):",
+          "label": "Write local_ai_readiness.py: def fixture_request(endpoint, payload):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 23,
+          "text": "    if endpoint == \"/api/generate\":",
+          "label": "Write local_ai_readiness.py:     if endpoint == \"/api/generate\":"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 24,
+          "text": "        return {\"done\": True, \"response\": \"fixture answer\"}",
+          "label": "Write local_ai_readiness.py:         return {\"done\": True, \"response\": \"fixture answer\"}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 25,
+          "text": "    if endpoint == \"/api/embed\":",
+          "label": "Write local_ai_readiness.py:     if endpoint == \"/api/embed\":"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 26,
+          "text": "        return {\"embeddings\": [[0.1, 0.2, 0.3], [0.2, 0.1, 0.4]]}",
+          "label": "Write local_ai_readiness.py:         return {\"embeddings\": [[0.1, 0.2, 0.3], [0.2, 0.1, 0.4]]}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 27,
+          "text": "    raise ValueError(\"unsupported fixture endpoint\")",
+          "label": "Write local_ai_readiness.py:     raise ValueError(\"unsupported fixture endpoint\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 28,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 29,
+          "text": "def traced_step(run_id, mode, stage, action, emit):",
+          "label": "Write local_ai_readiness.py: def traced_step(run_id, mode, stage, action, emit):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 30,
+          "text": "    started = perf_counter()",
+          "label": "Write local_ai_readiness.py:     started = perf_counter()"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 31,
+          "text": "    status = \"error\"",
+          "label": "Write local_ai_readiness.py:     status = \"error\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 32,
+          "text": "    try:",
+          "label": "Write local_ai_readiness.py:     try:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 33,
+          "text": "        result = action()",
+          "label": "Write local_ai_readiness.py:         result = action()"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 34,
+          "text": "        status = \"ok\"",
+          "label": "Write local_ai_readiness.py:         status = \"ok\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 35,
+          "text": "        return result",
+          "label": "Write local_ai_readiness.py:         return result"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 36,
+          "text": "    finally:",
+          "label": "Write local_ai_readiness.py:     finally:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 37,
+          "text": "        emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"stage\": stage,",
+          "label": "Write local_ai_readiness.py:         emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"stage\": stage,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 38,
+          "text": "                         \"status\": status, \"duration_ms\": round((perf_counter() - started) * 1000, 3)}))",
+          "label": "Write local_ai_readiness.py:                          \"status\": status, \"duration_ms\": round((perf_counter() - started) * 1000, 3)}))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 39,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 40,
+          "text": "def validate_generation(data):",
+          "label": "Write local_ai_readiness.py: def validate_generation(data):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 41,
+          "text": "    if not isinstance(data, dict) or data.get(\"done\") is not True:",
+          "label": "Write local_ai_readiness.py:     if not isinstance(data, dict) or data.get(\"done\") is not True:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 42,
+          "text": "        raise ValueError(\"incomplete generation\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"incomplete generation\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 43,
+          "text": "    text = data.get(\"response\")",
+          "label": "Write local_ai_readiness.py:     text = data.get(\"response\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 44,
+          "text": "    if not isinstance(text, str) or not text.strip():",
+          "label": "Write local_ai_readiness.py:     if not isinstance(text, str) or not text.strip():"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 45,
+          "text": "        raise ValueError(\"empty generation\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"empty generation\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 46,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 47,
+          "text": "def embedding_dimensions(data):",
+          "label": "Write local_ai_readiness.py: def embedding_dimensions(data):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 48,
+          "text": "    vectors = data.get(\"embeddings\") if isinstance(data, dict) else None",
+          "label": "Write local_ai_readiness.py:     vectors = data.get(\"embeddings\") if isinstance(data, dict) else None"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 49,
+          "text": "    if not isinstance(vectors, list) or len(vectors) != 2:",
+          "label": "Write local_ai_readiness.py:     if not isinstance(vectors, list) or len(vectors) != 2:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 50,
+          "text": "        raise ValueError(\"unexpected embedding count\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"unexpected embedding count\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 51,
+          "text": "    if not all(isinstance(v, list) and v for v in vectors):",
+          "label": "Write local_ai_readiness.py:     if not all(isinstance(v, list) and v for v in vectors):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 52,
+          "text": "        raise ValueError(\"empty embedding\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"empty embedding\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 53,
+          "text": "    if len(vectors[0]) != len(vectors[1]):",
+          "label": "Write local_ai_readiness.py:     if len(vectors[0]) != len(vectors[1]):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 54,
+          "text": "        raise ValueError(\"inconsistent embedding dimensions\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"inconsistent embedding dimensions\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 55,
+          "text": "    if not all(type(x) in (int, float) and math.isfinite(x) for v in vectors for x in v):",
+          "label": "Write local_ai_readiness.py:     if not all(type(x) in (int, float) and math.isfinite(x) for v in vectors for x in v):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 56,
+          "text": "        raise ValueError(\"nonfinite or invalid embedding\")",
+          "label": "Write local_ai_readiness.py:         raise ValueError(\"nonfinite or invalid embedding\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 57,
+          "text": "    return len(vectors[0])",
+          "label": "Write local_ai_readiness.py:     return len(vectors[0])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 58,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 59,
+          "text": "def main(argv=None, send=None, emit=print, env=None):",
+          "label": "Write local_ai_readiness.py: def main(argv=None, send=None, emit=print, env=None):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 60,
+          "text": "    parser = argparse.ArgumentParser(description=\"Trace a fixture or an explicitly requested local Ollama smoke check.\")",
+          "label": "Write local_ai_readiness.py:     parser = argparse.ArgumentParser(description=\"Trace a fixture or an explicitly requested local Ollama smoke check.\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 61,
+          "text": "    parser.add_argument(\"--live\", action=\"store_true\")",
+          "label": "Write local_ai_readiness.py:     parser.add_argument(\"--live\", action=\"store_true\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 62,
+          "text": "    args = parser.parse_args(argv)",
+          "label": "Write local_ai_readiness.py:     args = parser.parse_args(argv)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 63,
+          "text": "    env = os.environ if env is None else env",
+          "label": "Write local_ai_readiness.py:     env = os.environ if env is None else env"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 64,
+          "text": "    mode = \"local\" if args.live else \"fixture\"",
+          "label": "Write local_ai_readiness.py:     mode = \"local\" if args.live else \"fixture\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 65,
+          "text": "    send = send if send is not None else (local_request if args.live else fixture_request)",
+          "label": "Write local_ai_readiness.py:     send = send if send is not None else (local_request if args.live else fixture_request)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 66,
+          "text": "    run_id = str(uuid4())",
+          "label": "Write local_ai_readiness.py:     run_id = str(uuid4())"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 67,
+          "text": "    generator = env.get(\"OLLAMA_MODEL\") or \"llama3.1:8b\"",
+          "label": "Write local_ai_readiness.py:     generator = env.get(\"OLLAMA_MODEL\") or \"llama3.1:8b\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 68,
+          "text": "    embedder = env.get(\"OLLAMA_EMBED_MODEL\") or \"nomic-embed-text\"",
+          "label": "Write local_ai_readiness.py:     embedder = env.get(\"OLLAMA_EMBED_MODEL\") or \"nomic-embed-text\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 69,
+          "text": "    try:",
+          "label": "Write local_ai_readiness.py:     try:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 70,
+          "text": "        traced_step(run_id, mode, \"generate\", lambda: validate_generation(send(\"/api/generate\",",
+          "label": "Write local_ai_readiness.py:         traced_step(run_id, mode, \"generate\", lambda: validate_generation(send(\"/api/generate\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 71,
+          "text": "            {\"model\": generator, \"prompt\": \"Reply with a short greeting.\", \"stream\": False,",
+          "label": "Write local_ai_readiness.py:             {\"model\": generator, \"prompt\": \"Reply with a short greeting.\", \"stream\": False,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 72,
+          "text": "             \"options\": {\"num_predict\": 32}})), emit)",
+          "label": "Write local_ai_readiness.py:              \"options\": {\"num_predict\": 32}})), emit)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 73,
+          "text": "        dimensions = traced_step(run_id, mode, \"embed\", lambda: embedding_dimensions(send(\"/api/embed\",",
+          "label": "Write local_ai_readiness.py:         dimensions = traced_step(run_id, mode, \"embed\", lambda: embedding_dimensions(send(\"/api/embed\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 74,
+          "text": "            {\"model\": embedder, \"input\": [\"Python functions\", \"Python modules\"]})), emit)",
+          "label": "Write local_ai_readiness.py:             {\"model\": embedder, \"input\": [\"Python functions\", \"Python modules\"]})), emit)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 75,
+          "text": "        emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"embedding_dimensions\": dimensions}))",
+          "label": "Write local_ai_readiness.py:         emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"embedding_dimensions\": dimensions}))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 76,
+          "text": "        return 0",
+          "label": "Write local_ai_readiness.py:         return 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 77,
+          "text": "    except (URLError, TimeoutError, OSError, ValueError, TypeError, OverflowError):",
+          "label": "Write local_ai_readiness.py:     except (URLError, TimeoutError, OSError, ValueError, TypeError, OverflowError):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 78,
+          "text": "        emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"status\": \"failed\"}))",
+          "label": "Write local_ai_readiness.py:         emit(json.dumps({\"trace_id\": run_id, \"mode\": mode, \"status\": \"failed\"}))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 79,
+          "text": "        return 1",
+          "label": "Write local_ai_readiness.py:         return 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 80,
+          "text": "",
+          "label": "Write local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 81,
+          "text": "if __name__ == \"__main__\":",
+          "label": "Write local_ai_readiness.py: if __name__ == \"__main__\":"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/local_ai_readiness.py",
+          "at": 82,
+          "text": "    raise SystemExit(main())",
+          "label": "Write local_ai_readiness.py:     raise SystemExit(main())"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'tests/test_local_ai_readiness.py')) { New-Item -ItemType File -Path 'tests/test_local_ai_readiness.py' }",
+          "label": "Create tests/test_local_ai_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 0,
+          "text": "import json",
+          "label": "Write tests/test_local_ai_readiness.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 1,
+          "text": "from local_ai_readiness import main",
+          "label": "Write tests/test_local_ai_readiness.py: from local_ai_readiness import main"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 2,
+          "text": "",
+          "label": "Write tests/test_local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 3,
+          "text": "def test_fixture_trace_is_correlated_and_redacted():",
+          "label": "Write tests/test_local_ai_readiness.py: def test_fixture_trace_is_correlated_and_redacted():"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 4,
+          "text": "    lines = []",
+          "label": "Write tests/test_local_ai_readiness.py:     lines = []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 5,
+          "text": "    assert main([], emit=lines.append, env={}) == 0",
+          "label": "Write tests/test_local_ai_readiness.py:     assert main([], emit=lines.append, env={}) == 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 6,
+          "text": "    records = [json.loads(line) for line in lines]",
+          "label": "Write tests/test_local_ai_readiness.py:     records = [json.loads(line) for line in lines]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 7,
+          "text": "    assert [r[\"stage\"] for r in records[:2]] == [\"generate\", \"embed\"]",
+          "label": "Write tests/test_local_ai_readiness.py:     assert [r[\"stage\"] for r in records[:2]] == [\"generate\", \"embed\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 8,
+          "text": "    assert all(r[\"mode\"] == \"fixture\" for r in records)",
+          "label": "Write tests/test_local_ai_readiness.py:     assert all(r[\"mode\"] == \"fixture\" for r in records)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 9,
+          "text": "    assert len({r[\"trace_id\"] for r in records}) == 1",
+          "label": "Write tests/test_local_ai_readiness.py:     assert len({r[\"trace_id\"] for r in records}) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 10,
+          "text": "    assert all(r[\"status\"] == \"ok\" and r[\"duration_ms\"] >= 0 for r in records[:2])",
+          "label": "Write tests/test_local_ai_readiness.py:     assert all(r[\"status\"] == \"ok\" and r[\"duration_ms\"] >= 0 for r in records[:2])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 11,
+          "text": "    assert records[2][\"embedding_dimensions\"] == 3",
+          "label": "Write tests/test_local_ai_readiness.py:     assert records[2][\"embedding_dimensions\"] == 3"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 12,
+          "text": "    assert set(records[0]) == {\"trace_id\", \"mode\", \"stage\", \"status\", \"duration_ms\"}",
+          "label": "Write tests/test_local_ai_readiness.py:     assert set(records[0]) == {\"trace_id\", \"mode\", \"stage\", \"status\", \"duration_ms\"}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 13,
+          "text": "    assert \"fixture answer\" not in \"\\n\".join(lines)",
+          "label": "Write tests/test_local_ai_readiness.py:     assert \"fixture answer\" not in \"\\n\".join(lines)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 14,
+          "text": "",
+          "label": "Write tests/test_local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 15,
+          "text": "def test_live_mode_sends_bounded_requests_to_injected_transport():",
+          "label": "Write tests/test_local_ai_readiness.py: def test_live_mode_sends_bounded_requests_to_injected_transport():"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 16,
+          "text": "    calls, lines = [], []",
+          "label": "Write tests/test_local_ai_readiness.py:     calls, lines = [], []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 17,
+          "text": "    def fake(endpoint, payload):",
+          "label": "Write tests/test_local_ai_readiness.py:     def fake(endpoint, payload):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 18,
+          "text": "        calls.append((endpoint, payload))",
+          "label": "Write tests/test_local_ai_readiness.py:         calls.append((endpoint, payload))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 19,
+          "text": "        return {\"done\": True, \"response\": \"inert\"} if endpoint == \"/api/generate\" else {\"embeddings\": [[1.0], [2.0]]}",
+          "label": "Write tests/test_local_ai_readiness.py:         return {\"done\": True, \"response\": \"inert\"} if endpoint == \"/api/generate\" else {\"embeddings\": [[1.0], [2.0]]}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 20,
+          "text": "    assert main([\"--live\"], fake, lines.append, {\"OLLAMA_MODEL\": \"test-gen\", \"OLLAMA_EMBED_MODEL\": \"test-embed\"}) == 0",
+          "label": "Write tests/test_local_ai_readiness.py:     assert main([\"--live\"], fake, lines.append, {\"OLLAMA_MODEL\": \"test-gen\", \"OLLAMA_EMBED_MODEL\": \"test-embed\"}) == 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 21,
+          "text": "    assert [path for path, _ in calls] == [\"/api/generate\", \"/api/embed\"]",
+          "label": "Write tests/test_local_ai_readiness.py:     assert [path for path, _ in calls] == [\"/api/generate\", \"/api/embed\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 22,
+          "text": "    assert calls[0][1][\"model\"] == \"test-gen\" and calls[0][1][\"options\"][\"num_predict\"] == 32",
+          "label": "Write tests/test_local_ai_readiness.py:     assert calls[0][1][\"model\"] == \"test-gen\" and calls[0][1][\"options\"][\"num_predict\"] == 32"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 23,
+          "text": "    assert calls[1][1][\"model\"] == \"test-embed\" and len(calls[1][1][\"input\"]) == 2",
+          "label": "Write tests/test_local_ai_readiness.py:     assert calls[1][1][\"model\"] == \"test-embed\" and len(calls[1][1][\"input\"]) == 2"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 24,
+          "text": "    assert all(json.loads(line)[\"mode\"] == \"local\" for line in lines)",
+          "label": "Write tests/test_local_ai_readiness.py:     assert all(json.loads(line)[\"mode\"] == \"local\" for line in lines)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 25,
+          "text": "",
+          "label": "Write tests/test_local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 26,
+          "text": "def test_invalid_embedding_records_failure_without_payload():",
+          "label": "Write tests/test_local_ai_readiness.py: def test_invalid_embedding_records_failure_without_payload():"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 27,
+          "text": "    lines = []",
+          "label": "Write tests/test_local_ai_readiness.py:     lines = []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 28,
+          "text": "    def bad_embed(endpoint, payload):",
+          "label": "Write tests/test_local_ai_readiness.py:     def bad_embed(endpoint, payload):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 29,
+          "text": "        return {\"done\": True, \"response\": \"private-fixture\"} if endpoint == \"/api/generate\" else {\"embeddings\": [[1.0], [2.0, 3.0]]}",
+          "label": "Write tests/test_local_ai_readiness.py:         return {\"done\": True, \"response\": \"private-fixture\"} if endpoint == \"/api/generate\" else {\"embeddings\": [[1.0], [2.0, 3.0]]}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 30,
+          "text": "    assert main([\"--live\"], bad_embed, lines.append, {}) == 1",
+          "label": "Write tests/test_local_ai_readiness.py:     assert main([\"--live\"], bad_embed, lines.append, {}) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 31,
+          "text": "    assert json.loads(lines[1])[\"status\"] == \"error\"",
+          "label": "Write tests/test_local_ai_readiness.py:     assert json.loads(lines[1])[\"status\"] == \"error\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 32,
+          "text": "    assert json.loads(lines[-1])[\"status\"] == \"failed\"",
+          "label": "Write tests/test_local_ai_readiness.py:     assert json.loads(lines[-1])[\"status\"] == \"failed\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 33,
+          "text": "    assert \"private-fixture\" not in \"\\n\".join(lines)",
+          "label": "Write tests/test_local_ai_readiness.py:     assert \"private-fixture\" not in \"\\n\".join(lines)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 34,
+          "text": "",
+          "label": "Write tests/test_local_ai_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 35,
+          "text": "def test_generation_failure_stops_before_embedding():",
+          "label": "Write tests/test_local_ai_readiness.py: def test_generation_failure_stops_before_embedding():"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 36,
+          "text": "    calls, lines = [], []",
+          "label": "Write tests/test_local_ai_readiness.py:     calls, lines = [], []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 37,
+          "text": "    def broken(endpoint, payload):",
+          "label": "Write tests/test_local_ai_readiness.py:     def broken(endpoint, payload):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 38,
+          "text": "        calls.append(endpoint)",
+          "label": "Write tests/test_local_ai_readiness.py:         calls.append(endpoint)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 39,
+          "text": "        raise OSError(\"inert-private-error\")",
+          "label": "Write tests/test_local_ai_readiness.py:         raise OSError(\"inert-private-error\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 40,
+          "text": "    assert main([\"--live\"], broken, lines.append, {}) == 1",
+          "label": "Write tests/test_local_ai_readiness.py:     assert main([\"--live\"], broken, lines.append, {}) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 41,
+          "text": "    assert calls == [\"/api/generate\"]",
+          "label": "Write tests/test_local_ai_readiness.py:     assert calls == [\"/api/generate\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 42,
+          "text": "    assert json.loads(lines[0])[\"status\"] == \"error\"",
+          "label": "Write tests/test_local_ai_readiness.py:     assert json.loads(lines[0])[\"status\"] == \"error\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_local_ai_readiness.py",
+          "at": 43,
+          "text": "    assert \"inert-private-error\" not in \"\\n\".join(lines)",
+          "label": "Write tests/test_local_ai_readiness.py:     assert \"inert-private-error\" not in \"\\n\".join(lines)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python local_ai_readiness.py",
+          "label": "Execute the deterministic, no-network trace fixture",
+          "output": "Observed: two successful fixture stage events with one trace ID and a summary reporting embedding_dimensions: 3."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Run the original and new offline tests",
+          "output": "............. [100%]\n13 passed (observed in authoring environment)."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --env-file .env python local_ai_readiness.py --live",
+          "label": "Optional: run real generation and embeddings against Ollama",
+          "output": "(Conditional learner-only; expected two local stage records and an observed dimension. Not executed during authoring.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ollama ps",
+          "label": "Inspect model processes after the optional smoke check",
+          "output": "(Illustrative: actual loaded models and resource information, if any.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore -v .env",
+          "label": "Verify private settings remain excluded",
+          "output": "Observed: .env matches the existing Git ignore rule."
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Review the exact source changes",
+          "output": " M .env.example\n?? local_ai_readiness.py\n?? tests/test_local_ai_readiness.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- .env.example local_ai_readiness.py tests/test_local_ai_readiness.py",
+          "label": "Stage the three reviewed paths",
+          "output": "(Observed in authoring lab: three source files staged.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only; git diff --cached --check",
+          "label": "Verify the staged scope and basic whitespace checks",
+          "output": "(Observed: three intended paths; diff check passed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add traced local AI readiness and offline fixtures\"",
+          "label": "Record the observability milestone",
+          "output": "(Observed: local commit created.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Verify the working tree and hand off",
+          "output": "(Observed: clean working tree with local AI readiness commit.)"
         }
       ]
     }
