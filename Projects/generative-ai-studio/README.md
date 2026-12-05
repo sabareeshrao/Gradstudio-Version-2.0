@@ -1,7 +1,7 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** All 12 phases implemented. Offline regression verification completed (63 passed, 18 optional model tests skipped).
+**Current status:** All 12 phases implemented. Full offline regression verification completed (81 passed, 0 failed, 0 skipped).
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
@@ -140,7 +140,7 @@ python -m generative_ai_studio evaluate --artifact-root artifacts
 
 Complete the local web workspace with a read-only dataset audit, saved model coverage and experiment diagnostics, an offline-only latency benchmark, human-review requirements and cumulative regressions. The replay preserves the incorrect audit-condition line and its correction. Run the source application from `project/` with `python -m generative_ai_studio serve --provider mock --port 8765`, opening http://127.0.0.1:8765 locally.
 
-Actual offline verification of the reconstructed final source: 81 discovered, 63 passed, 18 skipped (PyTorch unavailable), no failures or errors. Python compilation and JavaScript syntax checks passed; the generated dataset audit passed and the mock benchmark completed 4/4 calls with unavailable token throughput. No hosted calls, training runs or visual browser tests were performed. All twelve implementation phases are complete; full optional model runtime verification remains outstanding.
+Actual offline verification of the reconstructed final source: 81 discovered, 63 passed, 18 skipped (PyTorch unavailable), no failures or errors. Python compilation and JavaScript syntax checks passed; the generated dataset audit passed and the mock benchmark completed 4/4 calls with unavailable token throughput. No hosted calls, training runs or visual browser tests were performed. All twelve implementation phases are complete. This was the initial Phase 12 verification; see the follow-up verification below.
 
 ## Phase plan
 
@@ -157,4 +157,24 @@ Actual offline verification of the reconstructed final source: 81 discovered, 63
 11. Computational performance, ethics and output evaluation — implemented
 12. Integrated dashboard and final testing — implemented
 
-All 12 phases share one continuous timeline and preserve every previous phase's snapshot. The implementation is complete; install the models extra and run the remaining optional tests before asserting full model-runtime verification.
+All 12 phases share one continuous timeline and preserve every previous phase's snapshot. The implementation is complete and the follow-up verification below includes the previously skipped model tests.
+
+## Follow-up verification — December 5, 2026
+
+The previously skipped PyTorch tests were run after installing PyTorch 2.15.0+cpu in the verification environment. The replay and application source were tested without changing any historical action or source file.
+
+| Check | Actual result |
+|---|---|
+| Cumulative Python unittest suite | 81 passed, 0 failed, 0 skipped |
+| CPU training smoke run | VAE, GAN, bigram and Transformer trained for two epochs each |
+| Dataset audit and saved sample evaluation | Audit passed; all 4 model families evaluated |
+| Local Transformer benchmark | 4/4 requests succeeded; zero provider errors |
+| Replay continuity | All 4,283 actions and 12 phase handoffs checked |
+| Final source fidelity | 46/46 files exactly match published Git blob hashes |
+| Strike and remove history | 23 obsolete lines retained in replay; final downloaded source matches committed source |
+| Desktop Chromium | All phase URLs, play/pause/resume, seek, previous/next, final bound, file download and phase navigation passed |
+| Application browser workflow | Dataset audit, four model cards, mock text generation, agent trace, offline benchmark and report refresh passed |
+| Mobile Chromium | Dashboard and replay navigation passed at 390×844; no page-level horizontal overflow |
+| Browser runtime errors | None in the tested workflows |
+
+Tests used local copies of the published source. Hosted provider behavior was tested with fake clients only; no paid/live hosted inference was performed. This is an educational test result, not a production-scale performance or safety certification. Historical Phase 12 terminal output is retained as originally recorded.
