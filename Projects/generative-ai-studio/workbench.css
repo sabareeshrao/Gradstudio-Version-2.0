@@ -189,3 +189,20 @@ button:focus-visible,a:focus-visible,input:focus-visible,[role=separator]:focus-
 .compact-mentor{height:68px;min-height:68px;max-height:68px;padding:7px 12px;overflow:hidden;overflow-anchor:none}
 .compact-mentor .mentor-label{line-height:13px}
 .compact-mentor .mentor-note{height:36px;line-height:18px;font-size:12px;margin:4px 0 0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+
+/* Persistent, independently resizable Replay Details. */
+.inspector{position:relative}
+.details-grip{position:absolute;inset:0 auto 0 0;width:6px;z-index:3;background:#3e3e3e;cursor:col-resize;touch-action:none;user-select:none}
+.details-grip:hover,.details-grip.dragging,.details-grip:focus-visible{background:var(--accent)}
+.details-grip:focus-visible{outline:1px solid var(--accent);outline-offset:-1px}
+.details-grip::after{content:"";position:absolute;left:2px;top:calc(50% - 14px);width:2px;height:28px;border-radius:2px;background:#8e8e8e}
+.details-grip:hover::after,.details-grip.dragging::after{background:#2a2018}
+@media(min-width:1201px){
+ .inspector{width:var(--details-width,232px);min-width:205px;max-width:min(680px,52vw,max(205px,calc(100% - var(--sidebar) - 360px)))}
+ .layout.sidebar-hidden .inspector{max-width:min(680px,52vw,max(205px,calc(100% - 360px)))}
+}
+@media(min-width:1201px) and (max-width:1450px){.inspector{width:var(--details-width,205px)}}
+@media(max-width:1200px){
+ .layout.details-open .inspector{width:min(88vw,var(--details-width,310px),680px);min-width:min(205px,88vw);max-width:88vw}
+ .details-grip{width:10px}
+}

@@ -466,9 +466,10 @@ function downloadText(text,name,mime='text/plain;charset=utf-8'){const url=URL.c
 async function copySource(){const s=source();if(!s){toast('No source is visible yet.');return;}try{await navigator.clipboard.writeText(s);toast('Source copied.');}catch{toast('Clipboard unavailable: use download.');}}
 const detailMedia=matchMedia('(max-width:1200px)');
 let desktopDetailsOpen=true;
+try{desktopDetailsOpen=localStorage.getItem('genai-studio-details-open')!=='false';}catch{}
 function setDetails(open,restoreFocus=false){
   const narrow=detailMedia.matches;
-  if(!narrow)desktopDetailsOpen=open;
+  if(!narrow){desktopDetailsOpen=open;try{localStorage.setItem('genai-studio-details-open',String(open));}catch{}}
   $('layout').classList.toggle('details-collapsed',!open);
   $('layout').classList.toggle('details-open',open);
   $('replayDetails').hidden=!open;
@@ -490,7 +491,71 @@ $('hideDetails').addEventListener('click',()=>setDetails(false,true));
 $('detailsVeil').addEventListener('click',()=>setDetails(false,true));
 detailMedia.addEventListener('change',()=>setDetails(detailMedia.matches?false:desktopDetailsOpen));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&detailMedia.matches&&!$('replayDetails').hidden)setDetails(false,true);});
-setDetails(!detailMedia.matches);
+setDetails(!detailMedia.matches&&desktopDetailsOpen);
+
+// Replay details width is independent of the Explorer and survives reloads.
+const detailsGrip=$('detailsGrip'),detailsPanel=$('replayDetails'),detailsLayout=$('layout');
+const DETAILS_WIDTH_KEY='genai-studio-details-width';
+function detailsLimits(){
+  const width=detailsLayout.clientWidth;
+  if(detailMedia.matches)return [Math.min(205,Math.floor(innerWidth*.88)),Math.min(680,Math.floor(innerWidth*.88))];
+  const sidebar=detailsLayout.classList.contains('sidebar-hidden')?0:$('explorer').getBoundingClientRect().width;
+  return [205,Math.max(205,Math.floor(Math.min(680,innerWidth*.52,width-sidebar-360)))];
+}
+function updateDetailsGrip(){
+  if(detailsPanel.hidden)return;
+  const [min,max]=detailsLimits();
+  const value=Math.round(detailsPanel.getBoundingClientRect().width);
+  detailsGrip.setAttribute('aria-valuemin',String(min));
+  detailsGrip.setAttribute('aria-valuemax',String(max));
+  detailsGrip.setAttribute('aria-valuenow',String(value));
+  detailsGrip.setAttribute('aria-valuetext',value+' pixels');
+}
+function setDetailsWidth(value,persist=true){
+  if(!Number.isFinite(value))return;
+  const [min,max]=detailsLimits(),width=Math.round(Math.max(min,Math.min(max,value)));
+  detailsLayout.style.setProperty('--details-width',width+'px');
+  if(persist){try{localStorage.setItem(DETAILS_WIDTH_KEY,String(width));}catch{}}
+  updateDetailsGrip();
+}
+try{
+  const saved=Number(localStorage.getItem(DETAILS_WIDTH_KEY));
+  if(Number.isFinite(saved)&&saved>=205&&saved<=680)detailsLayout.style.setProperty('--details-width',saved+'px');
+}catch{}
+let detailsDrag=null;
+detailsGrip.addEventListener('pointerdown',e=>{
+  if(e.button!==0||detailsDrag!==null)return;
+  detailsDrag={id:e.pointerId,x:e.clientX,width:detailsPanel.getBoundingClientRect().width};
+  detailsGrip.setPointerCapture(e.pointerId);detailsGrip.classList.add('dragging');e.preventDefault();
+});
+detailsGrip.addEventListener('pointermove',e=>{
+  if(detailsDrag?.id!==e.pointerId)return;
+  setDetailsWidth(detailsDrag.width+detailsDrag.x-e.clientX,false);
+});
+function finishDetailsDrag(e){
+  if(detailsDrag?.id!==e.pointerId)return;
+  const width=detailsPanel.getBoundingClientRect().width;
+  detailsDrag=null;detailsGrip.classList.remove('dragging');
+  if(width>0)setDetailsWidth(width);
+  if(detailsGrip.hasPointerCapture(e.pointerId))detailsGrip.releasePointerCapture(e.pointerId);
+}
+for(const type of ['pointerup','pointercancel','lostpointercapture'])detailsGrip.addEventListener(type,finishDetailsDrag);
+function resetDetailsWidth(){
+  detailsLayout.style.removeProperty('--details-width');
+  try{localStorage.removeItem(DETAILS_WIDTH_KEY);}catch{}
+  updateDetailsGrip();
+}
+detailsGrip.addEventListener('dblclick',resetDetailsWidth);
+detailsGrip.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End','Enter'].includes(e.key))return;
+  e.preventDefault();e.stopPropagation();
+  const [min,max]=detailsLimits(),current=detailsPanel.getBoundingClientRect().width;
+  if(e.key==='Enter'){resetDetailsWidth();return;}
+  setDetailsWidth(e.key==='Home'?min:e.key==='End'?max:current+(e.key==='ArrowLeft'?20:-20));
+});
+new ResizeObserver(updateDetailsGrip).observe(detailsPanel);
+updateDetailsGrip();
+
 matchMedia('(max-width:790px)').addEventListener('change',e=>{if(!e.matches){$('explorer').classList.remove('open');$('mobileVeil').classList.remove('visible');$('revealSidebar').hidden=!$('layout').classList.contains('sidebar-hidden');if(state.panel==='files')renderTree(true);}});
 function act(id){if(id==='play'){togglePlay();return;}stop();if(id==='first')seek(0);if(id==='prev')seek(state.step-1);if(id==='next')seek(state.step+1);}
 for(const id of ['first','prev','next','play'])$(id).addEventListener('click',()=>act(id));
