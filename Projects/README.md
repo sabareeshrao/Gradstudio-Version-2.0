@@ -22,12 +22,14 @@ Generative AI Studio supersedes [RAG from Scratch](./rag-from-scratch/) as the d
 - Show credible mistakes and corrections when educationally meaningful. Strike out incorrect or superseded source lines and preserve them in the replay; visibly add the correction. Never silently erase the mistake, fabricate unnecessary errors, or include retired lines in the final runnable/copyable/downloadable code.
 - Use authentic commands for the project's OS, language, dependencies, and directory. Keep terminal output and replay clocks clearly identified as simulated or illustrative, not actual execution evidence. Never claim a real test, training run, hosted API call, or commit took place unless it actually did.
 
-### 3. Mentor explanations
+### 3. Mentor explanations — connected developer narration
 
-- Include a contextual **Mentor · Why this step** explanation for meaningful source edits, commands, design decisions, errors, corrections, tests, and milestones.
-- Explain why this exact step is necessary, how it relates to the surrounding project, or what failure it avoids. Teach the decision behind the code, not merely what the syntax says.
-- Avoid redundant boilerplate or repeated advice. Keep explanations concise, specific, and accurate; do not fill blank/decorative action rows with fabricated teaching notes.
-- Show the relevant mentor explanation when the reader seeks, steps backward or forward, jumps to a chapter, or plays the timeline. Preserve mentor access even when Replay details is minimized.
+- Teach like an experienced technical YouTube instructor building alongside a beginner. Narrate meaningful edits, commands, architecture decisions, mistakes, corrections, tests and milestones as part of the ongoing project story—not as isolated one-line summaries.
+- Connect the dots: establish what we have already built and why this particular step follows, explain the new concept and how it works, show why the chosen approach matters in this project, and connect naturally to the next meaningful step or downstream feature when relevant. Use an accurate example or analogy if it helps the reader understand.
+- Use substantial beginner-friendly explanations with technical precision and professional tone. Define unfamiliar terms at first use, explain important identifiers and dependencies, and avoid assuming that the reader already understands them. Preserve technical terminology and explain it rather than diluting it.
+- Let depth follow the complexity of the step. Important actions may warrant around 80–150 words or several short paragraphs; simple actions need less. No fixed word quota, filler, redundant recap, repetitive opening phrases, or fabricated narration for whitespace-only actions. Preserve genuine continuity across phases and chapters, not mechanically repeated transitions.
+- Display the correct mentor narration for seeking, reverse stepping, chapter jumps and playback. Reset the note's scroll position when its content changes. Preserve mentor access when Replay details is minimized.
+- Give mentor narration the remaining available sidebar height. Remove the dedicated keyboard reference section (retain working keyboard shortcuts and control tooltips). Use an internally scrollable note with paragraph breaks when longer text exceeds its allocated area; keep the phase, action and replay-time sections fixed and never move them as mentor length changes.
 
 ### 4. Required workbench layout and theme
 
@@ -37,11 +39,11 @@ Generative AI Studio supersedes [RAG from Scratch](./rag-from-scratch/) as the d
 - Use a left activity rail and resizable/minimizable Explorer with separate File Explorer and Build phases views. Display directory hierarchy, branch and file counts, search, active file, and syntax selector.
 - **Build phases must be expandable:** each phase contains meaningful chapter links, not just a flat list. Each chapter seeks to its real action range; show active phase/chapter and overall project progress.
 - Keep the code editor central. Show real file paths, line numbers, simulated timestamps, syntax highlighting, exactly one current-action highlight, and visibly struck-out retired code. Provide separate Editor and Terminal views.
-- Include a right **Replay details** sidebar with build progress, current phase, phase action progress, current action, replay time, mentor explanation and keyboard shortcuts. Provide independent minimize/restore controls; when minimized, give that space to the editor and retain a fixed compact mentor area. On narrow screens use accessible drawers with explicit open/close controls, not unreachable hidden panels.
+- Include a right **Replay details** sidebar with build progress, current phase, phase action progress, current action, replay time and an expandable-height mentor reading area. Keyboard shortcuts remain functional but do not occupy a dedicated sidebar section. Provide independent minimize/restore controls; when minimized, give that space to the editor and retain a fixed compact mentor area. On narrow screens use accessible drawers with explicit open/close controls, not unreachable hidden panels.
 
 ### 5. Stability and navigation are mandatory
 
-- **No vertical jumping during replay.** Reserve consistent heights for phase names, current action, status chips, time, mentor text and other changing content. Long text scrolls inside its own bounded section; short or missing text must not shift sections below it. Do not cause page-level scrolling during automatic replay.
+- **No vertical jumping during replay.** Reserve consistent heights for phase names, current action, status chips, time, mentor text and other changing content. The mentor occupies the available remaining sidebar height and scrolls internally only when needed. Long text scrolls inside its own bounded section; short or missing text must not shift sections below it. Do not cause page-level scrolling during automatic replay.
 - Automatically reveal the active file in the Explorer's own scroll container, expanding ancestor folders and resolving conflicting filters during replay navigation. Keep the active code line in view without moving the whole page. Respect deliberate file browsing/search until the next replay navigation event.
 - Keep active phase/chapter visible and synchronize all controls with the same replay state. Moving backward reconstructs the exact earlier snapshot; seeking, chapter navigation, terminal switching and repeated play/pause must remain deterministic.
 - Pause/resume from the current action; never reset playback unexpectedly, skip work or start overlapping playback loops. Stop correctly at the final action. Support previous/next and Space through keyboard shortcuts without interfering with form inputs.

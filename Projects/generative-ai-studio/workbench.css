@@ -161,7 +161,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,[role=separator]:focus-
 /* Stable reading regions: changing text cannot move the next section. */
 .inspector{overflow:hidden}
 .inspector-title{flex:none}
-.inspector-content{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 12px;scrollbar-width:thin;scrollbar-color:#4a4a4a transparent;overflow-anchor:none}
+.inspector-content{display:flex;flex-direction:column;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:0 12px;scrollbar-width:thin;scrollbar-color:#4a4a4a transparent;overflow-anchor:none}
 .detail-section{border-bottom:1px solid var(--border);padding:14px 0;min-width:0;flex:none}
 .detail-section:last-child{border-bottom:0}
 .detail-section .eyebrow{line-height:15px}
@@ -177,9 +177,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,[role=separator]:focus-
 .detail-section .detail-kind{height:21px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;line-height:13px;padding:3px 6px}
 .detail-clock{height:77px}
 .detail-clock .detail-time{margin-top:8px}
-.detail-section.mentor-block{height:162px;margin:0;padding:14px 0;border-top:0}
-.detail-section .mentor-note{font-size:12px;line-height:18px;height:108px;overflow-y:auto;overflow-x:hidden;overflow-wrap:anywhere;margin:6px 0 0;scrollbar-width:thin;scrollbar-color:var(--border) transparent;overflow-anchor:none}
-.detail-keyboard{height:108px}
+.detail-section.mentor-block{display:flex;flex-direction:column;flex:1 0 132px;min-height:132px;margin:0;padding:14px 0;border-top:0;overflow:hidden}
+.detail-section.mentor-block .mentor-label{flex:none}
+.detail-section .mentor-note{font-size:12px;line-height:18px;flex:1;min-height:0;height:auto;white-space:pre-wrap;overflow-y:auto;overflow-x:hidden;overflow-wrap:anywhere;margin:6px 0 0;scrollbar-width:thin;scrollbar-color:var(--border) transparent;overflow-anchor:none}
 .mentor-block.no-note .mentor-note,.compact-mentor.no-note .mentor-note{color:var(--muted)}
 .detail-stage:focus-visible,.detail-action:focus-visible,.mentor-note:focus-visible{outline:1px solid var(--accent);outline-offset:1px}
 /* When details are minimized the compact mentor stays one fixed-height band. */
