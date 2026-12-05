@@ -62,6 +62,12 @@ def main(argv: list[str] | None = None) -> int:
     agent.add_argument("--max-steps", type=int, default=4)
     agent.add_argument("--artifact-root", type=Path, default=Path("artifacts"))
     agent.add_argument("--show-trace", action="store_true")
+    server = commands.add_parser("serve", help="Start the local Studio web application")
+    server.add_argument("--port", type=int, default=8765)
+    server.add_argument("--provider", choices=("mock", "local", "openai"), default="mock")
+    server.add_argument("--model")
+    server.add_argument("--artifact-root", type=Path, default=Path("artifacts"))
+    server.add_argument("--seed", type=int, default=DEFAULT_SEED)
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
@@ -156,6 +162,17 @@ def main(argv: list[str] | None = None) -> int:
             print("Agent stopped before a final answer.", file=sys.stderr)
             return 3
         print(run.answer)
+        return 0
+    if args.command == "serve":
+        from .web_server import serve
+
+        from .llm import LLMError
+
+        try:
+            serve(args.port, args.provider, args.artifact_root, args.model or os.environ.get("OPENAI_MODEL", ""), args.seed)
+        except (ValueError, LLMError, OSError) as exc:
+            print(f"Server error: {exc}", file=sys.stderr)
+            return 2
         return 0
     print("Generative AI Studio ready.")
     return 0

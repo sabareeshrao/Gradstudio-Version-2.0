@@ -19,3 +19,7 @@ generative-ai-studio = "generative_ai_studio.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["generative_ai_studio*"]
+
+
+[tool.setuptools.package-data]
+generative_ai_studio = ["web/*.html", "web/*.css", "web/*.js"]

@@ -1,7 +1,7 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–8 implemented. The remaining four phases are planned.
+**Current status:** Phases 1–9 implemented. The remaining three phases are planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
@@ -11,6 +11,7 @@
 - [Phase 6 — Transformer Architecture](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=6)
 - [Phase 7 — LLM Integration](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=7)
 - [Phase 8 — LLM-powered AI Agent](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=8)
+- [Phase 9 — Generative AI Application Interfaces](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=9)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -24,6 +25,7 @@ The default project link opens the latest implemented phase at its first action.
 | Transformer architecture | 1349–1715 (367 actions) | D01 22:29–D02 04:35 |
 | LLM integration | 1716–2089 (374 actions) | D02 04:36–D02 10:49 |
 | LLM-powered AI agent | 2090–2529 (440 actions) | D02 10:50–D02 18:09 |
+| Generative AI application interfaces | 2530–3113 (584 actions) | D02 18:10–D03 03:53 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -98,6 +100,16 @@ Build a bounded decide–act–observe loop over TextProvider. Validate each JSO
 python -m generative_ai_studio agent "Describe the Transformer" --max-steps 2 --show-trace
 ```
 
+## Phase 9
+
+Add a transport-neutral service, bounded loopback HTTP endpoints and a compact responsive browser workspace for text generation and agent runs. Server-selected providers preserve the offline default and explicit hosted opt-in. The interface displays status, model/provider identity, optional usage and observable tool traces. The replay shows the missing request Content-Type correction and persistent provider disclosure. The local development server is not public production hosting; no tests or actual server or model calls were executed for this replay.
+
+```sh
+python -m generative_ai_studio serve --provider mock --port 8765
+```
+
+Open http://127.0.0.1:8765 after running the source application locally.
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
@@ -108,7 +120,7 @@ python -m generative_ai_studio agent "Describe the Transformer" --max-steps 2 --
 6. Transformer architecture — implemented
 7. LLM integration — implemented
 8. LLM-powered AI agent — implemented
-9. Generative AI application interfaces — planned
+9. Generative AI application interfaces — implemented
 10. Data quality, bias and privacy — planned
 11. Computational performance, ethics and output evaluation — planned
 12. Integrated dashboard and final testing — planned

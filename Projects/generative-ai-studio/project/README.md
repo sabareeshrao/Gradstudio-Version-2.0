@@ -193,3 +193,39 @@ or private artifact contents. The tool trace records observable actions, not hid
 ```sh
 python -m unittest discover -s tests -v
 ```
+
+
+## Phase 9 — Generative AI application interfaces
+
+Start the local development server from the existing project environment:
+
+```sh
+python -m generative_ai_studio serve --provider mock --port 8765
+```
+
+Open http://127.0.0.1:8765 in a browser. The server binds only to IPv4 loopback;
+use that exact address, not localhost or another hostname. The mock displays
+explicitly labeled offline results and a scripted agent demonstration.
+
+The web interface uses the server-selected backend, not credentials in browser code.
+It supports text generation and, for instruction-capable providers, the agent workflow.
+Responses display model/provider provenance, status, optional usage, and observable
+tool execution records. A step-limited agent run has no final answer.
+
+The JSON routes are GET /api/capabilities, POST /api/ask and POST /api/agent.
+POST requires application/json and bounded, validated request fields. Static assets
+are allowlisted and same-origin; generated text is rendered as text, not HTML.
+
+For the local educational Transformer, select --provider local after training Phase 6.
+For optional hosted use, configure the Phase 7 SDK and environment variables, then
+explicitly start the server with --provider openai. A hosted run sends prompts and
+selected observations to the configured service and may incur charges. Do not
+submit sensitive information. This single-request local server is not designed for
+public deployment or multi-user authentication.
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+The interface regression fixtures use a disposable loopback server and the offline mock.
+They do not require a live model or make hosted inference calls.
