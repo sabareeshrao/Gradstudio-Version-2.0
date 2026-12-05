@@ -192,6 +192,40 @@ export const project = {
         628,
         "Commit the observability and local AI foundation"
       ]
+    ],
+    "8": [
+      [
+        633,
+        "Prepare a supported Node.js toolchain"
+      ],
+      [
+        639,
+        "Review and pin the MCP Inspector package before Day 14"
+      ],
+      [
+        643,
+        "Install and verify the native media toolchain"
+      ],
+      [
+        647,
+        "Build a reproducible toolchain and media smoke command"
+      ],
+      [
+        697,
+        "Test the media acceptance contract"
+      ],
+      [
+        720,
+        "Clone and inspect the original 500 AI Agents source once"
+      ],
+      [
+        727,
+        "Record baseline provenance without inventing benchmark results"
+      ],
+      [
+        741,
+        "Commit the supporting toolchain and prepare the reusable foundation"
+      ]
     ]
   },
   "stages": [
@@ -4560,6 +4594,776 @@ export const project = {
           "command": "git status -sb; git log -1 --oneline",
           "label": "Verify the working tree and hand off",
           "output": "(Observed: clean working tree with local AI readiness commit.)"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Supporting Toolchain",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Location; git status -sb",
+          "label": "Resume the existing lab after local AI setup",
+          "output": "(Illustrative: python-readiness; clean main with local AI readiness commit.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command node,npm,npx -ErrorAction SilentlyContinue",
+          "label": "Locate the Node.js executable and package tools",
+          "output": "Node, npm and npx available in authoring environment; Windows paths illustrative."
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id OpenJS.NodeJS.LTS",
+          "label": "Conditionally install a compatible LTS release",
+          "output": "(Illustrative learner-only installation; use official requirements and current patched LTS release.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "node --version",
+          "label": "Verify Node.js version",
+          "output": "v24.22.3 (observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "npm --version; npx --version",
+          "label": "Verify the JavaScript package tooling",
+          "output": "11.19.1\n11.19.1 (observed)"
+        },
+        {
+          "kind": "terminal",
+          "command": "node -e \"console.log(JSON.stringify({node:process.versions.node,platform:process.platform}))\"",
+          "label": "Run a tiny JavaScript runtime smoke check",
+          "output": "{\"node\":\"24.22.3\",\"platform\":\"linux\"} (observed; learner platform may be win32)"
+        },
+        {
+          "kind": "terminal",
+          "command": "npm view @modelcontextprotocol/inspector version engines --offline --json",
+          "label": "Check cached package metadata first",
+          "output": "Observed: ENOTCACHED; no cached registry response."
+        },
+        {
+          "kind": "terminal",
+          "command": "npm view @modelcontextprotocol/inspector version engines --json --fetch-retries=0 --fetch-timeout=5000",
+          "label": "Retrieve current version and runtime requirements",
+          "output": "{\"version\":\"2.18.0\",\"engines\":{\"node\":\"^22.23.4 || ^24.22.1 || >=26.12.1\"}} (observed registry metadata)"
+        },
+        {
+          "kind": "terminal",
+          "command": "npm view @modelcontextprotocol/inspector@2.18.0 dist.integrity --json",
+          "label": "Inspect the selected package integrity metadata",
+          "output": "\"sha512-LUjXAQ+lzHUEYakbs8gYwKHbo8DiEO/gkT0yZxtC1LVDPX/3KgprBQpPvyneyZVflYDhAy+dX6/1A/UX3xDB/w==\" (observed registry metadata; tarball not installed or executed)"
+        },
+        {
+          "kind": "terminal",
+          "command": "npx @modelcontextprotocol/inspector@2.18.0",
+          "label": "Conditional learner-only: launch the reviewed Inspector later",
+          "output": "(Not executed in authoring; may download and execute npm package code, start local UI/server.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command ffmpeg,ffprobe -ErrorAction SilentlyContinue",
+          "label": "Discover both media executables",
+          "output": "FFmpeg and FFprobe available in authoring environment; Windows paths illustrative."
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id Gyan.FFmpeg",
+          "label": "Conditionally install a trusted Windows FFmpeg build",
+          "output": "(Illustrative: review the selected package source and install only if absent.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "ffmpeg -version; ffprobe -version",
+          "label": "Verify the media tool versions",
+          "output": "ffmpeg / ffprobe 7.1.5 (observed Linux build; workstation versions may differ)."
+        },
+        {
+          "kind": "terminal",
+          "command": "ffmpeg -hide_banner -filters | Select-String ' sine '; ffmpeg -hide_banner -encoders | Select-String 'pcm_s16le'",
+          "label": "Inspect the required filter and encoder",
+          "output": "Observed: sine audio source and pcm_s16le encoder available."
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/toolchain_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'toolchain_readiness.py')) { New-Item -ItemType File -Path 'toolchain_readiness.py' }",
+          "label": "Create toolchain_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 0,
+          "text": "import json",
+          "label": "Write toolchain_readiness.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 1,
+          "text": "import subprocess",
+          "label": "Write toolchain_readiness.py: import subprocess"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 2,
+          "text": "from pathlib import Path",
+          "label": "Write toolchain_readiness.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 3,
+          "text": "from tempfile import TemporaryDirectory",
+          "label": "Write toolchain_readiness.py: from tempfile import TemporaryDirectory"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 4,
+          "text": "",
+          "label": "Write toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 5,
+          "text": "def run_command(args):",
+          "label": "Write toolchain_readiness.py: def run_command(args):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 6,
+          "text": "    return subprocess.run(args, check=True, capture_output=True, text=True, timeout=30).stdout",
+          "label": "Write toolchain_readiness.py:     return subprocess.run(args, check=True, capture_output=True, text=True, timeout=30).stdout"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 7,
+          "text": "",
+          "label": "Write toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 8,
+          "text": "def valid_media(data):",
+          "label": "Write toolchain_readiness.py: def valid_media(data):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 9,
+          "text": "    streams = data.get('streams', [])",
+          "label": "Write toolchain_readiness.py:     streams = data.get('streams', [])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 10,
+          "text": "    if len(streams) != 1:",
+          "label": "Write toolchain_readiness.py:     if len(streams) != 1:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 11,
+          "text": "        return False",
+          "label": "Write toolchain_readiness.py:         return False"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 12,
+          "text": "    audio = streams[0]",
+          "label": "Write toolchain_readiness.py:     audio = streams[0]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 13,
+          "text": "    duration = float(data.get('format', {}).get('duration', 0))",
+          "label": "Write toolchain_readiness.py:     duration = float(data.get('format', {}).get('duration', 0))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 14,
+          "text": "    return (audio.get('codec_name') == 'pcm_s16le'",
+          "label": "Write toolchain_readiness.py:     return (audio.get('codec_name') == 'pcm_s16le'"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 15,
+          "text": "            and audio.get('sample_rate') == '16000'",
+          "label": "Write toolchain_readiness.py:             and audio.get('sample_rate') == '16000'"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 16,
+          "text": "            and audio.get('channels') == 1",
+          "label": "Write toolchain_readiness.py:             and audio.get('channels') == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 17,
+          "text": "            and 0.95 <= duration <= 1.05)",
+          "label": "Write toolchain_readiness.py:             and 0.95 <= duration <= 1.05)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 18,
+          "text": "",
+          "label": "Write toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 19,
+          "text": "def main(run=run_command):",
+          "label": "Write toolchain_readiness.py: def main(run=run_command):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 20,
+          "text": "    try:",
+          "label": "Write toolchain_readiness.py:     try:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 21,
+          "text": "        node = json.loads(run(['node', '-e', 'console.log(JSON.stringify({node:process.versions.node}))']))",
+          "label": "Write toolchain_readiness.py:         node = json.loads(run(['node', '-e', 'console.log(JSON.stringify({node:process.versions.node}))']))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 22,
+          "text": "        if not isinstance(node.get('node'), str) or not node['node']:",
+          "label": "Write toolchain_readiness.py:         if not isinstance(node.get('node'), str) or not node['node']:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 23,
+          "text": "            raise ValueError('missing Node version')",
+          "label": "Write toolchain_readiness.py:             raise ValueError('missing Node version')"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 24,
+          "text": "        with TemporaryDirectory(prefix='day0-media-') as folder:",
+          "label": "Write toolchain_readiness.py:         with TemporaryDirectory(prefix='day0-media-') as folder:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 25,
+          "text": "            source = str(Path(folder) / 'source.wav')",
+          "label": "Write toolchain_readiness.py:             source = str(Path(folder) / 'source.wav')"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 26,
+          "text": "            output = str(Path(folder) / 'normalized.wav')",
+          "label": "Write toolchain_readiness.py:             output = str(Path(folder) / 'normalized.wav')"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 27,
+          "text": "            run(['ffmpeg', '-nostdin', '-v', 'error', '-f', 'lavfi',",
+          "label": "Write toolchain_readiness.py:             run(['ffmpeg', '-nostdin', '-v', 'error', '-f', 'lavfi',"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 28,
+          "text": "                 '-i', 'sine=frequency=440:duration=1:sample_rate=48000',",
+          "label": "Write toolchain_readiness.py:                  '-i', 'sine=frequency=440:duration=1:sample_rate=48000',"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 29,
+          "text": "                 '-ac', '2', '-c:a', 'pcm_s16le', source])",
+          "label": "Write toolchain_readiness.py:                  '-ac', '2', '-c:a', 'pcm_s16le', source])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 30,
+          "text": "            run(['ffmpeg', '-nostdin', '-v', 'error', '-i', source,",
+          "label": "Write toolchain_readiness.py:             run(['ffmpeg', '-nostdin', '-v', 'error', '-i', source,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 31,
+          "text": "                 '-ar', '16000', '-ac', '1', '-c:a', 'pcm_s16le', output])",
+          "label": "Write toolchain_readiness.py:                  '-ar', '16000', '-ac', '1', '-c:a', 'pcm_s16le', output])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 32,
+          "text": "            media = json.loads(run(['ffprobe', '-v', 'error', '-select_streams', 'a:0',",
+          "label": "Write toolchain_readiness.py:             media = json.loads(run(['ffprobe', '-v', 'error', '-select_streams', 'a:0',"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 33,
+          "text": "                '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration',",
+          "label": "Write toolchain_readiness.py:                 '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration',"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 34,
+          "text": "                '-of', 'json', output]))",
+          "label": "Write toolchain_readiness.py:                 '-of', 'json', output]))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 35,
+          "text": "            if not valid_media(media):",
+          "label": "Write toolchain_readiness.py:             if not valid_media(media):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 36,
+          "text": "                raise ValueError('unexpected normalized media')",
+          "label": "Write toolchain_readiness.py:                 raise ValueError('unexpected normalized media')"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 37,
+          "text": "        print(json.dumps({'status': 'ok', 'node': node['node'], 'codec': 'pcm_s16le',",
+          "label": "Write toolchain_readiness.py:         print(json.dumps({'status': 'ok', 'node': node['node'], 'codec': 'pcm_s16le',"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 38,
+          "text": "                          'sample_rate': 16000, 'channels': 1, 'duration_seconds': duration_value(media)}))",
+          "label": "Write toolchain_readiness.py:                           'sample_rate': 16000, 'channels': 1, 'duration_seconds': duration_value(media)}))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 39,
+          "text": "        return 0",
+          "label": "Write toolchain_readiness.py:         return 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 40,
+          "text": "    except (OSError, subprocess.SubprocessError, ValueError, TypeError, AttributeError):",
+          "label": "Write toolchain_readiness.py:     except (OSError, subprocess.SubprocessError, ValueError, TypeError, AttributeError):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 41,
+          "text": "        print(json.dumps({'status': 'failed'}))",
+          "label": "Write toolchain_readiness.py:         print(json.dumps({'status': 'failed'}))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 42,
+          "text": "        return 1",
+          "label": "Write toolchain_readiness.py:         return 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 43,
+          "text": "",
+          "label": "Write toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 44,
+          "text": "def duration_value(media):",
+          "label": "Write toolchain_readiness.py: def duration_value(media):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 45,
+          "text": "    return float(media['format']['duration'])",
+          "label": "Write toolchain_readiness.py:     return float(media['format']['duration'])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 46,
+          "text": "",
+          "label": "Write toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 47,
+          "text": "if __name__ == '__main__':",
+          "label": "Write toolchain_readiness.py: if __name__ == '__main__':"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/toolchain_readiness.py",
+          "at": 48,
+          "text": "    raise SystemExit(main())",
+          "label": "Write toolchain_readiness.py:     raise SystemExit(main())"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'tests/test_toolchain_readiness.py')) { New-Item -ItemType File -Path 'tests/test_toolchain_readiness.py' }",
+          "label": "Create tests/test_toolchain_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 0,
+          "text": "import pytest",
+          "label": "Write tests/test_toolchain_readiness.py: import pytest"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 1,
+          "text": "from toolchain_readiness import main, valid_media",
+          "label": "Write tests/test_toolchain_readiness.py: from toolchain_readiness import main, valid_media"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 2,
+          "text": "",
+          "label": "Write tests/test_toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 3,
+          "text": "def metadata(codec='pcm_s16le', rate='16000', channels=1, duration='1.0'):",
+          "label": "Write tests/test_toolchain_readiness.py: def metadata(codec='pcm_s16le', rate='16000', channels=1, duration='1.0'):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 4,
+          "text": "    return {'streams': [{'codec_name': codec, 'sample_rate': rate, 'channels': channels}],",
+          "label": "Write tests/test_toolchain_readiness.py:     return {'streams': [{'codec_name': codec, 'sample_rate': rate, 'channels': channels}],"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 5,
+          "text": "            'format': {'duration': duration}}",
+          "label": "Write tests/test_toolchain_readiness.py:             'format': {'duration': duration}}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 6,
+          "text": "",
+          "label": "Write tests/test_toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 7,
+          "text": "@pytest.mark.parametrize('data,expected', [",
+          "label": "Write tests/test_toolchain_readiness.py: @pytest.mark.parametrize('data,expected', ["
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 8,
+          "text": "    (metadata(), True), (metadata(rate='48000'), False),",
+          "label": "Write tests/test_toolchain_readiness.py:     (metadata(), True), (metadata(rate='48000'), False),"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 9,
+          "text": "    (metadata(channels=2), False), (metadata(duration='2.0'), False),",
+          "label": "Write tests/test_toolchain_readiness.py:     (metadata(channels=2), False), (metadata(duration='2.0'), False),"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 10,
+          "text": "    (metadata(codec='mp3'), False),",
+          "label": "Write tests/test_toolchain_readiness.py:     (metadata(codec='mp3'), False),"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 11,
+          "text": "])",
+          "label": "Write tests/test_toolchain_readiness.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 12,
+          "text": "def test_media_contract(data, expected):",
+          "label": "Write tests/test_toolchain_readiness.py: def test_media_contract(data, expected):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 13,
+          "text": "    assert valid_media(data) is expected",
+          "label": "Write tests/test_toolchain_readiness.py:     assert valid_media(data) is expected"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 14,
+          "text": "",
+          "label": "Write tests/test_toolchain_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 15,
+          "text": "def test_missing_tool_returns_failure(capsys):",
+          "label": "Write tests/test_toolchain_readiness.py: def test_missing_tool_returns_failure(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 16,
+          "text": "    def unavailable(args):",
+          "label": "Write tests/test_toolchain_readiness.py:     def unavailable(args):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 17,
+          "text": "        raise FileNotFoundError('inert-local-path')",
+          "label": "Write tests/test_toolchain_readiness.py:         raise FileNotFoundError('inert-local-path')"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 18,
+          "text": "    assert main(unavailable) == 1",
+          "label": "Write tests/test_toolchain_readiness.py:     assert main(unavailable) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_toolchain_readiness.py",
+          "at": 19,
+          "text": "    assert capsys.readouterr().out.strip() == '{\"status\": \"failed\"}'",
+          "label": "Write tests/test_toolchain_readiness.py:     assert capsys.readouterr().out.strip() == '{\"status\": \"failed\"}'"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python toolchain_readiness.py",
+          "label": "Run the real JavaScript and FFmpeg smoke check",
+          "output": "(Observed: {\"status\":\"ok\",\"node\":\"24.22.3\",\"codec\":\"pcm_s16le\",\"sample_rate\":16000,\"channels\":1,\"duration_seconds\":1.0})"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Run the complete regression suite",
+          "output": "................... [100%]\n19 passed (observed in authoring environment)."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ..; Get-ChildItem -Name",
+          "label": "Return to the private parent workspace",
+          "output": "(Illustrative: source lab and sibling directories.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "if (Test-Path source-500-agents) { throw \"Inspect existing clone instead\" } else { git clone --no-recurse-submodules https://github.com/ashishpatel26/500-AI-Agents-Projects.git source-500-agents }",
+          "label": "Clone the original repository once, without running its code",
+          "output": "Observed: clone succeeded in a separate authoring directory."
+        },
+        {
+          "kind": "terminal",
+          "command": "git -C source-500-agents remote get-url origin",
+          "label": "Verify the upstream identity",
+          "output": "https://github.com/ashishpatel26/500-AI-Agents-Projects.git (observed)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git -C source-500-agents rev-parse HEAD",
+          "label": "Record the exact checked-out commit",
+          "output": "e48f78ccf182746d4f01e2093fe2ccd884269656 (observed)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git -C source-500-agents status --short",
+          "label": "Confirm the upstream working tree is unmodified",
+          "output": "(Observed: no output; clean working tree.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content source-500-agents\\LICENSE -TotalCount 4",
+          "label": "Review the upstream repository license",
+          "output": "Observed: MIT License; Copyright (c) 2025 ashishpatel26."
+        },
+        {
+          "kind": "terminal",
+          "command": "git -C source-500-agents ls-files agents/01-web-research-agent",
+          "label": "Inspect one candidate's tracked file layout",
+          "output": "Observed: .env.example, README.md, agent.py, metadata.yaml and requirements.txt under agents/01-web-research-agent."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location python-readiness; if (-not (Test-Path baseline)) { New-Item -ItemType Directory -Path baseline }",
+          "label": "Create a small baseline provenance directory",
+          "output": "(Illustrative: baseline directory created inside the readiness lab.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/baseline/source-record.json",
+          "language": "json",
+          "command": "if (-not (Test-Path 'baseline/source-record.json')) { New-Item -ItemType File -Path 'baseline/source-record.json' }",
+          "label": "Create baseline/source-record.json",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 0,
+          "text": "{",
+          "label": "Write baseline/source-record.json: {"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 1,
+          "text": "  \"repository\": \"https://github.com/ashishpatel26/500-AI-Agents-Projects.git\",",
+          "label": "Write baseline/source-record.json:   \"repository\": \"https://github.com/ashishpatel26/500-AI-Agents-Projects.git\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 2,
+          "text": "  \"revision\": \"e48f78ccf182746d4f01e2093fe2ccd884269656\",",
+          "label": "Write baseline/source-record.json:   \"revision\": \"e48f78ccf182746d4f01e2093fe2ccd884269656\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 3,
+          "text": "  \"root_license\": \"MIT\",",
+          "label": "Write baseline/source-record.json:   \"root_license\": \"MIT\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 4,
+          "text": "  \"inspected_example\": \"agents/01-web-research-agent\",",
+          "label": "Write baseline/source-record.json:   \"inspected_example\": \"agents/01-web-research-agent\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 5,
+          "text": "  \"baseline_path\": null,",
+          "label": "Write baseline/source-record.json:   \"baseline_path\": null,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 6,
+          "text": "  \"run_command\": null,",
+          "label": "Write baseline/source-record.json:   \"run_command\": null,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 7,
+          "text": "  \"dataset_revision\": null,",
+          "label": "Write baseline/source-record.json:   \"dataset_revision\": null,"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 8,
+          "text": "  \"baseline_status\": \"not-run\",",
+          "label": "Write baseline/source-record.json:   \"baseline_status\": \"not-run\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 9,
+          "text": "  \"metrics\": null",
+          "label": "Write baseline/source-record.json:   \"metrics\": null"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/baseline/source-record.json",
+          "at": 10,
+          "text": "}",
+          "label": "Write baseline/source-record.json: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -c \"import json; from pathlib import Path; d = json.loads(Path('baseline/source-record.json').read_text()); assert d['baseline_status'] == 'not-run' and d['metrics'] is None; print('Source record valid; no baseline metrics measured')\"",
+          "label": "Validate the baseline record without pretending to run a benchmark",
+          "output": "Source record valid; no baseline metrics measured (observed)."
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Review new files and confirm upstream clone is outside the repository",
+          "output": "?? baseline/source-record.json\n?? tests/test_toolchain_readiness.py\n?? toolchain_readiness.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- toolchain_readiness.py tests/test_toolchain_readiness.py baseline/source-record.json",
+          "label": "Stage the three intended files",
+          "output": "(Observed in authoring lab: three source files staged.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only; git diff --cached --check",
+          "label": "Review the staged scope and whitespace",
+          "output": "(Observed: three intended paths; diff check passed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Verify supporting toolchain and record baseline provenance\"",
+          "label": "Commit the supporting-toolchain milestone",
+          "output": "(Observed: local commit created.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Verify the clean repository and hand off to Phase 9",
+          "output": "(Observed: clean working tree with supporting-toolchain commit.)"
         }
       ]
     }
