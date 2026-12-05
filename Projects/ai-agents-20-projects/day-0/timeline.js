@@ -140,6 +140,32 @@ export const project = {
         314,
         "Commit the container foundation and hand off to cloud services"
       ]
+    ],
+    "6": [
+      [
+        319,
+        "Choose providers and configure spending boundaries"
+      ],
+      [
+        326,
+        "Create the public configuration contract and protect real secrets"
+      ],
+      [
+        337,
+        "Build a validation-first cloud readiness command"
+      ],
+      [
+        409,
+        "Prove the request policy with offline tests"
+      ],
+      [
+        456,
+        "Run offline validation and document optional live checks"
+      ],
+      [
+        461,
+        "Commit the public contract and preserve the local security boundary"
+      ]
     ]
   },
   "stages": [
@@ -2345,6 +2371,1020 @@ export const project = {
           "command": "git status -sb; git log -1 --oneline",
           "label": "Verify the repository and prepare the next phase",
           "output": "(Observed: clean working tree with the new container recipe commit.)"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cloud AI Services",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Location; git status -sb",
+          "label": "Resume our existing Python readiness repository",
+          "output": "(Illustrative: python-readiness; clean working tree with container recipe.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Open the official API platform and choose or create a dedicated development project",
+          "label": "Choose a development-only OpenAI API project",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Settings → project Limits → choose a monthly budget and enable Enforce a hard limit where available",
+          "label": "Configure a provider-side spending boundary before using keys",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Review usage dashboard, spend alerts, current pricing and permitted models",
+          "label": "Review price and usage controls",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Project API Keys → create a dedicated restricted key if needed",
+          "label": "Create a least-privilege development API key",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Open Tavily dashboard and review available plan, credits, usage and limits",
+          "label": "Plan search API usage",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Provider dashboard] Tavily API keys → use or create a development key",
+          "label": "Prepare a dedicated search credential",
+          "output": "(Illustrative learner-only dashboard step; no account changes made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content .gitignore; Get-Content .dockerignore",
+          "label": "Review previously established secret boundaries",
+          "output": "(Observed: .env and .env.* ignored by Git; .env.example re-included; Docker context has strict allowlist.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.env.example",
+          "language": "text",
+          "command": "if (-not (Test-Path '.env.example')) { New-Item -ItemType File -Path '.env.example' }",
+          "label": "Create .env.example",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 0,
+          "text": "# Copy to .env locally. Never commit real credentials.",
+          "label": "Write .env.example: # Copy to .env locally. Never commit real credentials."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 1,
+          "text": "OPENAI_API_KEY=",
+          "label": "Write .env.example: OPENAI_API_KEY="
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 2,
+          "text": "LLM_MODEL=",
+          "label": "Write .env.example: LLM_MODEL="
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 3,
+          "text": "FAST_MODEL=",
+          "label": "Write .env.example: FAST_MODEL="
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.env.example",
+          "at": 4,
+          "text": "TAVILY_API_KEY=",
+          "label": "Write .env.example: TAVILY_API_KEY="
+        },
+        {
+          "kind": "terminal",
+          "command": "if (-not (Test-Path .env)) { Copy-Item .env.example .env } else { Write-Output \"Existing .env preserved\" }",
+          "label": "Create a private local configuration only if absent",
+          "output": "(Illustrative: .env created from blank template or an existing file preserved.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore -v .env; git check-ignore -v .env.local",
+          "label": "Verify that private environment files are excluded",
+          "output": "(Observed in authoring: .env and .env.local match ignore rules.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Confirm the public example is visible but the private file is not",
+          "output": "?? .env.example (observed for the authored example; real .env never created here except a blank template in isolated lab.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Local editor] Open .env and fill credentials and openai:<actual model ID> values",
+          "label": "Configure real values only on the learner's workstation",
+          "output": "(Illustrative learner-only step; values never displayed.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/cloud_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'cloud_readiness.py')) { New-Item -ItemType File -Path 'cloud_readiness.py' }",
+          "label": "Create cloud_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 0,
+          "text": "import argparse",
+          "label": "Write cloud_readiness.py: import argparse"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 1,
+          "text": "import json",
+          "label": "Write cloud_readiness.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 2,
+          "text": "import os",
+          "label": "Write cloud_readiness.py: import os"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 3,
+          "text": "import re",
+          "label": "Write cloud_readiness.py: import re"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 4,
+          "text": "from urllib.error import HTTPError, URLError",
+          "label": "Write cloud_readiness.py: from urllib.error import HTTPError, URLError"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 5,
+          "text": "from urllib.parse import quote",
+          "label": "Write cloud_readiness.py: from urllib.parse import quote"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 6,
+          "text": "from urllib.request import HTTPRedirectHandler, Request, build_opener",
+          "label": "Write cloud_readiness.py: from urllib.request import HTTPRedirectHandler, Request, build_opener"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 7,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 8,
+          "text": "FIELDS = (\"OPENAI_API_KEY\", \"LLM_MODEL\", \"FAST_MODEL\", \"TAVILY_API_KEY\")",
+          "label": "Write cloud_readiness.py: FIELDS = (\"OPENAI_API_KEY\", \"LLM_MODEL\", \"FAST_MODEL\", \"TAVILY_API_KEY\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 9,
+          "text": "MODEL = re.compile(r\"openai:[A-Za-z0-9][A-Za-z0-9_.:-]*\")",
+          "label": "Write cloud_readiness.py: MODEL = re.compile(r\"openai:[A-Za-z0-9][A-Za-z0-9_.:-]*\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 10,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 11,
+          "text": "def invalid_fields(env):",
+          "label": "Write cloud_readiness.py: def invalid_fields(env):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 12,
+          "text": "    invalid = []",
+          "label": "Write cloud_readiness.py:     invalid = []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 13,
+          "text": "    for name in FIELDS:",
+          "label": "Write cloud_readiness.py:     for name in FIELDS:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 14,
+          "text": "        value = env.get(name, \"\").strip()",
+          "label": "Write cloud_readiness.py:         value = env.get(name, \"\").strip()"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 15,
+          "text": "        if not value or any(c.isspace() for c in value):",
+          "label": "Write cloud_readiness.py:         if not value or any(c.isspace() for c in value):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 16,
+          "text": "            invalid.append(name)",
+          "label": "Write cloud_readiness.py:             invalid.append(name)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 17,
+          "text": "        elif name in (\"LLM_MODEL\", \"FAST_MODEL\") and not MODEL.fullmatch(value):",
+          "label": "Write cloud_readiness.py:         elif name in (\"LLM_MODEL\", \"FAST_MODEL\") and not MODEL.fullmatch(value):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 18,
+          "text": "            invalid.append(name)",
+          "label": "Write cloud_readiness.py:             invalid.append(name)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 19,
+          "text": "    return invalid",
+          "label": "Write cloud_readiness.py:     return invalid"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 20,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 21,
+          "text": "class NoRedirect(HTTPRedirectHandler):",
+          "label": "Write cloud_readiness.py: class NoRedirect(HTTPRedirectHandler):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 22,
+          "text": "    def redirect_request(self, req, fp, code, msg, headers, newurl):",
+          "label": "Write cloud_readiness.py:     def redirect_request(self, req, fp, code, msg, headers, newurl):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 23,
+          "text": "        return None",
+          "label": "Write cloud_readiness.py:         return None"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 24,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 25,
+          "text": "def request_status(request):",
+          "label": "Write cloud_readiness.py: def request_status(request):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 26,
+          "text": "    try:",
+          "label": "Write cloud_readiness.py:     try:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 27,
+          "text": "        with build_opener(NoRedirect()).open(request, timeout=10) as response:",
+          "label": "Write cloud_readiness.py:         with build_opener(NoRedirect()).open(request, timeout=10) as response:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 28,
+          "text": "            return str(response.status)",
+          "label": "Write cloud_readiness.py:             return str(response.status)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 29,
+          "text": "    except HTTPError as exc:",
+          "label": "Write cloud_readiness.py:     except HTTPError as exc:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 30,
+          "text": "        return str(exc.code)",
+          "label": "Write cloud_readiness.py:         return str(exc.code)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 31,
+          "text": "    except (URLError, TimeoutError, OSError, ValueError):",
+          "label": "Write cloud_readiness.py:     except (URLError, TimeoutError, OSError, ValueError):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 32,
+          "text": "        return \"transport error\"",
+          "label": "Write cloud_readiness.py:         return \"transport error\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 33,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 34,
+          "text": "def authorized(url, key, data=None):",
+          "label": "Write cloud_readiness.py: def authorized(url, key, data=None):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 35,
+          "text": "    headers = {\"Authorization\": f\"Bearer {key.strip()}\"}",
+          "label": "Write cloud_readiness.py:     headers = {\"Authorization\": f\"Bearer {key.strip()}\"}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 36,
+          "text": "    body = None",
+          "label": "Write cloud_readiness.py:     body = None"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 37,
+          "text": "    if data is not None:",
+          "label": "Write cloud_readiness.py:     if data is not None:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 38,
+          "text": "        headers[\"Content-Type\"] = \"application/json\"",
+          "label": "Write cloud_readiness.py:         headers[\"Content-Type\"] = \"application/json\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 39,
+          "text": "        body = json.dumps(data).encode(\"utf-8\")",
+          "label": "Write cloud_readiness.py:         body = json.dumps(data).encode(\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 40,
+          "text": "    return Request(url, data=body, headers=headers)",
+          "label": "Write cloud_readiness.py:     return Request(url, data=body, headers=headers)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 41,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 42,
+          "text": "def live_probe(env, send=request_status):",
+          "label": "Write cloud_readiness.py: def live_probe(env, send=request_status):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 43,
+          "text": "    for field in (\"LLM_MODEL\", \"FAST_MODEL\"):",
+          "label": "Write cloud_readiness.py:     for field in (\"LLM_MODEL\", \"FAST_MODEL\"):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 44,
+          "text": "        model_id = quote(env[field].strip().removeprefix(\"openai:\"), safe=\"\")",
+          "label": "Write cloud_readiness.py:         model_id = quote(env[field].strip().removeprefix(\"openai:\"), safe=\"\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 45,
+          "text": "        url = f\"https://api.openai.com/v1/models/{model_id}\"",
+          "label": "Write cloud_readiness.py:         url = f\"https://api.openai.com/v1/models/{model_id}\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 46,
+          "text": "        status = send(authorized(url, env[\"OPENAI_API_KEY\"]))",
+          "label": "Write cloud_readiness.py:         status = send(authorized(url, env[\"OPENAI_API_KEY\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 47,
+          "text": "        print(f\"{field}: {status}\")",
+          "label": "Write cloud_readiness.py:         print(f\"{field}: {status}\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 48,
+          "text": "        if not status.startswith(\"2\"):",
+          "label": "Write cloud_readiness.py:         if not status.startswith(\"2\"):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 49,
+          "text": "            return 1",
+          "label": "Write cloud_readiness.py:             return 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 50,
+          "text": "    payload = {\"query\": \"Python documentation\", \"search_depth\": \"basic\", \"max_results\": 1, \"auto_parameters\": False}",
+          "label": "Write cloud_readiness.py:     payload = {\"query\": \"Python documentation\", \"search_depth\": \"basic\", \"max_results\": 1, \"auto_parameters\": False}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 51,
+          "text": "    status = send(authorized(\"https://api.tavily.com/search\", env[\"TAVILY_API_KEY\"], payload))",
+          "label": "Write cloud_readiness.py:     status = send(authorized(\"https://api.tavily.com/search\", env[\"TAVILY_API_KEY\"], payload))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 52,
+          "text": "    print(f\"TAVILY_SEARCH: {status}\")",
+          "label": "Write cloud_readiness.py:     print(f\"TAVILY_SEARCH: {status}\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 53,
+          "text": "    return 0 if status.startswith(\"2\") else 1",
+          "label": "Write cloud_readiness.py:     return 0 if status.startswith(\"2\") else 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 54,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 55,
+          "text": "def main(argv=None, env=None, send=request_status):",
+          "label": "Write cloud_readiness.py: def main(argv=None, env=None, send=request_status):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 56,
+          "text": "    parser = argparse.ArgumentParser(description=\"Validate cloud configuration without network by default.\")",
+          "label": "Write cloud_readiness.py:     parser = argparse.ArgumentParser(description=\"Validate cloud configuration without network by default.\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 57,
+          "text": "    parser.add_argument(\"--live\", action=\"store_true\", help=\"Allow up to three provider requests; Tavily may consume credits.\")",
+          "label": "Write cloud_readiness.py:     parser.add_argument(\"--live\", action=\"store_true\", help=\"Allow up to three provider requests; Tavily may consume credits.\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 58,
+          "text": "    args = parser.parse_args(argv)",
+          "label": "Write cloud_readiness.py:     args = parser.parse_args(argv)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 59,
+          "text": "    env = os.environ if env is None else env",
+          "label": "Write cloud_readiness.py:     env = os.environ if env is None else env"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 60,
+          "text": "    invalid = invalid_fields(env)",
+          "label": "Write cloud_readiness.py:     invalid = invalid_fields(env)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 61,
+          "text": "    if invalid:",
+          "label": "Write cloud_readiness.py:     if invalid:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 62,
+          "text": "        print(\"Missing or invalid fields: \" + \", \".join(invalid))",
+          "label": "Write cloud_readiness.py:         print(\"Missing or invalid fields: \" + \", \".join(invalid))"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 63,
+          "text": "        return 2",
+          "label": "Write cloud_readiness.py:         return 2"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 64,
+          "text": "    if not args.live:",
+          "label": "Write cloud_readiness.py:     if not args.live:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 65,
+          "text": "        print(\"Configuration shape valid; no network requests made.\")",
+          "label": "Write cloud_readiness.py:         print(\"Configuration shape valid; no network requests made.\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 66,
+          "text": "        return 0",
+          "label": "Write cloud_readiness.py:         return 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 67,
+          "text": "    return live_probe(env, send)",
+          "label": "Write cloud_readiness.py:     return live_probe(env, send)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 68,
+          "text": "",
+          "label": "Write cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 69,
+          "text": "if __name__ == \"__main__\":",
+          "label": "Write cloud_readiness.py: if __name__ == \"__main__\":"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/cloud_readiness.py",
+          "at": 70,
+          "text": "    raise SystemExit(main())",
+          "label": "Write cloud_readiness.py:     raise SystemExit(main())"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "language": "python",
+          "command": "if (-not (Test-Path 'tests/test_cloud_readiness.py')) { New-Item -ItemType File -Path 'tests/test_cloud_readiness.py' }",
+          "label": "Create tests/test_cloud_readiness.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 0,
+          "text": "import json",
+          "label": "Write tests/test_cloud_readiness.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 1,
+          "text": "from cloud_readiness import main",
+          "label": "Write tests/test_cloud_readiness.py: from cloud_readiness import main"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 2,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 3,
+          "text": "ENV = {\"OPENAI_API_KEY\": \"inert-test-key\", \"LLM_MODEL\": \"openai:example-strong\",",
+          "label": "Write tests/test_cloud_readiness.py: ENV = {\"OPENAI_API_KEY\": \"inert-test-key\", \"LLM_MODEL\": \"openai:example-strong\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 4,
+          "text": "       \"FAST_MODEL\": \"openai:example-fast\", \"TAVILY_API_KEY\": \"inert-search-key\"}",
+          "label": "Write tests/test_cloud_readiness.py:        \"FAST_MODEL\": \"openai:example-fast\", \"TAVILY_API_KEY\": \"inert-search-key\"}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 5,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 6,
+          "text": "def no_send(request):",
+          "label": "Write tests/test_cloud_readiness.py: def no_send(request):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 7,
+          "text": "    raise AssertionError(\"network transport must not be called\")",
+          "label": "Write tests/test_cloud_readiness.py:     raise AssertionError(\"network transport must not be called\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 8,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 9,
+          "text": "def test_missing_fields_block_live(capsys):",
+          "label": "Write tests/test_cloud_readiness.py: def test_missing_fields_block_live(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 10,
+          "text": "    assert main([\"--live\"], {}, no_send) == 2",
+          "label": "Write tests/test_cloud_readiness.py:     assert main([\"--live\"], {}, no_send) == 2"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 11,
+          "text": "    assert \"OPENAI_API_KEY\" in capsys.readouterr().out",
+          "label": "Write tests/test_cloud_readiness.py:     assert \"OPENAI_API_KEY\" in capsys.readouterr().out"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 12,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 13,
+          "text": "def test_wrong_provider_blocks_live(capsys):",
+          "label": "Write tests/test_cloud_readiness.py: def test_wrong_provider_blocks_live(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 14,
+          "text": "    env = ENV | {\"LLM_MODEL\": \"unsupported:example\"}",
+          "label": "Write tests/test_cloud_readiness.py:     env = ENV | {\"LLM_MODEL\": \"unsupported:example\"}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 15,
+          "text": "    assert main([\"--live\"], env, no_send) == 2",
+          "label": "Write tests/test_cloud_readiness.py:     assert main([\"--live\"], env, no_send) == 2"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 16,
+          "text": "    assert \"LLM_MODEL\" in capsys.readouterr().out",
+          "label": "Write tests/test_cloud_readiness.py:     assert \"LLM_MODEL\" in capsys.readouterr().out"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 17,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 18,
+          "text": "def test_offline_default_hides_values(capsys):",
+          "label": "Write tests/test_cloud_readiness.py: def test_offline_default_hides_values(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 19,
+          "text": "    assert main([], ENV, no_send) == 0",
+          "label": "Write tests/test_cloud_readiness.py:     assert main([], ENV, no_send) == 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 20,
+          "text": "    out = capsys.readouterr().out",
+          "label": "Write tests/test_cloud_readiness.py:     out = capsys.readouterr().out"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 21,
+          "text": "    assert \"no network requests\" in out",
+          "label": "Write tests/test_cloud_readiness.py:     assert \"no network requests\" in out"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 22,
+          "text": "    assert all(value not in out for value in ENV.values())",
+          "label": "Write tests/test_cloud_readiness.py:     assert all(value not in out for value in ENV.values())"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 23,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 24,
+          "text": "def test_live_requests_are_bounded_and_separated(capsys):",
+          "label": "Write tests/test_cloud_readiness.py: def test_live_requests_are_bounded_and_separated(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 25,
+          "text": "    requests = []",
+          "label": "Write tests/test_cloud_readiness.py:     requests = []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 26,
+          "text": "    def fake_send(request): requests.append(request); return \"200\"",
+          "label": "Write tests/test_cloud_readiness.py:     def fake_send(request): requests.append(request); return \"200\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 27,
+          "text": "    assert main([\"--live\"], ENV, fake_send) == 0",
+          "label": "Write tests/test_cloud_readiness.py:     assert main([\"--live\"], ENV, fake_send) == 0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 28,
+          "text": "    assert [r.get_method() for r in requests] == [\"GET\", \"GET\", \"POST\"]",
+          "label": "Write tests/test_cloud_readiness.py:     assert [r.get_method() for r in requests] == [\"GET\", \"GET\", \"POST\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 29,
+          "text": "    assert [r.full_url for r in requests] == [\"https://api.openai.com/v1/models/example-strong\",",
+          "label": "Write tests/test_cloud_readiness.py:     assert [r.full_url for r in requests] == [\"https://api.openai.com/v1/models/example-strong\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 30,
+          "text": "                                              \"https://api.openai.com/v1/models/example-fast\", \"https://api.tavily.com/search\"]",
+          "label": "Write tests/test_cloud_readiness.py:                                               \"https://api.openai.com/v1/models/example-fast\", \"https://api.tavily.com/search\"]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 31,
+          "text": "    assert all(r.get_header(\"Authorization\") == \"Bearer inert-test-key\" for r in requests[:2])",
+          "label": "Write tests/test_cloud_readiness.py:     assert all(r.get_header(\"Authorization\") == \"Bearer inert-test-key\" for r in requests[:2])"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 32,
+          "text": "    assert requests[2].get_header(\"Authorization\") == \"Bearer inert-search-key\"",
+          "label": "Write tests/test_cloud_readiness.py:     assert requests[2].get_header(\"Authorization\") == \"Bearer inert-search-key\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 33,
+          "text": "    assert json.loads(requests[2].data) == {\"query\": \"Python documentation\", \"search_depth\": \"basic\", \"max_results\": 1, \"auto_parameters\": False}",
+          "label": "Write tests/test_cloud_readiness.py:     assert json.loads(requests[2].data) == {\"query\": \"Python documentation\", \"search_depth\": \"basic\", \"max_results\": 1, \"auto_parameters\": False}"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 34,
+          "text": "    assert all(value not in capsys.readouterr().out for value in ENV.values())",
+          "label": "Write tests/test_cloud_readiness.py:     assert all(value not in capsys.readouterr().out for value in ENV.values())"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 35,
+          "text": "",
+          "label": "Write tests/test_cloud_readiness.py: "
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 36,
+          "text": "def test_live_failure_stops_without_retries(capsys):",
+          "label": "Write tests/test_cloud_readiness.py: def test_live_failure_stops_without_retries(capsys):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 37,
+          "text": "    requests = []",
+          "label": "Write tests/test_cloud_readiness.py:     requests = []"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 38,
+          "text": "    def fake_send(request): requests.append(request); return \"429\"",
+          "label": "Write tests/test_cloud_readiness.py:     def fake_send(request): requests.append(request); return \"429\""
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 39,
+          "text": "    assert main([\"--live\"], ENV, fake_send) == 1",
+          "label": "Write tests/test_cloud_readiness.py:     assert main([\"--live\"], ENV, fake_send) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 40,
+          "text": "    assert len(requests) == 1",
+          "label": "Write tests/test_cloud_readiness.py:     assert len(requests) == 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 41,
+          "text": "    assert \"LLM_MODEL: 429\" in capsys.readouterr().out",
+          "label": "Write tests/test_cloud_readiness.py:     assert \"LLM_MODEL: 429\" in capsys.readouterr().out"
+        },
+        {
+          "kind": "strike",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 34,
+          "label": "Flag repeated read of captured stdout"
+        },
+        {
+          "kind": "remove",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 34,
+          "label": "Retire the weak repeated-capture assertion"
+        },
+        {
+          "kind": "insert",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 34,
+          "text": "    out = capsys.readouterr().out",
+          "label": "Capture stdout once"
+        },
+        {
+          "kind": "insert",
+          "file": "python-readiness/tests/test_cloud_readiness.py",
+          "at": 35,
+          "text": "    assert all(value not in out for value in ENV.values())",
+          "label": "Check every fixture value against the complete output"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --env-file .env.example python cloud_readiness.py",
+          "label": "Demonstrate local validation with the blank public template",
+          "output": "Missing or invalid fields: OPENAI_API_KEY, LLM_MODEL, FAST_MODEL, TAVILY_API_KEY (exit 2; authoring used a sanitized environment)."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Run the original and new offline test suite",
+          "output": "......... [100%]\n9 passed (observed in authoring environment)."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --env-file .env python cloud_readiness.py",
+          "label": "Validate your local configuration before any live call",
+          "output": "(Conditional learner result: configuration shape valid; no network requests made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --env-file .env python cloud_readiness.py --live",
+          "label": "Optional: explicitly authorize the bounded provider smoke check",
+          "output": "(Not executed in authoring. Expected on successful live access: LLM_MODEL: 200; FAST_MODEL: 200; TAVILY_SEARCH: 200. May consume search credits.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Review status] 401/403 → credentials/permission; 404 → model or endpoint; 429 → rate, quota or spend settings",
+          "label": "Understand failures without automatic retries",
+          "output": "(Illustrative diagnostic guidance; no requests made.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "List changes intended for version control",
+          "output": "?? .env.example\n?? cloud_readiness.py\n?? tests/test_cloud_readiness.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- .env.example cloud_readiness.py tests/test_cloud_readiness.py",
+          "label": "Stage only the reviewed public files",
+          "output": "(Observed in authoring lab: three files staged.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only; git diff --cached",
+          "label": "Inspect the staged content before committing",
+          "output": "(Illustrative: three reviewed paths; template has empty values, tests use inert strings.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add opt-in cloud readiness and offline tests\"",
+          "label": "Commit the cloud service configuration foundation",
+          "output": "(Observed in authoring lab: a local commit created.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Verify the clean working tree and hand off",
+          "output": "(Observed: clean working tree with cloud readiness commit.)"
         }
       ]
     }
