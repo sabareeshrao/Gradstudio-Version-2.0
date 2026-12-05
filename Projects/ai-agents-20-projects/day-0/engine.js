@@ -18,8 +18,18 @@ export function makeEngine(project) {
     for(let i=cursor+1;i<=at;i++){
       const e=events[i];
       if(e.kind==='create'){
-        state.set(e.file,[]);
-        history.set(e.file,[]);
+        // Tool-generated files appear atomically, with all lines sharing the command timestamp.
+        const generated=(e.generatedLines||[]).map(text=>({text,addedAt:e.index}));
+        state.set(e.file,[...generated]);
+        history.set(e.file,[...generated]);
+        if(e.generatedAppend){
+          const target=e.generatedAppend.file;
+          const live=state.get(target),display=history.get(target);
+          if(!live||!display)throw new Error('Generated append requires an existing file: '+target);
+          const rows=e.generatedAppend.lines.map(text=>({text,addedAt:e.index}));
+          live.push(...rows);
+          display.push(...rows);
+        }
       }else if(e.kind==='add'||e.kind==='insert'){
         const live=state.get(e.file),display=history.get(e.file);
         const row={text:e.text,addedAt:e.index};
