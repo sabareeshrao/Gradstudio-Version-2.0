@@ -13,6 +13,8 @@ DEFAULT_SEED = 42
 
 def make_image(label: str, rng: random.Random) -> list[int]:
     """Generate a small grayscale pattern with random brightness."""
+    if label not in LABELS:
+        raise ValueError(f"Unknown image label: {label}")
     position = rng.randrange(1, SIZE - 1)
     pixels = []
     for row in range(SIZE):

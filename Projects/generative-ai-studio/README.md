@@ -1,33 +1,40 @@
 # Generative AI Studio — Chapter 1 project
 
-**Book chapter:** Fundamentals of Generative AI  
-**Status:** Phases 1–2 of 12 implemented. Later phases are planned, not simulated yet.
+**Book chapter:** Fundamentals of Generative AI.  
+**Current status:** Phases 1–2 implemented. The remaining ten phases are planned.
 
-[Open the guided build](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/)
+- [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
+- [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
 
-## Phase 1 — Project initialization and environment setup
+The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
-Follow all 100 development actions from D01 00:01 to D01 01:40. The replay demonstrates terminal and environment setup, Git initialization, package creation, metadata, a command-line entry point, a smoke test that detects a startup-message mismatch, explicit strike/remove/replacement edits, a passing test, and a final simulated Git commit.
+| Phase | Actions | Simulated time |
+|---|---:|---|
+| Initialization and environment setup | 1–149 (149 actions) | D01 00:01–D01 02:29 |
+| Dataset preparation | 150–387 (238 actions) | D01 02:30–D01 06:27 |
 
-The **terminal outputs and timestamps are illustrative**, not logs from your computer. Python package sources are in `project/`, separate from the workbench. Phase 1 only needs the Python standard library (Python 3.11+); run the application and test from that directory.
+The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
+## Phase 1
+
+Set up an isolated environment, a packaged Python CLI, standard-library tests and a Git milestone. The project exposes a module entry point and installed console script; it has no third-party runtime dependencies.
+
+## Phase 2
+
+Resume the same project and environment. Create the synthetic corpus, deterministic 8×8 image generator, stratified 75/25 split, JSONL files and manifest. Address real code-design issues (in-place list shuffling and invalid label handling), integrate the dataset command into the existing CLI, and retain Phase 1 capabilities.
+
+Run from the source checkout `project/`:
 ```sh
+python -m pip install -e .
 python -m generative_ai_studio
-python -m unittest discover -s tests -v
-```
-
-## Phase 2 — Dataset preparation
-
-201 new actions, D01 01:41 to D01 05:01. Create a reproducible synthetic corpus and 8×8 grayscale image generator, implement a balanced 75/25 train/validation split, write JSONL files and provenance manifest, correct an initial split mistake with a strike/remove/replace sequence, add a CLI command and commit the source. The replay shows illustrative test output; generated datasets are small learning fixtures, not production training data.
-
-```sh
+python -m generative_ai_studio --version
 python -m generative_ai_studio prepare-data --seed 42
 python -m unittest discover -s tests -v
 ```
 
-The default generated image counts are 48 training and 16 validation records. The text counts are 9 training and 3 validation records. All generated files are ignored in Git.
+Generated learning fixtures: 48/16 image train/validation records, 9/3 text train/validation records. They are not production-scale training data. Generated outputs are ignored by Git. Terminal output and timestamps shown in the replay are simulated examples, not actual execution logs.
 
-## Planned phase order
+## Phase plan
 
 1. Project initialization and environment setup — implemented
 2. Dataset preparation — implemented
@@ -42,6 +49,4 @@ The default generated image counts are 48 training and 16 validation records. Th
 11. Computational performance, ethics and output evaluation — planned
 12. Integrated dashboard and final testing — planned
 
-## Replay foundation
-
-This workbench uses the same reference HTML, CSS, replay engine, icons, timeline controls, inspector, and mobile file/stage navigation as [RAG from Scratch](../rag-from-scratch/). Future phases append new actions to `timeline.js` without rewriting earlier events. Keep the final source tree synchronized with the replay, and preserve the existing one-action-per-simulated-minute convention.
+Future phases must append to this continuous timeline and start from the previous phase's final snapshot; do not pad actions to a preset count or reinitialize the workspace.
