@@ -116,6 +116,7 @@ jobs:
           cp -R study-engine _site/study-engine
           cp -R spring-petclinic-visual _site/spring-petclinic-visual
           cp -R github-timestamps _site/github-timestamps
+          cp -R Projects _site/Projects
           cp -R "Telugu Translation" "_site/Telugu Translation"
           cp -R archive _site/archive
           # Publish the approved discovery UI, subject workspaces, playground and lesson assets.
@@ -148,6 +149,9 @@ jobs:
           node study-engine/build-current-lesson-redirects.mjs _site
           touch _site/.nojekyll
           test -s _site/index.html
+          test -s _site/Projects/index.html
+          test -s _site/Projects/rag-from-scratch/index.html
+          test -s _site/Projects/rag-from-scratch/timeline.js
           test -s _site/templates/homepage-coverflow/index.html
           test -s _site/subjects/explore-intelligence/index.html
           test -s _site/subjects/explore-engineering/index.html
