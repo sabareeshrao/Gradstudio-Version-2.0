@@ -4,20 +4,21 @@ import {makeEngine} from './engine.js';
 import {project} from './timeline.js';
 import {mentorNotes} from './mentor.js';
 const e=makeEngine(project);
-assert.equal(e.events.length,318);
-assert.equal(e.commitDetails.length,5);
+assert.equal(e.events.length,465);
+assert.equal(e.commitDetails.length,6);
 assert.equal(project.plannedPhaseCount,10);
-for(let i=0;i<e.events.length;i++){const x=e.events[i];assert.equal(x.index,i);assert.equal(x.commit,i<33?0:i<95?1:i<157?2:i<247?3:4);assert.equal(e.timeIndex(x.day,x.time),i);if(x.kind!=='add'||x.text.trim())assert.ok(mentorNotes[i+1]?.trim(),'Missing mentor '+(i+1));}
-assert.equal(e.events[0].stamp,'D01 09:00');assert.equal(e.events[32].stamp,'D01 09:32');assert.equal(e.events[33].stamp,'D01 09:33');assert.equal(e.events[94].stamp,'D01 10:34');assert.equal(e.events[95].stamp,'D01 10:35');assert.equal(e.events[156].stamp,'D01 11:36');assert.equal(e.events[157].stamp,'D01 11:37');assert.equal(e.events[246].stamp,'D01 13:06');assert.equal(e.events[247].stamp,'D01 13:07');assert.equal(e.events.at(-1).stamp,'D01 14:17');
+for(let i=0;i<e.events.length;i++){const x=e.events[i];assert.equal(x.index,i);assert.equal(x.commit,i<33?0:i<95?1:i<157?2:i<247?3:i<318?4:5);assert.equal(e.timeIndex(x.day,x.time),i);if(x.kind!=='add'||x.text.trim())assert.ok(mentorNotes[i+1]?.trim(),'Missing mentor '+(i+1));}
+assert.equal(e.events[0].stamp,'D01 09:00');assert.equal(e.events[32].stamp,'D01 09:32');assert.equal(e.events[33].stamp,'D01 09:33');assert.equal(e.events[94].stamp,'D01 10:34');assert.equal(e.events[95].stamp,'D01 10:35');assert.equal(e.events[156].stamp,'D01 11:36');assert.equal(e.events[157].stamp,'D01 11:37');assert.equal(e.events[246].stamp,'D01 13:06');assert.equal(e.events[247].stamp,'D01 13:07');assert.equal(e.events[317].stamp,'D01 14:17');assert.equal(e.events[318].stamp,'D01 14:18');assert.equal(e.events.at(-1).stamp,'D01 16:44');
 assert.deepEqual(project.chapterStarts[1].map(x=>x[0]),[1,9,14,32]);assert.deepEqual(project.chapterStarts[2].map(x=>x[0]),[34,41,48,58,78,92]);
 assert.equal(e.snapshot(15).size,0);assert.equal(e.snapshot(16).get('workstation-checklist.md').length,0);
 assert.deepEqual(project.chapterStarts[3].map(x=>x[0]),[96,101,113,119,139,150]);
 assert.deepEqual(project.chapterStarts[4].map(x=>x[0]),[158,164,178,193,212,242]);
 assert.deepEqual(project.chapterStarts[5].map(x=>x[0]),[248,255,264,273,290,305,314]);
-const source=(name,step=317)=>e.snapshot(step).get(name).map(x=>x.text).join('\n')+'\n';
+assert.deepEqual(project.chapterStarts[6].map(x=>x[0]),[319,326,337,409,456,461]);
+const source=(name,step=464)=>e.snapshot(step).get(name).map(x=>x.text).join('\n')+'\n';
 assert.equal(e.snapshot(32).size,1);
 assert.equal(source('workstation-checklist.md',32),readFileSync(new URL('./project/workstation-checklist.md',import.meta.url),'utf8'));
-const names=['workstation-checklist.md',"python-readiness/pyproject.toml","python-readiness/.python-version","python-readiness/uv.lock","python-readiness/main.py","python-readiness/tests/test_main.py","python-readiness/.gitignore","python-readiness/README.md","python-readiness/.vscode/extensions.json","python-readiness/.vscode/settings.json","python-readiness/.vscode/launch.json","python-readiness/readiness.ipynb","python-readiness/.dockerignore","python-readiness/Dockerfile","python-readiness/compose.yaml"];
+const names=['workstation-checklist.md',"python-readiness/pyproject.toml","python-readiness/.python-version","python-readiness/uv.lock","python-readiness/main.py","python-readiness/tests/test_main.py","python-readiness/.gitignore","python-readiness/README.md","python-readiness/.vscode/extensions.json","python-readiness/.vscode/settings.json","python-readiness/.vscode/launch.json","python-readiness/readiness.ipynb","python-readiness/.dockerignore","python-readiness/Dockerfile","python-readiness/compose.yaml","python-readiness/.env.example","python-readiness/cloud_readiness.py","python-readiness/tests/test_cloud_readiness.py"];
 for(const file of names)assert.equal(source(file),readFileSync(new URL('./project/'+file,import.meta.url),'utf8'),file);
 assert.equal(e.snapshot(46).has('python-readiness/uv.lock'),false);
 assert.equal(e.snapshot(47).get('python-readiness/uv.lock').length,79);
@@ -39,6 +40,13 @@ assert.equal(e.snapshot(288).has("python-readiness/compose.yaml"),false);assert.
 assert.ok(source('python-readiness/Dockerfile').includes('RUN uv sync --locked --no-dev --no-cache'));
 assert.ok(source('python-readiness/Dockerfile').includes('USER 10001:10001'));
 assert.ok(source('python-readiness/.dockerignore').startsWith('**\n'));
-for(let i=317;i>=0;i--){const a=JSON.stringify([...e.snapshot(i)]);assert.equal(a,JSON.stringify([...makeEngine(project).snapshot(i)]),'Reverse seek '+i);}
-for(let i=0;i<318;i++){assert.equal(JSON.stringify([...e.snapshot(i)]),JSON.stringify([...makeEngine(project).snapshot(i)]),'Forward seek '+i);}
-console.log('PASS: 318 action IDs/timestamps, 29 chapter starts, mentor coverage, atomic generated files, 318 forward and reverse snapshots, 15 exact source files, JSON and container source checks');
+assert.equal(e.snapshot(317).size,15);
+assert.equal(e.snapshot(325).has("python-readiness/.env.example"),false);assert.equal(e.snapshot(326).get("python-readiness/.env.example").length,0);
+assert.equal(e.snapshot(335).has("python-readiness/cloud_readiness.py"),false);assert.equal(e.snapshot(336).get("python-readiness/cloud_readiness.py").length,0);
+assert.equal(e.snapshot(407).has("python-readiness/tests/test_cloud_readiness.py"),false);assert.equal(e.snapshot(408).get("python-readiness/tests/test_cloud_readiness.py").length,0);
+const retired=e.snapshot(464,true).get('python-readiness/tests/test_cloud_readiness.py').find(row=>row.removedAt===452);assert.equal(retired.struck,451);assert.ok(retired.text.includes('capsys.readouterr().out for value'));
+assert.ok(!source('python-readiness/tests/test_cloud_readiness.py').includes('capsys.readouterr().out for value'));
+assert.ok(source('python-readiness/.env.example').split('\n').filter(l=>l.includes('=')).every(l=>l.endsWith('=')));
+for(let i=464;i>=0;i--){const a=JSON.stringify([...e.snapshot(i)]);assert.equal(a,JSON.stringify([...makeEngine(project).snapshot(i)]),'Reverse seek '+i);}
+for(let i=0;i<465;i++){assert.equal(JSON.stringify([...e.snapshot(i)]),JSON.stringify([...makeEngine(project).snapshot(i)]),'Forward seek '+i);}
+console.log('PASS: 465 action IDs/timestamps, 35 chapter starts, mentor coverage, atomic generated files, 465 forward and reverse snapshots, 18 exact source files, JSON, container and cloud source checks, retired-line history');
