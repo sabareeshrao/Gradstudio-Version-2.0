@@ -1,7 +1,7 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–7 implemented. The remaining five phases are planned.
+**Current status:** Phases 1–8 implemented. The remaining four phases are planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
@@ -10,6 +10,7 @@
 - [Phase 5 — Autoregressive Text Generation](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=5)
 - [Phase 6 — Transformer Architecture](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=6)
 - [Phase 7 — LLM Integration](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=7)
+- [Phase 8 — LLM-powered AI Agent](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=8)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -22,6 +23,7 @@ The default project link opens the latest implemented phase at its first action.
 | Autoregressive text generation | 1011–1348 (338 actions) | D01 16:51–D01 22:28 |
 | Transformer architecture | 1349–1715 (367 actions) | D01 22:29–D02 04:35 |
 | LLM integration | 1716–2089 (374 actions) | D02 04:36–D02 10:49 |
+| LLM-powered AI agent | 2090–2529 (440 actions) | D02 10:50–D02 18:09 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -88,6 +90,14 @@ python -m generative_ai_studio ask "a model" --provider local --max-output-token
 
 For opt-in hosted use, install the llm extra and set OPENAI_API_KEY and OPENAI_MODEL in your environment. Real calls may incur charges and transmit prompts. See [Responses API documentation](https://developers.openai.com/api/reference/python/resources/responses/methods/create).
 
+## Phase 8
+
+Build a bounded decide–act–observe loop over TextProvider. Validate each JSON decision before dispatch, expose only three read-only tool capabilities, preserve observations in run-local context, and stop at a hard model-call budget. Fix the off-by-one loop boundary in the replay and keep the incorrect line visibly struck through. The default mock is a scripted demonstration, not a language model. Optional hosted operation requires the Phase 7 SDK, explicit credentials and model; it may incur charges and sends selected observations to the model. No tests or hosted calls were executed for this replay.
+
+```sh
+python -m generative_ai_studio agent "Describe the Transformer" --max-steps 2 --show-trace
+```
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
@@ -97,7 +107,7 @@ For opt-in hosted use, install the llm extra and set OPENAI_API_KEY and OPENAI_M
 5. Autoregressive text generation — implemented
 6. Transformer architecture — implemented
 7. LLM integration — implemented
-8. LLM-powered AI agent — planned
+8. LLM-powered AI agent — implemented
 9. Generative AI application interfaces — planned
 10. Data quality, bias and privacy — planned
 11. Computational performance, ethics and output evaluation — planned

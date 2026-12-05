@@ -153,3 +153,43 @@ python -m unittest discover -s tests -v
 Provider contract: LLMRequest carries prompt, optional instructions and output budget;
 LLMResult returns text, provider, model, status and optional usage. The future agent
 will depend on TextProvider rather than a particular external SDK.
+
+
+## Phase 8 — LLM-powered AI agent
+
+The agent converts a goal into one validated JSON decision at a time. A decision
+either calls an allowlisted tool or produces a final answer. Tool results become
+observations in the next model request; the run stops at the configured model-call
+budget (1–8). This is bounded orchestration, not unrestricted autonomy.
+
+```sh
+python -m generative_ai_studio agent "Describe the Transformer" --max-steps 2 --show-trace
+```
+
+The default mock is scripted: it inspects model_info for the Transformer and yields
+an explicitly labeled fixture answer. It is not a general-purpose goal solver.
+
+Supported read-only tools:
+- model_info: fixed descriptions of VAE, GAN, bigram and Transformer.
+- dataset_summary: validated partition counts from the prepared manifest.
+- experiment_summary: selected numeric metrics from the last saved experiment epoch.
+
+Only application-owned tool names, model identifiers and artifact paths are allowed.
+No shell, file writes, arbitrary paths or network tools are exposed. Malformed or
+incomplete decisions are rejected; missing artifacts become failure observations.
+
+For optional hosted inference, configure the Phase 7 SDK, OPENAI_API_KEY and
+OPENAI_MODEL, then opt in to the network provider:
+
+```sh
+python -m generative_ai_studio agent "Compare the saved text experiments" --provider openai --max-steps 4 --show-trace
+```
+
+A hosted run transmits the goal, tool schema and selected observations, and may
+incur charges for up to the configured number of model calls. The local Phase 6
+continuation model is not exposed as an agent backend. Never send sensitive goals
+or private artifact contents. The tool trace records observable actions, not hidden reasoning.
+
+```sh
+python -m unittest discover -s tests -v
+```

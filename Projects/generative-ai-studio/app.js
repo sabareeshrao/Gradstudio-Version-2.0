@@ -1,5 +1,5 @@
 import {mentorNotes} from './mentor.js?v=mentor-1';
-import {project} from './timeline.js?v=continuous-7';
+import {project} from './timeline.js?v=continuous-8';
 import {makeEngine} from './engine.js?v=retained-corrections';
 const engine=makeEngine(project), $=id=>document.getElementById(id);
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

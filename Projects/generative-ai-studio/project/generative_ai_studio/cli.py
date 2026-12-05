@@ -55,6 +55,13 @@ def main(argv: list[str] | None = None) -> int:
     ask.add_argument("--max-output-tokens", type=int, default=128)
     ask.add_argument("--artifact-dir", type=Path, default=Path("artifacts/transformer"))
     ask.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    agent = commands.add_parser("agent", help="Run a bounded read-only learning agent")
+    agent.add_argument("goal")
+    agent.add_argument("--provider", choices=("mock", "openai"), default="mock")
+    agent.add_argument("--model")
+    agent.add_argument("--max-steps", type=int, default=4)
+    agent.add_argument("--artifact-root", type=Path, default=Path("artifacts"))
+    agent.add_argument("--show-trace", action="store_true")
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
@@ -121,6 +128,34 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         print(result.text)
         print(f"[{result.provider} / {result.model} / {result.status}]", file=sys.stderr)
+        return 0
+    if args.command == "agent":
+        import json
+        from dataclasses import asdict
+
+        from .agent import AgentMockProvider, ToolAgent
+        from .agent_tools import ToolRegistry
+        from .llm import LLMError
+
+        try:
+            if args.provider == "openai":
+                from .openai_provider import OpenAIProvider
+
+                provider = OpenAIProvider(args.model or os.environ.get("OPENAI_MODEL", ""))
+            else:
+                provider = AgentMockProvider()
+            run = ToolAgent(provider, ToolRegistry(args.artifact_root), args.max_steps).run(args.goal)
+        except (ValueError, LLMError) as exc:
+            print(f"Agent error: {exc}", file=sys.stderr)
+            return 2
+        if args.show_trace:
+            for entry in run.trace:
+                print(json.dumps(asdict(entry)), file=sys.stderr)
+        print(f"[{run.provider} / {run.model} / {run.status}]", file=sys.stderr)
+        if run.answer is None:
+            print("Agent stopped before a final answer.", file=sys.stderr)
+            return 3
+        print(run.answer)
         return 0
     print("Generative AI Studio ready.")
     return 0
