@@ -32,6 +32,32 @@ export const project = {
         32,
         "Readiness review and phase handoff"
       ]
+    ],
+    "2": [
+      [
+        34,
+        "Install and verify the Python toolchain"
+      ],
+      [
+        41,
+        "Create the isolated practice project"
+      ],
+      [
+        48,
+        "Manage and lock development dependencies"
+      ],
+      [
+        58,
+        "Build a minimal runtime readiness check"
+      ],
+      [
+        78,
+        "Test positive and negative cases"
+      ],
+      [
+        92,
+        "Verify reproducibility and hand off to Git"
+      ]
     ]
   },
   "stages": [
@@ -252,6 +278,532 @@ export const project = {
           "command": "Test-Path .\\workstation-checklist.md -PathType Leaf",
           "label": "Confirm the checklist file exists",
           "output": "True (illustrative; verify on your machine)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Python & Dependency Management",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Set-Location \"$HOME\\ai-agents-workspace\"",
+          "label": "Resume the workspace from Phase 1",
+          "output": "(Illustrative: current directory set)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command uv -ErrorAction SilentlyContinue",
+          "label": "Check whether uv is already available",
+          "output": "(Illustrative: no uv command found)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget show --id astral-sh.uv -e",
+          "label": "Inspect the exact uv package in WinGet",
+          "output": "(Illustrative: uv package details; verify publisher and source)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --id astral-sh.uv -e",
+          "label": "Install uv if it is missing",
+          "output": "(Illustrative: WinGet installs uv; user reviews prompts and reopens shell if needed)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv --version",
+          "label": "Verify the uv executable runs",
+          "output": "uv 0.13.9 (authoring environment; actual learner version may differ)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv python install 3.12",
+          "label": "Provision Python 3.12 with uv",
+          "output": "(Illustrative: uv downloads or reports an installed Python 3.12 interpreter)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv python find 3.12",
+          "label": "Locate a compatible Python interpreter",
+          "output": "(Illustrative: path to a compatible Python 3.12 executable)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location \"$HOME\\ai-agents-workspace\"",
+          "label": "Return to the shared workspace before creating the lab",
+          "output": "(Illustrative: workspace selected)"
+        },
+        {
+          "kind": "terminal",
+          "command": "New-Item -ItemType Directory -Path python-readiness -Force | Out-Null",
+          "label": "Create a dedicated Python readiness lab",
+          "output": "(Illustrative: directory created)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location .\\python-readiness",
+          "label": "Enter the readiness project",
+          "output": "(Illustrative: entered python-readiness)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/pyproject.toml",
+          "language": "toml",
+          "command": "uv init --bare --vcs none --python 3.12 --no-workspace --name python-readiness",
+          "label": "Initialize the project metadata",
+          "output": "Initialized project `python-readiness` (observed in authoring environment)",
+          "generatedLines": [
+            "[project]",
+            "name = \"python-readiness\"",
+            "version = \"0.1.0\"",
+            "requires-python = \">=3.12\"",
+            "dependencies = []"
+          ]
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.python-version",
+          "language": "text",
+          "command": "uv python pin 3.12",
+          "label": "Pin the project interpreter to Python 3.12",
+          "output": "Pinned `.python-version` to `3.12` (observed in authoring environment)",
+          "generatedLines": [
+            "3.12"
+          ]
+        },
+        {
+          "kind": "terminal",
+          "command": "uv venv --python 3.12",
+          "label": "Create the project-local virtual environment",
+          "output": "(Illustrative: Creating virtual environment at .venv)"
+        },
+        {
+          "kind": "terminal",
+          "command": ".\\.venv\\Scripts\\python.exe -c \"import sys; print(sys.version.split()[0]); print(sys.prefix != sys.base_prefix)\"",
+          "label": "Verify the isolated Windows interpreter directly",
+          "output": "(Illustrative: 3.12.x\nTrue; authoring Linux environment verified Python 3.12.16 and isolation)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/uv.lock",
+          "language": "toml",
+          "command": "uv add --dev pytest",
+          "label": "Add pytest and capture the generated lockfile",
+          "output": "Resolved 7 packages; installed 5 on Linux (authoring verification). Platform-specific packages may differ.",
+          "generatedLines": [
+            "version = 1",
+            "revision = 5",
+            "requires-python = \">=3.12\"",
+            "",
+            "[[package]]",
+            "name = \"colorama\"",
+            "version = \"0.4.6\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz\", hash = \"sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44\", size = 27697, upload-time = \"2022-10-25T02:36:22.414Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl\", hash = \"sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\", size = 25335, upload-time = \"2022-10-25T02:36:20.889Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"iniconfig\"",
+            "version = \"2.3.1\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/01/e1/2069291243c926a2ff1cd706c7f3eeb9b62144bf60f77c9fb9ff2fb26bd3/iniconfig-2.3.1.tar.gz\", hash = \"sha256:67f4b9c50da0dedf52af349e7749a80a9057a5031199791b906c3bb3ae878960\", size = 21209, upload-time = \"2026-10-06T22:48:38.076Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl\", hash = \"sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7\", size = 7552, upload-time = \"2026-10-06T22:48:36.959Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"packaging\"",
+            "version = \"26.4\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz\", hash = \"sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a\", size = 355877, upload-time = \"2026-11-23T21:44:11.152Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl\", hash = \"sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2\", size = 140049, upload-time = \"2026-11-23T21:44:09.531Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"pluggy\"",
+            "version = \"1.7.0\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/bf/db/7fc19e6f2dc92a966727031389fc2e08b558f0f25eb7403c1119ad4713cd/pluggy-1.7.0.tar.gz\", hash = \"sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8\", size = 123304, upload-time = \"2026-10-15T09:50:58.343Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl\", hash = \"sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec\", size = 27082, upload-time = \"2026-10-15T09:50:56.808Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"pygments\"",
+            "version = \"2.21.0\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz\", hash = \"sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c\", size = 5005329, upload-time = \"2026-08-17T08:02:48.824Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl\", hash = \"sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9\", size = 1250147, upload-time = \"2026-08-17T08:02:44.912Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"pytest\"",
+            "version = \"9.2.0\"",
+            "source = { registry = \"https://pypi.org/simple\" }",
+            "dependencies = [",
+            "    { name = \"colorama\", marker = \"sys_platform == 'win32'\" },",
+            "    { name = \"iniconfig\" },",
+            "    { name = \"packaging\" },",
+            "    { name = \"pluggy\" },",
+            "    { name = \"pygments\" },",
+            "]",
+            "sdist = { url = \"https://files.pythonhosted.org/packages/79/42/bb4641652e58dedeac2ec51abc1f8cae4fee4ec63899a0999016229a0f2a/pytest-9.2.0.tar.gz\", hash = \"sha256:97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b\", size = 1797555, upload-time = \"2026-10-27T21:30:20.728Z\" }",
+            "wheels = [",
+            "    { url = \"https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl\", hash = \"sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588\", size = 411776, upload-time = \"2026-10-27T21:30:19.131Z\" },",
+            "]",
+            "",
+            "[[package]]",
+            "name = \"python-readiness\"",
+            "version = \"0.1.0\"",
+            "source = { virtual = \".\" }",
+            "",
+            "[package.dev-dependencies]",
+            "dev = [",
+            "    { name = \"pytest\" },",
+            "]",
+            "",
+            "[package.metadata]",
+            "",
+            "[package.metadata.requires-dev]",
+            "dev = [{ name = \"pytest\", specifier = \">=9.2.0\" }]"
+          ],
+          "generatedAppend": {
+            "file": "python-readiness/pyproject.toml",
+            "lines": [
+              "",
+              "[dependency-groups]",
+              "dev = [",
+              "    \"pytest>=9.2.0\",",
+              "]"
+            ]
+          }
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content .\\pyproject.toml",
+          "label": "Review the declared development dependency",
+          "output": "[project]\nname = \"python-readiness\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n\n[dependency-groups]\ndev = [\n    \"pytest>=9.2.0\",\n]\n(authoring snapshot)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content .\\uv.lock -TotalCount 12",
+          "label": "Inspect the lockfile structure",
+          "output": "(Illustrative: lock format version, requires-python and the first package record)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check",
+          "label": "Verify that the lockfile is current",
+          "output": "Resolved 7 packages; exit 0 (observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv sync --locked",
+          "label": "Synchronize the environment using the existing resolution",
+          "output": "Resolved 7 packages; checked 5 installed packages (authoring environment)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.gitignore",
+          "language": "text",
+          "command": "if (-not (Test-Path .\\.gitignore)) { New-Item -ItemType File -Path .\\.gitignore }",
+          "label": "Create local-artifact exclusion rules",
+          "output": "(Illustrative: new .gitignore file)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 0,
+          "text": ".venv/",
+          "label": "Write .gitignore: .venv/"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 1,
+          "text": "__pycache__/",
+          "label": "Write .gitignore: __pycache__/"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 2,
+          "text": ".pytest_cache/",
+          "label": "Write .gitignore: .pytest_cache/"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 3,
+          "text": ".env",
+          "label": "Write .gitignore: .env"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/main.py",
+          "language": "python",
+          "command": "if (-not (Test-Path .\\main.py)) { New-Item -ItemType File -Path .\\main.py }",
+          "label": "Create a runtime check program",
+          "output": "(Illustrative: main.py created)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 0,
+          "text": "import sys",
+          "label": "Write main.py: import sys"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 1,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 2,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 3,
+          "text": "def is_ready(version: tuple[int, int], isolated: bool) -> bool:",
+          "label": "Write main.py: def is_ready(version: tuple[int, int], isolated: bool) -> bool:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 4,
+          "text": "    return version == (3, 12) and isolated",
+          "label": "Write main.py: return version == (3, 12) and isolated"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 5,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 6,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 7,
+          "text": "def main() -> int:",
+          "label": "Write main.py: def main() -> int:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 8,
+          "text": "    version = sys.version_info[:2]",
+          "label": "Write main.py: version = sys.version_info[:2]"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 9,
+          "text": "    isolated = sys.prefix != sys.base_prefix",
+          "label": "Write main.py: isolated = sys.prefix != sys.base_prefix"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 10,
+          "text": "    print(f\"Python {version[0]}.{version[1]}\")",
+          "label": "Write main.py: print(f\"Python {version[0]}.{version[1]}\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 11,
+          "text": "    print(f\"Virtual environment: {isolated}\")",
+          "label": "Write main.py: print(f\"Virtual environment: {isolated}\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 12,
+          "text": "    ready = is_ready(version, isolated)",
+          "label": "Write main.py: ready = is_ready(version, isolated)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 13,
+          "text": "    print(f\"Ready: {ready}\")",
+          "label": "Write main.py: print(f\"Ready: {ready}\")"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 14,
+          "text": "    return 0 if ready else 1",
+          "label": "Write main.py: return 0 if ready else 1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 15,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 16,
+          "text": "",
+          "label": "Separate logical blocks in main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 17,
+          "text": "if __name__ == \"__main__\":",
+          "label": "Write main.py: if __name__ == \"__main__\":"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/main.py",
+          "at": 18,
+          "text": "    raise SystemExit(main())",
+          "label": "Write main.py: raise SystemExit(main())"
+        },
+        {
+          "kind": "terminal",
+          "command": "New-Item -ItemType Directory -Path tests -Force | Out-Null",
+          "label": "Create a dedicated test directory",
+          "output": "(Illustrative: tests directory created)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/tests/test_main.py",
+          "language": "python",
+          "command": "if (-not (Test-Path .\\tests\\test_main.py)) { New-Item -ItemType File -Path .\\tests\\test_main.py }",
+          "label": "Create readiness regression tests",
+          "output": "(Illustrative: test_main.py created)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 0,
+          "text": "import pytest",
+          "label": "Write tests/test_main.py: import pytest"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 1,
+          "text": "",
+          "label": "Separate logical blocks in tests/test_main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 2,
+          "text": "from main import is_ready",
+          "label": "Write tests/test_main.py: from main import is_ready"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 3,
+          "text": "",
+          "label": "Separate logical blocks in tests/test_main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 4,
+          "text": "",
+          "label": "Separate logical blocks in tests/test_main.py"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 5,
+          "text": "@pytest.mark.parametrize(",
+          "label": "Write tests/test_main.py: @pytest.mark.parametrize("
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 6,
+          "text": "    \"version, isolated, expected\",",
+          "label": "Write tests/test_main.py: \"version, isolated, expected\","
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 7,
+          "text": "    [((3, 12), True, True), ((3, 12), False, False),",
+          "label": "Write tests/test_main.py: [((3, 12), True, True), ((3, 12), False, False),"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 8,
+          "text": "     ((3, 11), True, False), ((3, 13), True, False)],",
+          "label": "Write tests/test_main.py: ((3, 11), True, False), ((3, 13), True, False)],"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 9,
+          "text": ")",
+          "label": "Write tests/test_main.py: )"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 10,
+          "text": "def test_is_ready(version, isolated, expected):",
+          "label": "Write tests/test_main.py: def test_is_ready(version, isolated, expected):"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/tests/test_main.py",
+          "at": 11,
+          "text": "    assert is_ready(version, isolated) is expected",
+          "label": "Write tests/test_main.py: assert is_ready(version, isolated) is expected"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python main.py",
+          "label": "Run the readiness checker from the locked environment",
+          "output": "Python 3.12\nVirtual environment: True\nReady: True\n(exit 0; observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Run the four readiness tests",
+          "output": "....                                                                     [100%]\n4 passed (observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check",
+          "label": "Recheck that source edits did not change the locked dependency contract",
+          "output": "Resolved 7 packages in 1ms (authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem -Force -Name",
+          "label": "Review the lab before Phase 3",
+          "output": "(Illustrative: .gitignore, .python-version, .venv, main.py, pyproject.toml, tests, uv.lock and generated caches)"
         }
       ]
     }
