@@ -110,6 +110,36 @@ export const project = {
         242,
         "Review and commit the portable workspace"
       ]
+    ],
+    "5": [
+      [
+        248,
+        "Check virtualization and Docker prerequisites"
+      ],
+      [
+        255,
+        "Install Docker Desktop and validate the engine"
+      ],
+      [
+        264,
+        "Define precisely what may enter the image"
+      ],
+      [
+        273,
+        "Build a reusable, non-root Python runtime image"
+      ],
+      [
+        290,
+        "Describe repeatable container runs with Compose"
+      ],
+      [
+        305,
+        "Verify source and production dependencies without fabricating Docker results"
+      ],
+      [
+        314,
+        "Commit the container foundation and hand off to cloud services"
+      ]
     ]
   },
   "stages": [
@@ -1851,6 +1881,470 @@ export const project = {
           "command": "git status -sb; git log -1 --oneline",
           "label": "Verify the milestone and hand off to Docker",
           "output": "(Observed in authoring lab: clean working tree; workspace configuration commit.)"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Container Infrastructure",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Location; git status -sb",
+          "label": "Return to the existing readiness lab",
+          "output": "(Illustrative: python-readiness; clean main with the workspace commit.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command docker -ErrorAction SilentlyContinue",
+          "label": "Check whether the Docker client is installed",
+          "output": "No Docker CLI found in the authoring environment; Windows output is illustrative."
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-CimInstance Win32_Processor | Select-Object Name,VirtualizationFirmwareEnabled,SecondLevelAddressTranslationExtensions",
+          "label": "Review hardware virtualization support",
+          "output": "(Illustrative: inspect the actual processor capability and firmware settings.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "wsl --status; wsl --version",
+          "label": "Inspect the Windows Subsystem for Linux",
+          "output": "(Illustrative: WSL state and version when installed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "wsl --list --verbose",
+          "label": "Check installed distributions and WSL versions",
+          "output": "(Illustrative: any installed distributions and their WSL versions.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "wsl --install --no-distribution",
+          "label": "Conditionally enable missing WSL prerequisites",
+          "output": "(Illustrative, learner-only: run in an elevated terminal if needed; restart when prompted.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "wsl --update",
+          "label": "Conditionally update an outdated WSL installation",
+          "output": "(Illustrative: run only when needed according to Docker requirements.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id Docker.DockerDesktop",
+          "label": "Conditionally install Docker Desktop",
+          "output": "(Illustrative: run only if absent, after reviewing Docker Desktop requirements and licensing terms.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "[Docker Desktop UI] Start Docker Desktop; choose supported Linux/WSL 2 backend",
+          "label": "Start the Docker engine",
+          "output": "(Illustrative editor-style UI guidance: wait for the engine to report ready.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker --version",
+          "label": "Check the client executable",
+          "output": "Authoring environment: Docker executable unavailable; on a configured workstation, expect client version information."
+        },
+        {
+          "kind": "terminal",
+          "command": "docker context ls; docker context show",
+          "label": "Inspect the selected Docker context",
+          "output": "(Illustrative: review the current context and its endpoint.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker version",
+          "label": "Check client and server connectivity",
+          "output": "(Illustrative: both Client and Server sections when the local engine is ready.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker info --format \"{{.OSType}}/{{.Architecture}}\"",
+          "label": "Confirm Linux container mode and architecture",
+          "output": "(Illustrative: linux/x86_64 or linux/aarch64, depending on the engine.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose version",
+          "label": "Verify the Compose plugin",
+          "output": "(Illustrative: Docker Compose version.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker run --rm hello-world",
+          "label": "Run the official smoke container",
+          "output": "(Illustrative expected behavior: image downloaded if missing, container prints the welcome message and exits successfully.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "if ($LASTEXITCODE -ne 0) { throw \"Docker smoke test did not pass\" }",
+          "label": "Gate container work on the smoke test",
+          "output": "(Illustrative: proceed only following successful hello-world execution.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Inspect the repository before adding container files",
+          "output": "(Illustrative: no pending source changes.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/.dockerignore",
+          "language": "text",
+          "command": "if (-not (Test-Path '.dockerignore')) { New-Item -ItemType File -Path '.dockerignore' }",
+          "label": "Create .dockerignore",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 0,
+          "text": "**",
+          "label": "Write .dockerignore: **"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 1,
+          "text": "!Dockerfile",
+          "label": "Write .dockerignore: !Dockerfile"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 2,
+          "text": "!.dockerignore",
+          "label": "Write .dockerignore: !.dockerignore"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 3,
+          "text": "!pyproject.toml",
+          "label": "Write .dockerignore: !pyproject.toml"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 4,
+          "text": "!uv.lock",
+          "label": "Write .dockerignore: !uv.lock"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 5,
+          "text": "!.python-version",
+          "label": "Write .dockerignore: !.python-version"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.dockerignore",
+          "at": 6,
+          "text": "!main.py",
+          "label": "Write .dockerignore: !main.py"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/Dockerfile",
+          "language": "dockerfile",
+          "command": "if (-not (Test-Path 'Dockerfile')) { New-Item -ItemType File -Path 'Dockerfile' }",
+          "label": "Create Dockerfile",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 0,
+          "text": "FROM python:3.12-slim",
+          "label": "Write Dockerfile: FROM python:3.12-slim"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 1,
+          "text": "COPY --from=ghcr.io/astral-sh/uv:0.13.9 /uv /uvx /bin/",
+          "label": "Write Dockerfile: COPY --from=ghcr.io/astral-sh/uv:0.13.9 /uv /uvx /bin/"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 2,
+          "text": "WORKDIR /app",
+          "label": "Write Dockerfile: WORKDIR /app"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 3,
+          "text": "ENV UV_PYTHON_DOWNLOADS=never",
+          "label": "Write Dockerfile: ENV UV_PYTHON_DOWNLOADS=never"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 4,
+          "text": "ENV UV_LINK_MODE=copy PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1",
+          "label": "Write Dockerfile: ENV UV_LINK_MODE=copy PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 5,
+          "text": "COPY pyproject.toml uv.lock .python-version ./",
+          "label": "Write Dockerfile: COPY pyproject.toml uv.lock .python-version ./"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 6,
+          "text": "RUN uv sync --locked --no-dev --no-cache",
+          "label": "Write Dockerfile: RUN uv sync --locked --no-dev --no-cache"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 7,
+          "text": "COPY main.py ./",
+          "label": "Write Dockerfile: COPY main.py ./"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 8,
+          "text": "RUN groupadd --gid 10001 appuser && useradd --uid 10001 --gid 10001 --create-home appuser",
+          "label": "Write Dockerfile: RUN groupadd --gid 10001 appuser && useradd --uid 10001 --gid 10001 --create-home appuser"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 9,
+          "text": "USER 10001:10001",
+          "label": "Write Dockerfile: USER 10001:10001"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/Dockerfile",
+          "at": 10,
+          "text": "CMD [\"/app/.venv/bin/python\", \"main.py\"]",
+          "label": "Write Dockerfile: CMD [\"/app/.venv/bin/python\", \"main.py\"]"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker build --tag gradstudio-readiness:day0 .",
+          "label": "Build and tag the lab image on a configured workstation",
+          "output": "(Conditional illustrative operation: layers build; tag gradstudio-readiness:day0 created. Not executed in authoring.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker image inspect gradstudio-readiness:day0 --format \"{{.Config.User}} {{json .Config.Cmd}}\"",
+          "label": "Inspect the image's runtime contract",
+          "output": "(Expected after successful build: 10001:10001 and [\"/app/.venv/bin/python\",\"main.py\"].)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker run --rm --network none --read-only gradstudio-readiness:day0",
+          "label": "Run the readiness check in the isolated runtime",
+          "output": "(Expected only after successful build: Python 3.12; Virtual environment: True; Ready: True.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "if ($LASTEXITCODE -ne 0) { throw \"Container readiness check did not pass\" }",
+          "label": "Check the actual container exit result",
+          "output": "(Conditional: run immediately after the preceding Docker command.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker run --rm --network none --read-only --entrypoint /app/.venv/bin/python gradstudio-readiness:day0 -c \"import os, importlib.util; print(os.getuid()); print(importlib.util.find_spec('pytest') is None)\"",
+          "label": "Inspect the runtime identity and development-package exclusion",
+          "output": "(Expected after successful build: 10001; True. Not container-verified here.)"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/compose.yaml",
+          "language": "yaml",
+          "command": "if (-not (Test-Path 'compose.yaml')) { New-Item -ItemType File -Path 'compose.yaml' }",
+          "label": "Create compose.yaml",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 0,
+          "text": "services:",
+          "label": "Write compose.yaml: services:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 1,
+          "text": "  readiness:",
+          "label": "Write compose.yaml:   readiness:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 2,
+          "text": "    build:",
+          "label": "Write compose.yaml:     build:"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 3,
+          "text": "      context: .",
+          "label": "Write compose.yaml:       context: ."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 4,
+          "text": "      dockerfile: Dockerfile",
+          "label": "Write compose.yaml:       dockerfile: Dockerfile"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 5,
+          "text": "    image: gradstudio-readiness:day0",
+          "label": "Write compose.yaml:     image: gradstudio-readiness:day0"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 6,
+          "text": "    network_mode: none",
+          "label": "Write compose.yaml:     network_mode: none"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/compose.yaml",
+          "at": 7,
+          "text": "    read_only: true",
+          "label": "Write compose.yaml:     read_only: true"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose -p day0-readiness config",
+          "label": "Render and validate the Compose model",
+          "output": "(Expected with Compose installed: normalized configuration for the readiness service.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose -p day0-readiness build readiness",
+          "label": "Build the image through Compose",
+          "output": "(Conditional expected result: readiness image built or cached.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose -p day0-readiness run --rm --no-deps readiness",
+          "label": "Run the one-shot readiness service",
+          "output": "(Conditional expected result: Python 3.12; Virtual environment: True; Ready: True.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "if ($LASTEXITCODE -ne 0) { throw \"Compose readiness service did not pass\" }",
+          "label": "Gate the Compose smoke check on its exit result",
+          "output": "(Conditional: run immediately after Compose run.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose -p day0-readiness ps -a",
+          "label": "Inspect only this Compose project's containers",
+          "output": "(Illustrative: no persistent readiness container after --rm.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "docker compose -p day0-readiness down",
+          "label": "Clean up only this lab's Compose resources",
+          "output": "(Conditional: only after confirming no unrelated containers use this project name; no volume or image removal flags.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Command docker -ErrorAction SilentlyContinue",
+          "label": "Record the authoring environment's actual limitation",
+          "output": "Observed: Docker CLI and local Docker daemon socket unavailable in authoring environment."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check",
+          "label": "Reconfirm the original lock remains valid",
+          "output": "(Observed: original lock resolved successfully.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Verify the full development environment",
+          "output": ".... [100%]\n4 passed (observed in authoring environment)."
+        },
+        {
+          "kind": "terminal",
+          "command": "if (Test-Path ../readiness-runtime-check) { throw \"Choose a new unused runtime-check folder\" } else { New-Item -ItemType Directory -Path ../readiness-runtime-check }",
+          "label": "Create a fresh isolated runtime-check folder",
+          "output": "(Illustrative Windows command; authoring used a fresh separate Linux scratch directory.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Copy-Item pyproject.toml,uv.lock,.python-version,main.py -Destination ../readiness-runtime-check",
+          "label": "Copy exactly the four runtime inputs",
+          "output": "(Observed in authoring fallback: four explicit source files copied.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ../readiness-runtime-check; uv sync --locked --no-dev --offline",
+          "label": "Create a fresh runtime-only virtual environment",
+          "output": "(Observed: Python 3.12 virtual environment created; resolved seven locked packages, no development group installed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": ".\\.venv\\Scripts\\python.exe main.py",
+          "label": "Execute the fallback using the runtime interpreter directly",
+          "output": "Python 3.12\nVirtual environment: True\nReady: True\n(observed using .venv/bin/python on Linux)"
+        },
+        {
+          "kind": "terminal",
+          "command": ".\\.venv\\Scripts\\python.exe -c \"import importlib.util; print(importlib.util.find_spec('pytest') is None)\"",
+          "label": "Verify pytest is absent from runtime-only dependencies",
+          "output": "True (observed using the runtime-only Linux interpreter)."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ../python-readiness; Get-Content .dockerignore; Get-Content compose.yaml",
+          "label": "Review build-context and service definitions",
+          "output": "(Observed: source allowlist and Compose YAML checked locally; Compose engine validation remains pending.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Inspect only the intended new files",
+          "output": "?? .dockerignore\n?? Dockerfile\n?? compose.yaml"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- .dockerignore Dockerfile compose.yaml",
+          "label": "Stage the three container configuration files",
+          "output": "(Observed in authoring lab: three source files staged.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only; git diff --cached",
+          "label": "Review the proposed container configuration commit",
+          "output": "(Illustrative: three intended paths and their reviewed diffs.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add portable container readiness recipe\"",
+          "label": "Record the container infrastructure milestone",
+          "output": "(Observed: local commit created with three new configuration files.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Verify the repository and prepare the next phase",
+          "output": "(Observed: clean working tree with the new container recipe commit.)"
         }
       ]
     }
