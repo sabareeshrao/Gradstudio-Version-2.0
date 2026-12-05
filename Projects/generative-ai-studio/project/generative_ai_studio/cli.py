@@ -25,6 +25,13 @@ def main(argv: list[str] | None = None) -> int:
     vae.add_argument("--batch-size", type=int, default=8)
     vae.add_argument("--latent-dim", type=int, default=4)
     vae.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    gan = commands.add_parser("train-gan", help="Train a learning GAN")
+    gan.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
+    gan.add_argument("--output", type=Path, default=Path("artifacts/gan"))
+    gan.add_argument("--epochs", type=int, default=30)
+    gan.add_argument("--batch-size", type=int, default=8)
+    gan.add_argument("--noise-dim", type=int, default=16)
+    gan.add_argument("--seed", type=int, default=DEFAULT_SEED)
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
@@ -40,6 +47,16 @@ def main(argv: list[str] | None = None) -> int:
         for entry in report["history"]:
             print(f"Epoch {entry['epoch']:02d}: train={entry['train']['total']:.4f}")
         print(f"Saved VAE checkpoint and samples to {args.output}")
+        return 0
+    if args.command == "train-gan":
+        from .train_gan import train_gan
+
+        report = train_gan(args.data, args.output, args.epochs,
+                           args.batch_size, args.noise_dim, args.seed)
+        for entry in report["history"]:
+            print(f"Epoch {entry['epoch']:02d}: D={entry['discriminator_loss']:.4f} "
+                  f"G={entry['generator_loss']:.4f}")
+        print(f"Saved GAN checkpoint and samples to {args.output}")
         return 0
     print("Generative AI Studio ready.")
     return 0

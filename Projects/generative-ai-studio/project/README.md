@@ -61,3 +61,22 @@ Validation uses a deterministic mean-latent reconstruction plus KL proxy (not a 
 The ignored `artifacts/vae/` folder contains model weights, epoch metrics, eight generated
 samples, and validation reconstruction pairs as JSONL pixels. This tiny synthetic dataset
 is a learning exercise, not evidence of production model quality.
+
+## Phase 4 — Generative Adversarial Network (GAN)
+
+Resume the same environment with the Phase 2 dataset and Phase 3 PyTorch extra.
+
+```sh
+python -m generative_ai_studio train-gan --epochs 30 --batch-size 8 --noise-dim 16 --seed 42
+python -m unittest discover -s tests -v
+```
+
+An unconditional generator maps a random 16-dimensional vector onto 64 normalized pixels.
+A discriminator learns raw real/fake logits. Alternate the two optimizer updates:
+detach generated samples for the discriminator update, then freeze discriminator
+parameters during the generator update while allowing gradients to reach the generator.
+The discriminator's validation confidence is diagnostic, not a measure of image quality.
+
+GAN checkpoints, metrics and generated samples live under ignored `artifacts/gan/`.
+VAE artifacts remain under `artifacts/vae/`. This tiny dataset is only a learning fixture;
+adversarial losses do not guarantee realistic or diverse samples.

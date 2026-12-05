@@ -4855,6 +4855,2131 @@ export const project = {
           "output": "<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "Generative Adversarial Network (GAN)",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "git log -1 --oneline",
+          "label": "Resume the exact Phase 3 commit",
+          "output": "<example-hash> Train and inspect a variational autoencoder"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Ensure the previous phase left a clean source tree",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/datasets | Select-Object Name",
+          "label": "Check that the shared Phase 2 image splits are still available",
+          "output": "images_train.jsonl\nimages_validation.jsonl\nmanifest.json\ntext_train.jsonl\ntext_validation.jsonl"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/vae | Select-Object Name",
+          "label": "Confirm the Phase 3 outputs remain in place",
+          "output": "metrics.json\nreconstructions.jsonl\nsamples.jsonl\nvae.pt"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from pathlib import Path; from generative_ai_studio.image_data import load_images; x=load_images(Path('artifacts/datasets/images_train.jsonl')); print(x.shape); print(float(x.min()), float(x.max()))\"",
+          "label": "Inspect the normalized training data before choosing the GAN output activation",
+          "output": "torch.Size([48, 64])\n0.0 1.0 (example bounds)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git ls-files generative_ai_studio",
+          "label": "Inspect reusable modules rather than duplicating the dataset loader",
+          "output": "generative_ai_studio/__init__.py\ngenerative_ai_studio/__main__.py\ngenerative_ai_studio/cli.py\ngenerative_ai_studio/datasets.py\ngenerative_ai_studio/image_data.py\ngenerative_ai_studio/train_vae.py\ngenerative_ai_studio/vae.py"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/gan.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/gan.py",
+          "label": "Implement an unconditional generator and discriminator using the shared 64-pixel input dimension"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 0,
+          "text": "\"\"\"Unconditional GAN components for normalized 8x8 grayscale images.\"\"\"",
+          "label": "gan.py: \"\"\"Unconditional GAN components for normalized 8x8 grayscale images.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 1,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 2,
+          "text": "import torch",
+          "label": "gan.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 3,
+          "text": "from torch import nn",
+          "label": "gan.py: from torch import nn"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 4,
+          "text": "from torch.nn import functional as F",
+          "label": "gan.py: from torch.nn import functional as F"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 5,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 6,
+          "text": "from .image_data import INPUT_DIM",
+          "label": "gan.py: from .image_data import INPUT_DIM"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 7,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 8,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 9,
+          "text": "class Generator(nn.Module):",
+          "label": "gan.py: class Generator(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 10,
+          "text": "    def __init__(self, noise_dim: int = 16, hidden_dim: int = 64):",
+          "label": "gan.py: def __init__(self, noise_dim: int = 16, hidden_dim: int = 64):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 11,
+          "text": "        super().__init__()",
+          "label": "gan.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 12,
+          "text": "        if noise_dim < 1 or hidden_dim < 1:",
+          "label": "gan.py: if noise_dim < 1 or hidden_dim < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 13,
+          "text": "            raise ValueError(\"Noise and hidden dimensions must be positive.\")",
+          "label": "gan.py: raise ValueError(\"Noise and hidden dimensions must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 14,
+          "text": "        self.noise_dim = noise_dim",
+          "label": "gan.py: self.noise_dim = noise_dim"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 15,
+          "text": "        self.network = nn.Sequential(",
+          "label": "gan.py: self.network = nn.Sequential("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 16,
+          "text": "            nn.Linear(noise_dim, hidden_dim),",
+          "label": "gan.py: nn.Linear(noise_dim, hidden_dim),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 17,
+          "text": "            nn.LeakyReLU(0.2),",
+          "label": "gan.py: nn.LeakyReLU(0.2),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 18,
+          "text": "            nn.Linear(hidden_dim, hidden_dim),",
+          "label": "gan.py: nn.Linear(hidden_dim, hidden_dim),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 19,
+          "text": "            nn.LeakyReLU(0.2),",
+          "label": "gan.py: nn.LeakyReLU(0.2),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 20,
+          "text": "            nn.Linear(hidden_dim, INPUT_DIM),",
+          "label": "gan.py: nn.Linear(hidden_dim, INPUT_DIM),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 21,
+          "text": "            nn.Sigmoid(),",
+          "label": "gan.py: nn.Sigmoid(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 22,
+          "text": "        )",
+          "label": "gan.py: )"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 23,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 24,
+          "text": "    def forward(self, noise: torch.Tensor) -> torch.Tensor:",
+          "label": "gan.py: def forward(self, noise: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 25,
+          "text": "        return self.network(noise)",
+          "label": "gan.py: return self.network(noise)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 26,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 27,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 28,
+          "text": "class Discriminator(nn.Module):",
+          "label": "gan.py: class Discriminator(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 29,
+          "text": "    def __init__(self, hidden_dim: int = 64):",
+          "label": "gan.py: def __init__(self, hidden_dim: int = 64):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 30,
+          "text": "        super().__init__()",
+          "label": "gan.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 31,
+          "text": "        self.network = nn.Sequential(",
+          "label": "gan.py: self.network = nn.Sequential("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 32,
+          "text": "            nn.Linear(INPUT_DIM, hidden_dim),",
+          "label": "gan.py: nn.Linear(INPUT_DIM, hidden_dim),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 33,
+          "text": "            nn.LeakyReLU(0.2),",
+          "label": "gan.py: nn.LeakyReLU(0.2),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 34,
+          "text": "            nn.Linear(hidden_dim, hidden_dim),",
+          "label": "gan.py: nn.Linear(hidden_dim, hidden_dim),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 35,
+          "text": "            nn.LeakyReLU(0.2),",
+          "label": "gan.py: nn.LeakyReLU(0.2),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 36,
+          "text": "            nn.Linear(hidden_dim, 1),",
+          "label": "gan.py: nn.Linear(hidden_dim, 1),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 37,
+          "text": "        )",
+          "label": "gan.py: )"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 38,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 39,
+          "text": "    def forward(self, images: torch.Tensor) -> torch.Tensor:",
+          "label": "gan.py: def forward(self, images: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 40,
+          "text": "        return self.network(images).squeeze(-1)",
+          "label": "gan.py: return self.network(images).squeeze(-1)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 41,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 42,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 43,
+          "text": "def discriminator_step(generator, discriminator, real, noise, optimizer) -> float:",
+          "label": "gan.py: def discriminator_step(generator, discriminator, real, noise, optimizer) -> float:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 44,
+          "text": "    optimizer.zero_grad(set_to_none=True)",
+          "label": "gan.py: optimizer.zero_grad(set_to_none=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 45,
+          "text": "    fake = generator(noise)",
+          "label": "gan.py: fake = generator(noise)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 46,
+          "text": "    real_logits = discriminator(real)",
+          "label": "gan.py: real_logits = discriminator(real)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 47,
+          "text": "    fake_logits = discriminator(fake)",
+          "label": "gan.py: fake_logits = discriminator(fake)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 48,
+          "text": "    real_loss = F.binary_cross_entropy_with_logits(real_logits, torch.ones_like(real_logits))",
+          "label": "gan.py: real_loss = F.binary_cross_entropy_with_logits(real_logits, torch.ones_like(real_logi"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 49,
+          "text": "    fake_loss = F.binary_cross_entropy_with_logits(fake_logits, torch.zeros_like(fake_logits))",
+          "label": "gan.py: fake_loss = F.binary_cross_entropy_with_logits(fake_logits, torch.zeros_like(fake_log"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 50,
+          "text": "    loss = (real_loss + fake_loss) / 2",
+          "label": "gan.py: loss = (real_loss + fake_loss) / 2"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 51,
+          "text": "    loss.backward()",
+          "label": "gan.py: loss.backward()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 52,
+          "text": "    optimizer.step()",
+          "label": "gan.py: optimizer.step()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 53,
+          "text": "    return float(loss.detach())",
+          "label": "gan.py: return float(loss.detach())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 54,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 55,
+          "text": "",
+          "label": "gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 56,
+          "text": "def generator_step(generator, discriminator, noise, optimizer) -> float:",
+          "label": "gan.py: def generator_step(generator, discriminator, noise, optimizer) -> float:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 57,
+          "text": "    optimizer.zero_grad(set_to_none=True)",
+          "label": "gan.py: optimizer.zero_grad(set_to_none=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 58,
+          "text": "    discriminator.zero_grad(set_to_none=True)",
+          "label": "gan.py: discriminator.zero_grad(set_to_none=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 59,
+          "text": "    original_flags = [parameter.requires_grad for parameter in discriminator.parameters()]",
+          "label": "gan.py: original_flags = [parameter.requires_grad for parameter in discriminator.parameters()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 60,
+          "text": "    discriminator.requires_grad_(False)",
+          "label": "gan.py: discriminator.requires_grad_(False)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 61,
+          "text": "    try:",
+          "label": "gan.py: try:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 62,
+          "text": "        fake_logits = discriminator(generator(noise))",
+          "label": "gan.py: fake_logits = discriminator(generator(noise))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 63,
+          "text": "        loss = F.binary_cross_entropy_with_logits(fake_logits, torch.ones_like(fake_logits))",
+          "label": "gan.py: loss = F.binary_cross_entropy_with_logits(fake_logits, torch.ones_like(fake_logits))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 64,
+          "text": "        loss.backward()",
+          "label": "gan.py: loss.backward()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 65,
+          "text": "        optimizer.step()",
+          "label": "gan.py: optimizer.step()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 66,
+          "text": "    finally:",
+          "label": "gan.py: finally:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 67,
+          "text": "        for parameter, flag in zip(discriminator.parameters(), original_flags):",
+          "label": "gan.py: for parameter, flag in zip(discriminator.parameters(), original_flags):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 68,
+          "text": "            parameter.requires_grad_(flag)",
+          "label": "gan.py: parameter.requires_grad_(flag)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/gan.py",
+          "at": 69,
+          "text": "    return float(loss.detach())",
+          "label": "gan.py: return float(loss.detach())"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import torch; from generative_ai_studio.gan import Generator,Discriminator; g=Generator(); d=Discriminator(); x=g(torch.randn(8,16)); print(x.shape,d(x).shape)\"",
+          "label": "Inspect the generator output and discriminator logits before wiring the training loop",
+          "output": "torch.Size([8, 64]) torch.Size([8])"
+        },
+        {
+          "kind": "create",
+          "file": "tests/test_gan.py",
+          "language": "python",
+          "command": "Editor: New File → tests/test_gan.py",
+          "label": "Write contract tests for output shape and alternating gradient ownership"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 0,
+          "text": "import math",
+          "label": "test_gan.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 1,
+          "text": "import unittest",
+          "label": "test_gan.py: import unittest"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 2,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 3,
+          "text": "try:",
+          "label": "test_gan.py: try:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 4,
+          "text": "    import torch",
+          "label": "test_gan.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 5,
+          "text": "except ImportError:",
+          "label": "test_gan.py: except ImportError:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 6,
+          "text": "    torch = None",
+          "label": "test_gan.py: torch = None"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 7,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 8,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 9,
+          "text": "@unittest.skipIf(torch is None, \"Install the models extra to run GAN tests\")",
+          "label": "test_gan.py: @unittest.skipIf(torch is None, \"Install the models extra to run GAN tests\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 10,
+          "text": "class GANTests(unittest.TestCase):",
+          "label": "test_gan.py: class GANTests(unittest.TestCase):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 11,
+          "text": "    def test_model_shapes_and_range(self):",
+          "label": "test_gan.py: def test_model_shapes_and_range(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 12,
+          "text": "        from generative_ai_studio.gan import Discriminator, Generator",
+          "label": "test_gan.py: from generative_ai_studio.gan import Discriminator, Generator"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 13,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 14,
+          "text": "        torch.manual_seed(42)",
+          "label": "test_gan.py: torch.manual_seed(42)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 15,
+          "text": "        generator = Generator(noise_dim=16)",
+          "label": "test_gan.py: generator = Generator(noise_dim=16)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 16,
+          "text": "        discriminator = Discriminator()",
+          "label": "test_gan.py: discriminator = Discriminator()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 17,
+          "text": "        fake = generator(torch.randn(8, 16))",
+          "label": "test_gan.py: fake = generator(torch.randn(8, 16))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 18,
+          "text": "        self.assertEqual(tuple(fake.shape), (8, 64))",
+          "label": "test_gan.py: self.assertEqual(tuple(fake.shape), (8, 64))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 19,
+          "text": "        self.assertTrue(bool(((fake >= 0) & (fake <= 1)).all()))",
+          "label": "test_gan.py: self.assertTrue(bool(((fake >= 0) & (fake <= 1)).all()))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 20,
+          "text": "        self.assertEqual(tuple(discriminator(fake).shape), (8,))",
+          "label": "test_gan.py: self.assertEqual(tuple(discriminator(fake).shape), (8,))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 21,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 22,
+          "text": "    def test_discriminator_step_isolates_generator(self):",
+          "label": "test_gan.py: def test_discriminator_step_isolates_generator(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 23,
+          "text": "        from generative_ai_studio.gan import Discriminator, Generator, discriminator_step",
+          "label": "test_gan.py: from generative_ai_studio.gan import Discriminator, Generator, discriminator_step"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 24,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 25,
+          "text": "        torch.manual_seed(42)",
+          "label": "test_gan.py: torch.manual_seed(42)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 26,
+          "text": "        generator, discriminator = Generator(), Discriminator()",
+          "label": "test_gan.py: generator, discriminator = Generator(), Discriminator()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 27,
+          "text": "        optimizer = torch.optim.Adam(discriminator.parameters(), lr=0.001)",
+          "label": "test_gan.py: optimizer = torch.optim.Adam(discriminator.parameters(), lr=0.001)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 28,
+          "text": "        before = [parameter.detach().clone() for parameter in generator.parameters()]",
+          "label": "test_gan.py: before = [parameter.detach().clone() for parameter in generator.parameters()]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 29,
+          "text": "        loss = discriminator_step(generator, discriminator, torch.rand(8, 64),",
+          "label": "test_gan.py: loss = discriminator_step(generator, discriminator, torch.rand(8, 64),"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 30,
+          "text": "                                  torch.randn(8, 16), optimizer)",
+          "label": "test_gan.py: torch.randn(8, 16), optimizer)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 31,
+          "text": "        self.assertTrue(math.isfinite(loss))",
+          "label": "test_gan.py: self.assertTrue(math.isfinite(loss))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 32,
+          "text": "        self.assertTrue(all(parameter.grad is None for parameter in generator.parameters()))",
+          "label": "test_gan.py: self.assertTrue(all(parameter.grad is None for parameter in generator.parameters()))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 33,
+          "text": "        self.assertTrue(all(torch.equal(parameter, old)",
+          "label": "test_gan.py: self.assertTrue(all(torch.equal(parameter, old)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 34,
+          "text": "                            for parameter, old in zip(generator.parameters(), before)))",
+          "label": "test_gan.py: for parameter, old in zip(generator.parameters(), before)))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 35,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 36,
+          "text": "    def test_generator_step_isolates_discriminator(self):",
+          "label": "test_gan.py: def test_generator_step_isolates_discriminator(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 37,
+          "text": "        from generative_ai_studio.gan import Discriminator, Generator, generator_step",
+          "label": "test_gan.py: from generative_ai_studio.gan import Discriminator, Generator, generator_step"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 38,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 39,
+          "text": "        torch.manual_seed(42)",
+          "label": "test_gan.py: torch.manual_seed(42)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 40,
+          "text": "        generator, discriminator = Generator(), Discriminator()",
+          "label": "test_gan.py: generator, discriminator = Generator(), Discriminator()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 41,
+          "text": "        optimizer = torch.optim.Adam(generator.parameters(), lr=0.001)",
+          "label": "test_gan.py: optimizer = torch.optim.Adam(generator.parameters(), lr=0.001)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 42,
+          "text": "        before = [parameter.detach().clone() for parameter in discriminator.parameters()]",
+          "label": "test_gan.py: before = [parameter.detach().clone() for parameter in discriminator.parameters()]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 43,
+          "text": "        loss = generator_step(generator, discriminator, torch.randn(8, 16), optimizer)",
+          "label": "test_gan.py: loss = generator_step(generator, discriminator, torch.randn(8, 16), optimizer)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 44,
+          "text": "        self.assertTrue(math.isfinite(loss))",
+          "label": "test_gan.py: self.assertTrue(math.isfinite(loss))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 45,
+          "text": "        self.assertTrue(all(parameter.grad is None for parameter in discriminator.parameters()))",
+          "label": "test_gan.py: self.assertTrue(all(parameter.grad is None for parameter in discriminator.parameters("
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 46,
+          "text": "        self.assertTrue(all(parameter.requires_grad for parameter in discriminator.parameters()))",
+          "label": "test_gan.py: self.assertTrue(all(parameter.requires_grad for parameter in discriminator.parameters"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 47,
+          "text": "        self.assertTrue(all(torch.equal(parameter, old)",
+          "label": "test_gan.py: self.assertTrue(all(torch.equal(parameter, old)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 48,
+          "text": "                            for parameter, old in zip(discriminator.parameters(), before)))",
+          "label": "test_gan.py: for parameter, old in zip(discriminator.parameters(), before)))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 49,
+          "text": "        self.assertTrue(any(parameter.grad is not None for parameter in generator.parameters()))",
+          "label": "test_gan.py: self.assertTrue(any(parameter.grad is not None for parameter in generator.parameters("
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_gan.py -v",
+          "label": "Detect a gradient leak during the discriminator update",
+          "output": "test_discriminator_step_isolates_generator ... FAIL\ntest_generator_step_isolates_discriminator ... ok\ntest_model_shapes_and_range ... ok\nAssertionError: False is not true (generator gradients were populated)\nRan 3 tests\nFAILED (failures=1) (illustrative)"
+        },
+        {
+          "kind": "strike",
+          "file": "generative_ai_studio/gan.py",
+          "at": 45,
+          "label": "Review: Detach fake samples during discriminator training so its backward pass cannot reach the generator"
+        },
+        {
+          "kind": "remove",
+          "file": "generative_ai_studio/gan.py",
+          "at": 45,
+          "label": "Remove obsolete source line"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/gan.py",
+          "at": 45,
+          "text": "    fake = generator(noise).detach()",
+          "label": "Detach fake samples during discriminator training so its backward pass cannot reach the generator"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_gan.py -v",
+          "label": "Re-run gradient isolation tests after the correction",
+          "output": "test_discriminator_step_isolates_generator ... ok\ntest_generator_step_isolates_discriminator ... ok\ntest_model_shapes_and_range ... ok\nRan 3 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/train_gan.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/train_gan.py",
+          "label": "Add alternating training, validation diagnostics and separately named artifacts"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 0,
+          "text": "\"\"\"Train an unconditional GAN on the Phase 2 image data.\"\"\"",
+          "label": "train_gan.py: \"\"\"Train an unconditional GAN on the Phase 2 image data.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 1,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 2,
+          "text": "import json",
+          "label": "train_gan.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "train_gan.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 4,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 5,
+          "text": "import torch",
+          "label": "train_gan.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 6,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 7,
+          "text": "from .datasets import write_jsonl",
+          "label": "train_gan.py: from .datasets import write_jsonl"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 8,
+          "text": "from .gan import Discriminator, Generator, discriminator_step, generator_step",
+          "label": "train_gan.py: from .gan import Discriminator, Generator, discriminator_step, generator_step"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 9,
+          "text": "from .image_data import IMAGE_SIZE, make_loaders",
+          "label": "train_gan.py: from .image_data import IMAGE_SIZE, make_loaders"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 10,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 11,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 12,
+          "text": "def evaluate_scores(generator, discriminator, loader, noise_dim, seed) -> dict:",
+          "label": "train_gan.py: def evaluate_scores(generator, discriminator, loader, noise_dim, seed) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 13,
+          "text": "    \"\"\"Report discriminator scores; these are diagnostics, not quality metrics.\"\"\"",
+          "label": "train_gan.py: \"\"\"Report discriminator scores; these are diagnostics, not quality metrics.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 14,
+          "text": "    generator.eval()",
+          "label": "train_gan.py: generator.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 15,
+          "text": "    discriminator.eval()",
+          "label": "train_gan.py: discriminator.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 16,
+          "text": "    random = torch.Generator().manual_seed(seed)",
+          "label": "train_gan.py: random = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 17,
+          "text": "    real_total = fake_total = 0.0",
+          "label": "train_gan.py: real_total = fake_total = 0.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 18,
+          "text": "    count = 0",
+          "label": "train_gan.py: count = 0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 19,
+          "text": "    with torch.no_grad():",
+          "label": "train_gan.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 20,
+          "text": "        for (images,) in loader:",
+          "label": "train_gan.py: for (images,) in loader:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 21,
+          "text": "            noise = torch.randn(images.shape[0], noise_dim, generator=random)",
+          "label": "train_gan.py: noise = torch.randn(images.shape[0], noise_dim, generator=random)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 22,
+          "text": "            real_total += float(torch.sigmoid(discriminator(images)).sum())",
+          "label": "train_gan.py: real_total += float(torch.sigmoid(discriminator(images)).sum())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 23,
+          "text": "            fake_total += float(torch.sigmoid(discriminator(generator(noise))).sum())",
+          "label": "train_gan.py: fake_total += float(torch.sigmoid(discriminator(generator(noise))).sum())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 24,
+          "text": "            count += images.shape[0]",
+          "label": "train_gan.py: count += images.shape[0]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 25,
+          "text": "    return {\"real_mean_score\": real_total / count, \"fake_mean_score\": fake_total / count}",
+          "label": "train_gan.py: return {\"real_mean_score\": real_total / count, \"fake_mean_score\": fake_total / count}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 26,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 27,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 28,
+          "text": "def train_gan(data_dir: Path, output: Path, epochs: int = 30,",
+          "label": "train_gan.py: def train_gan(data_dir: Path, output: Path, epochs: int = 30,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 29,
+          "text": "              batch_size: int = 8, noise_dim: int = 16, seed: int = 42) -> dict:",
+          "label": "train_gan.py: batch_size: int = 8, noise_dim: int = 16, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 30,
+          "text": "    if epochs < 1 or noise_dim < 1:",
+          "label": "train_gan.py: if epochs < 1 or noise_dim < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 31,
+          "text": "        raise ValueError(\"Epochs and noise dimension must be positive.\")",
+          "label": "train_gan.py: raise ValueError(\"Epochs and noise dimension must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 32,
+          "text": "    torch.manual_seed(seed)",
+          "label": "train_gan.py: torch.manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 33,
+          "text": "    train_loader, validation_loader = make_loaders(data_dir, batch_size, seed)",
+          "label": "train_gan.py: train_loader, validation_loader = make_loaders(data_dir, batch_size, seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 34,
+          "text": "    generator = Generator(noise_dim=noise_dim)",
+          "label": "train_gan.py: generator = Generator(noise_dim=noise_dim)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 35,
+          "text": "    discriminator = Discriminator()",
+          "label": "train_gan.py: discriminator = Discriminator()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 36,
+          "text": "    g_optimizer = torch.optim.Adam(generator.parameters(), lr=0.0002, betas=(0.5, 0.999))",
+          "label": "train_gan.py: g_optimizer = torch.optim.Adam(generator.parameters(), lr=0.0002, betas=(0.5, 0.999))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 37,
+          "text": "    d_optimizer = torch.optim.Adam(discriminator.parameters(), lr=0.0002, betas=(0.5, 0.999))",
+          "label": "train_gan.py: d_optimizer = torch.optim.Adam(discriminator.parameters(), lr=0.0002, betas=(0.5, 0.9"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 38,
+          "text": "    history = []",
+          "label": "train_gan.py: history = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 39,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 40,
+          "text": "    for epoch in range(1, epochs + 1):",
+          "label": "train_gan.py: for epoch in range(1, epochs + 1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 41,
+          "text": "        generator.train()",
+          "label": "train_gan.py: generator.train()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 42,
+          "text": "        discriminator.train()",
+          "label": "train_gan.py: discriminator.train()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 43,
+          "text": "        g_total = d_total = 0.0",
+          "label": "train_gan.py: g_total = d_total = 0.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 44,
+          "text": "        count = 0",
+          "label": "train_gan.py: count = 0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 45,
+          "text": "        for (real,) in train_loader:",
+          "label": "train_gan.py: for (real,) in train_loader:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 46,
+          "text": "            size = real.shape[0]",
+          "label": "train_gan.py: size = real.shape[0]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 47,
+          "text": "            discriminator_loss = discriminator_step(",
+          "label": "train_gan.py: discriminator_loss = discriminator_step("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 48,
+          "text": "                generator, discriminator, real, torch.randn(size, noise_dim), d_optimizer)",
+          "label": "train_gan.py: generator, discriminator, real, torch.randn(size, noise_dim), d_optimizer)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 49,
+          "text": "            generator_loss = generator_step(",
+          "label": "train_gan.py: generator_loss = generator_step("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 50,
+          "text": "                generator, discriminator, torch.randn(size, noise_dim), g_optimizer)",
+          "label": "train_gan.py: generator, discriminator, torch.randn(size, noise_dim), g_optimizer)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 51,
+          "text": "            d_total += discriminator_loss * size",
+          "label": "train_gan.py: d_total += discriminator_loss * size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 52,
+          "text": "            g_total += generator_loss * size",
+          "label": "train_gan.py: g_total += generator_loss * size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 53,
+          "text": "            count += size",
+          "label": "train_gan.py: count += size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 54,
+          "text": "        history.append({",
+          "label": "train_gan.py: history.append({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 55,
+          "text": "            \"epoch\": epoch,",
+          "label": "train_gan.py: \"epoch\": epoch,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 56,
+          "text": "            \"discriminator_loss\": d_total / count,",
+          "label": "train_gan.py: \"discriminator_loss\": d_total / count,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 57,
+          "text": "            \"generator_loss\": g_total / count,",
+          "label": "train_gan.py: \"generator_loss\": g_total / count,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 58,
+          "text": "            \"validation_scores\": evaluate_scores(",
+          "label": "train_gan.py: \"validation_scores\": evaluate_scores("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 59,
+          "text": "                generator, discriminator, validation_loader, noise_dim, seed + 1),",
+          "label": "train_gan.py: generator, discriminator, validation_loader, noise_dim, seed + 1),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 60,
+          "text": "        })",
+          "label": "train_gan.py: })"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 61,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 62,
+          "text": "    output.mkdir(parents=True, exist_ok=True)",
+          "label": "train_gan.py: output.mkdir(parents=True, exist_ok=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 63,
+          "text": "    torch.save({",
+          "label": "train_gan.py: torch.save({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 64,
+          "text": "        \"generator_state\": generator.state_dict(),",
+          "label": "train_gan.py: \"generator_state\": generator.state_dict(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 65,
+          "text": "        \"discriminator_state\": discriminator.state_dict(),",
+          "label": "train_gan.py: \"discriminator_state\": discriminator.state_dict(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 66,
+          "text": "        \"noise_dim\": noise_dim,",
+          "label": "train_gan.py: \"noise_dim\": noise_dim,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 67,
+          "text": "        \"hidden_dim\": 64,",
+          "label": "train_gan.py: \"hidden_dim\": 64,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 68,
+          "text": "        \"image_size\": IMAGE_SIZE,",
+          "label": "train_gan.py: \"image_size\": IMAGE_SIZE,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 69,
+          "text": "        \"seed\": seed,",
+          "label": "train_gan.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 70,
+          "text": "    }, output / \"gan.pt\")",
+          "label": "train_gan.py: }, output / \"gan.pt\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 71,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 72,
+          "text": "    generator.eval()",
+          "label": "train_gan.py: generator.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 73,
+          "text": "    with torch.no_grad():",
+          "label": "train_gan.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 74,
+          "text": "        random = torch.Generator().manual_seed(seed + 2)",
+          "label": "train_gan.py: random = torch.Generator().manual_seed(seed + 2)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 75,
+          "text": "        images = generator(torch.randn(8, noise_dim, generator=random))",
+          "label": "train_gan.py: images = generator(torch.randn(8, noise_dim, generator=random))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 76,
+          "text": "        pixels = images.mul(255).round().clamp(0, 255).to(torch.int64).tolist()",
+          "label": "train_gan.py: pixels = images.mul(255).round().clamp(0, 255).to(torch.int64).tolist()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 77,
+          "text": "    write_jsonl(output / \"samples.jsonl\", [",
+          "label": "train_gan.py: write_jsonl(output / \"samples.jsonl\", ["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 78,
+          "text": "        {\"id\": f\"gan-{index:02d}\", \"pixels\": row}",
+          "label": "train_gan.py: {\"id\": f\"gan-{index:02d}\", \"pixels\": row}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 79,
+          "text": "        for index, row in enumerate(pixels)",
+          "label": "train_gan.py: for index, row in enumerate(pixels)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 80,
+          "text": "    ])",
+          "label": "train_gan.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 81,
+          "text": "",
+          "label": "train_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 82,
+          "text": "    report = {",
+          "label": "train_gan.py: report = {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 83,
+          "text": "        \"seed\": seed,",
+          "label": "train_gan.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 84,
+          "text": "        \"epochs\": epochs,",
+          "label": "train_gan.py: \"epochs\": epochs,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 85,
+          "text": "        \"batch_size\": batch_size,",
+          "label": "train_gan.py: \"batch_size\": batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 86,
+          "text": "        \"noise_dim\": noise_dim,",
+          "label": "train_gan.py: \"noise_dim\": noise_dim,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 87,
+          "text": "        \"validation_note\": \"Discriminator confidence is diagnostic only, not image quality.\",",
+          "label": "train_gan.py: \"validation_note\": \"Discriminator confidence is diagnostic only, not image quality.\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 88,
+          "text": "        \"history\": history,",
+          "label": "train_gan.py: \"history\": history,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 89,
+          "text": "    }",
+          "label": "train_gan.py: }"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 90,
+          "text": "    (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"utf-8\")",
+          "label": "train_gan.py: (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"u"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_gan.py",
+          "at": 91,
+          "text": "    return report",
+          "label": "train_gan.py: return report"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from pathlib import Path; from generative_ai_studio.train_gan import train_gan; r=train_gan(Path('artifacts/datasets'),Path('artifacts/gan-smoke'),epochs=1); print(len(r['history']))\"",
+          "label": "Smoke-run one epoch before adding the public command",
+          "output": "1 (illustrative successful run)"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_gan.py",
+          "at": 0,
+          "text": "import json",
+          "label": "test_gan.py: import json"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_gan.py",
+          "at": 2,
+          "text": "import tempfile",
+          "label": "test_gan.py: import tempfile"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_gan.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "test_gan.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 53,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 54,
+          "text": "    def test_training_and_artifacts(self):",
+          "label": "test_gan.py: def test_training_and_artifacts(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 55,
+          "text": "        from generative_ai_studio.datasets import prepare_datasets",
+          "label": "test_gan.py: from generative_ai_studio.datasets import prepare_datasets"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 56,
+          "text": "        from generative_ai_studio.train_gan import train_gan",
+          "label": "test_gan.py: from generative_ai_studio.train_gan import train_gan"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 57,
+          "text": "",
+          "label": "test_gan.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 58,
+          "text": "        with tempfile.TemporaryDirectory() as directory:",
+          "label": "test_gan.py: with tempfile.TemporaryDirectory() as directory:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 59,
+          "text": "            root = Path(directory)",
+          "label": "test_gan.py: root = Path(directory)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 60,
+          "text": "            prepare_datasets(root / \"data\")",
+          "label": "test_gan.py: prepare_datasets(root / \"data\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 61,
+          "text": "            output = root / \"gan\"",
+          "label": "test_gan.py: output = root / \"gan\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 62,
+          "text": "            report = train_gan(root / \"data\", output, epochs=1, batch_size=8)",
+          "label": "test_gan.py: report = train_gan(root / \"data\", output, epochs=1, batch_size=8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 63,
+          "text": "            self.assertEqual(len(report[\"history\"]), 1)",
+          "label": "test_gan.py: self.assertEqual(len(report[\"history\"]), 1)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 64,
+          "text": "            entry = report[\"history\"][0]",
+          "label": "test_gan.py: entry = report[\"history\"][0]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 65,
+          "text": "            self.assertTrue(math.isfinite(entry[\"generator_loss\"]))",
+          "label": "test_gan.py: self.assertTrue(math.isfinite(entry[\"generator_loss\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 66,
+          "text": "            self.assertTrue(math.isfinite(entry[\"discriminator_loss\"]))",
+          "label": "test_gan.py: self.assertTrue(math.isfinite(entry[\"discriminator_loss\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 67,
+          "text": "            for score in entry[\"validation_scores\"].values():",
+          "label": "test_gan.py: for score in entry[\"validation_scores\"].values():"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 68,
+          "text": "                self.assertTrue(0 <= score <= 1)",
+          "label": "test_gan.py: self.assertTrue(0 <= score <= 1)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 69,
+          "text": "            self.assertTrue((output / \"gan.pt\").is_file())",
+          "label": "test_gan.py: self.assertTrue((output / \"gan.pt\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 70,
+          "text": "            self.assertTrue((output / \"metrics.json\").is_file())",
+          "label": "test_gan.py: self.assertTrue((output / \"metrics.json\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 71,
+          "text": "            samples = [json.loads(line) for line in",
+          "label": "test_gan.py: samples = [json.loads(line) for line in"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 72,
+          "text": "                       (output / \"samples.jsonl\").read_text().splitlines()]",
+          "label": "test_gan.py: (output / \"samples.jsonl\").read_text().splitlines()]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 73,
+          "text": "            self.assertEqual(len(samples), 8)",
+          "label": "test_gan.py: self.assertEqual(len(samples), 8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 74,
+          "text": "            for sample in samples:",
+          "label": "test_gan.py: for sample in samples:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 75,
+          "text": "                self.assertEqual(len(sample[\"pixels\"]), 64)",
+          "label": "test_gan.py: self.assertEqual(len(sample[\"pixels\"]), 64)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_gan.py",
+          "at": 76,
+          "text": "                self.assertTrue(all(0 <= pixel <= 255 for pixel in sample[\"pixels\"]))",
+          "label": "test_gan.py: self.assertTrue(all(0 <= pixel <= 255 for pixel in sample[\"pixels\"]))"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_gan.py -v",
+          "label": "Check both gradient isolation and the one-epoch checkpoint/sample output",
+          "output": "test_discriminator_step_isolates_generator ... ok\ntest_generator_step_isolates_discriminator ... ok\ntest_model_shapes_and_range ... ok\ntest_training_and_artifacts ... ok\nRan 4 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 27,
+          "text": "    gan = commands.add_parser(\"train-gan\", help=\"Train a learning GAN\")",
+          "label": "cli.py: gan = commands.add_parser(\"train-gan\", help=\"Train a learning GAN\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 28,
+          "text": "    gan.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))",
+          "label": "cli.py: gan.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 29,
+          "text": "    gan.add_argument(\"--output\", type=Path, default=Path(\"artifacts/gan\"))",
+          "label": "cli.py: gan.add_argument(\"--output\", type=Path, default=Path(\"artifacts/gan\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 30,
+          "text": "    gan.add_argument(\"--epochs\", type=int, default=30)",
+          "label": "cli.py: gan.add_argument(\"--epochs\", type=int, default=30)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 31,
+          "text": "    gan.add_argument(\"--batch-size\", type=int, default=8)",
+          "label": "cli.py: gan.add_argument(\"--batch-size\", type=int, default=8)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 32,
+          "text": "    gan.add_argument(\"--noise-dim\", type=int, default=16)",
+          "label": "cli.py: gan.add_argument(\"--noise-dim\", type=int, default=16)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 33,
+          "text": "    gan.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)",
+          "label": "cli.py: gan.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 50,
+          "text": "    if args.command == \"train-gan\":",
+          "label": "cli.py: if args.command == \"train-gan\":"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 51,
+          "text": "        from .train_gan import train_gan",
+          "label": "cli.py: from .train_gan import train_gan"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 52,
+          "text": "",
+          "label": "cli.py: Separate code blocks"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 53,
+          "text": "        report = train_gan(args.data, args.output, args.epochs,",
+          "label": "cli.py: report = train_gan(args.data, args.output, args.epochs,"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 54,
+          "text": "                           args.batch_size, args.noise_dim, args.seed)",
+          "label": "cli.py: args.batch_size, args.noise_dim, args.seed)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 55,
+          "text": "        for entry in report[\"history\"]:",
+          "label": "cli.py: for entry in report[\"history\"]:"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 56,
+          "text": "            print(f\"Epoch {entry['epoch']:02d}: D={entry['discriminator_loss']:.4f} \"",
+          "label": "cli.py: print(f\"Epoch {entry['epoch']:02d}: D={entry['discriminator_loss']:.4f} \""
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 57,
+          "text": "                  f\"G={entry['generator_loss']:.4f}\")",
+          "label": "cli.py: f\"G={entry['generator_loss']:.4f}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 58,
+          "text": "        print(f\"Saved GAN checkpoint and samples to {args.output}\")",
+          "label": "cli.py: print(f\"Saved GAN checkpoint and samples to {args.output}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 59,
+          "text": "        return 0",
+          "label": "cli.py: return 0"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio --help",
+          "label": "Verify old commands and the new GAN command coexist",
+          "output": "usage: generative-ai-studio [-h] [--version] {prepare-data,train-vae,train-gan} ..."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-gan --help",
+          "label": "Review training flags before launching the full run",
+          "output": "usage: generative-ai-studio train-gan [-h] [--data DATA] [--output OUTPUT] [--epochs EPOCHS] [--batch-size BATCH_SIZE] [--noise-dim NOISE_DIM] [--seed SEED]"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-gan --epochs 30 --batch-size 8 --noise-dim 16 --seed 42",
+          "label": "Train both networks on the existing image data and keep VAE artifacts untouched",
+          "output": "Epoch 01: D=<measured loss> G=<measured loss>\n...\nEpoch 30: D=<measured loss> G=<measured loss>\nSaved GAN checkpoint and samples to artifacts/gan (illustrative; actual losses depend on runtime)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/gan | Select-Object Name",
+          "label": "Inspect the new output folder",
+          "output": "gan.pt\nmetrics.json\nsamples.jsonl"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import json; from pathlib import Path; m=json.loads(Path('artifacts/gan/metrics.json').read_text()); print(len(m['history']),m['noise_dim'])\"",
+          "label": "Confirm all epochs were recorded and the noise dimension is reproducible",
+          "output": "30 16"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/vae | Select-Object Name",
+          "label": "Confirm the earlier VAE experiment files were not overwritten",
+          "output": "metrics.json\nreconstructions.jsonl\nsamples.jsonl\nvae.pt"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore artifacts/gan/gan.pt",
+          "label": "Keep generated model binaries outside source control",
+          "output": "artifacts/gan/gan.pt"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 63,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 64,
+          "text": "## Phase 4 — Generative Adversarial Network (GAN)",
+          "label": "README.md: ## Phase 4 — Generative Adversarial Network (GAN)"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 65,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 66,
+          "text": "Resume the same environment with the Phase 2 dataset and Phase 3 PyTorch extra.",
+          "label": "README.md: Resume the same environment with the Phase 2 dataset and Phase 3 PyTorch extra."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 67,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 68,
+          "text": "```sh",
+          "label": "README.md: ```sh"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 69,
+          "text": "python -m generative_ai_studio train-gan --epochs 30 --batch-size 8 --noise-dim 16 --seed 42",
+          "label": "README.md: python -m generative_ai_studio train-gan --epochs 30 --batch-size 8 --noise-dim 16 --"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 70,
+          "text": "python -m unittest discover -s tests -v",
+          "label": "README.md: python -m unittest discover -s tests -v"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 71,
+          "text": "```",
+          "label": "README.md: ```"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 72,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 73,
+          "text": "An unconditional generator maps a random 16-dimensional vector onto 64 normalized pixels.",
+          "label": "README.md: An unconditional generator maps a random 16-dimensional vector onto 64 normalized pix"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 74,
+          "text": "A discriminator learns raw real/fake logits. Alternate the two optimizer updates:",
+          "label": "README.md: A discriminator learns raw real/fake logits. Alternate the two optimizer updates:"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 75,
+          "text": "detach generated samples for the discriminator update, then freeze discriminator",
+          "label": "README.md: detach generated samples for the discriminator update, then freeze discriminator"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 76,
+          "text": "parameters during the generator update while allowing gradients to reach the generator.",
+          "label": "README.md: parameters during the generator update while allowing gradients to reach the generato"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 77,
+          "text": "The discriminator's validation confidence is diagnostic, not a measure of image quality.",
+          "label": "README.md: The discriminator's validation confidence is diagnostic, not a measure of image quali"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 78,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 79,
+          "text": "GAN checkpoints, metrics and generated samples live under ignored `artifacts/gan/`.",
+          "label": "README.md: GAN checkpoints, metrics and generated samples live under ignored `artifacts/gan/`."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 80,
+          "text": "VAE artifacts remain under `artifacts/vae/`. This tiny dataset is only a learning fixture;",
+          "label": "README.md: VAE artifacts remain under `artifacts/vae/`. This tiny dataset is only a learning fix"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 81,
+          "text": "adversarial losses do not guarantee realistic or diverse samples.",
+          "label": "README.md: adversarial losses do not guarantee realistic or diverse samples."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -v",
+          "label": "Run the entire existing and new suite before committing",
+          "output": "Phase 1/2: 10 tests\nVAE: 3 tests\nGAN: 4 tests\nRan 17 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short",
+          "label": "Review the exact source changes",
+          "output": " M README.md\n M generative_ai_studio/cli.py\n?? generative_ai_studio/gan.py\n?? generative_ai_studio/train_gan.py\n?? tests/test_gan.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add README.md generative_ai_studio/cli.py generative_ai_studio/gan.py generative_ai_studio/train_gan.py tests/test_gan.py",
+          "label": "Stage only the GAN source, CLI integration, tests and docs"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --check",
+          "label": "Inspect staged whitespace before the commit"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --stat",
+          "label": "Review scope of the GAN commit",
+          "output": "5 source files changed (generated artifacts ignored)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add alternating GAN training and gradient isolation\"",
+          "label": "Commit Phase 4 on top of the existing VAE and dataset work",
+          "output": "[main <example-hash>] Add alternating GAN training and gradient isolation"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Finish with a clean working tree, ready for autoregressive text generation",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log -4 --oneline",
+          "label": "Review the four consecutive development milestones",
+          "output": "<example-hash> Add alternating GAN training and gradient isolation\n<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
+        }
+      ]
     }
   ]
 };
