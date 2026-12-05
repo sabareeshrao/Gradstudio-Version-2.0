@@ -22,6 +22,14 @@ def main(argv: list[str] | None = None) -> int:
     prepare.add_argument("--seed", type=int, default=DEFAULT_SEED)
     audit = commands.add_parser("audit-data", help="Inspect dataset quality and privacy")
     audit.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
+    bench = commands.add_parser("benchmark", help="Measure offline inference performance")
+    bench.add_argument("--provider", choices=("mock", "local"), default="mock")
+    bench.add_argument("--artifact-dir", type=Path, default=Path("artifacts/transformer"))
+    bench.add_argument("--repeats", type=int, default=3)
+    bench.add_argument("--max-tokens", type=int, default=32)
+    bench.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    evaluate = commands.add_parser("evaluate", help="Inspect saved samples and review requirements")
+    evaluate.add_argument("--artifact-root", type=Path, default=Path("artifacts"))
     vae = commands.add_parser("train-vae", help="Train a learning VAE")
     vae.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
     vae.add_argument("--output", type=Path, default=Path("artifacts/vae"))
@@ -85,6 +93,33 @@ def main(argv: list[str] | None = None) -> int:
         report = audit_datasets(args.data)
         print(json.dumps(report, indent=2))
         return 0 if report["passed"] else 2
+    if args.command == "benchmark":
+        import json
+
+        from .evaluation import benchmark
+        from .llm import LLMError, MockProvider
+
+        try:
+            if args.provider == "local":
+                from .local_provider import LocalTransformerProvider
+
+                provider = LocalTransformerProvider(args.artifact_dir, args.seed)
+            else:
+                provider = MockProvider()
+            report = benchmark(provider, args.repeats, args.max_tokens)
+        except (ValueError, LLMError) as exc:
+            print(f"Benchmark error: {exc}", file=sys.stderr)
+            return 2
+        print(json.dumps(report, indent=2))
+        return 0 if not report["provider_errors"] and report["warmup"]["succeeded"] else 2
+    if args.command == "evaluate":
+        import json
+
+        from .evaluation import evaluate_artifacts
+
+        report = evaluate_artifacts(args.artifact_root)
+        print(json.dumps(report, indent=2))
+        return 0 if all(row["status"] == "evaluated" for row in report["models"].values()) else 2
     if args.command == "train-vae":
         from .train_vae import train_vae
 

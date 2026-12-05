@@ -260,3 +260,45 @@ The audit does not claim anonymization, regulatory compliance or zero retention.
 Regression fixtures describe the intended failure and success paths using
 synthetic records and fake clients. No live hosted requests are necessary.
 
+
+## Phase 11 — Computational performance, ethics and output evaluation
+
+Run the offline fixture benchmark or the trained local Transformer:
+
+```sh
+python -m generative_ai_studio benchmark --provider mock --repeats 3
+python -m generative_ai_studio benchmark --provider local --repeats 3 --max-tokens 32
+python -m generative_ai_studio evaluate --artifact-root artifacts
+```
+
+The benchmark measures successful generation latency after one warmup and
+excludes checkpoint loading. It reports p50/p95 milliseconds, failure counts,
+completion status and tokens per second only when token usage is available.
+Compare runs on the same machine with the same checkpoint, prompts, token
+budget and seed. A mock measures fixture overhead only. The local model is a
+tiny continuation model, not a general reasoning assistant. No hosted calls
+are made by the benchmark command.
+
+The read-only evaluator summarizes saved VAE/GAN pixel vectors and bigram/
+Transformer continuations. Checkpoint file sizes describe disk footprint,
+not peak RAM or accelerator memory. Exact duplicates, flat images and
+lexical repetition are diagnostic signals, not image quality or truth scores.
+Missing or invalid sample files are reported as unavailable; exit 2 means
+the evaluation was incomplete. Reports do not contain raw generated text.
+
+### Human review before deployment
+
+- Review synthetic prompt/output pairs for factual accuracy and misleading claims.
+- Inspect varied, appropriately consented evaluation cases for stereotypes and
+  unequal treatment. Paired cases alone cannot establish demographic fairness.
+- Check generated images for implausibility, harmful content and originality.
+- Inspect privacy flags locally; absence of a flag is not proof of privacy.
+- Disclose model identity, data limitations and uncertainty to users.
+- Do not use the educational results for consequential decisions without
+  domain-specific independent evaluation.
+
+These are review requirements, not certified results. The automated metrics
+do not establish ethical suitability, representativeness or production readiness.
+Regression fixtures are supplied for the final testing phase; replay commands
+and terminal outputs are illustrative rather than executed measurements.
+

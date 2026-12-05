@@ -1,7 +1,7 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–10 implemented. The remaining two phases are planned.
+**Current status:** Phases 1–11 implemented. The remaining phase is planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
@@ -14,6 +14,8 @@
 - [Phase 9 — Generative AI Application Interfaces](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=9)
 
 - [Phase 10 — Data Quality, Bias and Privacy](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=10)
+
+- [Phase 11 — Computational Performance, Ethics and Output Evaluation](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=11)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -29,6 +31,7 @@ The default project link opens the latest implemented phase at its first action.
 | LLM-powered AI agent | 2090–2529 (440 actions) | D02 10:50–D02 18:09 |
 | Generative AI application interfaces | 2530–3113 (584 actions) | D02 18:10–D03 03:53 |
 | Data quality, bias and privacy | 3114–3533 (420 actions) | D03 03:54–D03 10:53 |
+| Computational performance, ethics and output evaluation | 3534–3906 (373 actions) | D03 10:54–D03 17:06 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -121,6 +124,15 @@ Add a read-only dataset audit with schema validation, duplicate-content detectio
 python -m generative_ai_studio audit-data --data artifacts/datasets
 ```
 
+## Phase 11
+
+Add a bounded offline inference benchmark (p50/p95 latency, reported-token throughput and failures), aggregate sample diagnostics for VAE, GAN, bigram and Transformer, and explicit human-review requirements. The replay corrects a one-based percentile index, preserves the strike history, and does not claim actual benchmark or test execution. No hosted inference calls are made.
+
+```sh
+python -m generative_ai_studio benchmark --provider mock --repeats 3
+python -m generative_ai_studio evaluate --artifact-root artifacts
+```
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
@@ -133,7 +145,7 @@ python -m generative_ai_studio audit-data --data artifacts/datasets
 8. LLM-powered AI agent — implemented
 9. Generative AI application interfaces — implemented
 10. Data quality, bias and privacy — implemented
-11. Computational performance, ethics and output evaluation — planned
+11. Computational performance, ethics and output evaluation — implemented
 12. Integrated dashboard and final testing — planned
 
-Future phases must append to this continuous timeline and start from the previous phase's final snapshot; do not pad actions to a preset count or reinitialize the workspace.
+The final phase must append to this continuous timeline and start from the previous phase's final snapshot; do not pad actions to a preset count or reinitialize the workspace.
