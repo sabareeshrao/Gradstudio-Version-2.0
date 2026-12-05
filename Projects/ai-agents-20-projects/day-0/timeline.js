@@ -58,6 +58,32 @@ export const project = {
         92,
         "Verify reproducibility and hand off to Git"
       ]
+    ],
+    "3": [
+      [
+        96,
+        "Install and verify source-control tools"
+      ],
+      [
+        101,
+        "Initialize the existing readiness lab and protect local files"
+      ],
+      [
+        113,
+        "Stage and commit the tested foundation"
+      ],
+      [
+        119,
+        "Write a run guide on a feature branch"
+      ],
+      [
+        139,
+        "Practice a remote and rebuild a clean clone"
+      ],
+      [
+        150,
+        "Prepare GitHub authentication and publication"
+      ]
     ]
   },
   "stages": [
@@ -804,6 +830,399 @@ export const project = {
           "command": "Get-ChildItem -Force -Name",
           "label": "Review the lab before Phase 3",
           "output": "(Illustrative: .gitignore, .python-version, .venv, main.py, pyproject.toml, tests, uv.lock and generated caches)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Git & GitHub",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "Get-Command git, gh -ErrorAction SilentlyContinue",
+          "label": "Locate Git and GitHub CLI",
+          "output": "(Illustrative: git.exe and gh.exe found, or a missing command is omitted.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id Git.Git",
+          "label": "Install Git only if the command is missing",
+          "output": "(Illustrative, conditional: install succeeds; restart terminal if needed.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git --version",
+          "label": "Confirm Git is usable",
+          "output": "git version 2.56.1 (observed in authoring environment)"
+        },
+        {
+          "kind": "terminal",
+          "command": "winget install --exact --id GitHub.cli",
+          "label": "Install GitHub CLI if missing",
+          "output": "(Illustrative, conditional: install succeeds.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "gh --version",
+          "label": "Verify the GitHub CLI executable",
+          "output": "(Illustrative: gh version information.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Location; Get-ChildItem -Force -Name",
+          "label": "Confirm the current Python readiness directory",
+          "output": "(Illustrative: the python-readiness folder and its Phase 2 files.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git rev-parse --show-toplevel",
+          "label": "Check whether the folder is already inside a repository",
+          "output": "fatal: not a git repository (expected for the disposable lab before initialization)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git init -b main",
+          "label": "Initialize the lab repository with main",
+          "output": "Initialized empty Git repository in python-readiness/.git/ (illustrative path)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git config --local user.name \"Your Name\"",
+          "label": "Set the repository-local commit author",
+          "output": "(Illustrative: no output; replace Your Name.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git config --local user.email \"YOUR_VERIFIED_NOREPLY_EMAIL\"",
+          "label": "Set the repository-local author email",
+          "output": "(Illustrative: no output; replace with your GitHub no-reply email or appropriate verified email.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git config --local --get user.name; git config --local --get user.email",
+          "label": "Check the author configuration",
+          "output": "(Illustrative: your configured name and email.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Inspect the untracked files",
+          "output": "?? .gitignore\n?? .python-version\n?? main.py\n?? pyproject.toml\n?? tests/test_main.py\n?? uv.lock"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 4,
+          "text": ".env.*",
+          "label": "Write .gitignore: .env.*"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/.gitignore",
+          "at": 5,
+          "text": "!.env.example",
+          "label": "Write .gitignore: !.env.example"
+        },
+        {
+          "kind": "terminal",
+          "command": "if (-not (Test-Path .env.local)) { Set-Content -Path .env.local -Value 'DEMO_PLACEHOLDER=not-a-secret' }",
+          "label": "Create an inert local override to test the rule",
+          "output": "(Illustrative: a local ignored file containing only a fake value; not included in the replay source.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore -v .venv/ .env .env.local",
+          "label": "Verify ignore rules before staging",
+          "output": " .gitignore:1:.venv/    .venv/\n.gitignore:4:.env    .env\n.gitignore:5:.env.*    .env.local (illustrative paths)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --untracked-files=all",
+          "label": "Recheck exactly what Git can see",
+          "output": "?? .gitignore\n?? .python-version\n?? main.py\n?? pyproject.toml\n?? tests/test_main.py\n?? uv.lock"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- .gitignore .python-version pyproject.toml uv.lock main.py tests/test_main.py",
+          "label": "Stage the six intended files",
+          "output": "(Illustrative: no output.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --name-only",
+          "label": "Review the names of staged files",
+          "output": ".gitignore\n.python-version\nmain.py\npyproject.toml\ntests/test_main.py\nuv.lock"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --stat",
+          "label": "Review the size of the proposed commit",
+          "output": "6 files changed (illustrative summary)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached",
+          "label": "Inspect the actual staged content",
+          "output": "(Illustrative: unified diff for the six intended files; no secrets.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Set up reproducible Python readiness lab\"",
+          "label": "Record the initial baseline commit",
+          "output": "[main (root-commit) 4f3cc60] Set up reproducible Python readiness lab\n6 files changed (authoring lab; your hash differs)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short; git log -1 --oneline",
+          "label": "Verify the commit and clean working tree",
+          "output": "4f3cc60 Set up reproducible Python readiness lab (authoring lab)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git switch -c docs/run-guide",
+          "label": "Create and enter the documentation branch",
+          "output": "Switched to a new branch 'docs/run-guide'"
+        },
+        {
+          "kind": "create",
+          "file": "python-readiness/README.md",
+          "command": "if (-not (Test-Path .\\README.md)) { New-Item -ItemType File -Path .\\README.md }",
+          "label": "Create README.md in the lab",
+          "output": "(Illustrative: empty README.md created.)",
+          "language": "markdown"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 0,
+          "text": "# Python readiness lab",
+          "label": "Write README.md: # Python readiness lab"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 1,
+          "text": "This disposable lab verifies the Python 3.12 runtime and virtual environment before agent development.",
+          "label": "Write README.md: This disposable lab verifies the Python 3.12 runtime and virtual environment before agent development."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 2,
+          "text": "## Run locally",
+          "label": "Write README.md: ## Run locally"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 3,
+          "text": "1. Install uv from https://docs.astral.sh/uv/getting-started/installation/.",
+          "label": "Write README.md: 1. Install uv from https://docs.astral.sh/uv/getting-started/installation/."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 4,
+          "text": "2. Run `uv python install 3.12`.",
+          "label": "Write README.md: 2. Run `uv python install 3.12`."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 5,
+          "text": "3. Run `uv sync --locked` from this directory.",
+          "label": "Write README.md: 3. Run `uv sync --locked` from this directory."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 6,
+          "text": "4. Run `uv run --locked python main.py`.",
+          "label": "Write README.md: 4. Run `uv run --locked python main.py`."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 7,
+          "text": "5. Run `uv run --locked python -m pytest -q`.",
+          "label": "Write README.md: 5. Run `uv run --locked python -m pytest -q`."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 8,
+          "text": "## Expected behavior",
+          "label": "Write README.md: ## Expected behavior"
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 9,
+          "text": "A ready environment prints Python 3.12, an isolated environment and Ready: True; the test suite checks four decisions.",
+          "label": "Write README.md: A ready environment prints Python 3.12, an isolated environment and Ready: True; the test suite checks four decisions."
+        },
+        {
+          "kind": "add",
+          "file": "python-readiness/README.md",
+          "at": 10,
+          "text": "Keep .venv and real environment files local. Review staged files before publishing.",
+          "label": "Write README.md: Keep .venv and real environment files local. Review staged files before publishing."
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short",
+          "label": "Review the new documentation file",
+          "output": "?? README.md"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- README.md; git diff --cached --stat",
+          "label": "Stage and review the documentation change",
+          "output": "README.md | 11 +++++++++++\n1 file changed, 11 insertions (+)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Document reproducible readiness checks\"",
+          "label": "Commit the guide on the documentation branch",
+          "output": "[docs/run-guide 3c74a1d] Document reproducible readiness checks (authoring lab)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git switch main",
+          "label": "Return to the main branch",
+          "output": "Switched to branch 'main'"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff main...docs/run-guide --stat",
+          "label": "Inspect the branch change before integration",
+          "output": "README.md | 11 +++++++++++\n1 file changed, 11 insertions (+)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git merge --no-ff docs/run-guide -m \"Merge readiness run guide\"",
+          "label": "Merge the reviewed branch into main",
+          "output": "Merge made by the 'ort' strategy.\nREADME.md | 11 +++++++++++"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log --oneline --graph --all -3",
+          "label": "Inspect the three-commit history",
+          "output": "*   00193e5 Merge readiness run guide\n|\\  \n| * 3c74a1d Document reproducible readiness checks\n|/  \n* 4f3cc60 Set up reproducible Python readiness lab"
+        },
+        {
+          "kind": "terminal",
+          "command": "git init --bare --initial-branch=main ../readiness-remote.git",
+          "label": "Create a disposable local remote",
+          "output": "Initialized empty Git repository in readiness-remote.git/"
+        },
+        {
+          "kind": "terminal",
+          "command": "git remote add origin ../readiness-remote.git",
+          "label": "Associate the lab with the local remote",
+          "output": "(Illustrative: no output.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git remote -v",
+          "label": "Verify the remote destination",
+          "output": "origin  ../readiness-remote.git (fetch)\norigin  ../readiness-remote.git (push)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git push -u origin main",
+          "label": "Push the integrated main branch locally",
+          "output": "To ../readiness-remote.git\n * [new branch] main -> main\nbranch 'main' set up to track 'origin/main'."
+        },
+        {
+          "kind": "terminal",
+          "command": "git fetch origin; git status -sb",
+          "label": "Fetch and inspect upstream tracking",
+          "output": "## main...origin/main"
+        },
+        {
+          "kind": "terminal",
+          "command": "git ls-remote --heads origin",
+          "label": "Confirm the branch exists at the destination",
+          "output": "00193e5…    refs/heads/main (illustrative abbreviated hash)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ..; git clone .\\readiness-remote.git readiness-clone",
+          "label": "Clone into a new sibling directory",
+          "output": "Cloning into 'readiness-clone'...\ndone."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location .\\readiness-clone; git ls-files",
+          "label": "Inspect the committed files in the clone",
+          "output": ".gitignore\n.python-version\nREADME.md\nmain.py\npyproject.toml\ntests/test_main.py\nuv.lock"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv sync --locked",
+          "label": "Recreate the dependency environment in the clone",
+          "output": "(Observed in authoring clone: locked synchronization succeeded.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python main.py",
+          "label": "Run the checker inside the clean clone",
+          "output": "Python 3.12\nVirtual environment: True\nReady: True\n(observed in authoring clone)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Repeat the four tests in the clean clone",
+          "output": ".... [100%]\n4 passed (observed in authoring clone)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ..\\python-readiness; git status -sb",
+          "label": "Return to the original lab and inspect status",
+          "output": "## main...origin/main"
+        },
+        {
+          "kind": "terminal",
+          "command": "gh auth status --hostname github.com",
+          "label": "Inspect GitHub authentication status",
+          "output": "(Illustrative: signed in, or no authenticated account.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "gh auth login --hostname github.com --git-protocol https --web",
+          "label": "Authenticate in a browser only if needed",
+          "output": "(Illustrative, optional learner action: complete browser authorization yourself; no account accessed by the replay.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "gh auth setup-git; gh auth status --hostname github.com",
+          "label": "Configure Git credential integration and recheck",
+          "output": "(Illustrative, optional after successful login; confirm the intended account.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log -p --all; git ls-files",
+          "label": "Review complete committed history and paths before publishing",
+          "output": "(Illustrative: three commits and seven expected files.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "gh repo create python-readiness --private --source . --remote github --push",
+          "label": "Optional: publish the verified lab privately",
+          "output": "(Illustrative, conditional: creates a new private GitHub repository and pushes main; not executed during authoring.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git remote -v; gh repo view OWNER/python-readiness --web",
+          "label": "Optional: inspect the remote and repository in GitHub",
+          "output": "(Illustrative: local origin and GitHub remote only if the preceding publication succeeded; website opens for the selected repository.)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status -sb",
+          "label": "Close the source-control milestone",
+          "output": "(Observed locally: clean main tracking origin/main; optional GitHub publishing not performed.)"
         }
       ]
     }
