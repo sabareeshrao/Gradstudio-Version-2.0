@@ -1,12 +1,13 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–4 implemented. The remaining eight phases are planned.
+**Current status:** Phases 1–5 implemented. The remaining seven phases are planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
 - [Phase 3 — Variational Autoencoder](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=3)
 - [Phase 4 — Generative Adversarial Network](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=4)
+- [Phase 5 — Autoregressive Text Generation](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=5)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -16,6 +17,7 @@ The default project link opens the latest implemented phase at its first action.
 | Dataset preparation | 150–387 (238 actions) | D01 02:30–D01 06:27 |
 | Variational Autoencoder | 388–703 (316 actions) | D01 06:28–D01 11:43 |
 | Generative Adversarial Network | 704–1010 (307 actions) | D01 11:44–D01 16:50 |
+| Autoregressive text generation | 1011–1348 (338 actions) | D01 16:51–D01 22:28 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -55,13 +57,21 @@ Resume the same Python environment and reuse the existing normalized image tenso
 python -m generative_ai_studio train-gan --epochs 30 --noise-dim 16 --seed 42
 ```
 
+## Phase 5
+
+Use the existing Phase 2 text split. Fit a train-only vocabulary with boundary and unknown tokens, catch the next-token alignment error, implement a learned bigram model, train with token-level cross-entropy, and generate continuations through seeded iterative sampling. Save weights, vocabulary, NLL/perplexity metrics and samples separately from VAE/GAN artifacts. The tiny corpus and one-token context are educational limitations. The tokenizer will be reused by the Transformer phase.
+
+```sh
+python -m generative_ai_studio train-text --epochs 80 --seed 42
+```
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
 2. Dataset preparation — implemented
 3. Variational Autoencoder (VAE) — implemented
 4. Generative Adversarial Network (GAN) — implemented
-5. Autoregressive text generation — planned
+5. Autoregressive text generation — implemented
 6. Transformer architecture — planned
 7. LLM integration — planned
 8. LLM-powered AI agent — planned

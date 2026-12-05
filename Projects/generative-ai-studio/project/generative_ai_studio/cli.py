@@ -32,6 +32,12 @@ def main(argv: list[str] | None = None) -> int:
     gan.add_argument("--batch-size", type=int, default=8)
     gan.add_argument("--noise-dim", type=int, default=16)
     gan.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    text = commands.add_parser("train-text", help="Train an autoregressive bigram model")
+    text.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
+    text.add_argument("--output", type=Path, default=Path("artifacts/text"))
+    text.add_argument("--epochs", type=int, default=80)
+    text.add_argument("--batch-size", type=int, default=16)
+    text.add_argument("--seed", type=int, default=DEFAULT_SEED)
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
@@ -57,6 +63,15 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Epoch {entry['epoch']:02d}: D={entry['discriminator_loss']:.4f} "
                   f"G={entry['generator_loss']:.4f}")
         print(f"Saved GAN checkpoint and samples to {args.output}")
+        return 0
+    if args.command == "train-text":
+        from .train_text import train_text
+
+        report = train_text(args.data, args.output, args.epochs, args.batch_size, args.seed)
+        for entry in report["history"]:
+            print(f"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} "
+                  f"validation_ppl={entry['validation']['perplexity']:.2f}")
+        print(f"Saved bigram model, vocabulary and samples to {args.output}")
         return 0
     print("Generative AI Studio ready.")
     return 0

@@ -80,3 +80,22 @@ The discriminator's validation confidence is diagnostic, not a measure of image 
 GAN checkpoints, metrics and generated samples live under ignored `artifacts/gan/`.
 VAE artifacts remain under `artifacts/vae/`. This tiny dataset is only a learning fixture;
 adversarial losses do not guarantee realistic or diverse samples.
+
+## Phase 5 — Autoregressive text generation
+
+Continue using the existing PyTorch extra and Phase 2 text splits.
+
+```sh
+python -m generative_ai_studio train-text --epochs 80 --batch-size 16 --seed 42
+python -m unittest discover -s tests -v
+```
+
+Build a training-only word-level vocabulary with reserved boundary and unknown tokens.
+For each sentence, use input IDs except the last and corresponding targets shifted one
+position forward. Train a learned bigram model with next-token cross-entropy, report
+held-out token-level negative log-likelihood and perplexity, and generate one token
+at a time with seeded temperature sampling, stopping at EOS or the token cap.
+
+Ignored artifacts under `artifacts/text/`: weights, vocabulary, metrics and generated
+samples. The model has only one-token context and the tiny corpus cannot support
+general-purpose text generation. The tokenizer is reusable for the Transformer phase.

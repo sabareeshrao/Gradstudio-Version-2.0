@@ -6980,6 +6980,2350 @@ export const project = {
           "output": "<example-hash> Add alternating GAN training and gradient isolation\n<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "Autoregressive text generation",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "git log -1 --oneline",
+          "label": "Resume from the Phase 4 GAN commit",
+          "output": "<example-hash> Add alternating GAN training and gradient isolation"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Confirm the existing project is clean",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/datasets | Select-Object Name",
+          "label": "Locate the prepared training and validation text files",
+          "output": "images_train.jsonl\nimages_validation.jsonl\nmanifest.json\ntext_train.jsonl\ntext_validation.jsonl"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content artifacts/datasets/text_train.jsonl -TotalCount 2",
+          "label": "Inspect the previously prepared text record schema",
+          "output": "{\"id\":\"text-XX\",\"text\":\"<training sentence>\"}\n{\"id\":\"text-YY\",\"text\":\"<training sentence>\"} (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import json; from pathlib import Path; m=json.loads(Path('artifacts/datasets/manifest.json').read_text()); print(m['counts']['text_train'],m['counts']['text_validation'])\"",
+          "label": "Confirm the train/validation split remains fixed",
+          "output": "9 3"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/text_data.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/text_data.py",
+          "label": "Implement a reusable word-level tokenizer, training-only vocabulary and next-token pairs"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 0,
+          "text": "\"\"\"Tokenize the Phase 2 text records without fitting on validation data.\"\"\"",
+          "label": "text_data.py: \"\"\"Tokenize the Phase 2 text records without fitting on validation data.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 1,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 2,
+          "text": "import json",
+          "label": "text_data.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 3,
+          "text": "import re",
+          "label": "text_data.py: import re"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 4,
+          "text": "from pathlib import Path",
+          "label": "text_data.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 5,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 6,
+          "text": "import torch",
+          "label": "text_data.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 7,
+          "text": "from torch.utils.data import DataLoader, TensorDataset",
+          "label": "text_data.py: from torch.utils.data import DataLoader, TensorDataset"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 8,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 9,
+          "text": "SPECIAL_TOKENS = (\"<pad>\", \"<bos>\", \"<eos>\", \"<unk>\")",
+          "label": "text_data.py: SPECIAL_TOKENS = (\"<pad>\", \"<bos>\", \"<eos>\", \"<unk>\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 10,
+          "text": "PAD, BOS, EOS, UNK = range(len(SPECIAL_TOKENS))",
+          "label": "text_data.py: PAD, BOS, EOS, UNK = range(len(SPECIAL_TOKENS))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 11,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 12,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 13,
+          "text": "def tokenize(text: str) -> list[str]:",
+          "label": "text_data.py: def tokenize(text: str) -> list[str]:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 14,
+          "text": "    return re.findall(r\"\\w+|[^\\w\\s]\", text.lower())",
+          "label": "text_data.py: return re.findall(r\"\\w+|[^\\w\\s]\", text.lower())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 15,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 16,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 17,
+          "text": "def read_texts(path: Path) -> list[str]:",
+          "label": "text_data.py: def read_texts(path: Path) -> list[str]:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 18,
+          "text": "    texts = []",
+          "label": "text_data.py: texts = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 19,
+          "text": "    with path.open(encoding=\"utf-8\") as stream:",
+          "label": "text_data.py: with path.open(encoding=\"utf-8\") as stream:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 20,
+          "text": "        for number, line in enumerate(stream, start=1):",
+          "label": "text_data.py: for number, line in enumerate(stream, start=1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 21,
+          "text": "            if not line.strip():",
+          "label": "text_data.py: if not line.strip():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 22,
+          "text": "                continue",
+          "label": "text_data.py: continue"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 23,
+          "text": "            text = json.loads(line).get(\"text\")",
+          "label": "text_data.py: text = json.loads(line).get(\"text\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 24,
+          "text": "            if not isinstance(text, str) or not text.strip():",
+          "label": "text_data.py: if not isinstance(text, str) or not text.strip():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 25,
+          "text": "                raise ValueError(f\"{path.name}:{number}: expected nonempty text\")",
+          "label": "text_data.py: raise ValueError(f\"{path.name}:{number}: expected nonempty text\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 26,
+          "text": "            texts.append(text)",
+          "label": "text_data.py: texts.append(text)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 27,
+          "text": "    if not texts:",
+          "label": "text_data.py: if not texts:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 28,
+          "text": "        raise ValueError(f\"No text records in {path}\")",
+          "label": "text_data.py: raise ValueError(f\"No text records in {path}\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 29,
+          "text": "    return texts",
+          "label": "text_data.py: return texts"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 30,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 31,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 32,
+          "text": "class Vocabulary:",
+          "label": "text_data.py: class Vocabulary:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 33,
+          "text": "    def __init__(self, tokens: list[str]):",
+          "label": "text_data.py: def __init__(self, tokens: list[str]):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 34,
+          "text": "        if tuple(tokens[:len(SPECIAL_TOKENS)]) != SPECIAL_TOKENS:",
+          "label": "text_data.py: if tuple(tokens[:len(SPECIAL_TOKENS)]) != SPECIAL_TOKENS:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 35,
+          "text": "            raise ValueError(\"Vocabulary must begin with the reserved tokens.\")",
+          "label": "text_data.py: raise ValueError(\"Vocabulary must begin with the reserved tokens.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 36,
+          "text": "        if len(tokens) != len(set(tokens)):",
+          "label": "text_data.py: if len(tokens) != len(set(tokens)):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 37,
+          "text": "            raise ValueError(\"Vocabulary tokens must be unique.\")",
+          "label": "text_data.py: raise ValueError(\"Vocabulary tokens must be unique.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 38,
+          "text": "        self.tokens = list(tokens)",
+          "label": "text_data.py: self.tokens = list(tokens)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 39,
+          "text": "        self.index = {token: i for i, token in enumerate(self.tokens)}",
+          "label": "text_data.py: self.index = {token: i for i, token in enumerate(self.tokens)}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 40,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 41,
+          "text": "    @classmethod",
+          "label": "text_data.py: @classmethod"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 42,
+          "text": "    def fit(cls, texts: list[str]) -> \"Vocabulary\":",
+          "label": "text_data.py: def fit(cls, texts: list[str]) -> \"Vocabulary\":"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 43,
+          "text": "        words = sorted({token for text in texts for token in tokenize(text)})",
+          "label": "text_data.py: words = sorted({token for text in texts for token in tokenize(text)})"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 44,
+          "text": "        return cls(list(SPECIAL_TOKENS) + words)",
+          "label": "text_data.py: return cls(list(SPECIAL_TOKENS) + words)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 45,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 46,
+          "text": "    def __len__(self) -> int:",
+          "label": "text_data.py: def __len__(self) -> int:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 47,
+          "text": "        return len(self.tokens)",
+          "label": "text_data.py: return len(self.tokens)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 48,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 49,
+          "text": "    def encode(self, text: str, boundaries: bool = True) -> list[int]:",
+          "label": "text_data.py: def encode(self, text: str, boundaries: bool = True) -> list[int]:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 50,
+          "text": "        ids = [self.index.get(token, UNK) for token in tokenize(text)]",
+          "label": "text_data.py: ids = [self.index.get(token, UNK) for token in tokenize(text)]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 51,
+          "text": "        return [BOS, *ids, EOS] if boundaries else ids",
+          "label": "text_data.py: return [BOS, *ids, EOS] if boundaries else ids"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 52,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 53,
+          "text": "    def decode(self, ids: list[int]) -> str:",
+          "label": "text_data.py: def decode(self, ids: list[int]) -> str:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 54,
+          "text": "        return \" \".join(self.tokens[i] for i in ids if i not in (PAD, BOS, EOS))",
+          "label": "text_data.py: return \" \".join(self.tokens[i] for i in ids if i not in (PAD, BOS, EOS))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 55,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 56,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 57,
+          "text": "def make_pairs(texts: list[str], vocabulary: Vocabulary) -> TensorDataset:",
+          "label": "text_data.py: def make_pairs(texts: list[str], vocabulary: Vocabulary) -> TensorDataset:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 58,
+          "text": "    inputs, targets = [], []",
+          "label": "text_data.py: inputs, targets = [], []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 59,
+          "text": "    for text in texts:",
+          "label": "text_data.py: for text in texts:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 60,
+          "text": "        ids = vocabulary.encode(text)",
+          "label": "text_data.py: ids = vocabulary.encode(text)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 61,
+          "text": "        inputs.extend(ids[:-1])",
+          "label": "text_data.py: inputs.extend(ids[:-1])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 62,
+          "text": "        targets.extend(ids[:-1])",
+          "label": "text_data.py: targets.extend(ids[:-1])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 63,
+          "text": "    return TensorDataset(torch.tensor(inputs, dtype=torch.long),",
+          "label": "text_data.py: return TensorDataset(torch.tensor(inputs, dtype=torch.long),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 64,
+          "text": "                         torch.tensor(targets, dtype=torch.long))",
+          "label": "text_data.py: torch.tensor(targets, dtype=torch.long))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 65,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 66,
+          "text": "",
+          "label": "text_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 67,
+          "text": "def make_text_loaders(data_dir: Path, batch_size: int, seed: int):",
+          "label": "text_data.py: def make_text_loaders(data_dir: Path, batch_size: int, seed: int):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 68,
+          "text": "    if batch_size < 1:",
+          "label": "text_data.py: if batch_size < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 69,
+          "text": "        raise ValueError(\"Batch size must be positive.\")",
+          "label": "text_data.py: raise ValueError(\"Batch size must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 70,
+          "text": "    train = read_texts(data_dir / \"text_train.jsonl\")",
+          "label": "text_data.py: train = read_texts(data_dir / \"text_train.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 71,
+          "text": "    validation = read_texts(data_dir / \"text_validation.jsonl\")",
+          "label": "text_data.py: validation = read_texts(data_dir / \"text_validation.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 72,
+          "text": "    vocabulary = Vocabulary.fit(train)",
+          "label": "text_data.py: vocabulary = Vocabulary.fit(train)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 73,
+          "text": "    generator = torch.Generator().manual_seed(seed)",
+          "label": "text_data.py: generator = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 74,
+          "text": "    train_loader = DataLoader(make_pairs(train, vocabulary), batch_size=batch_size,",
+          "label": "text_data.py: train_loader = DataLoader(make_pairs(train, vocabulary), batch_size=batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 75,
+          "text": "                              shuffle=True, generator=generator)",
+          "label": "text_data.py: shuffle=True, generator=generator)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 76,
+          "text": "    validation_loader = DataLoader(make_pairs(validation, vocabulary), batch_size=batch_size)",
+          "label": "text_data.py: validation_loader = DataLoader(make_pairs(validation, vocabulary), batch_size=batch_s"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 77,
+          "text": "    return vocabulary, train_loader, validation_loader",
+          "label": "text_data.py: return vocabulary, train_loader, validation_loader"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from generative_ai_studio.text_data import Vocabulary,make_pairs; v=Vocabulary.fit(['a model learns']); x,y=make_pairs(['a model learns'],v).tensors; print(x.tolist()); print(y.tolist())\"",
+          "label": "Inspect a minimal next-token example before adding a model",
+          "output": "[1, 4, 6, 5]\n[1, 4, 6, 5] (incorrect: input and target are identical)"
+        },
+        {
+          "kind": "create",
+          "file": "tests/test_autoregressive.py",
+          "language": "python",
+          "command": "Editor: New File → tests/test_autoregressive.py",
+          "label": "Create regression tests for vocabulary boundaries and causal target alignment"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 0,
+          "text": "import unittest",
+          "label": "test_autoregressive.py: import unittest"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 1,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 2,
+          "text": "try:",
+          "label": "test_autoregressive.py: try:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 3,
+          "text": "    import torch",
+          "label": "test_autoregressive.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 4,
+          "text": "except ImportError:",
+          "label": "test_autoregressive.py: except ImportError:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 5,
+          "text": "    torch = None",
+          "label": "test_autoregressive.py: torch = None"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 6,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 7,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 8,
+          "text": "@unittest.skipIf(torch is None, \"Install the models extra to run text model tests\")",
+          "label": "test_autoregressive.py: @unittest.skipIf(torch is None, \"Install the models extra to run text model tests\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 9,
+          "text": "class AutoregressiveTests(unittest.TestCase):",
+          "label": "test_autoregressive.py: class AutoregressiveTests(unittest.TestCase):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 10,
+          "text": "    def test_vocabulary_boundaries_and_unknown(self):",
+          "label": "test_autoregressive.py: def test_vocabulary_boundaries_and_unknown(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 11,
+          "text": "        from generative_ai_studio.text_data import BOS, EOS, UNK, Vocabulary",
+          "label": "test_autoregressive.py: from generative_ai_studio.text_data import BOS, EOS, UNK, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 12,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 13,
+          "text": "        vocabulary = Vocabulary.fit([\"A model learns.\"])",
+          "label": "test_autoregressive.py: vocabulary = Vocabulary.fit([\"A model learns.\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 14,
+          "text": "        ids = vocabulary.encode(\"a unseen\")",
+          "label": "test_autoregressive.py: ids = vocabulary.encode(\"a unseen\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 15,
+          "text": "        self.assertEqual(ids[0], BOS)",
+          "label": "test_autoregressive.py: self.assertEqual(ids[0], BOS)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 16,
+          "text": "        self.assertEqual(ids[-1], EOS)",
+          "label": "test_autoregressive.py: self.assertEqual(ids[-1], EOS)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 17,
+          "text": "        self.assertEqual(ids[2], UNK)",
+          "label": "test_autoregressive.py: self.assertEqual(ids[2], UNK)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 18,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 19,
+          "text": "    def test_targets_are_shifted_one_token(self):",
+          "label": "test_autoregressive.py: def test_targets_are_shifted_one_token(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 20,
+          "text": "        from generative_ai_studio.text_data import Vocabulary, make_pairs",
+          "label": "test_autoregressive.py: from generative_ai_studio.text_data import Vocabulary, make_pairs"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 21,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 22,
+          "text": "        vocabulary = Vocabulary.fit([\"a model learns\"])",
+          "label": "test_autoregressive.py: vocabulary = Vocabulary.fit([\"a model learns\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 23,
+          "text": "        ids = vocabulary.encode(\"a model learns\")",
+          "label": "test_autoregressive.py: ids = vocabulary.encode(\"a model learns\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 24,
+          "text": "        inputs, targets = make_pairs([\"a model learns\"], vocabulary).tensors",
+          "label": "test_autoregressive.py: inputs, targets = make_pairs([\"a model learns\"], vocabulary).tensors"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 25,
+          "text": "        self.assertEqual(inputs.tolist(), ids[:-1])",
+          "label": "test_autoregressive.py: self.assertEqual(inputs.tolist(), ids[:-1])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 26,
+          "text": "        self.assertEqual(targets.tolist(), ids[1:])",
+          "label": "test_autoregressive.py: self.assertEqual(targets.tolist(), ids[1:])"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_autoregressive.py -v",
+          "label": "Reproduce the target-alignment bug before training",
+          "output": "test_targets_are_shifted_one_token ... FAIL\ntest_vocabulary_boundaries_and_unknown ... ok\nAssertionError: targets must be shifted by one token.\nRan 2 tests\nFAILED (failures=1) (illustrative)"
+        },
+        {
+          "kind": "strike",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 62,
+          "label": "Review: Shift the target one position forward so each input predicts the next token, not itself"
+        },
+        {
+          "kind": "remove",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 62,
+          "label": "Remove obsolete source line"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/text_data.py",
+          "at": 62,
+          "text": "        targets.extend(ids[1:])",
+          "label": "Shift the target one position forward so each input predicts the next token, not itself"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_autoregressive.py -v",
+          "label": "Verify the corrected causal target pairs",
+          "output": "test_targets_are_shifted_one_token ... ok\ntest_vocabulary_boundaries_and_unknown ... ok\nRan 2 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/autoregressive.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/autoregressive.py",
+          "label": "Implement the learned bigram next-token model and iterative sampling"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 0,
+          "text": "\"\"\"A learned bigram language model and autoregressive sampler.\"\"\"",
+          "label": "autoregressive.py: \"\"\"A learned bigram language model and autoregressive sampler.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 1,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 2,
+          "text": "import torch",
+          "label": "autoregressive.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 3,
+          "text": "from torch import nn",
+          "label": "autoregressive.py: from torch import nn"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 4,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 5,
+          "text": "from .text_data import BOS, EOS, PAD, Vocabulary",
+          "label": "autoregressive.py: from .text_data import BOS, EOS, PAD, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 6,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 7,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 8,
+          "text": "class BigramLM(nn.Module):",
+          "label": "autoregressive.py: class BigramLM(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 9,
+          "text": "    def __init__(self, vocab_size: int):",
+          "label": "autoregressive.py: def __init__(self, vocab_size: int):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 10,
+          "text": "        super().__init__()",
+          "label": "autoregressive.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 11,
+          "text": "        self.logits = nn.Embedding(vocab_size, vocab_size)",
+          "label": "autoregressive.py: self.logits = nn.Embedding(vocab_size, vocab_size)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 12,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 13,
+          "text": "    def forward(self, token_ids: torch.Tensor) -> torch.Tensor:",
+          "label": "autoregressive.py: def forward(self, token_ids: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 14,
+          "text": "        return self.logits(token_ids)",
+          "label": "autoregressive.py: return self.logits(token_ids)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 15,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 16,
+          "text": "",
+          "label": "autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 17,
+          "text": "@torch.no_grad()",
+          "label": "autoregressive.py: @torch.no_grad()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 18,
+          "text": "def generate(model: BigramLM, vocabulary: Vocabulary, prompt: str = \"\",",
+          "label": "autoregressive.py: def generate(model: BigramLM, vocabulary: Vocabulary, prompt: str = \"\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 19,
+          "text": "             max_new_tokens: int = 24, temperature: float = 1.0, seed: int = 42) -> dict:",
+          "label": "autoregressive.py: max_new_tokens: int = 24, temperature: float = 1.0, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 20,
+          "text": "    if max_new_tokens < 1:",
+          "label": "autoregressive.py: if max_new_tokens < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 21,
+          "text": "        raise ValueError(\"Maximum new tokens must be positive.\")",
+          "label": "autoregressive.py: raise ValueError(\"Maximum new tokens must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 22,
+          "text": "    if not 0 < temperature < float(\"inf\"):",
+          "label": "autoregressive.py: if not 0 < temperature < float(\"inf\"):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 23,
+          "text": "        raise ValueError(\"Temperature must be positive and finite.\")",
+          "label": "autoregressive.py: raise ValueError(\"Temperature must be positive and finite.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 24,
+          "text": "    model.eval()",
+          "label": "autoregressive.py: model.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 25,
+          "text": "    tokens = [BOS, *vocabulary.encode(prompt, boundaries=False)]",
+          "label": "autoregressive.py: tokens = [BOS, *vocabulary.encode(prompt, boundaries=False)]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 26,
+          "text": "    random = torch.Generator().manual_seed(seed)",
+          "label": "autoregressive.py: random = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 27,
+          "text": "    generated = []",
+          "label": "autoregressive.py: generated = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 28,
+          "text": "    stopped = False",
+          "label": "autoregressive.py: stopped = False"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 29,
+          "text": "    for _ in range(max_new_tokens):",
+          "label": "autoregressive.py: for _ in range(max_new_tokens):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 30,
+          "text": "        current = torch.tensor([tokens[-1]], dtype=torch.long)",
+          "label": "autoregressive.py: current = torch.tensor([tokens[-1]], dtype=torch.long)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 31,
+          "text": "        scores = model(current).squeeze(0) / temperature",
+          "label": "autoregressive.py: scores = model(current).squeeze(0) / temperature"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 32,
+          "text": "        scores[PAD] = scores[BOS] = float(\"-inf\")",
+          "label": "autoregressive.py: scores[PAD] = scores[BOS] = float(\"-inf\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 33,
+          "text": "        probabilities = torch.softmax(scores, dim=-1)",
+          "label": "autoregressive.py: probabilities = torch.softmax(scores, dim=-1)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 34,
+          "text": "        next_id = int(torch.multinomial(probabilities, 1, generator=random).item())",
+          "label": "autoregressive.py: next_id = int(torch.multinomial(probabilities, 1, generator=random).item())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 35,
+          "text": "        if next_id == EOS:",
+          "label": "autoregressive.py: if next_id == EOS:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 36,
+          "text": "            stopped = True",
+          "label": "autoregressive.py: stopped = True"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 37,
+          "text": "            break",
+          "label": "autoregressive.py: break"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 38,
+          "text": "        generated.append(next_id)",
+          "label": "autoregressive.py: generated.append(next_id)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 39,
+          "text": "        tokens.append(next_id)",
+          "label": "autoregressive.py: tokens.append(next_id)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 40,
+          "text": "    return {",
+          "label": "autoregressive.py: return {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 41,
+          "text": "        \"prompt\": prompt,",
+          "label": "autoregressive.py: \"prompt\": prompt,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 42,
+          "text": "        \"continuation\": vocabulary.decode(generated),",
+          "label": "autoregressive.py: \"continuation\": vocabulary.decode(generated),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 43,
+          "text": "        \"generated_ids\": generated,",
+          "label": "autoregressive.py: \"generated_ids\": generated,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 44,
+          "text": "        \"stopped_on_eos\": stopped,",
+          "label": "autoregressive.py: \"stopped_on_eos\": stopped,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/autoregressive.py",
+          "at": 45,
+          "text": "    }",
+          "label": "autoregressive.py: }"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import torch; from generative_ai_studio.autoregressive import BigramLM; print(BigramLM(20)(torch.tensor([1,4,6])).shape)\"",
+          "label": "Check that each input token produces one vector of vocabulary logits",
+          "output": "torch.Size([3, 20])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 27,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 28,
+          "text": "    def test_logits_and_cross_entropy(self):",
+          "label": "test_autoregressive.py: def test_logits_and_cross_entropy(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 29,
+          "text": "        from generative_ai_studio.autoregressive import BigramLM",
+          "label": "test_autoregressive.py: from generative_ai_studio.autoregressive import BigramLM"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 30,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 31,
+          "text": "        model = BigramLM(12)",
+          "label": "test_autoregressive.py: model = BigramLM(12)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 32,
+          "text": "        logits = model(torch.tensor([1, 4, 5]))",
+          "label": "test_autoregressive.py: logits = model(torch.tensor([1, 4, 5]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 33,
+          "text": "        self.assertEqual(tuple(logits.shape), (3, 12))",
+          "label": "test_autoregressive.py: self.assertEqual(tuple(logits.shape), (3, 12))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 34,
+          "text": "        loss = torch.nn.functional.cross_entropy(logits, torch.tensor([4, 5, 2]))",
+          "label": "test_autoregressive.py: loss = torch.nn.functional.cross_entropy(logits, torch.tensor([4, 5, 2]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 35,
+          "text": "        loss.backward()",
+          "label": "test_autoregressive.py: loss.backward()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 36,
+          "text": "        self.assertTrue(torch.isfinite(loss))",
+          "label": "test_autoregressive.py: self.assertTrue(torch.isfinite(loss))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 37,
+          "text": "        self.assertIsNotNone(model.logits.weight.grad)",
+          "label": "test_autoregressive.py: self.assertIsNotNone(model.logits.weight.grad)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 38,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 39,
+          "text": "    def test_generation_stops_on_eos(self):",
+          "label": "test_autoregressive.py: def test_generation_stops_on_eos(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 40,
+          "text": "        from generative_ai_studio.autoregressive import BigramLM, generate",
+          "label": "test_autoregressive.py: from generative_ai_studio.autoregressive import BigramLM, generate"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 41,
+          "text": "        from generative_ai_studio.text_data import EOS, Vocabulary",
+          "label": "test_autoregressive.py: from generative_ai_studio.text_data import EOS, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 42,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 43,
+          "text": "        vocabulary = Vocabulary.fit([\"a model\"])",
+          "label": "test_autoregressive.py: vocabulary = Vocabulary.fit([\"a model\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 44,
+          "text": "        model = BigramLM(len(vocabulary))",
+          "label": "test_autoregressive.py: model = BigramLM(len(vocabulary))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 45,
+          "text": "        with torch.no_grad():",
+          "label": "test_autoregressive.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 46,
+          "text": "            model.logits.weight.fill_(-100.0)",
+          "label": "test_autoregressive.py: model.logits.weight.fill_(-100.0)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 47,
+          "text": "            model.logits.weight[:, EOS] = 100.0",
+          "label": "test_autoregressive.py: model.logits.weight[:, EOS] = 100.0"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 48,
+          "text": "        result = generate(model, vocabulary, \"a\", max_new_tokens=6)",
+          "label": "test_autoregressive.py: result = generate(model, vocabulary, \"a\", max_new_tokens=6)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 49,
+          "text": "        self.assertTrue(result[\"stopped_on_eos\"])",
+          "label": "test_autoregressive.py: self.assertTrue(result[\"stopped_on_eos\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 50,
+          "text": "        self.assertEqual(result[\"generated_ids\"], [])",
+          "label": "test_autoregressive.py: self.assertEqual(result[\"generated_ids\"], [])"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/train_text.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/train_text.py",
+          "label": "Implement next-token cross-entropy training and held-out evaluation"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 0,
+          "text": "\"\"\"Train the bigram model and retain reusable vocabulary and artifacts.\"\"\"",
+          "label": "train_text.py: \"\"\"Train the bigram model and retain reusable vocabulary and artifacts.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 1,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 2,
+          "text": "import json",
+          "label": "train_text.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 3,
+          "text": "import math",
+          "label": "train_text.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 4,
+          "text": "from pathlib import Path",
+          "label": "train_text.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 5,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 6,
+          "text": "import torch",
+          "label": "train_text.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 7,
+          "text": "from torch.nn import functional as F",
+          "label": "train_text.py: from torch.nn import functional as F"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 8,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 9,
+          "text": "from .autoregressive import BigramLM, generate",
+          "label": "train_text.py: from .autoregressive import BigramLM, generate"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 10,
+          "text": "from .datasets import write_jsonl",
+          "label": "train_text.py: from .datasets import write_jsonl"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 11,
+          "text": "from .text_data import make_text_loaders",
+          "label": "train_text.py: from .text_data import make_text_loaders"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 12,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 13,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 14,
+          "text": "def run_text_epoch(model, loader, optimizer=None) -> dict:",
+          "label": "train_text.py: def run_text_epoch(model, loader, optimizer=None) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 15,
+          "text": "    training = optimizer is not None",
+          "label": "train_text.py: training = optimizer is not None"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 16,
+          "text": "    model.train(training)",
+          "label": "train_text.py: model.train(training)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 17,
+          "text": "    loss_total = 0.0",
+          "label": "train_text.py: loss_total = 0.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 18,
+          "text": "    token_count = 0",
+          "label": "train_text.py: token_count = 0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 19,
+          "text": "    with torch.set_grad_enabled(training):",
+          "label": "train_text.py: with torch.set_grad_enabled(training):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 20,
+          "text": "        for inputs, targets in loader:",
+          "label": "train_text.py: for inputs, targets in loader:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 21,
+          "text": "            if training:",
+          "label": "train_text.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 22,
+          "text": "                optimizer.zero_grad(set_to_none=True)",
+          "label": "train_text.py: optimizer.zero_grad(set_to_none=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 23,
+          "text": "            logits = model(inputs)",
+          "label": "train_text.py: logits = model(inputs)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 24,
+          "text": "            loss = F.cross_entropy(logits, targets, reduction=\"sum\")",
+          "label": "train_text.py: loss = F.cross_entropy(logits, targets, reduction=\"sum\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 25,
+          "text": "            if training:",
+          "label": "train_text.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 26,
+          "text": "                (loss / targets.numel()).backward()",
+          "label": "train_text.py: (loss / targets.numel()).backward()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 27,
+          "text": "                optimizer.step()",
+          "label": "train_text.py: optimizer.step()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 28,
+          "text": "            loss_total += float(loss.detach())",
+          "label": "train_text.py: loss_total += float(loss.detach())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 29,
+          "text": "            token_count += targets.numel()",
+          "label": "train_text.py: token_count += targets.numel()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 30,
+          "text": "    average = loss_total / token_count",
+          "label": "train_text.py: average = loss_total / token_count"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 31,
+          "text": "    return {\"nll\": average, \"perplexity\": math.exp(average), \"tokens\": token_count}",
+          "label": "train_text.py: return {\"nll\": average, \"perplexity\": math.exp(average), \"tokens\": token_count}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 32,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 33,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 34,
+          "text": "def train_text(data_dir: Path, output: Path, epochs: int = 80,",
+          "label": "train_text.py: def train_text(data_dir: Path, output: Path, epochs: int = 80,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 35,
+          "text": "               batch_size: int = 16, seed: int = 42) -> dict:",
+          "label": "train_text.py: batch_size: int = 16, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 36,
+          "text": "    if epochs < 1:",
+          "label": "train_text.py: if epochs < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 37,
+          "text": "        raise ValueError(\"Epochs must be positive.\")",
+          "label": "train_text.py: raise ValueError(\"Epochs must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 38,
+          "text": "    torch.manual_seed(seed)",
+          "label": "train_text.py: torch.manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 39,
+          "text": "    vocabulary, train_loader, validation_loader = make_text_loaders(data_dir, batch_size, seed)",
+          "label": "train_text.py: vocabulary, train_loader, validation_loader = make_text_loaders(data_dir, batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 40,
+          "text": "    model = BigramLM(len(vocabulary))",
+          "label": "train_text.py: model = BigramLM(len(vocabulary))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 41,
+          "text": "    optimizer = torch.optim.Adam(model.parameters(), lr=0.03)",
+          "label": "train_text.py: optimizer = torch.optim.Adam(model.parameters(), lr=0.03)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 42,
+          "text": "    history = []",
+          "label": "train_text.py: history = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 43,
+          "text": "    for epoch in range(1, epochs + 1):",
+          "label": "train_text.py: for epoch in range(1, epochs + 1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 44,
+          "text": "        history.append({",
+          "label": "train_text.py: history.append({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 45,
+          "text": "            \"epoch\": epoch,",
+          "label": "train_text.py: \"epoch\": epoch,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 46,
+          "text": "            \"train\": run_text_epoch(model, train_loader, optimizer),",
+          "label": "train_text.py: \"train\": run_text_epoch(model, train_loader, optimizer),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 47,
+          "text": "            \"validation\": run_text_epoch(model, validation_loader),",
+          "label": "train_text.py: \"validation\": run_text_epoch(model, validation_loader),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 48,
+          "text": "        })",
+          "label": "train_text.py: })"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 49,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 50,
+          "text": "    output.mkdir(parents=True, exist_ok=True)",
+          "label": "train_text.py: output.mkdir(parents=True, exist_ok=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 51,
+          "text": "    (output / \"vocab.json\").write_text(",
+          "label": "train_text.py: (output / \"vocab.json\").write_text("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 52,
+          "text": "        json.dumps(vocabulary.tokens, indent=2) + \"\\n\", encoding=\"utf-8\")",
+          "label": "train_text.py: json.dumps(vocabulary.tokens, indent=2) + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 53,
+          "text": "    torch.save({",
+          "label": "train_text.py: torch.save({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 54,
+          "text": "        \"model_state\": model.state_dict(),",
+          "label": "train_text.py: \"model_state\": model.state_dict(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 55,
+          "text": "        \"vocab_size\": len(vocabulary),",
+          "label": "train_text.py: \"vocab_size\": len(vocabulary),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 56,
+          "text": "        \"seed\": seed,",
+          "label": "train_text.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 57,
+          "text": "        \"architecture\": \"bigram\",",
+          "label": "train_text.py: \"architecture\": \"bigram\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 58,
+          "text": "    }, output / \"bigram.pt\")",
+          "label": "train_text.py: }, output / \"bigram.pt\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 59,
+          "text": "    write_jsonl(output / \"samples.jsonl\", [",
+          "label": "train_text.py: write_jsonl(output / \"samples.jsonl\", ["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 60,
+          "text": "        generate(model, vocabulary, prompt, seed=seed + index)",
+          "label": "train_text.py: generate(model, vocabulary, prompt, seed=seed + index)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 61,
+          "text": "        for index, prompt in enumerate([\"\", \"a model\", \"a neural\", \"a dataset\"])",
+          "label": "train_text.py: for index, prompt in enumerate([\"\", \"a model\", \"a neural\", \"a dataset\"])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 62,
+          "text": "    ])",
+          "label": "train_text.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 63,
+          "text": "",
+          "label": "train_text.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 64,
+          "text": "    report = {",
+          "label": "train_text.py: report = {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 65,
+          "text": "        \"seed\": seed,",
+          "label": "train_text.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 66,
+          "text": "        \"epochs\": epochs,",
+          "label": "train_text.py: \"epochs\": epochs,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 67,
+          "text": "        \"batch_size\": batch_size,",
+          "label": "train_text.py: \"batch_size\": batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 68,
+          "text": "        \"vocab_size\": len(vocabulary),",
+          "label": "train_text.py: \"vocab_size\": len(vocabulary),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 69,
+          "text": "        \"history\": history,",
+          "label": "train_text.py: \"history\": history,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 70,
+          "text": "        \"limitation\": \"Bigram context is one token; unseen vocabulary maps to UNK.\",",
+          "label": "train_text.py: \"limitation\": \"Bigram context is one token; unseen vocabulary maps to UNK.\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 71,
+          "text": "    }",
+          "label": "train_text.py: }"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 72,
+          "text": "    (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"utf-8\")",
+          "label": "train_text.py: (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"u"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_text.py",
+          "at": 73,
+          "text": "    return report",
+          "label": "train_text.py: return report"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from pathlib import Path; from generative_ai_studio.train_text import train_text; r=train_text(Path('artifacts/datasets'),Path('artifacts/text-smoke'),epochs=1); print(len(r['history']))\"",
+          "label": "Run an initial one-epoch training smoke check before exposing the command",
+          "output": "1 (illustrative)"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_autoregressive.py",
+          "at": 0,
+          "text": "import json",
+          "label": "test_autoregressive.py: import json"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_autoregressive.py",
+          "at": 1,
+          "text": "import math",
+          "label": "test_autoregressive.py: import math"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_autoregressive.py",
+          "at": 2,
+          "text": "import tempfile",
+          "label": "test_autoregressive.py: import tempfile"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_autoregressive.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "test_autoregressive.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 55,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 56,
+          "text": "    def test_training_artifacts_and_train_only_vocabulary(self):",
+          "label": "test_autoregressive.py: def test_training_artifacts_and_train_only_vocabulary(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 57,
+          "text": "        from generative_ai_studio.train_text import train_text",
+          "label": "test_autoregressive.py: from generative_ai_studio.train_text import train_text"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 58,
+          "text": "",
+          "label": "test_autoregressive.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 59,
+          "text": "        with tempfile.TemporaryDirectory() as directory:",
+          "label": "test_autoregressive.py: with tempfile.TemporaryDirectory() as directory:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 60,
+          "text": "            root = Path(directory)",
+          "label": "test_autoregressive.py: root = Path(directory)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 61,
+          "text": "            data = root / \"data\"",
+          "label": "test_autoregressive.py: data = root / \"data\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 62,
+          "text": "            data.mkdir()",
+          "label": "test_autoregressive.py: data.mkdir()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 63,
+          "text": "            (data / \"text_train.jsonl\").write_text(",
+          "label": "test_autoregressive.py: (data / \"text_train.jsonl\").write_text("
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 64,
+          "text": "                json.dumps({\"text\": \"a model learns\"}) + \"\\n\", encoding=\"utf-8\")",
+          "label": "test_autoregressive.py: json.dumps({\"text\": \"a model learns\"}) + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 65,
+          "text": "            (data / \"text_validation.jsonl\").write_text(",
+          "label": "test_autoregressive.py: (data / \"text_validation.jsonl\").write_text("
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 66,
+          "text": "                json.dumps({\"text\": \"a novel learns\"}) + \"\\n\", encoding=\"utf-8\")",
+          "label": "test_autoregressive.py: json.dumps({\"text\": \"a novel learns\"}) + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 67,
+          "text": "            output = root / \"text\"",
+          "label": "test_autoregressive.py: output = root / \"text\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 68,
+          "text": "            report = train_text(data, output, epochs=1, batch_size=2)",
+          "label": "test_autoregressive.py: report = train_text(data, output, epochs=1, batch_size=2)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 69,
+          "text": "            words = json.loads((output / \"vocab.json\").read_text(encoding=\"utf-8\"))",
+          "label": "test_autoregressive.py: words = json.loads((output / \"vocab.json\").read_text(encoding=\"utf-8\"))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 70,
+          "text": "            self.assertNotIn(\"novel\", words)",
+          "label": "test_autoregressive.py: self.assertNotIn(\"novel\", words)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 71,
+          "text": "            self.assertTrue(math.isfinite(report[\"history\"][0][\"validation\"][\"perplexity\"]))",
+          "label": "test_autoregressive.py: self.assertTrue(math.isfinite(report[\"history\"][0][\"validation\"][\"perplexity\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 72,
+          "text": "            self.assertTrue((output / \"bigram.pt\").is_file())",
+          "label": "test_autoregressive.py: self.assertTrue((output / \"bigram.pt\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 73,
+          "text": "            samples = (output / \"samples.jsonl\").read_text(encoding=\"utf-8\").splitlines()",
+          "label": "test_autoregressive.py: samples = (output / \"samples.jsonl\").read_text(encoding=\"utf-8\").splitlines()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_autoregressive.py",
+          "at": 74,
+          "text": "            self.assertEqual(len(samples), 4)",
+          "label": "test_autoregressive.py: self.assertEqual(len(samples), 4)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_autoregressive.py -v",
+          "label": "Check target alignment, loss gradients, EOS termination, training artifacts and absence of validation leakage",
+          "output": "test_generation_stops_on_eos ... ok\ntest_logits_and_cross_entropy ... ok\ntest_targets_are_shifted_one_token ... ok\ntest_training_artifacts_and_train_only_vocabulary ... ok\ntest_vocabulary_boundaries_and_unknown ... ok\nRan 5 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 34,
+          "text": "    text = commands.add_parser(\"train-text\", help=\"Train an autoregressive bigram model\")",
+          "label": "cli.py: text = commands.add_parser(\"train-text\", help=\"Train an autoregressive bigram model\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 35,
+          "text": "    text.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))",
+          "label": "cli.py: text.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 36,
+          "text": "    text.add_argument(\"--output\", type=Path, default=Path(\"artifacts/text\"))",
+          "label": "cli.py: text.add_argument(\"--output\", type=Path, default=Path(\"artifacts/text\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 37,
+          "text": "    text.add_argument(\"--epochs\", type=int, default=80)",
+          "label": "cli.py: text.add_argument(\"--epochs\", type=int, default=80)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 38,
+          "text": "    text.add_argument(\"--batch-size\", type=int, default=16)",
+          "label": "cli.py: text.add_argument(\"--batch-size\", type=int, default=16)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 39,
+          "text": "    text.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)",
+          "label": "cli.py: text.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 66,
+          "text": "    if args.command == \"train-text\":",
+          "label": "cli.py: if args.command == \"train-text\":"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 67,
+          "text": "        from .train_text import train_text",
+          "label": "cli.py: from .train_text import train_text"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 68,
+          "text": "",
+          "label": "cli.py: Separate code blocks"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 69,
+          "text": "        report = train_text(args.data, args.output, args.epochs, args.batch_size, args.seed)",
+          "label": "cli.py: report = train_text(args.data, args.output, args.epochs, args.batch_size, args.seed)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 70,
+          "text": "        for entry in report[\"history\"]:",
+          "label": "cli.py: for entry in report[\"history\"]:"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 71,
+          "text": "            print(f\"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} \"",
+          "label": "cli.py: print(f\"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} \""
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 72,
+          "text": "                  f\"validation_ppl={entry['validation']['perplexity']:.2f}\")",
+          "label": "cli.py: f\"validation_ppl={entry['validation']['perplexity']:.2f}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 73,
+          "text": "        print(f\"Saved bigram model, vocabulary and samples to {args.output}\")",
+          "label": "cli.py: print(f\"Saved bigram model, vocabulary and samples to {args.output}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 74,
+          "text": "        return 0",
+          "label": "cli.py: return 0"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio --help",
+          "label": "Verify all existing subcommands are preserved",
+          "output": "usage: generative-ai-studio [-h] [--version] {prepare-data,train-vae,train-gan,train-text} ..."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-text --epochs 80 --batch-size 16 --seed 42",
+          "label": "Train the small autoregressive model using only the prepared text split",
+          "output": "Epoch 01: train_nll=<measured loss> validation_ppl=<measured perplexity>\n...\nEpoch 80: train_nll=<measured loss> validation_ppl=<measured perplexity>\nSaved bigram model, vocabulary and samples to artifacts/text (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/text | Select-Object Name",
+          "label": "Inspect the language model outputs",
+          "output": "bigram.pt\nmetrics.json\nsamples.jsonl\nvocab.json"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content artifacts/text/samples.jsonl -TotalCount 1",
+          "label": "Inspect a generated continuation and its stopping condition",
+          "output": "{\"prompt\":\"\",\"continuation\":\"<generated tokens>\",\"generated_ids\":[...],\"stopped_on_eos\":<true or false>} (illustrative; actual samples depend on training)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore artifacts/text/bigram.pt",
+          "label": "Check generated weights are excluded from Git",
+          "output": "artifacts/text/bigram.pt"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 82,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 83,
+          "text": "## Phase 5 — Autoregressive text generation",
+          "label": "README.md: ## Phase 5 — Autoregressive text generation"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 84,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 85,
+          "text": "Continue using the existing PyTorch extra and Phase 2 text splits.",
+          "label": "README.md: Continue using the existing PyTorch extra and Phase 2 text splits."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 86,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 87,
+          "text": "```sh",
+          "label": "README.md: ```sh"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 88,
+          "text": "python -m generative_ai_studio train-text --epochs 80 --batch-size 16 --seed 42",
+          "label": "README.md: python -m generative_ai_studio train-text --epochs 80 --batch-size 16 --seed 42"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 89,
+          "text": "python -m unittest discover -s tests -v",
+          "label": "README.md: python -m unittest discover -s tests -v"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 90,
+          "text": "```",
+          "label": "README.md: ```"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 91,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 92,
+          "text": "Build a training-only word-level vocabulary with reserved boundary and unknown tokens.",
+          "label": "README.md: Build a training-only word-level vocabulary with reserved boundary and unknown tokens"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 93,
+          "text": "For each sentence, use input IDs except the last and corresponding targets shifted one",
+          "label": "README.md: For each sentence, use input IDs except the last and corresponding targets shifted on"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 94,
+          "text": "position forward. Train a learned bigram model with next-token cross-entropy, report",
+          "label": "README.md: position forward. Train a learned bigram model with next-token cross-entropy, report"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 95,
+          "text": "held-out token-level negative log-likelihood and perplexity, and generate one token",
+          "label": "README.md: held-out token-level negative log-likelihood and perplexity, and generate one token"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 96,
+          "text": "at a time with seeded temperature sampling, stopping at EOS or the token cap.",
+          "label": "README.md: at a time with seeded temperature sampling, stopping at EOS or the token cap."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 97,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 98,
+          "text": "Ignored artifacts under `artifacts/text/`: weights, vocabulary, metrics and generated",
+          "label": "README.md: Ignored artifacts under `artifacts/text/`: weights, vocabulary, metrics and generated"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 99,
+          "text": "samples. The model has only one-token context and the tiny corpus cannot support",
+          "label": "README.md: samples. The model has only one-token context and the tiny corpus cannot support"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 100,
+          "text": "general-purpose text generation. The tokenizer is reusable for the Transformer phase.",
+          "label": "README.md: general-purpose text generation. The tokenizer is reusable for the Transformer phase."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -v",
+          "label": "Run the full regression suite including new text model tests",
+          "output": "Phase 1/2: 10 tests\nVAE: 3 tests\nGAN: 4 tests\nAutoregressive: 5 tests\nRan 22 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short",
+          "label": "Review source changes before staging",
+          "output": " M README.md\n M generative_ai_studio/cli.py\n?? generative_ai_studio/text_data.py\n?? generative_ai_studio/autoregressive.py\n?? generative_ai_studio/train_text.py\n?? tests/test_autoregressive.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add README.md generative_ai_studio/cli.py generative_ai_studio/text_data.py generative_ai_studio/autoregressive.py generative_ai_studio/train_text.py tests/test_autoregressive.py",
+          "label": "Stage only new source and project integration"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --check",
+          "label": "Check staged whitespace"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --stat",
+          "label": "Inspect the text model change set",
+          "output": "6 source files changed (generated artifacts excluded)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add autoregressive next-token text model\"",
+          "label": "Commit Phase 5 on top of the GAN phase",
+          "output": "[main <example-hash>] Add autoregressive next-token text model"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Finish with a clean workspace for the Transformer phase",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log -5 --oneline",
+          "label": "Review the cumulative project milestones",
+          "output": "<example-hash> Add autoregressive next-token text model\n<example-hash> Add alternating GAN training and gradient isolation\n<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
+        }
+      ]
     }
   ]
 };
