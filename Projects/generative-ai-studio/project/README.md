@@ -99,3 +99,22 @@ at a time with seeded temperature sampling, stopping at EOS or the token cap.
 Ignored artifacts under `artifacts/text/`: weights, vocabulary, metrics and generated
 samples. The model has only one-token context and the tiny corpus cannot support
 general-purpose text generation. The tokenizer is reusable for the Transformer phase.
+
+## Phase 6 — Transformer architecture
+
+Reuse the training-only tokenizer and text split; no pretrained weights are required.
+
+```sh
+python -m generative_ai_studio train-transformer --epochs 40 --context-size 16 --seed 42
+python -m unittest discover -s tests -v
+```
+
+The decoder-only Transformer includes learned token and position embeddings, explicit
+multi-head scaled dot-product self-attention with a causal mask, pre-normalized
+residual connections, a feed-forward network and vocabulary logits.
+Fixed-length sequence windows use right padding, and cross-entropy excludes PAD.
+Generation consumes only the current context window and stops at EOS or the token cap.
+
+Outputs under ignored `artifacts/transformer/`: checkpoint, vocabulary, metrics and
+samples. Keep the bigram baseline under `artifacts/text/` for comparison. The small
+synthetic corpus is an educational fixture, not a general-purpose language model.

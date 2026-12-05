@@ -9324,6 +9324,2554 @@ export const project = {
           "output": "<example-hash> Add autoregressive next-token text model\n<example-hash> Add alternating GAN training and gradient isolation\n<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "Transformer architecture",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "git log -1 --oneline",
+          "label": "Resume from the Phase 5 next-token model commit",
+          "output": "<example-hash> Add autoregressive next-token text model"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Confirm the cumulative workspace is clean",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/text | Select-Object Name",
+          "label": "Inspect earlier bigram artifacts before adding the Transformer",
+          "output": "bigram.pt\nmetrics.json\nsamples.jsonl\nvocab.json"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content artifacts/text/vocab.json -TotalCount 6",
+          "label": "Inspect the shared vocabulary and reserved token IDs",
+          "output": "[\n  \"<pad>\",\n  \"<bos>\",\n  \"<eos>\",\n  \"<unk>\",\n  \"<first training token>\" (illustrative excerpt)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content generative_ai_studio/text_data.py -TotalCount 40",
+          "label": "Review the existing tokenizer and vocabulary before implementing sequence batches",
+          "output": "Existing Vocabulary.fit, encode and decode definitions (source excerpt)"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/sequence_data.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/sequence_data.py",
+          "label": "Build padded causal sequence windows using the existing train-only tokenizer"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 0,
+          "text": "\"\"\"Build fixed-length causal language-model windows.\"\"\"",
+          "label": "sequence_data.py: \"\"\"Build fixed-length causal language-model windows.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 1,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 2,
+          "text": "from pathlib import Path",
+          "label": "sequence_data.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 3,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 4,
+          "text": "import torch",
+          "label": "sequence_data.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 5,
+          "text": "from torch.utils.data import DataLoader, TensorDataset",
+          "label": "sequence_data.py: from torch.utils.data import DataLoader, TensorDataset"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 6,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 7,
+          "text": "from .text_data import PAD, Vocabulary, read_texts",
+          "label": "sequence_data.py: from .text_data import PAD, Vocabulary, read_texts"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 8,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 9,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 10,
+          "text": "def make_windows(texts: list[str], vocabulary: Vocabulary, context_size: int) -> TensorDataset:",
+          "label": "sequence_data.py: def make_windows(texts: list[str], vocabulary: Vocabulary, context_size: int) -> Tens"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 11,
+          "text": "    if context_size < 1:",
+          "label": "sequence_data.py: if context_size < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 12,
+          "text": "        raise ValueError(\"Context size must be positive.\")",
+          "label": "sequence_data.py: raise ValueError(\"Context size must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 13,
+          "text": "    inputs, targets = [], []",
+          "label": "sequence_data.py: inputs, targets = [], []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 14,
+          "text": "    for text in texts:",
+          "label": "sequence_data.py: for text in texts:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 15,
+          "text": "        ids = vocabulary.encode(text)",
+          "label": "sequence_data.py: ids = vocabulary.encode(text)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 16,
+          "text": "        for start in range(0, len(ids) - 1, context_size):",
+          "label": "sequence_data.py: for start in range(0, len(ids) - 1, context_size):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 17,
+          "text": "            x = ids[start:start + context_size]",
+          "label": "sequence_data.py: x = ids[start:start + context_size]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 18,
+          "text": "            y = ids[start + 1:start + context_size + 1]",
+          "label": "sequence_data.py: y = ids[start + 1:start + context_size + 1]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 19,
+          "text": "            x = x[:len(y)]",
+          "label": "sequence_data.py: x = x[:len(y)]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 20,
+          "text": "            pad_count = context_size - len(y)",
+          "label": "sequence_data.py: pad_count = context_size - len(y)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 21,
+          "text": "            inputs.append(x + [PAD] * pad_count)",
+          "label": "sequence_data.py: inputs.append(x + [PAD] * pad_count)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 22,
+          "text": "            targets.append(y + [PAD] * pad_count)",
+          "label": "sequence_data.py: targets.append(y + [PAD] * pad_count)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 23,
+          "text": "    return TensorDataset(torch.tensor(inputs, dtype=torch.long),",
+          "label": "sequence_data.py: return TensorDataset(torch.tensor(inputs, dtype=torch.long),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 24,
+          "text": "                         torch.tensor(targets, dtype=torch.long))",
+          "label": "sequence_data.py: torch.tensor(targets, dtype=torch.long))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 25,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 26,
+          "text": "",
+          "label": "sequence_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 27,
+          "text": "def make_sequence_loaders(data_dir: Path, context_size: int, batch_size: int, seed: int):",
+          "label": "sequence_data.py: def make_sequence_loaders(data_dir: Path, context_size: int, batch_size: int, seed: i"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 28,
+          "text": "    if batch_size < 1:",
+          "label": "sequence_data.py: if batch_size < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 29,
+          "text": "        raise ValueError(\"Batch size must be positive.\")",
+          "label": "sequence_data.py: raise ValueError(\"Batch size must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 30,
+          "text": "    train = read_texts(data_dir / \"text_train.jsonl\")",
+          "label": "sequence_data.py: train = read_texts(data_dir / \"text_train.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 31,
+          "text": "    validation = read_texts(data_dir / \"text_validation.jsonl\")",
+          "label": "sequence_data.py: validation = read_texts(data_dir / \"text_validation.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 32,
+          "text": "    vocabulary = Vocabulary.fit(train)",
+          "label": "sequence_data.py: vocabulary = Vocabulary.fit(train)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 33,
+          "text": "    random = torch.Generator().manual_seed(seed)",
+          "label": "sequence_data.py: random = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 34,
+          "text": "    train_loader = DataLoader(make_windows(train, vocabulary, context_size),",
+          "label": "sequence_data.py: train_loader = DataLoader(make_windows(train, vocabulary, context_size),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 35,
+          "text": "                              batch_size=batch_size, shuffle=True, generator=random)",
+          "label": "sequence_data.py: batch_size=batch_size, shuffle=True, generator=random)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 36,
+          "text": "    validation_loader = DataLoader(make_windows(validation, vocabulary, context_size),",
+          "label": "sequence_data.py: validation_loader = DataLoader(make_windows(validation, vocabulary, context_size),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 37,
+          "text": "                                   batch_size=batch_size)",
+          "label": "sequence_data.py: batch_size=batch_size)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/sequence_data.py",
+          "at": 38,
+          "text": "    return vocabulary, train_loader, validation_loader",
+          "label": "sequence_data.py: return vocabulary, train_loader, validation_loader"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from generative_ai_studio.text_data import Vocabulary; from generative_ai_studio.sequence_data import make_windows; v=Vocabulary.fit(['a model learns']); x,y=make_windows(['a model learns'],v,8).tensors; print(x.tolist()); print(y.tolist())\"",
+          "label": "Inspect input and next-token targets; pad the unused positions",
+          "output": "[[1, 4, 6, 5, 0, 0, 0, 0]]\n[[4, 6, 5, 2, 0, 0, 0, 0]]"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/transformer.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/transformer.py",
+          "label": "Implement an explicit decoder-only Transformer rather than wrapping a pretrained model"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 0,
+          "text": "\"\"\"A compact decoder-only Transformer with explicit causal self-attention.\"\"\"",
+          "label": "transformer.py: \"\"\"A compact decoder-only Transformer with explicit causal self-attention.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 1,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 2,
+          "text": "import math",
+          "label": "transformer.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 3,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 4,
+          "text": "import torch",
+          "label": "transformer.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 5,
+          "text": "from torch import nn",
+          "label": "transformer.py: from torch import nn"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 6,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 7,
+          "text": "from .text_data import BOS, EOS, PAD, Vocabulary",
+          "label": "transformer.py: from .text_data import BOS, EOS, PAD, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 8,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 9,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 10,
+          "text": "class CausalSelfAttention(nn.Module):",
+          "label": "transformer.py: class CausalSelfAttention(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 11,
+          "text": "    def __init__(self, d_model: int, heads: int, context_size: int):",
+          "label": "transformer.py: def __init__(self, d_model: int, heads: int, context_size: int):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 12,
+          "text": "        super().__init__()",
+          "label": "transformer.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 13,
+          "text": "        if heads < 1 or d_model < 1 or d_model % heads != 0:",
+          "label": "transformer.py: if heads < 1 or d_model < 1 or d_model % heads != 0:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 14,
+          "text": "            raise ValueError(\"Model dimension must be divisible by the number of heads.\")",
+          "label": "transformer.py: raise ValueError(\"Model dimension must be divisible by the number of heads.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 15,
+          "text": "        self.heads = heads",
+          "label": "transformer.py: self.heads = heads"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 16,
+          "text": "        self.head_dim = d_model // heads",
+          "label": "transformer.py: self.head_dim = d_model // heads"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 17,
+          "text": "        self.qkv = nn.Linear(d_model, 3 * d_model)",
+          "label": "transformer.py: self.qkv = nn.Linear(d_model, 3 * d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 18,
+          "text": "        self.projection = nn.Linear(d_model, d_model)",
+          "label": "transformer.py: self.projection = nn.Linear(d_model, d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 19,
+          "text": "        self.register_buffer(\"causal_mask\", torch.ones(context_size, context_size,",
+          "label": "transformer.py: self.register_buffer(\"causal_mask\", torch.ones(context_size, context_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 20,
+          "text": "                                                         dtype=torch.bool).tril(),",
+          "label": "transformer.py: dtype=torch.bool).tril(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 21,
+          "text": "                             persistent=False)",
+          "label": "transformer.py: persistent=False)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 22,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 23,
+          "text": "    def forward(self, x: torch.Tensor) -> torch.Tensor:",
+          "label": "transformer.py: def forward(self, x: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 24,
+          "text": "        batch, length, width = x.shape",
+          "label": "transformer.py: batch, length, width = x.shape"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 25,
+          "text": "        q, k, v = self.qkv(x).chunk(3, dim=-1)",
+          "label": "transformer.py: q, k, v = self.qkv(x).chunk(3, dim=-1)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 26,
+          "text": "        q = q.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)",
+          "label": "transformer.py: q = q.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 27,
+          "text": "        k = k.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)",
+          "label": "transformer.py: k = k.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 28,
+          "text": "        v = v.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)",
+          "label": "transformer.py: v = v.reshape(batch, length, self.heads, self.head_dim).transpose(1, 2)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 29,
+          "text": "        scores = (q @ k.transpose(-2, -1)) / math.sqrt(self.head_dim)",
+          "label": "transformer.py: scores = (q @ k.transpose(-2, -1)) / math.sqrt(self.head_dim)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 30,
+          "text": "        weights = torch.softmax(scores, dim=-1)",
+          "label": "transformer.py: weights = torch.softmax(scores, dim=-1)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 31,
+          "text": "        attended = weights @ v",
+          "label": "transformer.py: attended = weights @ v"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 32,
+          "text": "        attended = attended.transpose(1, 2).contiguous().reshape(batch, length, width)",
+          "label": "transformer.py: attended = attended.transpose(1, 2).contiguous().reshape(batch, length, width)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 33,
+          "text": "        return self.projection(attended)",
+          "label": "transformer.py: return self.projection(attended)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 34,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 35,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 36,
+          "text": "class DecoderBlock(nn.Module):",
+          "label": "transformer.py: class DecoderBlock(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 37,
+          "text": "    def __init__(self, d_model: int, heads: int, context_size: int):",
+          "label": "transformer.py: def __init__(self, d_model: int, heads: int, context_size: int):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 38,
+          "text": "        super().__init__()",
+          "label": "transformer.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 39,
+          "text": "        self.norm1 = nn.LayerNorm(d_model)",
+          "label": "transformer.py: self.norm1 = nn.LayerNorm(d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 40,
+          "text": "        self.attention = CausalSelfAttention(d_model, heads, context_size)",
+          "label": "transformer.py: self.attention = CausalSelfAttention(d_model, heads, context_size)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 41,
+          "text": "        self.norm2 = nn.LayerNorm(d_model)",
+          "label": "transformer.py: self.norm2 = nn.LayerNorm(d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 42,
+          "text": "        self.feed_forward = nn.Sequential(",
+          "label": "transformer.py: self.feed_forward = nn.Sequential("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 43,
+          "text": "            nn.Linear(d_model, 4 * d_model),",
+          "label": "transformer.py: nn.Linear(d_model, 4 * d_model),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 44,
+          "text": "            nn.GELU(),",
+          "label": "transformer.py: nn.GELU(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 45,
+          "text": "            nn.Linear(4 * d_model, d_model),",
+          "label": "transformer.py: nn.Linear(4 * d_model, d_model),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 46,
+          "text": "        )",
+          "label": "transformer.py: )"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 47,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 48,
+          "text": "    def forward(self, x: torch.Tensor) -> torch.Tensor:",
+          "label": "transformer.py: def forward(self, x: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 49,
+          "text": "        x = x + self.attention(self.norm1(x))",
+          "label": "transformer.py: x = x + self.attention(self.norm1(x))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 50,
+          "text": "        return x + self.feed_forward(self.norm2(x))",
+          "label": "transformer.py: return x + self.feed_forward(self.norm2(x))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 51,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 52,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 53,
+          "text": "class TransformerLM(nn.Module):",
+          "label": "transformer.py: class TransformerLM(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 54,
+          "text": "    def __init__(self, vocab_size: int, context_size: int = 16,",
+          "label": "transformer.py: def __init__(self, vocab_size: int, context_size: int = 16,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 55,
+          "text": "                 d_model: int = 32, heads: int = 4, layers: int = 2):",
+          "label": "transformer.py: d_model: int = 32, heads: int = 4, layers: int = 2):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 56,
+          "text": "        super().__init__()",
+          "label": "transformer.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 57,
+          "text": "        if vocab_size < 4 or context_size < 1 or layers < 1:",
+          "label": "transformer.py: if vocab_size < 4 or context_size < 1 or layers < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 58,
+          "text": "            raise ValueError(\"Invalid vocabulary, context size or layer count.\")",
+          "label": "transformer.py: raise ValueError(\"Invalid vocabulary, context size or layer count.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 59,
+          "text": "        self.context_size = context_size",
+          "label": "transformer.py: self.context_size = context_size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 60,
+          "text": "        self.token_embedding = nn.Embedding(vocab_size, d_model)",
+          "label": "transformer.py: self.token_embedding = nn.Embedding(vocab_size, d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 61,
+          "text": "        self.position_embedding = nn.Embedding(context_size, d_model)",
+          "label": "transformer.py: self.position_embedding = nn.Embedding(context_size, d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 62,
+          "text": "        self.blocks = nn.Sequential(*[",
+          "label": "transformer.py: self.blocks = nn.Sequential(*["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 63,
+          "text": "            DecoderBlock(d_model, heads, context_size) for _ in range(layers)",
+          "label": "transformer.py: DecoderBlock(d_model, heads, context_size) for _ in range(layers)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 64,
+          "text": "        ])",
+          "label": "transformer.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 65,
+          "text": "        self.norm = nn.LayerNorm(d_model)",
+          "label": "transformer.py: self.norm = nn.LayerNorm(d_model)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 66,
+          "text": "        self.output = nn.Linear(d_model, vocab_size)",
+          "label": "transformer.py: self.output = nn.Linear(d_model, vocab_size)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 67,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 68,
+          "text": "    def forward(self, token_ids: torch.Tensor) -> torch.Tensor:",
+          "label": "transformer.py: def forward(self, token_ids: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 69,
+          "text": "        _, length = token_ids.shape",
+          "label": "transformer.py: _, length = token_ids.shape"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 70,
+          "text": "        if not 1 <= length <= self.context_size:",
+          "label": "transformer.py: if not 1 <= length <= self.context_size:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 71,
+          "text": "            raise ValueError(\"Input length exceeds the configured context window.\")",
+          "label": "transformer.py: raise ValueError(\"Input length exceeds the configured context window.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 72,
+          "text": "        positions = torch.arange(length, device=token_ids.device)",
+          "label": "transformer.py: positions = torch.arange(length, device=token_ids.device)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 73,
+          "text": "        x = self.token_embedding(token_ids) + self.position_embedding(positions)",
+          "label": "transformer.py: x = self.token_embedding(token_ids) + self.position_embedding(positions)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 74,
+          "text": "        return self.output(self.norm(self.blocks(x)))",
+          "label": "transformer.py: return self.output(self.norm(self.blocks(x)))"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import torch; from generative_ai_studio.transformer import TransformerLM; m=TransformerLM(20); print(m(torch.ones(2,8,dtype=torch.long)).shape)\"",
+          "label": "Inspect the batched sequence logits before training",
+          "output": "torch.Size([2, 8, 20])"
+        },
+        {
+          "kind": "create",
+          "file": "tests/test_transformer.py",
+          "language": "python",
+          "command": "Editor: New File → tests/test_transformer.py",
+          "label": "Add sequence alignment and causal-attention regression tests"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 0,
+          "text": "import unittest",
+          "label": "test_transformer.py: import unittest"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 1,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 2,
+          "text": "try:",
+          "label": "test_transformer.py: try:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 3,
+          "text": "    import torch",
+          "label": "test_transformer.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 4,
+          "text": "except ImportError:",
+          "label": "test_transformer.py: except ImportError:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 5,
+          "text": "    torch = None",
+          "label": "test_transformer.py: torch = None"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 6,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 7,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 8,
+          "text": "@unittest.skipIf(torch is None, \"Install the models extra to run Transformer tests\")",
+          "label": "test_transformer.py: @unittest.skipIf(torch is None, \"Install the models extra to run Transformer tests\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 9,
+          "text": "class TransformerTests(unittest.TestCase):",
+          "label": "test_transformer.py: class TransformerTests(unittest.TestCase):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 10,
+          "text": "    def test_windows_and_padding(self):",
+          "label": "test_transformer.py: def test_windows_and_padding(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 11,
+          "text": "        from generative_ai_studio.sequence_data import make_windows",
+          "label": "test_transformer.py: from generative_ai_studio.sequence_data import make_windows"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 12,
+          "text": "        from generative_ai_studio.text_data import PAD, Vocabulary",
+          "label": "test_transformer.py: from generative_ai_studio.text_data import PAD, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 13,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 14,
+          "text": "        words = [\"a model learns\"]",
+          "label": "test_transformer.py: words = [\"a model learns\"]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 15,
+          "text": "        vocabulary = Vocabulary.fit(words)",
+          "label": "test_transformer.py: vocabulary = Vocabulary.fit(words)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 16,
+          "text": "        ids = vocabulary.encode(words[0])",
+          "label": "test_transformer.py: ids = vocabulary.encode(words[0])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 17,
+          "text": "        x, y = make_windows(words, vocabulary, context_size=8).tensors",
+          "label": "test_transformer.py: x, y = make_windows(words, vocabulary, context_size=8).tensors"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 18,
+          "text": "        self.assertEqual(x[0, :4].tolist(), ids[:-1])",
+          "label": "test_transformer.py: self.assertEqual(x[0, :4].tolist(), ids[:-1])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 19,
+          "text": "        self.assertEqual(y[0, :4].tolist(), ids[1:])",
+          "label": "test_transformer.py: self.assertEqual(y[0, :4].tolist(), ids[1:])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 20,
+          "text": "        self.assertEqual(y[0, 4:].tolist(), [PAD] * 4)",
+          "label": "test_transformer.py: self.assertEqual(y[0, 4:].tolist(), [PAD] * 4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 21,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 22,
+          "text": "    def test_future_tokens_cannot_change_prefix_logits(self):",
+          "label": "test_transformer.py: def test_future_tokens_cannot_change_prefix_logits(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 23,
+          "text": "        from generative_ai_studio.transformer import TransformerLM",
+          "label": "test_transformer.py: from generative_ai_studio.transformer import TransformerLM"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 24,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 25,
+          "text": "        torch.manual_seed(42)",
+          "label": "test_transformer.py: torch.manual_seed(42)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 26,
+          "text": "        model = TransformerLM(12, context_size=8)",
+          "label": "test_transformer.py: model = TransformerLM(12, context_size=8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 27,
+          "text": "        model.eval()",
+          "label": "test_transformer.py: model.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 28,
+          "text": "        first = torch.tensor([[1, 4, 5, 6]])",
+          "label": "test_transformer.py: first = torch.tensor([[1, 4, 5, 6]])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 29,
+          "text": "        second = torch.tensor([[1, 4, 9, 10]])",
+          "label": "test_transformer.py: second = torch.tensor([[1, 4, 9, 10]])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 30,
+          "text": "        with torch.no_grad():",
+          "label": "test_transformer.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 31,
+          "text": "            logits_a = model(first)",
+          "label": "test_transformer.py: logits_a = model(first)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 32,
+          "text": "            logits_b = model(second)",
+          "label": "test_transformer.py: logits_b = model(second)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 33,
+          "text": "        self.assertTrue(torch.allclose(logits_a[:, :2], logits_b[:, :2], atol=1e-6))",
+          "label": "test_transformer.py: self.assertTrue(torch.allclose(logits_a[:, :2], logits_b[:, :2], atol=1e-6))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 34,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 35,
+          "text": "    def test_batched_logits_and_gradients(self):",
+          "label": "test_transformer.py: def test_batched_logits_and_gradients(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 36,
+          "text": "        from generative_ai_studio.transformer import TransformerLM",
+          "label": "test_transformer.py: from generative_ai_studio.transformer import TransformerLM"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 37,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 38,
+          "text": "        model = TransformerLM(12, context_size=8)",
+          "label": "test_transformer.py: model = TransformerLM(12, context_size=8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 39,
+          "text": "        tokens = torch.tensor([[1, 4, 5], [1, 7, 8]])",
+          "label": "test_transformer.py: tokens = torch.tensor([[1, 4, 5], [1, 7, 8]])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 40,
+          "text": "        logits = model(tokens)",
+          "label": "test_transformer.py: logits = model(tokens)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 41,
+          "text": "        self.assertEqual(tuple(logits.shape), (2, 3, 12))",
+          "label": "test_transformer.py: self.assertEqual(tuple(logits.shape), (2, 3, 12))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 42,
+          "text": "        logits.square().mean().backward()",
+          "label": "test_transformer.py: logits.square().mean().backward()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 43,
+          "text": "        self.assertIsNotNone(model.blocks[0].attention.qkv.weight.grad)",
+          "label": "test_transformer.py: self.assertIsNotNone(model.blocks[0].attention.qkv.weight.grad)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_transformer.py -v",
+          "label": "Expose future-token leakage in the first attention implementation",
+          "output": "test_batched_logits_and_gradients ... ok\ntest_future_tokens_cannot_change_prefix_logits ... FAIL\ntest_windows_and_padding ... ok\nAssertionError: changing a future token changed earlier-position logits.\nRan 3 tests\nFAILED (failures=1) (illustrative)"
+        },
+        {
+          "kind": "strike",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 30,
+          "label": "Review: Apply the lower-triangular mask before softmax so positions cannot attend to future tokens"
+        },
+        {
+          "kind": "remove",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 30,
+          "label": "Remove obsolete source line"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 30,
+          "text": "        weights = torch.softmax(scores.masked_fill(~self.causal_mask[:length, :length], float(\"-inf\")), dim=-1)",
+          "label": "Apply the lower-triangular mask before softmax so positions cannot attend to future tokens"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_transformer.py -v",
+          "label": "Re-run the causal-prefix invariance regression after the fix",
+          "output": "test_batched_logits_and_gradients ... ok\ntest_future_tokens_cannot_change_prefix_logits ... ok\ntest_windows_and_padding ... ok\nRan 3 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 75,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 76,
+          "text": "",
+          "label": "transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 77,
+          "text": "@torch.no_grad()",
+          "label": "transformer.py: @torch.no_grad()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 78,
+          "text": "def generate_sequence(model: TransformerLM, vocabulary: Vocabulary, prompt: str = \"\",",
+          "label": "transformer.py: def generate_sequence(model: TransformerLM, vocabulary: Vocabulary, prompt: str = \"\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 79,
+          "text": "                      max_new_tokens: int = 24, temperature: float = 1.0, seed: int = 42) -> dict:",
+          "label": "transformer.py: max_new_tokens: int = 24, temperature: float = 1.0, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 80,
+          "text": "    if max_new_tokens < 1 or not 0 < temperature < float(\"inf\"):",
+          "label": "transformer.py: if max_new_tokens < 1 or not 0 < temperature < float(\"inf\"):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 81,
+          "text": "        raise ValueError(\"Token cap and temperature must be positive and finite.\")",
+          "label": "transformer.py: raise ValueError(\"Token cap and temperature must be positive and finite.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 82,
+          "text": "    model.eval()",
+          "label": "transformer.py: model.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 83,
+          "text": "    tokens = [BOS, *vocabulary.encode(prompt, boundaries=False)]",
+          "label": "transformer.py: tokens = [BOS, *vocabulary.encode(prompt, boundaries=False)]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 84,
+          "text": "    random = torch.Generator().manual_seed(seed)",
+          "label": "transformer.py: random = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 85,
+          "text": "    generated = []",
+          "label": "transformer.py: generated = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 86,
+          "text": "    stopped = False",
+          "label": "transformer.py: stopped = False"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 87,
+          "text": "    for _ in range(max_new_tokens):",
+          "label": "transformer.py: for _ in range(max_new_tokens):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 88,
+          "text": "        context = torch.tensor([tokens[-model.context_size:]], dtype=torch.long)",
+          "label": "transformer.py: context = torch.tensor([tokens[-model.context_size:]], dtype=torch.long)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 89,
+          "text": "        scores = model(context)[0, -1] / temperature",
+          "label": "transformer.py: scores = model(context)[0, -1] / temperature"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 90,
+          "text": "        scores[PAD] = scores[BOS] = float(\"-inf\")",
+          "label": "transformer.py: scores[PAD] = scores[BOS] = float(\"-inf\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 91,
+          "text": "        next_id = int(torch.multinomial(torch.softmax(scores, dim=-1), 1, generator=random))",
+          "label": "transformer.py: next_id = int(torch.multinomial(torch.softmax(scores, dim=-1), 1, generator=random))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 92,
+          "text": "        if next_id == EOS:",
+          "label": "transformer.py: if next_id == EOS:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 93,
+          "text": "            stopped = True",
+          "label": "transformer.py: stopped = True"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 94,
+          "text": "            break",
+          "label": "transformer.py: break"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 95,
+          "text": "        tokens.append(next_id)",
+          "label": "transformer.py: tokens.append(next_id)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 96,
+          "text": "        generated.append(next_id)",
+          "label": "transformer.py: generated.append(next_id)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 97,
+          "text": "    return {",
+          "label": "transformer.py: return {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 98,
+          "text": "        \"prompt\": prompt,",
+          "label": "transformer.py: \"prompt\": prompt,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 99,
+          "text": "        \"continuation\": vocabulary.decode(generated),",
+          "label": "transformer.py: \"continuation\": vocabulary.decode(generated),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 100,
+          "text": "        \"generated_ids\": generated,",
+          "label": "transformer.py: \"generated_ids\": generated,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 101,
+          "text": "        \"stopped_on_eos\": stopped,",
+          "label": "transformer.py: \"stopped_on_eos\": stopped,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/transformer.py",
+          "at": 102,
+          "text": "    }",
+          "label": "transformer.py: }"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/train_transformer.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/train_transformer.py",
+          "label": "Wire causal sequence training, masked padding loss, validation and checkpoint output"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 0,
+          "text": "\"\"\"Train the decoder-only Transformer on existing text splits.\"\"\"",
+          "label": "train_transformer.py: \"\"\"Train the decoder-only Transformer on existing text splits.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 1,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 2,
+          "text": "import json",
+          "label": "train_transformer.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 3,
+          "text": "import math",
+          "label": "train_transformer.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 4,
+          "text": "from pathlib import Path",
+          "label": "train_transformer.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 5,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 6,
+          "text": "import torch",
+          "label": "train_transformer.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 7,
+          "text": "from torch.nn import functional as F",
+          "label": "train_transformer.py: from torch.nn import functional as F"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 8,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 9,
+          "text": "from .datasets import write_jsonl",
+          "label": "train_transformer.py: from .datasets import write_jsonl"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 10,
+          "text": "from .sequence_data import make_sequence_loaders",
+          "label": "train_transformer.py: from .sequence_data import make_sequence_loaders"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 11,
+          "text": "from .text_data import PAD",
+          "label": "train_transformer.py: from .text_data import PAD"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 12,
+          "text": "from .transformer import TransformerLM, generate_sequence",
+          "label": "train_transformer.py: from .transformer import TransformerLM, generate_sequence"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 13,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 14,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 15,
+          "text": "def sequence_epoch(model, loader, optimizer=None) -> dict:",
+          "label": "train_transformer.py: def sequence_epoch(model, loader, optimizer=None) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 16,
+          "text": "    training = optimizer is not None",
+          "label": "train_transformer.py: training = optimizer is not None"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 17,
+          "text": "    model.train(training)",
+          "label": "train_transformer.py: model.train(training)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 18,
+          "text": "    loss_total = 0.0",
+          "label": "train_transformer.py: loss_total = 0.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 19,
+          "text": "    count = 0",
+          "label": "train_transformer.py: count = 0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 20,
+          "text": "    with torch.set_grad_enabled(training):",
+          "label": "train_transformer.py: with torch.set_grad_enabled(training):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 21,
+          "text": "        for inputs, targets in loader:",
+          "label": "train_transformer.py: for inputs, targets in loader:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 22,
+          "text": "            valid_tokens = int((targets != PAD).sum())",
+          "label": "train_transformer.py: valid_tokens = int((targets != PAD).sum())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 23,
+          "text": "            if not valid_tokens:",
+          "label": "train_transformer.py: if not valid_tokens:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 24,
+          "text": "                continue",
+          "label": "train_transformer.py: continue"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 25,
+          "text": "            if training:",
+          "label": "train_transformer.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 26,
+          "text": "                optimizer.zero_grad(set_to_none=True)",
+          "label": "train_transformer.py: optimizer.zero_grad(set_to_none=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 27,
+          "text": "            logits = model(inputs)",
+          "label": "train_transformer.py: logits = model(inputs)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 28,
+          "text": "            loss = F.cross_entropy(logits.reshape(-1, logits.shape[-1]),",
+          "label": "train_transformer.py: loss = F.cross_entropy(logits.reshape(-1, logits.shape[-1]),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 29,
+          "text": "                                   targets.reshape(-1), ignore_index=PAD, reduction=\"sum\")",
+          "label": "train_transformer.py: targets.reshape(-1), ignore_index=PAD, reduction=\"sum\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 30,
+          "text": "            if training:",
+          "label": "train_transformer.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 31,
+          "text": "                (loss / valid_tokens).backward()",
+          "label": "train_transformer.py: (loss / valid_tokens).backward()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 32,
+          "text": "                torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)",
+          "label": "train_transformer.py: torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 33,
+          "text": "                optimizer.step()",
+          "label": "train_transformer.py: optimizer.step()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 34,
+          "text": "            loss_total += float(loss.detach())",
+          "label": "train_transformer.py: loss_total += float(loss.detach())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 35,
+          "text": "            count += valid_tokens",
+          "label": "train_transformer.py: count += valid_tokens"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 36,
+          "text": "    if not count:",
+          "label": "train_transformer.py: if not count:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 37,
+          "text": "        raise ValueError(\"No non-padding tokens were available.\")",
+          "label": "train_transformer.py: raise ValueError(\"No non-padding tokens were available.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 38,
+          "text": "    average = loss_total / count",
+          "label": "train_transformer.py: average = loss_total / count"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 39,
+          "text": "    return {\"nll\": average, \"perplexity\": math.exp(average), \"tokens\": count}",
+          "label": "train_transformer.py: return {\"nll\": average, \"perplexity\": math.exp(average), \"tokens\": count}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 40,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 41,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 42,
+          "text": "def train_transformer(data_dir: Path, output: Path, epochs: int = 40,",
+          "label": "train_transformer.py: def train_transformer(data_dir: Path, output: Path, epochs: int = 40,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 43,
+          "text": "                      batch_size: int = 4, context_size: int = 16, seed: int = 42) -> dict:",
+          "label": "train_transformer.py: batch_size: int = 4, context_size: int = 16, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 44,
+          "text": "    if epochs < 1:",
+          "label": "train_transformer.py: if epochs < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 45,
+          "text": "        raise ValueError(\"Epochs must be positive.\")",
+          "label": "train_transformer.py: raise ValueError(\"Epochs must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 46,
+          "text": "    torch.manual_seed(seed)",
+          "label": "train_transformer.py: torch.manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 47,
+          "text": "    vocabulary, train_loader, validation_loader = make_sequence_loaders(",
+          "label": "train_transformer.py: vocabulary, train_loader, validation_loader = make_sequence_loaders("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 48,
+          "text": "        data_dir, context_size, batch_size, seed)",
+          "label": "train_transformer.py: data_dir, context_size, batch_size, seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 49,
+          "text": "    config = {\"vocab_size\": len(vocabulary), \"context_size\": context_size,",
+          "label": "train_transformer.py: config = {\"vocab_size\": len(vocabulary), \"context_size\": context_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 50,
+          "text": "              \"d_model\": 32, \"heads\": 4, \"layers\": 2}",
+          "label": "train_transformer.py: \"d_model\": 32, \"heads\": 4, \"layers\": 2}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 51,
+          "text": "    model = TransformerLM(**config)",
+          "label": "train_transformer.py: model = TransformerLM(**config)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 52,
+          "text": "    optimizer = torch.optim.AdamW(model.parameters(), lr=0.001)",
+          "label": "train_transformer.py: optimizer = torch.optim.AdamW(model.parameters(), lr=0.001)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 53,
+          "text": "    history = []",
+          "label": "train_transformer.py: history = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 54,
+          "text": "    for epoch in range(1, epochs + 1):",
+          "label": "train_transformer.py: for epoch in range(1, epochs + 1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 55,
+          "text": "        history.append({",
+          "label": "train_transformer.py: history.append({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 56,
+          "text": "            \"epoch\": epoch,",
+          "label": "train_transformer.py: \"epoch\": epoch,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 57,
+          "text": "            \"train\": sequence_epoch(model, train_loader, optimizer),",
+          "label": "train_transformer.py: \"train\": sequence_epoch(model, train_loader, optimizer),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 58,
+          "text": "            \"validation\": sequence_epoch(model, validation_loader),",
+          "label": "train_transformer.py: \"validation\": sequence_epoch(model, validation_loader),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 59,
+          "text": "        })",
+          "label": "train_transformer.py: })"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 60,
+          "text": "",
+          "label": "train_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 61,
+          "text": "    output.mkdir(parents=True, exist_ok=True)",
+          "label": "train_transformer.py: output.mkdir(parents=True, exist_ok=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 62,
+          "text": "    torch.save({\"model_state\": model.state_dict(), \"config\": config, \"seed\": seed},",
+          "label": "train_transformer.py: torch.save({\"model_state\": model.state_dict(), \"config\": config, \"seed\": seed},"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 63,
+          "text": "               output / \"transformer.pt\")",
+          "label": "train_transformer.py: output / \"transformer.pt\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 64,
+          "text": "    (output / \"vocab.json\").write_text(json.dumps(vocabulary.tokens, indent=2) + \"\\n\",",
+          "label": "train_transformer.py: (output / \"vocab.json\").write_text(json.dumps(vocabulary.tokens, indent=2) + \"\\n\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 65,
+          "text": "                                      encoding=\"utf-8\")",
+          "label": "train_transformer.py: encoding=\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 66,
+          "text": "    write_jsonl(output / \"samples.jsonl\", [",
+          "label": "train_transformer.py: write_jsonl(output / \"samples.jsonl\", ["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 67,
+          "text": "        generate_sequence(model, vocabulary, prompt, seed=seed + i)",
+          "label": "train_transformer.py: generate_sequence(model, vocabulary, prompt, seed=seed + i)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 68,
+          "text": "        for i, prompt in enumerate([\"\", \"a model\", \"a neural\", \"a dataset\"])",
+          "label": "train_transformer.py: for i, prompt in enumerate([\"\", \"a model\", \"a neural\", \"a dataset\"])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 69,
+          "text": "    ])",
+          "label": "train_transformer.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 70,
+          "text": "    report = {",
+          "label": "train_transformer.py: report = {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 71,
+          "text": "        \"seed\": seed, \"epochs\": epochs, \"batch_size\": batch_size,",
+          "label": "train_transformer.py: \"seed\": seed, \"epochs\": epochs, \"batch_size\": batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 72,
+          "text": "        \"config\": config, \"history\": history,",
+          "label": "train_transformer.py: \"config\": config, \"history\": history,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 73,
+          "text": "        \"limitation\": \"Tiny educational corpus; perplexity is not general language ability.\",",
+          "label": "train_transformer.py: \"limitation\": \"Tiny educational corpus; perplexity is not general language ability.\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 74,
+          "text": "    }",
+          "label": "train_transformer.py: }"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 75,
+          "text": "    (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"utf-8\")",
+          "label": "train_transformer.py: (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"u"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_transformer.py",
+          "at": 76,
+          "text": "    return report",
+          "label": "train_transformer.py: return report"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_transformer.py",
+          "at": 0,
+          "text": "import json",
+          "label": "test_transformer.py: import json"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_transformer.py",
+          "at": 1,
+          "text": "import math",
+          "label": "test_transformer.py: import math"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_transformer.py",
+          "at": 2,
+          "text": "import tempfile",
+          "label": "test_transformer.py: import tempfile"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_transformer.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "test_transformer.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 48,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 49,
+          "text": "    def test_generation_eos_and_context_crop(self):",
+          "label": "test_transformer.py: def test_generation_eos_and_context_crop(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 50,
+          "text": "        from generative_ai_studio.text_data import EOS, Vocabulary",
+          "label": "test_transformer.py: from generative_ai_studio.text_data import EOS, Vocabulary"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 51,
+          "text": "        from generative_ai_studio.transformer import TransformerLM, generate_sequence",
+          "label": "test_transformer.py: from generative_ai_studio.transformer import TransformerLM, generate_sequence"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 52,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 53,
+          "text": "        vocabulary = Vocabulary.fit([\"a model learns\"])",
+          "label": "test_transformer.py: vocabulary = Vocabulary.fit([\"a model learns\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 54,
+          "text": "        model = TransformerLM(len(vocabulary), context_size=2)",
+          "label": "test_transformer.py: model = TransformerLM(len(vocabulary), context_size=2)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 55,
+          "text": "        with torch.no_grad():",
+          "label": "test_transformer.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 56,
+          "text": "            model.output.weight.zero_()",
+          "label": "test_transformer.py: model.output.weight.zero_()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 57,
+          "text": "            model.output.bias.fill_(-100.0)",
+          "label": "test_transformer.py: model.output.bias.fill_(-100.0)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 58,
+          "text": "            model.output.bias[EOS] = 100.0",
+          "label": "test_transformer.py: model.output.bias[EOS] = 100.0"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 59,
+          "text": "        result = generate_sequence(model, vocabulary, \"a model learns\", max_new_tokens=5)",
+          "label": "test_transformer.py: result = generate_sequence(model, vocabulary, \"a model learns\", max_new_tokens=5)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 60,
+          "text": "        self.assertEqual(result[\"generated_ids\"], [])",
+          "label": "test_transformer.py: self.assertEqual(result[\"generated_ids\"], [])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 61,
+          "text": "        self.assertTrue(result[\"stopped_on_eos\"])",
+          "label": "test_transformer.py: self.assertTrue(result[\"stopped_on_eos\"])"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 62,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 63,
+          "text": "    def test_training_and_padding_metrics(self):",
+          "label": "test_transformer.py: def test_training_and_padding_metrics(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 64,
+          "text": "        from generative_ai_studio.train_transformer import train_transformer",
+          "label": "test_transformer.py: from generative_ai_studio.train_transformer import train_transformer"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 65,
+          "text": "",
+          "label": "test_transformer.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 66,
+          "text": "        with tempfile.TemporaryDirectory() as directory:",
+          "label": "test_transformer.py: with tempfile.TemporaryDirectory() as directory:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 67,
+          "text": "            root = Path(directory)",
+          "label": "test_transformer.py: root = Path(directory)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 68,
+          "text": "            data = root / \"data\"",
+          "label": "test_transformer.py: data = root / \"data\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 69,
+          "text": "            data.mkdir()",
+          "label": "test_transformer.py: data.mkdir()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 70,
+          "text": "            for split, sentence in [(\"train\", \"a model learns\"), (\"validation\", \"a new model\")]:",
+          "label": "test_transformer.py: for split, sentence in [(\"train\", \"a model learns\"), (\"validation\", \"a new model\")]:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 71,
+          "text": "                (data / f\"text_{split}.jsonl\").write_text(",
+          "label": "test_transformer.py: (data / f\"text_{split}.jsonl\").write_text("
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 72,
+          "text": "                    json.dumps({\"text\": sentence}) + \"\\n\", encoding=\"utf-8\")",
+          "label": "test_transformer.py: json.dumps({\"text\": sentence}) + \"\\n\", encoding=\"utf-8\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 73,
+          "text": "            output = root / \"transformer\"",
+          "label": "test_transformer.py: output = root / \"transformer\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 74,
+          "text": "            report = train_transformer(data, output, epochs=1, context_size=8, batch_size=2)",
+          "label": "test_transformer.py: report = train_transformer(data, output, epochs=1, context_size=8, batch_size=2)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 75,
+          "text": "            row = report[\"history\"][0]",
+          "label": "test_transformer.py: row = report[\"history\"][0]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 76,
+          "text": "            self.assertEqual(row[\"train\"][\"tokens\"], 4)",
+          "label": "test_transformer.py: self.assertEqual(row[\"train\"][\"tokens\"], 4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 77,
+          "text": "            self.assertEqual(row[\"validation\"][\"tokens\"], 4)",
+          "label": "test_transformer.py: self.assertEqual(row[\"validation\"][\"tokens\"], 4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 78,
+          "text": "            self.assertTrue(math.isfinite(row[\"validation\"][\"perplexity\"]))",
+          "label": "test_transformer.py: self.assertTrue(math.isfinite(row[\"validation\"][\"perplexity\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 79,
+          "text": "            self.assertTrue((output / \"transformer.pt\").is_file())",
+          "label": "test_transformer.py: self.assertTrue((output / \"transformer.pt\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 80,
+          "text": "            self.assertNotIn(\"new\", json.loads((output / \"vocab.json\").read_text()))",
+          "label": "test_transformer.py: self.assertNotIn(\"new\", json.loads((output / \"vocab.json\").read_text()))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_transformer.py",
+          "at": 81,
+          "text": "            self.assertEqual(len((output / \"samples.jsonl\").read_text().splitlines()), 4)",
+          "label": "test_transformer.py: self.assertEqual(len((output / \"samples.jsonl\").read_text().splitlines()), 4)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_transformer.py -v",
+          "label": "Verify causal masking, padding, sequence generation and end-to-end artifacts",
+          "output": "test_batched_logits_and_gradients ... ok\ntest_future_tokens_cannot_change_prefix_logits ... ok\ntest_generation_eos_and_context_crop ... ok\ntest_training_and_padding_metrics ... ok\ntest_windows_and_padding ... ok\nRan 5 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 40,
+          "text": "    transformer = commands.add_parser(\"train-transformer\", help=\"Train a small causal Transformer\")",
+          "label": "cli.py: transformer = commands.add_parser(\"train-transformer\", help=\"Train a small causal Tra"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 41,
+          "text": "    transformer.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))",
+          "label": "cli.py: transformer.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 42,
+          "text": "    transformer.add_argument(\"--output\", type=Path, default=Path(\"artifacts/transformer\"))",
+          "label": "cli.py: transformer.add_argument(\"--output\", type=Path, default=Path(\"artifacts/transformer\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 43,
+          "text": "    transformer.add_argument(\"--epochs\", type=int, default=40)",
+          "label": "cli.py: transformer.add_argument(\"--epochs\", type=int, default=40)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 44,
+          "text": "    transformer.add_argument(\"--batch-size\", type=int, default=4)",
+          "label": "cli.py: transformer.add_argument(\"--batch-size\", type=int, default=4)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 45,
+          "text": "    transformer.add_argument(\"--context-size\", type=int, default=16)",
+          "label": "cli.py: transformer.add_argument(\"--context-size\", type=int, default=16)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 46,
+          "text": "    transformer.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)",
+          "label": "cli.py: transformer.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 82,
+          "text": "    if args.command == \"train-transformer\":",
+          "label": "cli.py: if args.command == \"train-transformer\":"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 83,
+          "text": "        from .train_transformer import train_transformer",
+          "label": "cli.py: from .train_transformer import train_transformer"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 84,
+          "text": "",
+          "label": "cli.py: Separate code blocks"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 85,
+          "text": "        report = train_transformer(args.data, args.output, args.epochs,",
+          "label": "cli.py: report = train_transformer(args.data, args.output, args.epochs,"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 86,
+          "text": "                                   args.batch_size, args.context_size, args.seed)",
+          "label": "cli.py: args.batch_size, args.context_size, args.seed)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 87,
+          "text": "        for entry in report[\"history\"]:",
+          "label": "cli.py: for entry in report[\"history\"]:"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 88,
+          "text": "            print(f\"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} \"",
+          "label": "cli.py: print(f\"Epoch {entry['epoch']:02d}: train_nll={entry['train']['nll']:.4f} \""
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 89,
+          "text": "                  f\"validation_ppl={entry['validation']['perplexity']:.2f}\")",
+          "label": "cli.py: f\"validation_ppl={entry['validation']['perplexity']:.2f}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 90,
+          "text": "        print(f\"Saved Transformer weights, vocabulary and samples to {args.output}\")",
+          "label": "cli.py: print(f\"Saved Transformer weights, vocabulary and samples to {args.output}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 91,
+          "text": "        return 0",
+          "label": "cli.py: return 0"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio --help",
+          "label": "Verify all earlier commands remain available alongside Transformer training",
+          "output": "usage: generative-ai-studio [-h] [--version] {prepare-data,train-vae,train-gan,train-text,train-transformer} ..."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-transformer --epochs 40 --batch-size 4 --context-size 16 --seed 42",
+          "label": "Run the small CPU Transformer experiment on the same text splits",
+          "output": "Epoch 01: train_nll=<measured loss> validation_ppl=<measured perplexity>\n...\nEpoch 40: train_nll=<measured loss> validation_ppl=<measured perplexity>\nSaved Transformer weights, vocabulary and samples to artifacts/transformer (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/transformer | Select-Object Name",
+          "label": "Inspect the new architecture's separate output folder",
+          "output": "metrics.json\nsamples.jsonl\ntransformer.pt\nvocab.json"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/text | Select-Object Name",
+          "label": "Confirm the earlier bigram experiment was not overwritten",
+          "output": "bigram.pt\nmetrics.json\nsamples.jsonl\nvocab.json"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore artifacts/transformer/transformer.pt",
+          "label": "Ensure generated weights stay outside Git",
+          "output": "artifacts/transformer/transformer.pt"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 101,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 102,
+          "text": "## Phase 6 — Transformer architecture",
+          "label": "README.md: ## Phase 6 — Transformer architecture"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 103,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 104,
+          "text": "Reuse the training-only tokenizer and text split; no pretrained weights are required.",
+          "label": "README.md: Reuse the training-only tokenizer and text split; no pretrained weights are required."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 105,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 106,
+          "text": "```sh",
+          "label": "README.md: ```sh"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 107,
+          "text": "python -m generative_ai_studio train-transformer --epochs 40 --context-size 16 --seed 42",
+          "label": "README.md: python -m generative_ai_studio train-transformer --epochs 40 --context-size 16 --seed"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 108,
+          "text": "python -m unittest discover -s tests -v",
+          "label": "README.md: python -m unittest discover -s tests -v"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 109,
+          "text": "```",
+          "label": "README.md: ```"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 110,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 111,
+          "text": "The decoder-only Transformer includes learned token and position embeddings, explicit",
+          "label": "README.md: The decoder-only Transformer includes learned token and position embeddings, explicit"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 112,
+          "text": "multi-head scaled dot-product self-attention with a causal mask, pre-normalized",
+          "label": "README.md: multi-head scaled dot-product self-attention with a causal mask, pre-normalized"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 113,
+          "text": "residual connections, a feed-forward network and vocabulary logits.",
+          "label": "README.md: residual connections, a feed-forward network and vocabulary logits."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 114,
+          "text": "Fixed-length sequence windows use right padding, and cross-entropy excludes PAD.",
+          "label": "README.md: Fixed-length sequence windows use right padding, and cross-entropy excludes PAD."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 115,
+          "text": "Generation consumes only the current context window and stops at EOS or the token cap.",
+          "label": "README.md: Generation consumes only the current context window and stops at EOS or the token cap"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 116,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 117,
+          "text": "Outputs under ignored `artifacts/transformer/`: checkpoint, vocabulary, metrics and",
+          "label": "README.md: Outputs under ignored `artifacts/transformer/`: checkpoint, vocabulary, metrics and"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 118,
+          "text": "samples. Keep the bigram baseline under `artifacts/text/` for comparison. The small",
+          "label": "README.md: samples. Keep the bigram baseline under `artifacts/text/` for comparison. The small"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 119,
+          "text": "synthetic corpus is an educational fixture, not a general-purpose language model.",
+          "label": "README.md: synthetic corpus is an educational fixture, not a general-purpose language model."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -v",
+          "label": "Execute the cumulative source regression suite before committing",
+          "output": "Previous phases: 22 tests\nTransformer: 5 tests\nRan 27 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short",
+          "label": "Inspect source changes and confirm generated files are ignored",
+          "output": " M README.md\n M generative_ai_studio/cli.py\n?? generative_ai_studio/sequence_data.py\n?? generative_ai_studio/transformer.py\n?? generative_ai_studio/train_transformer.py\n?? tests/test_transformer.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add README.md generative_ai_studio/cli.py generative_ai_studio/sequence_data.py generative_ai_studio/transformer.py generative_ai_studio/train_transformer.py tests/test_transformer.py",
+          "label": "Stage the source and tests"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --check",
+          "label": "Check staged whitespace"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --stat",
+          "label": "Review the Transformer implementation scope",
+          "output": "6 source files changed (generated artifacts excluded)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Implement causal decoder-only Transformer\"",
+          "label": "Commit Phase 6 after the bigram baseline",
+          "output": "[main <example-hash>] Implement causal decoder-only Transformer"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Finish with a clean working tree",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log -6 --oneline",
+          "label": "Review all six completed milestones in order",
+          "output": "<example-hash> Implement causal decoder-only Transformer\n<example-hash> Add autoregressive next-token text model\n<example-hash> Add alternating GAN training and gradient isolation\n<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
+        }
+      ]
     }
   ]
 };
