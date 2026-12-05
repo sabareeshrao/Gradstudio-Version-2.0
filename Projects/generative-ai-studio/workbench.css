@@ -107,15 +107,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,[role=separator]:focus-
 .stage-item .stage-number{color:#acacac;min-width:20px;line-height:19px}.stage-item.active .stage-number{color:var(--accent)}
 .stage-name{display:flex;flex-direction:column;gap:2px;min-width:0}.stage-name small{font-size:10px;font-weight:400;color:#999}
 .stage-item .ui-icon{color:#92bd96}
-.stage-toggle{flex:none;width:28px;align-self:stretch;border:0;border-radius:4px;background:transparent;color:#a6a6a6;display:grid;place-items:center}
-.stage-toggle .ui-icon{width:13px;height:13px;transition:transform 120ms}
-.stage-toggle[aria-expanded=true] .ui-icon{transform:rotate(90deg);color:var(--accent)}
+.stage-toggle{flex:none;width:34px;align-self:stretch;margin:3px 3px 3px 0;border:1px solid #86522e;border-radius:4px;background:#4b3020;color:#ffb779;display:grid;place-items:center}
+.stage-toggle .ui-icon{width:16px;height:16px;transition:transform 120ms}
+.stage-toggle[aria-expanded=true]{background:var(--accent);border-color:var(--accent);color:#21160d}
+.stage-toggle[aria-expanded=true] .ui-icon{transform:rotate(90deg);color:inherit}
+.stage-toggle:hover:not(:disabled){background:#704325;border-color:#ff963d;color:#ffe0c5}
+.stage-toggle[aria-expanded=true]:hover:not(:disabled){background:#ffb779;border-color:#ffb779;color:#21160d}
 .phase-chapters{margin:3px 0 5px 17px;border-left:1px solid #424242;padding:1px 0 1px 6px}
 .chapter-item{display:flex;width:100%;gap:6px;padding:6px 5px;border:0;border-radius:4px;text-align:left;background:transparent;color:#b9b9b9;font-size:11.5px;line-height:1.4}
 .chapter-number{font:10px/16px ui-monospace,monospace;color:#858585;flex:none}
 .chapter-title{min-width:0;overflow-wrap:anywhere}
 .chapter-item.active{background:#382b21;color:#ffd4b0;box-shadow:inset 2px 0 var(--accent)}.chapter-item.active .chapter-number{color:var(--accent)}
-.chapter-item:not(.active):hover,.stage-toggle:hover{background:#353535}
+.chapter-item:not(.active):hover{background:#353535}
 /* The timeline and every playback tool share one line. On genuinely narrow
    viewports, only this toolbar scrolls horizontally; the editor never expands. */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
