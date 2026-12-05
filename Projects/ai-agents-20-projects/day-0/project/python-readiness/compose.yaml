@@ -1,0 +1,8 @@
+services:
+  readiness:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gradstudio-readiness:day0
+    network_mode: none
+    read_only: true
