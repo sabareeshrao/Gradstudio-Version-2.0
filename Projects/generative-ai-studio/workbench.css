@@ -39,3 +39,5 @@ button,a,input{ -webkit-tap-highlight-color:transparent }a{color:inherit;text-de
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 
 .mobile-explorer-tabs{display:none}@media(max-width:790px){.mobile-explorer-tabs{display:flex;gap:5px;padding:7px;border-bottom:1px solid var(--border)}.mobile-explorer-tabs button{flex:1;padding:6px;border:1px solid var(--border);border-radius:4px;background:#151919;color:var(--muted)}.mobile-explorer-tabs button.active{background:#263436;color:#d5e4e7}.explorer #wideSidebar{display:none}}
+/* Superseded lines stay in the replay editor; a minus replaces the live line number. */
+.code-row.struck .line-num{color:#e49a98}.code-row.struck .code-text{opacity:.8}.code-row.struck.active .code-text{opacity:1}

@@ -11,15 +11,28 @@ export function makeEngine(project) {
     }
     commitDetails.push({id:stage.id,sha:'Step '+pad(stage.id),title:stage.title,mode:'Guided development',from,to:events.length-1});
   }
-  function snapshot(at){
-    const state=new Map();
+  function snapshot(at, includeRemoved = false){
+    const state=new Map(),history=new Map();
     for(const e of events.slice(0,at+1)){
-      if(e.kind==='create')state.set(e.file,[]);
-      else if(e.kind==='add'||e.kind==='insert')state.get(e.file).splice(e.at,0,{text:e.text,addedAt:e.index});
-      else if(e.kind==='strike')state.get(e.file)[e.at].struck=e.index;
-      else if(e.kind==='remove')state.get(e.file).splice(e.at,1);
+      if(e.kind==='create'){
+        state.set(e.file,[]);
+        history.set(e.file,[]);
+      }else if(e.kind==='add'||e.kind==='insert'){
+        const live=state.get(e.file),display=history.get(e.file);
+        const row={text:e.text,addedAt:e.index};
+        const next=live[e.at];
+        const position=next?display.indexOf(next):display.length;
+        display.splice(position,0,row);
+        live.splice(e.at,0,row);
+      }else if(e.kind==='strike'){
+        state.get(e.file)[e.at].struck=e.index;
+      }else if(e.kind==='remove'){
+        const row=state.get(e.file).splice(e.at,1)[0];
+        row.struck??=e.index;
+        row.removedAt=e.index;
+      }
     }
-    return state;
+    return includeRemoved?history:state;
   }
   function timeIndex(day,time){const [h,m]=time.split(':').map(Number);return (day-1)*1440+h*60+m-project.startMinute;}
   return {events,files,commitDetails,snapshot,timeIndex};
