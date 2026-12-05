@@ -89,3 +89,23 @@ class HTTPTests(unittest.TestCase):
         result = json.loads(body)
         self.assertEqual(result["status"], "step_limit")
         self.assertIsNone(result["answer"])
+
+    def test_dashboard_and_benchmark_routes(self):
+        status, body = self.request("GET", "/api/dashboard")
+        self.assertEqual(status, 200)
+        report = json.loads(body)
+        self.assertFalse(report["dataset_audit"]["passed"])
+        self.assertEqual(report["total_models"], 4)
+        status, _ = self.request("GET", "/api/benchmark")
+        self.assertEqual(status, 404)
+        status, body = self.request("POST", "/api/benchmark", "{}", {"Content-Type": "application/json"})
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(body)["attempts"], 4)
+
+    def test_dashboard_benchmark_rejects_override_and_wrong_origin(self):
+        status, _ = self.request("POST", "/api/benchmark", '{"provider":"openai"}', {"Content-Type": "application/json"})
+        self.assertEqual(status, 400)
+        status, _ = self.request("POST", "/api/benchmark", "{}", {"Content-Type": "application/json", "Origin": "https://example.test"})
+        self.assertEqual(status, 403)
+        status, _ = self.request("GET", "/api/dashboard", headers={"Host": "example.test"})
+        self.assertEqual(status, 403)

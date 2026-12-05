@@ -59,6 +59,55 @@
           <ol id="trace"></ol>
         </section>
       </section>
+      <section class="dashboard" aria-labelledby="dashboardHeading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">EXPERIMENTS</p>
+            <h2 id="dashboardHeading">Studio dashboard</h2>
+          </div>
+          <button type="button" class="secondary" id="refreshDashboard" disabled>Refresh reports</button>
+        </div>
+        <p class="muted">Saved local artifacts only. Missing results are not zero scores.</p>
+        <p id="dashboardStatus" class="notice" role="status">Loading reports…</p>
+        <div class="dashboard-grid">
+          <article class="panel summary">
+            <span class="muted">Dataset audit</span>
+            <strong id="auditState">Not loaded</strong>
+            <p class="muted" id="auditDetail"></p>
+          </article>
+          <article class="panel summary">
+            <span class="muted">Saved sample coverage</span>
+            <strong id="modelCoverage">—</strong>
+            <p class="muted">Evaluated model families, not model accuracy.</p>
+          </article>
+        </div>
+        <div class="panel">
+          <h2>Model experiments</h2>
+          <div id="modelCards" class="model-grid"></div>
+          <details><summary>Dataset partition audit</summary><pre id="auditReport" class="report">Not loaded.</pre></details>
+        </div>
+        <div class="panel">
+          <div class="section-head">
+            <h2>Offline inference benchmark</h2>
+            <button type="button" class="secondary" id="runBenchmark" disabled>Run benchmark</button>
+          </div>
+          <p class="muted" id="benchmarkNotice">Four fixed prompts, up to 32 tokens each.</p>
+          <div class="dashboard-grid metric-grid">
+            <div><span class="muted">P50 latency</span><strong id="p50">—</strong></div>
+            <div><span class="muted">P95 latency</span><strong id="p95">—</strong></div>
+            <div><span class="muted">Tokens / second</span><strong id="throughput">—</strong></div>
+            <div><span class="muted">Successful calls</span><strong id="successCount">—</strong></div>
+          </div>
+          <p class="notice" id="benchmarkStatus" role="status">Not run.</p>
+          <details><summary>Benchmark methodology</summary><ul id="benchmarkNotes"></ul></details>
+        </div>
+        <div class="panel">
+          <h2>Human review required</h2>
+          <p class="muted">These obligations do not certify model readiness.</p>
+          <ul id="humanReview"></ul>
+          <details><summary>Interpretation and limitations</summary><ul id="dashboardLimits"></ul></details>
+        </div>
+      </section>
     </main>
   </div>
 </body>

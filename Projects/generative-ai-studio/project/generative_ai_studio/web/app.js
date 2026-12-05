@@ -1,5 +1,6 @@
 const $ = id => document.getElementById(id);
 const state = { mode: "ask", ready: false, busy: false, capabilities: null };
+const dashboardState = { busy: false, benchmarkBusy: false };
 const settings = { ask: { prompt: "", budget: 128 }, agent: { prompt: "", budget: 4 } };
 
 function updateControls() {
@@ -19,8 +20,10 @@ function updateControls() {
   $("budgetLabel").textContent = agent ? "Maximum decisions" : "Output token limit";
   $("budget").min = agent ? 1 : 16;
   $("budget").max = agent ? 8 : 2048;
-  $("submit").disabled = !state.ready || state.busy;
+  $("submit").disabled = !state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy;
   $("submit").textContent = state.busy ? "Waiting for server…" : agent ? "Run agent" : "Generate";
+  $("refreshDashboard").disabled = !state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy;
+  $("runBenchmark").disabled = !state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy || !state.capabilities?.benchmark;
   $("prompt").disabled = $("budget").disabled = $("instructions").disabled = state.busy;
 }
 
@@ -68,7 +71,7 @@ function renderResult(result) {
 
 async function submit(event) {
   event.preventDefault();
-  if (!state.ready || state.busy) return;
+  if (!state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy) return;
   clearResult();
   state.busy = true;
   updateControls();
@@ -96,12 +99,107 @@ async function submit(event) {
   }
 }
 
+function populateList(id, values) {
+  $(id).replaceChildren();
+  for (const value of values) {
+    const li = document.createElement("li");
+    li.textContent = value;
+    $(id).append(li);
+  }
+}
+
+function renderDashboard(report) {
+  const audit = report.dataset_audit;
+  $("auditState").textContent = audit.passed ? "Passed" : "Review needed";
+  $("auditDetail").textContent = audit.issues.length + " configured issue codes";
+  $("modelCoverage").textContent = report.evaluated_models + " / " + report.total_models;
+  $("auditReport").textContent = JSON.stringify(audit, null, 2);
+  $("modelCards").replaceChildren();
+  const labels = { vae: "Variational autoencoder", gan: "GAN", text: "Bigram", transformer: "Transformer" };
+  for (const [model, entry] of Object.entries(report.models)) {
+    const card = document.createElement("article");
+    card.className = "model-card";
+    const title = document.createElement("h3");
+    title.textContent = labels[model] || model;
+    const description = document.createElement("p");
+    description.className = "muted";
+    description.textContent = entry.description;
+    const status = document.createElement("p");
+    status.textContent = entry.status === "evaluated" ? "Samples evaluated" : "Samples unavailable";
+    const details = document.createElement("pre");
+    details.className = "report";
+    details.textContent = JSON.stringify({
+      checkpoint_bytes: entry.checkpoint_bytes,
+      experiment: entry.experiment,
+      samples: entry.samples,
+      reason: entry.reason ?? null,
+    }, null, 2);
+    card.append(title, description, status, details);
+    $("modelCards").append(card);
+  }
+  populateList("humanReview", report.human_review_required);
+  populateList("dashboardLimits", report.limitations);
+}
+
+async function loadDashboard() {
+  if (!state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy) return;
+  dashboardState.busy = true;
+  updateControls();
+  $("dashboardStatus").textContent = "Reading saved reports…";
+  try {
+    const response = await fetch("/api/dashboard", { headers: { Accept: "application/json" } });
+    if (!response.ok) throw new Error("Dashboard request failed.");
+    renderDashboard(await response.json());
+    $("dashboardStatus").textContent = "Reports updated from local artifacts.";
+  } catch (error) {
+    $("dashboardStatus").textContent = "Could not refresh reports; displayed values may be stale.";
+  } finally {
+    dashboardState.busy = false;
+    updateControls();
+  }
+}
+
+function formatMetric(value, suffix = "") {
+  return typeof value === "number" && Number.isFinite(value) ? value.toFixed(2) + suffix : "Unavailable";
+}
+
+async function runBenchmark() {
+  if (!state.ready || state.busy || dashboardState.busy || dashboardState.benchmarkBusy || !state.capabilities?.benchmark) return;
+  dashboardState.benchmarkBusy = true;
+  updateControls();
+  $("benchmarkStatus").textContent = "Measuring offline requests…";
+  for (const id of ["p50", "p95", "throughput", "successCount"]) $(id).textContent = "—";
+  $("benchmarkNotes").replaceChildren();
+  try {
+    const response = await fetch("/api/benchmark", {
+      method: "POST",
+      headers: { Accept: "application/json", "Content-Type": "application/json" },
+      body: "{}",
+    });
+    if (!response.ok) throw new Error("Benchmark request failed.");
+    const report = await response.json();
+    $("p50").textContent = formatMetric(report.latency_ms?.p50, " ms");
+    $("p95").textContent = formatMetric(report.latency_ms?.p95, " ms");
+    $("throughput").textContent = formatMetric(report.output_tokens_per_second);
+    $("successCount").textContent = report.successful_requests + " / " + report.attempts;
+    $("benchmarkStatus").textContent = (report.provider_errors || !report.warmup.succeeded ? "Completed with failures. " : "Benchmark completed. ") +
+      (report.providers.map(item => item.provider + " / " + item.model).join(", ") || "No successful provider result.");
+    populateList("benchmarkNotes", report.notes);
+  } catch (error) {
+    $("benchmarkStatus").textContent = "Benchmark unavailable.";
+  } finally {
+    dashboardState.benchmarkBusy = false;
+    updateControls();
+  }
+}
+
 async function initialize() {
   try {
     const response = await fetch("/api/capabilities", { headers: { "Accept": "application/json" } });
     if (!response.ok) throw new Error("Capability request failed.");
     state.capabilities = await response.json();
     state.ready = true;
+    $("benchmarkNotice").textContent = state.capabilities.benchmark ? "Four fixed prompts, up to 32 output tokens each. Mock timing is fixture overhead." : "Benchmark unavailable for hosted providers.";
     $("backend").textContent = "Server provider: " + state.capabilities.provider;
     $("providerNotice").textContent = state.capabilities.provider === "openai" ? "Prompts and selected observations leave this device; charges may apply. Recognizable sensitive patterns are blocked, but the screen is incomplete. Do not submit private data." : "Offline / local provider selected.";
   } catch (error) {
@@ -111,7 +209,9 @@ async function initialize() {
   updateControls();
 }
 
+$("refreshDashboard").addEventListener("click", loadDashboard);
+$("runBenchmark").addEventListener("click", runBenchmark);
 $("askTab").addEventListener("click", () => switchMode("ask"));
 $("agentTab").addEventListener("click", () => switchMode("agent"));
 $("requestForm").addEventListener("submit", submit);
-initialize();
+initialize().then(loadDashboard);

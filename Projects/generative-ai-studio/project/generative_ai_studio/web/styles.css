@@ -43,3 +43,23 @@ h2 { font-size: 14px; margin: 0 0 12px; font-weight: 650; }
 [hidden] { display: none !important; }
 @media (max-width: 720px) { .workspace { grid-template-columns: 1fr; } .sidebar { display: flex; gap: 8px; border-right: 0; border-bottom: 1px solid var(--line); padding: 10px; } .sidebar .eyebrow, .sidebar-note { display: none; } .nav { width: auto; flex: 1; text-align: center; } main { padding: 20px 14px; } .metadata { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .topbar { padding: 10px 12px; } .brand { font-size: 13px; } .panel { padding: 15px; } .form-footer { align-items: stretch; } #submit { width: 100%; } }
+
+.dashboard { margin-top: 32px; border-top: 1px solid var(--line); padding-top: 24px; }
+.dashboard > .section-head h2 { font-size: 22px; margin-bottom: 0; }
+.dashboard .eyebrow { margin: 0 0 6px; }
+.dashboard .notice { margin: 10px 0 16px; }
+.dashboard-grid, .model-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.secondary { padding: 8px 12px; border: 1px solid #49595d; background: transparent; color: var(--accent); border-radius: 5px; font-size: 12px; }
+.summary strong, .metric-grid strong { display: block; font-size: 22px; margin-top: 6px; overflow-wrap: anywhere; }
+.summary p { margin-bottom: 0; }
+.model-card { border: 1px solid var(--line); padding: 12px; border-radius: 6px; min-width: 0; }
+.model-card h3 { margin: 0; font-size: 14px; }
+.model-card p { line-height: 1.5; overflow-wrap: anywhere; }
+.report { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--muted); font: 12px/1.6 ui-monospace, monospace; }
+.dashboard details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px; }
+.dashboard summary { cursor: pointer; color: var(--accent); }
+.dashboard ul { font-size: 13px; line-height: 1.65; padding-left: 20px; color: #cbd6dc; }
+.metric-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 16px; }
+.metric-grid > div { border: 1px solid var(--line); padding: 10px; border-radius: 5px; }
+@media (max-width: 720px) { .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .model-grid, .dashboard-grid { grid-template-columns: 1fr; } }

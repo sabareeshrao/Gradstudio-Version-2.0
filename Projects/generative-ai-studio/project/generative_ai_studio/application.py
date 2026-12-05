@@ -5,6 +5,8 @@ from pathlib import Path
 
 from .agent import AgentMockProvider, ToolAgent
 from .agent_tools import ToolRegistry
+from .dashboard import build_dashboard
+from .evaluation import benchmark
 from .llm import LLMRequest, MockProvider, TextProvider
 
 
@@ -21,8 +23,20 @@ class StudioService:
             "provider": self.provider_name,
             "modes": ["ask", "agent"] if self.agent_provider is not None else ["ask"],
             "max_output_tokens": 2048,
+            "dashboard": True,
+            "benchmark": self.provider_name in ("mock", "local"),
             "max_agent_steps": 8,
         }
+
+    def dashboard(self) -> dict:
+        return build_dashboard(self.tools)
+
+    def benchmark(self, payload: dict) -> dict:
+        if self.provider_name not in ("mock", "local"):
+            raise ValueError("Benchmark is available only for offline providers.")
+        if not isinstance(payload, dict) or payload:
+            raise ValueError("Dashboard benchmark does not accept parameters.")
+        return benchmark(self.text_provider, repeats=1, max_tokens=32)
 
     def ask(self, payload: dict) -> dict:
         if not isinstance(payload, dict) or set(payload) - {"prompt", "instructions", "max_output_tokens"}:

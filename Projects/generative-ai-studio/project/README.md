@@ -302,3 +302,53 @@ do not establish ethical suitability, representativeness or production readiness
 Regression fixtures are supplied for the final testing phase; replay commands
 and terminal outputs are illustrative rather than executed measurements.
 
+
+## Phase 12 — Integrated dashboard and final testing
+
+Run the existing application from this source checkout:
+
+```sh
+python -m generative_ai_studio prepare-data
+python -m generative_ai_studio serve --provider mock --port 8765
+```
+
+Open http://127.0.0.1:8765. The dashboard below the text and agent workspaces
+shows dataset audit results, model sample coverage, selected final-epoch
+metrics, aggregate diagnostics and required human review. Train the four
+educational models using their earlier commands to populate saved reports.
+Missing artifacts remain visibly unavailable. Refreshing does not train models.
+
+GET /api/dashboard is read-only; POST /api/benchmark accepts only an empty
+JSON object and runs a fixed offline batch. The benchmark is unavailable
+for hosted providers. It reports real timings only when actually run;
+mock latency measures fixture overhead. Missing tokens remain unavailable.
+
+Final regression commands:
+
+```sh
+python -m unittest discover -s tests -v
+python -m pip install -e ".[models]"
+python -m unittest discover -s tests -v
+```
+
+The second run requires PyTorch and covers the optional model-training tests.
+Hosted provider tests use fake SDK clients; no live API call is required.
+Manually review the local UI on narrow and wide screens and confirm the
+dataset audit, failed-report behavior, benchmark availability and agent
+trace. This educational project is not a production deployment or a safety
+certification. The replay timestamps, simulated Git commands and earlier
+phase outputs are illustrative; any actual test evidence is identified separately.
+
+
+### Actual Phase 12 verification (Python 3.12, offline)
+
+- Standard-library unittest discovery: 81 tests collected; 63 passed,
+  18 skipped because PyTorch is not installed; zero failures or errors.
+- Python source compilation and browser JavaScript syntax checks passed.
+- Prepared synthetic dataset audit passed with no configured issue codes.
+- Offline mock benchmark completed all four requests; token throughput remained null.
+- No model training, hosted inference or visual browser inspection was executed.
+
+Install the models extra and rerun discovery to exercise the skipped tests
+before treating the full model stack as runtime-verified.
+

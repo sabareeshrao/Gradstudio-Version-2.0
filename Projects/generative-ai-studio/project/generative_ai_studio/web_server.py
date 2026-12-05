@@ -56,6 +56,9 @@ def make_handler(service: StudioService):
             if path == "/api/capabilities":
                 self._json(200, service.capabilities())
                 return
+            if path == "/api/dashboard":
+                self._json(200, service.dashboard())
+                return
             if path not in ASSETS:
                 self._json(404, {"error": "Not found."})
                 return
@@ -78,7 +81,7 @@ def make_handler(service: StudioService):
                 self._json(403, {"error": "Invalid origin."})
                 return
             path = urlsplit(self.path).path
-            routes = {"/api/ask": service.ask, "/api/agent": service.agent}
+            routes = {"/api/ask": service.ask, "/api/agent": service.agent, "/api/benchmark": service.benchmark}
             if path not in routes:
                 self._json(404, {"error": "Not found."})
                 return
