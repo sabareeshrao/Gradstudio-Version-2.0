@@ -18,12 +18,28 @@ def main(argv: list[str] | None = None) -> int:
     prepare = commands.add_parser("prepare-data", help="Create toy datasets")
     prepare.add_argument("--output", type=Path, default=Path("artifacts/datasets"))
     prepare.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    vae = commands.add_parser("train-vae", help="Train a learning VAE")
+    vae.add_argument("--data", type=Path, default=Path("artifacts/datasets"))
+    vae.add_argument("--output", type=Path, default=Path("artifacts/vae"))
+    vae.add_argument("--epochs", type=int, default=20)
+    vae.add_argument("--batch-size", type=int, default=8)
+    vae.add_argument("--latent-dim", type=int, default=4)
+    vae.add_argument("--seed", type=int, default=DEFAULT_SEED)
     args = parser.parse_args(argv)
     if args.command == "prepare-data":
         manifest = prepare_datasets(args.output, args.seed)
         for name, count in manifest["counts"].items():
             print(f"{name}: {count}")
         print(f"Saved manifest to {args.output / 'manifest.json'}")
+        return 0
+    if args.command == "train-vae":
+        from .train_vae import train_vae
+
+        report = train_vae(args.data, args.output, args.epochs,
+                           args.batch_size, args.latent_dim, args.seed)
+        for entry in report["history"]:
+            print(f"Epoch {entry['epoch']:02d}: train={entry['train']['total']:.4f}")
+        print(f"Saved VAE checkpoint and samples to {args.output}")
         return 0
     print("Generative AI Studio ready.")
     return 0

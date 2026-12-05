@@ -10,6 +10,9 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
 
+[project.optional-dependencies]
+models = ["torch>=2.4,<3"]
+
 [project.scripts]
 generative-ai-studio = "generative_ai_studio.cli:main"
 

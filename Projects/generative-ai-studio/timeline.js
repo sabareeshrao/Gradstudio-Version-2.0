@@ -2665,6 +2665,2196 @@ export const project = {
           "output": "<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Variational Autoencoder (VAE)",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "git log -1 --oneline",
+          "label": "Resume from the Phase 2 dataset commit",
+          "output": "<example-hash> Prepare reproducible image and text datasets"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "Confirm clean workspace before adding model code",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/datasets | Select-Object Name",
+          "label": "Inspect the generated Phase 2 image and text datasets",
+          "output": "images_train.jsonl\nimages_validation.jsonl\nmanifest.json\ntext_train.jsonl\ntext_validation.jsonl"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content artifacts/datasets/manifest.json",
+          "label": "Review dataset shape, range, split sizes and seed",
+          "output": "image_shape: [8, 8]\nimage_value_range: [0, 255]\nimages_train: 48\nimages_validation: 16\nseed: 42 (manifest excerpt)"
+        },
+        {
+          "kind": "insert",
+          "file": "pyproject.toml",
+          "at": 12,
+          "text": "[project.optional-dependencies]",
+          "label": "pyproject.toml: [project.optional-dependencies]"
+        },
+        {
+          "kind": "insert",
+          "file": "pyproject.toml",
+          "at": 13,
+          "text": "models = [\"torch>=2.4,<3\"]",
+          "label": "pyproject.toml: models = [\"torch>=2.4,<3\"]"
+        },
+        {
+          "kind": "insert",
+          "file": "pyproject.toml",
+          "at": 14,
+          "text": "",
+          "label": "pyproject.toml: Separate code blocks"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m pip install -e \".[models]\"",
+          "label": "Install the optional PyTorch model dependency into the existing virtual environment",
+          "output": "Successfully installed generative-ai-studio-0.1.0 and torch (illustrative; resolved platform packages vary)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import torch; print(torch.__version__); print(torch.zeros(2, 64).shape)\"",
+          "label": "Check the tensor runtime and flattened image shape",
+          "output": "<installed torch version>\ntorch.Size([2, 64])"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/image_data.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/image_data.py",
+          "label": "Create an image tensor loader reusable by the VAE and later GAN"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 0,
+          "text": "\"\"\"Read Phase 2 grayscale JSONL records as normalized tensors.\"\"\"",
+          "label": "image_data.py: \"\"\"Read Phase 2 grayscale JSONL records as normalized tensors.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 1,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 2,
+          "text": "import json",
+          "label": "image_data.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "image_data.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 4,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 5,
+          "text": "import torch",
+          "label": "image_data.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 6,
+          "text": "from torch.utils.data import DataLoader, TensorDataset",
+          "label": "image_data.py: from torch.utils.data import DataLoader, TensorDataset"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 7,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 8,
+          "text": "IMAGE_SIZE = 8",
+          "label": "image_data.py: IMAGE_SIZE = 8"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 9,
+          "text": "INPUT_DIM = IMAGE_SIZE * IMAGE_SIZE",
+          "label": "image_data.py: INPUT_DIM = IMAGE_SIZE * IMAGE_SIZE"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 10,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 11,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 12,
+          "text": "def load_images(path: Path) -> torch.Tensor:",
+          "label": "image_data.py: def load_images(path: Path) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 13,
+          "text": "    rows = []",
+          "label": "image_data.py: rows = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 14,
+          "text": "    with path.open(encoding=\"utf-8\") as stream:",
+          "label": "image_data.py: with path.open(encoding=\"utf-8\") as stream:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 15,
+          "text": "        for line_number, line in enumerate(stream, start=1):",
+          "label": "image_data.py: for line_number, line in enumerate(stream, start=1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 16,
+          "text": "            if not line.strip():",
+          "label": "image_data.py: if not line.strip():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 17,
+          "text": "                continue",
+          "label": "image_data.py: continue"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 18,
+          "text": "            record = json.loads(line)",
+          "label": "image_data.py: record = json.loads(line)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 19,
+          "text": "            pixels = record.get(\"pixels\")",
+          "label": "image_data.py: pixels = record.get(\"pixels\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 20,
+          "text": "            if not isinstance(pixels, list) or len(pixels) != INPUT_DIM:",
+          "label": "image_data.py: if not isinstance(pixels, list) or len(pixels) != INPUT_DIM:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 21,
+          "text": "                raise ValueError(f\"{path.name}:{line_number}: expected 64 pixels\")",
+          "label": "image_data.py: raise ValueError(f\"{path.name}:{line_number}: expected 64 pixels\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 22,
+          "text": "            if any(type(value) is not int or not 0 <= value <= 255 for value in pixels):",
+          "label": "image_data.py: if any(type(value) is not int or not 0 <= value <= 255 for value in pixels):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 23,
+          "text": "                raise ValueError(f\"{path.name}:{line_number}: pixel outside integer range\")",
+          "label": "image_data.py: raise ValueError(f\"{path.name}:{line_number}: pixel outside integer range\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 24,
+          "text": "            rows.append(pixels)",
+          "label": "image_data.py: rows.append(pixels)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 25,
+          "text": "    if not rows:",
+          "label": "image_data.py: if not rows:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 26,
+          "text": "        raise ValueError(f\"No image records in {path}\")",
+          "label": "image_data.py: raise ValueError(f\"No image records in {path}\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 27,
+          "text": "    return torch.tensor(rows, dtype=torch.float32) / 255.0",
+          "label": "image_data.py: return torch.tensor(rows, dtype=torch.float32) / 255.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 28,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 29,
+          "text": "",
+          "label": "image_data.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 30,
+          "text": "def make_loaders(data_dir: Path, batch_size: int, seed: int) -> tuple[DataLoader, DataLoader]:",
+          "label": "image_data.py: def make_loaders(data_dir: Path, batch_size: int, seed: int) -> tuple[DataLoader, Dat"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 31,
+          "text": "    if batch_size < 1:",
+          "label": "image_data.py: if batch_size < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 32,
+          "text": "        raise ValueError(\"Batch size must be positive.\")",
+          "label": "image_data.py: raise ValueError(\"Batch size must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 33,
+          "text": "    train = load_images(data_dir / \"images_train.jsonl\")",
+          "label": "image_data.py: train = load_images(data_dir / \"images_train.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 34,
+          "text": "    validation = load_images(data_dir / \"images_validation.jsonl\")",
+          "label": "image_data.py: validation = load_images(data_dir / \"images_validation.jsonl\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 35,
+          "text": "    generator = torch.Generator().manual_seed(seed)",
+          "label": "image_data.py: generator = torch.Generator().manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 36,
+          "text": "    train_loader = DataLoader(TensorDataset(train), batch_size=batch_size, shuffle=True,",
+          "label": "image_data.py: train_loader = DataLoader(TensorDataset(train), batch_size=batch_size, shuffle=True,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 37,
+          "text": "                              generator=generator)",
+          "label": "image_data.py: generator=generator)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 38,
+          "text": "    validation_loader = DataLoader(TensorDataset(validation), batch_size=batch_size)",
+          "label": "image_data.py: validation_loader = DataLoader(TensorDataset(validation), batch_size=batch_size)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/image_data.py",
+          "at": 39,
+          "text": "    return train_loader, validation_loader",
+          "label": "image_data.py: return train_loader, validation_loader"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from pathlib import Path; from generative_ai_studio.image_data import load_images; x=load_images(Path('artifacts/datasets/images_train.jsonl')); print(x.shape, x.dtype); print(float(x.min()), float(x.max()))\"",
+          "label": "Confirm the loaded training tensor is normalized before model input",
+          "output": "torch.Size([48, 64]) torch.float32\n0.0 1.0 (example bounds)"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/vae.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/vae.py",
+          "label": "Implement the encoder, latent distribution, reparameterization and decoder"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 0,
+          "text": "\"\"\"A small variational autoencoder for the 8x8 learning dataset.\"\"\"",
+          "label": "vae.py: \"\"\"A small variational autoencoder for the 8x8 learning dataset.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 1,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 2,
+          "text": "import torch",
+          "label": "vae.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 3,
+          "text": "from torch import nn",
+          "label": "vae.py: from torch import nn"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 4,
+          "text": "from torch.nn import functional as F",
+          "label": "vae.py: from torch.nn import functional as F"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 5,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 6,
+          "text": "from .image_data import INPUT_DIM",
+          "label": "vae.py: from .image_data import INPUT_DIM"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 7,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 8,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 9,
+          "text": "class VAE(nn.Module):",
+          "label": "vae.py: class VAE(nn.Module):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 10,
+          "text": "    def __init__(self, latent_dim: int = 4, hidden_dim: int = 64):",
+          "label": "vae.py: def __init__(self, latent_dim: int = 4, hidden_dim: int = 64):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 11,
+          "text": "        super().__init__()",
+          "label": "vae.py: super().__init__()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 12,
+          "text": "        if latent_dim < 1 or hidden_dim < 1:",
+          "label": "vae.py: if latent_dim < 1 or hidden_dim < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 13,
+          "text": "            raise ValueError(\"Latent and hidden dimensions must be positive.\")",
+          "label": "vae.py: raise ValueError(\"Latent and hidden dimensions must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 14,
+          "text": "        self.latent_dim = latent_dim",
+          "label": "vae.py: self.latent_dim = latent_dim"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 15,
+          "text": "        self.encoder = nn.Sequential(nn.Linear(INPUT_DIM, hidden_dim), nn.ReLU())",
+          "label": "vae.py: self.encoder = nn.Sequential(nn.Linear(INPUT_DIM, hidden_dim), nn.ReLU())"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 16,
+          "text": "        self.mean = nn.Linear(hidden_dim, latent_dim)",
+          "label": "vae.py: self.mean = nn.Linear(hidden_dim, latent_dim)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 17,
+          "text": "        self.log_variance = nn.Linear(hidden_dim, latent_dim)",
+          "label": "vae.py: self.log_variance = nn.Linear(hidden_dim, latent_dim)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 18,
+          "text": "        self.decoder = nn.Sequential(",
+          "label": "vae.py: self.decoder = nn.Sequential("
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 19,
+          "text": "            nn.Linear(latent_dim, hidden_dim),",
+          "label": "vae.py: nn.Linear(latent_dim, hidden_dim),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 20,
+          "text": "            nn.ReLU(),",
+          "label": "vae.py: nn.ReLU(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 21,
+          "text": "            nn.Linear(hidden_dim, INPUT_DIM),",
+          "label": "vae.py: nn.Linear(hidden_dim, INPUT_DIM),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 22,
+          "text": "        )",
+          "label": "vae.py: )"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 23,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 24,
+          "text": "    def encode(self, images: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:",
+          "label": "vae.py: def encode(self, images: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 25,
+          "text": "        hidden = self.encoder(images)",
+          "label": "vae.py: hidden = self.encoder(images)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 26,
+          "text": "        return self.mean(hidden), self.log_variance(hidden).clamp(-10, 10)",
+          "label": "vae.py: return self.mean(hidden), self.log_variance(hidden).clamp(-10, 10)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 27,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 28,
+          "text": "    @staticmethod",
+          "label": "vae.py: @staticmethod"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 29,
+          "text": "    def reparameterize(mean: torch.Tensor, log_variance: torch.Tensor) -> torch.Tensor:",
+          "label": "vae.py: def reparameterize(mean: torch.Tensor, log_variance: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 30,
+          "text": "        std = torch.exp(0.5 * log_variance)",
+          "label": "vae.py: std = torch.exp(0.5 * log_variance)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 31,
+          "text": "        epsilon = torch.randn_like(std)",
+          "label": "vae.py: epsilon = torch.randn_like(std)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 32,
+          "text": "        return mean + epsilon * std",
+          "label": "vae.py: return mean + epsilon * std"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 33,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 34,
+          "text": "    def decode(self, latent: torch.Tensor) -> torch.Tensor:",
+          "label": "vae.py: def decode(self, latent: torch.Tensor) -> torch.Tensor:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 35,
+          "text": "        return self.decoder(latent)",
+          "label": "vae.py: return self.decoder(latent)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 36,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 37,
+          "text": "    def forward(self, images: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:",
+          "label": "vae.py: def forward(self, images: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor, torch.Te"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 38,
+          "text": "        mean, log_variance = self.encode(images)",
+          "label": "vae.py: mean, log_variance = self.encode(images)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 39,
+          "text": "        latent = self.reparameterize(mean, log_variance)",
+          "label": "vae.py: latent = self.reparameterize(mean, log_variance)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 40,
+          "text": "        return self.decode(latent), mean, log_variance",
+          "label": "vae.py: return self.decode(latent), mean, log_variance"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 41,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 42,
+          "text": "",
+          "label": "vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 43,
+          "text": "def loss_terms(logits: torch.Tensor, images: torch.Tensor, mean: torch.Tensor,",
+          "label": "vae.py: def loss_terms(logits: torch.Tensor, images: torch.Tensor, mean: torch.Tensor,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 44,
+          "text": "               log_variance: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:",
+          "label": "vae.py: log_variance: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 45,
+          "text": "    batch_size = images.shape[0]",
+          "label": "vae.py: batch_size = images.shape[0]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 46,
+          "text": "    reconstruction = F.binary_cross_entropy(logits, images, reduction=\"sum\") / batch_size",
+          "label": "vae.py: reconstruction = F.binary_cross_entropy(logits, images, reduction=\"sum\") / batch_size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 47,
+          "text": "    kl = -0.5 * (1 + log_variance - mean.square() - log_variance.exp()).sum() / batch_size",
+          "label": "vae.py: kl = -0.5 * (1 + log_variance - mean.square() - log_variance.exp()).sum() / batch_siz"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/vae.py",
+          "at": 48,
+          "text": "    return reconstruction, kl",
+          "label": "vae.py: return reconstruction, kl"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import torch; from generative_ai_studio.vae import VAE; m=VAE(); print([tuple(t.shape) for t in m(torch.zeros(8,64))])\"",
+          "label": "Inspect decoder output and both latent tensors",
+          "output": "[(8, 64), (8, 4), (8, 4)]"
+        },
+        {
+          "kind": "create",
+          "file": "tests/test_vae.py",
+          "language": "python",
+          "command": "Editor: New File → tests/test_vae.py",
+          "label": "Add model and loss-contract tests before writing training code"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 0,
+          "text": "import math",
+          "label": "test_vae.py: import math"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 1,
+          "text": "import unittest",
+          "label": "test_vae.py: import unittest"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 2,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 3,
+          "text": "try:",
+          "label": "test_vae.py: try:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 4,
+          "text": "    import torch",
+          "label": "test_vae.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 5,
+          "text": "except ImportError:",
+          "label": "test_vae.py: except ImportError:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 6,
+          "text": "    torch = None",
+          "label": "test_vae.py: torch = None"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 7,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 8,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 9,
+          "text": "@unittest.skipIf(torch is None, \"Install the models extra to run VAE tests\")",
+          "label": "test_vae.py: @unittest.skipIf(torch is None, \"Install the models extra to run VAE tests\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 10,
+          "text": "class VAETests(unittest.TestCase):",
+          "label": "test_vae.py: class VAETests(unittest.TestCase):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 11,
+          "text": "    def test_shapes_and_gradients(self):",
+          "label": "test_vae.py: def test_shapes_and_gradients(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 12,
+          "text": "        from generative_ai_studio.vae import VAE, loss_terms",
+          "label": "test_vae.py: from generative_ai_studio.vae import VAE, loss_terms"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 13,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 14,
+          "text": "        torch.manual_seed(42)",
+          "label": "test_vae.py: torch.manual_seed(42)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 15,
+          "text": "        model = VAE(latent_dim=4)",
+          "label": "test_vae.py: model = VAE(latent_dim=4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 16,
+          "text": "        images = torch.rand(8, 64)",
+          "label": "test_vae.py: images = torch.rand(8, 64)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 17,
+          "text": "        logits, mean, log_variance = model(images)",
+          "label": "test_vae.py: logits, mean, log_variance = model(images)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 18,
+          "text": "        self.assertEqual(tuple(logits.shape), (8, 64))",
+          "label": "test_vae.py: self.assertEqual(tuple(logits.shape), (8, 64))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 19,
+          "text": "        self.assertEqual(tuple(mean.shape), (8, 4))",
+          "label": "test_vae.py: self.assertEqual(tuple(mean.shape), (8, 4))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 20,
+          "text": "        self.assertEqual(tuple(log_variance.shape), (8, 4))",
+          "label": "test_vae.py: self.assertEqual(tuple(log_variance.shape), (8, 4))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 21,
+          "text": "        reconstruction, kl = loss_terms(logits, images, mean, log_variance)",
+          "label": "test_vae.py: reconstruction, kl = loss_terms(logits, images, mean, log_variance)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 22,
+          "text": "        loss = reconstruction + kl",
+          "label": "test_vae.py: loss = reconstruction + kl"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 23,
+          "text": "        self.assertTrue(torch.isfinite(loss))",
+          "label": "test_vae.py: self.assertTrue(torch.isfinite(loss))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 24,
+          "text": "        loss.backward()",
+          "label": "test_vae.py: loss.backward()"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 25,
+          "text": "        self.assertTrue(all(p.grad is not None for p in model.parameters()))",
+          "label": "test_vae.py: self.assertTrue(all(p.grad is not None for p in model.parameters()))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 26,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 27,
+          "text": "    def test_known_loss(self):",
+          "label": "test_vae.py: def test_known_loss(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 28,
+          "text": "        from generative_ai_studio.vae import loss_terms",
+          "label": "test_vae.py: from generative_ai_studio.vae import loss_terms"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 29,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 30,
+          "text": "        logits = torch.zeros(2, 64)",
+          "label": "test_vae.py: logits = torch.zeros(2, 64)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 31,
+          "text": "        images = torch.zeros(2, 64)",
+          "label": "test_vae.py: images = torch.zeros(2, 64)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 32,
+          "text": "        mean = torch.zeros(2, 4)",
+          "label": "test_vae.py: mean = torch.zeros(2, 4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 33,
+          "text": "        log_variance = torch.zeros(2, 4)",
+          "label": "test_vae.py: log_variance = torch.zeros(2, 4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 34,
+          "text": "        reconstruction, kl = loss_terms(logits, images, mean, log_variance)",
+          "label": "test_vae.py: reconstruction, kl = loss_terms(logits, images, mean, log_variance)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 35,
+          "text": "        self.assertAlmostEqual(float(reconstruction), 64 * math.log(2), places=4)",
+          "label": "test_vae.py: self.assertAlmostEqual(float(reconstruction), 64 * math.log(2), places=4)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 36,
+          "text": "        self.assertAlmostEqual(float(kl), 0.0, places=6)",
+          "label": "test_vae.py: self.assertAlmostEqual(float(kl), 0.0, places=6)"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_vae.py -v",
+          "label": "Discover the mismatch between decoder logits and probability-based BCE",
+          "output": "test_known_loss ... FAIL\ntest_shapes_and_gradients ... ERROR\nThe zero-logit test expects sigmoid(0)=0.5, not probability 0.\nRuntimeError: all elements of input should be between 0 and 1\nFAILED (failures=1, errors=1) (illustrative)"
+        },
+        {
+          "kind": "strike",
+          "file": "generative_ai_studio/vae.py",
+          "at": 46,
+          "label": "Review: Use numerically stable BCE-with-logits because the decoder returns raw logits"
+        },
+        {
+          "kind": "remove",
+          "file": "generative_ai_studio/vae.py",
+          "at": 46,
+          "label": "Remove obsolete source line"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/vae.py",
+          "at": 46,
+          "text": "    reconstruction = F.binary_cross_entropy_with_logits(logits, images, reduction=\"sum\") / batch_size",
+          "label": "Use numerically stable BCE-with-logits because the decoder returns raw logits"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -p test_vae.py -v",
+          "label": "Re-run the model contract tests after fixing the loss",
+          "output": "test_known_loss ... ok\ntest_shapes_and_gradients ... ok\nRan 2 tests\nOK"
+        },
+        {
+          "kind": "create",
+          "file": "generative_ai_studio/train_vae.py",
+          "language": "python",
+          "command": "Editor: New File → generative_ai_studio/train_vae.py",
+          "label": "Implement CPU training, deterministic validation, checkpoint and generated samples"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 0,
+          "text": "\"\"\"Train and inspect the VAE using the Phase 2 dataset.\"\"\"",
+          "label": "train_vae.py: \"\"\"Train and inspect the VAE using the Phase 2 dataset.\"\"\""
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 1,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 2,
+          "text": "import json",
+          "label": "train_vae.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "train_vae.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 4,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 5,
+          "text": "import torch",
+          "label": "train_vae.py: import torch"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 6,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 7,
+          "text": "from .datasets import write_jsonl",
+          "label": "train_vae.py: from .datasets import write_jsonl"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 8,
+          "text": "from .image_data import IMAGE_SIZE, make_loaders",
+          "label": "train_vae.py: from .image_data import IMAGE_SIZE, make_loaders"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 9,
+          "text": "from .vae import VAE, loss_terms",
+          "label": "train_vae.py: from .vae import VAE, loss_terms"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 10,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 11,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 12,
+          "text": "def run_epoch(model, loader, optimizer=None) -> dict:",
+          "label": "train_vae.py: def run_epoch(model, loader, optimizer=None) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 13,
+          "text": "    training = optimizer is not None",
+          "label": "train_vae.py: training = optimizer is not None"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 14,
+          "text": "    model.train(training)",
+          "label": "train_vae.py: model.train(training)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 15,
+          "text": "    reconstruction_total = kl_total = 0.0",
+          "label": "train_vae.py: reconstruction_total = kl_total = 0.0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 16,
+          "text": "    count = 0",
+          "label": "train_vae.py: count = 0"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 17,
+          "text": "    with torch.set_grad_enabled(training):",
+          "label": "train_vae.py: with torch.set_grad_enabled(training):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 18,
+          "text": "        for (images,) in loader:",
+          "label": "train_vae.py: for (images,) in loader:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 19,
+          "text": "            if training:",
+          "label": "train_vae.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 20,
+          "text": "                optimizer.zero_grad()",
+          "label": "train_vae.py: optimizer.zero_grad()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 21,
+          "text": "                logits, mean, log_variance = model(images)",
+          "label": "train_vae.py: logits, mean, log_variance = model(images)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 22,
+          "text": "            else:",
+          "label": "train_vae.py: else:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 23,
+          "text": "                mean, log_variance = model.encode(images)",
+          "label": "train_vae.py: mean, log_variance = model.encode(images)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 24,
+          "text": "                logits = model.decode(mean)",
+          "label": "train_vae.py: logits = model.decode(mean)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 25,
+          "text": "            reconstruction, kl = loss_terms(logits, images, mean, log_variance)",
+          "label": "train_vae.py: reconstruction, kl = loss_terms(logits, images, mean, log_variance)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 26,
+          "text": "            loss = reconstruction + kl",
+          "label": "train_vae.py: loss = reconstruction + kl"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 27,
+          "text": "            if training:",
+          "label": "train_vae.py: if training:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 28,
+          "text": "                loss.backward()",
+          "label": "train_vae.py: loss.backward()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 29,
+          "text": "                optimizer.step()",
+          "label": "train_vae.py: optimizer.step()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 30,
+          "text": "            batch_size = images.shape[0]",
+          "label": "train_vae.py: batch_size = images.shape[0]"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 31,
+          "text": "            count += batch_size",
+          "label": "train_vae.py: count += batch_size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 32,
+          "text": "            reconstruction_total += float(reconstruction.detach()) * batch_size",
+          "label": "train_vae.py: reconstruction_total += float(reconstruction.detach()) * batch_size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 33,
+          "text": "            kl_total += float(kl.detach()) * batch_size",
+          "label": "train_vae.py: kl_total += float(kl.detach()) * batch_size"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 34,
+          "text": "    return {",
+          "label": "train_vae.py: return {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 35,
+          "text": "        \"reconstruction\": reconstruction_total / count,",
+          "label": "train_vae.py: \"reconstruction\": reconstruction_total / count,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 36,
+          "text": "        \"kl\": kl_total / count,",
+          "label": "train_vae.py: \"kl\": kl_total / count,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 37,
+          "text": "        \"total\": (reconstruction_total + kl_total) / count,",
+          "label": "train_vae.py: \"total\": (reconstruction_total + kl_total) / count,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 38,
+          "text": "    }",
+          "label": "train_vae.py: }"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 39,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 40,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 41,
+          "text": "def train_vae(data_dir: Path, output: Path, epochs: int = 20,",
+          "label": "train_vae.py: def train_vae(data_dir: Path, output: Path, epochs: int = 20,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 42,
+          "text": "              batch_size: int = 8, latent_dim: int = 4, seed: int = 42) -> dict:",
+          "label": "train_vae.py: batch_size: int = 8, latent_dim: int = 4, seed: int = 42) -> dict:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 43,
+          "text": "    if epochs < 1 or latent_dim < 1:",
+          "label": "train_vae.py: if epochs < 1 or latent_dim < 1:"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 44,
+          "text": "        raise ValueError(\"Epochs and latent dimension must be positive.\")",
+          "label": "train_vae.py: raise ValueError(\"Epochs and latent dimension must be positive.\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 45,
+          "text": "    torch.manual_seed(seed)",
+          "label": "train_vae.py: torch.manual_seed(seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 46,
+          "text": "    train_loader, validation_loader = make_loaders(data_dir, batch_size, seed)",
+          "label": "train_vae.py: train_loader, validation_loader = make_loaders(data_dir, batch_size, seed)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 47,
+          "text": "    model = VAE(latent_dim=latent_dim)",
+          "label": "train_vae.py: model = VAE(latent_dim=latent_dim)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 48,
+          "text": "    optimizer = torch.optim.Adam(model.parameters(), lr=0.001)",
+          "label": "train_vae.py: optimizer = torch.optim.Adam(model.parameters(), lr=0.001)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 49,
+          "text": "    history = []",
+          "label": "train_vae.py: history = []"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 50,
+          "text": "    for epoch in range(1, epochs + 1):",
+          "label": "train_vae.py: for epoch in range(1, epochs + 1):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 51,
+          "text": "        training = run_epoch(model, train_loader, optimizer)",
+          "label": "train_vae.py: training = run_epoch(model, train_loader, optimizer)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 52,
+          "text": "        validation = run_epoch(model, validation_loader)",
+          "label": "train_vae.py: validation = run_epoch(model, validation_loader)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 53,
+          "text": "        history.append({",
+          "label": "train_vae.py: history.append({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 54,
+          "text": "            \"epoch\": epoch,",
+          "label": "train_vae.py: \"epoch\": epoch,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 55,
+          "text": "            \"train\": training,",
+          "label": "train_vae.py: \"train\": training,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 56,
+          "text": "            \"validation_mean_latent\": validation,",
+          "label": "train_vae.py: \"validation_mean_latent\": validation,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 57,
+          "text": "        })",
+          "label": "train_vae.py: })"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 58,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 59,
+          "text": "    output.mkdir(parents=True, exist_ok=True)",
+          "label": "train_vae.py: output.mkdir(parents=True, exist_ok=True)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 60,
+          "text": "    torch.save({",
+          "label": "train_vae.py: torch.save({"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 61,
+          "text": "        \"model_state\": model.state_dict(),",
+          "label": "train_vae.py: \"model_state\": model.state_dict(),"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 62,
+          "text": "        \"latent_dim\": latent_dim,",
+          "label": "train_vae.py: \"latent_dim\": latent_dim,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 63,
+          "text": "        \"hidden_dim\": 64,",
+          "label": "train_vae.py: \"hidden_dim\": 64,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 64,
+          "text": "        \"image_size\": IMAGE_SIZE,",
+          "label": "train_vae.py: \"image_size\": IMAGE_SIZE,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 65,
+          "text": "        \"seed\": seed,",
+          "label": "train_vae.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 66,
+          "text": "    }, output / \"vae.pt\")",
+          "label": "train_vae.py: }, output / \"vae.pt\")"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 67,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 68,
+          "text": "    model.eval()",
+          "label": "train_vae.py: model.eval()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 69,
+          "text": "    with torch.no_grad():",
+          "label": "train_vae.py: with torch.no_grad():"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 70,
+          "text": "        generator = torch.Generator().manual_seed(seed + 1)",
+          "label": "train_vae.py: generator = torch.Generator().manual_seed(seed + 1)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 71,
+          "text": "        latent = torch.randn(8, latent_dim, generator=generator)",
+          "label": "train_vae.py: latent = torch.randn(8, latent_dim, generator=generator)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 72,
+          "text": "        samples = torch.sigmoid(model.decode(latent))",
+          "label": "train_vae.py: samples = torch.sigmoid(model.decode(latent))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 73,
+          "text": "        (validation_images,) = next(iter(validation_loader))",
+          "label": "train_vae.py: (validation_images,) = next(iter(validation_loader))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 74,
+          "text": "        mean, _ = model.encode(validation_images)",
+          "label": "train_vae.py: mean, _ = model.encode(validation_images)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 75,
+          "text": "        reconstructions = torch.sigmoid(model.decode(mean))",
+          "label": "train_vae.py: reconstructions = torch.sigmoid(model.decode(mean))"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 76,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 77,
+          "text": "    def to_pixels(tensor):",
+          "label": "train_vae.py: def to_pixels(tensor):"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 78,
+          "text": "        return tensor.mul(255).round().clamp(0, 255).to(torch.int64).tolist()",
+          "label": "train_vae.py: return tensor.mul(255).round().clamp(0, 255).to(torch.int64).tolist()"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 79,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 80,
+          "text": "    write_jsonl(output / \"samples.jsonl\", [",
+          "label": "train_vae.py: write_jsonl(output / \"samples.jsonl\", ["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 81,
+          "text": "        {\"id\": f\"vae-{i:02d}\", \"pixels\": to_pixels(row)}",
+          "label": "train_vae.py: {\"id\": f\"vae-{i:02d}\", \"pixels\": to_pixels(row)}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 82,
+          "text": "        for i, row in enumerate(samples)",
+          "label": "train_vae.py: for i, row in enumerate(samples)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 83,
+          "text": "    ])",
+          "label": "train_vae.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 84,
+          "text": "    write_jsonl(output / \"reconstructions.jsonl\", [",
+          "label": "train_vae.py: write_jsonl(output / \"reconstructions.jsonl\", ["
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 85,
+          "text": "        {\"original\": to_pixels(original), \"reconstruction\": to_pixels(reconstructed)}",
+          "label": "train_vae.py: {\"original\": to_pixels(original), \"reconstruction\": to_pixels(reconstructed)}"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 86,
+          "text": "        for original, reconstructed in zip(validation_images, reconstructions)",
+          "label": "train_vae.py: for original, reconstructed in zip(validation_images, reconstructions)"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 87,
+          "text": "    ])",
+          "label": "train_vae.py: ])"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 88,
+          "text": "",
+          "label": "train_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 89,
+          "text": "    report = {",
+          "label": "train_vae.py: report = {"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 90,
+          "text": "        \"seed\": seed,",
+          "label": "train_vae.py: \"seed\": seed,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 91,
+          "text": "        \"epochs\": epochs,",
+          "label": "train_vae.py: \"epochs\": epochs,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 92,
+          "text": "        \"batch_size\": batch_size,",
+          "label": "train_vae.py: \"batch_size\": batch_size,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 93,
+          "text": "        \"latent_dim\": latent_dim,",
+          "label": "train_vae.py: \"latent_dim\": latent_dim,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 94,
+          "text": "        \"validation_note\": \"Deterministic mean-latent reconstruction plus KL proxy\",",
+          "label": "train_vae.py: \"validation_note\": \"Deterministic mean-latent reconstruction plus KL proxy\","
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 95,
+          "text": "        \"history\": history,",
+          "label": "train_vae.py: \"history\": history,"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 96,
+          "text": "    }",
+          "label": "train_vae.py: }"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 97,
+          "text": "    (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"utf-8\")",
+          "label": "train_vae.py: (output / \"metrics.json\").write_text(json.dumps(report, indent=2) + \"\\n\", encoding=\"u"
+        },
+        {
+          "kind": "add",
+          "file": "generative_ai_studio/train_vae.py",
+          "at": 98,
+          "text": "    return report",
+          "label": "train_vae.py: return report"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"from pathlib import Path; from generative_ai_studio.train_vae import train_vae; r=train_vae(Path('artifacts/datasets'),Path('artifacts/vae-smoke'),epochs=1); print(len(r['history']))\"",
+          "label": "Run a one-epoch CPU smoke build before exposing it through the CLI",
+          "output": "1 (example successful run)"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_vae.py",
+          "at": 0,
+          "text": "import json",
+          "label": "test_vae.py: import json"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_vae.py",
+          "at": 2,
+          "text": "import tempfile",
+          "label": "test_vae.py: import tempfile"
+        },
+        {
+          "kind": "insert",
+          "file": "tests/test_vae.py",
+          "at": 3,
+          "text": "from pathlib import Path",
+          "label": "test_vae.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 40,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 41,
+          "text": "    def test_training_and_artifacts(self):",
+          "label": "test_vae.py: def test_training_and_artifacts(self):"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 42,
+          "text": "        from generative_ai_studio.datasets import prepare_datasets",
+          "label": "test_vae.py: from generative_ai_studio.datasets import prepare_datasets"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 43,
+          "text": "        from generative_ai_studio.train_vae import train_vae",
+          "label": "test_vae.py: from generative_ai_studio.train_vae import train_vae"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 44,
+          "text": "",
+          "label": "test_vae.py: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 45,
+          "text": "        with tempfile.TemporaryDirectory() as directory:",
+          "label": "test_vae.py: with tempfile.TemporaryDirectory() as directory:"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 46,
+          "text": "            root = Path(directory)",
+          "label": "test_vae.py: root = Path(directory)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 47,
+          "text": "            prepare_datasets(root / \"data\")",
+          "label": "test_vae.py: prepare_datasets(root / \"data\")"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 48,
+          "text": "            output = root / \"vae\"",
+          "label": "test_vae.py: output = root / \"vae\""
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 49,
+          "text": "            report = train_vae(root / \"data\", output, epochs=1, batch_size=8)",
+          "label": "test_vae.py: report = train_vae(root / \"data\", output, epochs=1, batch_size=8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 50,
+          "text": "            self.assertEqual(len(report[\"history\"]), 1)",
+          "label": "test_vae.py: self.assertEqual(len(report[\"history\"]), 1)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 51,
+          "text": "            self.assertTrue(math.isfinite(report[\"history\"][0][\"train\"][\"total\"]))",
+          "label": "test_vae.py: self.assertTrue(math.isfinite(report[\"history\"][0][\"train\"][\"total\"]))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 52,
+          "text": "            self.assertTrue((output / \"vae.pt\").is_file())",
+          "label": "test_vae.py: self.assertTrue((output / \"vae.pt\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 53,
+          "text": "            samples = [json.loads(line) for line in",
+          "label": "test_vae.py: samples = [json.loads(line) for line in"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 54,
+          "text": "                       (output / \"samples.jsonl\").read_text().splitlines()]",
+          "label": "test_vae.py: (output / \"samples.jsonl\").read_text().splitlines()]"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 55,
+          "text": "            self.assertEqual(len(samples), 8)",
+          "label": "test_vae.py: self.assertEqual(len(samples), 8)"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 56,
+          "text": "            self.assertTrue(all(len(row[\"pixels\"]) == 64 for row in samples))",
+          "label": "test_vae.py: self.assertTrue(all(len(row[\"pixels\"]) == 64 for row in samples))"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 57,
+          "text": "            self.assertTrue((output / \"reconstructions.jsonl\").is_file())",
+          "label": "test_vae.py: self.assertTrue((output / \"reconstructions.jsonl\").is_file())"
+        },
+        {
+          "kind": "add",
+          "file": "tests/test_vae.py",
+          "at": 58,
+          "text": "            self.assertTrue((output / \"metrics.json\").is_file())",
+          "label": "test_vae.py: self.assertTrue((output / \"metrics.json\").is_file())"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 20,
+          "text": "    vae = commands.add_parser(\"train-vae\", help=\"Train a learning VAE\")",
+          "label": "cli.py: vae = commands.add_parser(\"train-vae\", help=\"Train a learning VAE\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 21,
+          "text": "    vae.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))",
+          "label": "cli.py: vae.add_argument(\"--data\", type=Path, default=Path(\"artifacts/datasets\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 22,
+          "text": "    vae.add_argument(\"--output\", type=Path, default=Path(\"artifacts/vae\"))",
+          "label": "cli.py: vae.add_argument(\"--output\", type=Path, default=Path(\"artifacts/vae\"))"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 23,
+          "text": "    vae.add_argument(\"--epochs\", type=int, default=20)",
+          "label": "cli.py: vae.add_argument(\"--epochs\", type=int, default=20)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 24,
+          "text": "    vae.add_argument(\"--batch-size\", type=int, default=8)",
+          "label": "cli.py: vae.add_argument(\"--batch-size\", type=int, default=8)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 25,
+          "text": "    vae.add_argument(\"--latent-dim\", type=int, default=4)",
+          "label": "cli.py: vae.add_argument(\"--latent-dim\", type=int, default=4)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 26,
+          "text": "    vae.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)",
+          "label": "cli.py: vae.add_argument(\"--seed\", type=int, default=DEFAULT_SEED)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 34,
+          "text": "    if args.command == \"train-vae\":",
+          "label": "cli.py: if args.command == \"train-vae\":"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 35,
+          "text": "        from .train_vae import train_vae",
+          "label": "cli.py: from .train_vae import train_vae"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 36,
+          "text": "",
+          "label": "cli.py: Separate code blocks"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 37,
+          "text": "        report = train_vae(args.data, args.output, args.epochs,",
+          "label": "cli.py: report = train_vae(args.data, args.output, args.epochs,"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 38,
+          "text": "                           args.batch_size, args.latent_dim, args.seed)",
+          "label": "cli.py: args.batch_size, args.latent_dim, args.seed)"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 39,
+          "text": "        for entry in report[\"history\"]:",
+          "label": "cli.py: for entry in report[\"history\"]:"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 40,
+          "text": "            print(f\"Epoch {entry['epoch']:02d}: train={entry['train']['total']:.4f}\")",
+          "label": "cli.py: print(f\"Epoch {entry['epoch']:02d}: train={entry['train']['total']:.4f}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 41,
+          "text": "        print(f\"Saved VAE checkpoint and samples to {args.output}\")",
+          "label": "cli.py: print(f\"Saved VAE checkpoint and samples to {args.output}\")"
+        },
+        {
+          "kind": "insert",
+          "file": "generative_ai_studio/cli.py",
+          "at": 42,
+          "text": "        return 0",
+          "label": "cli.py: return 0"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-vae --help",
+          "label": "Inspect the new training options",
+          "output": "usage: generative-ai-studio train-vae [-h] [--data DATA] [--output OUTPUT] [--epochs EPOCHS] [--batch-size BATCH_SIZE] [--latent-dim LATENT_DIM] [--seed SEED]"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m generative_ai_studio train-vae --epochs 20 --batch-size 8 --latent-dim 4 --seed 42",
+          "label": "Train the VAE on the 48 training images, evaluate on the 16 validation images",
+          "output": "Epoch 01: train=<measured loss>\n...\nEpoch 20: train=<measured loss>\nSaved VAE checkpoint and samples to artifacts/vae (illustrative output; actual losses depend on runtime)"
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-ChildItem artifacts/vae | Select-Object Name",
+          "label": "Inspect the generated model artifacts",
+          "output": "metrics.json\nreconstructions.jsonl\nsamples.jsonl\nvae.pt"
+        },
+        {
+          "kind": "terminal",
+          "command": "python -c \"import json; from pathlib import Path; m=json.loads(Path('artifacts/vae/metrics.json').read_text()); print(len(m['history']), m['latent_dim'])\"",
+          "label": "Confirm the saved experiment history includes every epoch",
+          "output": "20 4"
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore artifacts/vae/vae.pt",
+          "label": "Confirm the trained binary stays outside Git",
+          "output": "artifacts/vae/vae.pt"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 44,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 45,
+          "text": "## Phase 3 — Variational Autoencoder (VAE)",
+          "label": "README.md: ## Phase 3 — Variational Autoencoder (VAE)"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 46,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 47,
+          "text": "Continue in the same checkout and prepared dataset environment.",
+          "label": "README.md: Continue in the same checkout and prepared dataset environment."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 48,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 49,
+          "text": "```sh",
+          "label": "README.md: ```sh"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 50,
+          "text": "python -m pip install -e \".[models]\"",
+          "label": "README.md: python -m pip install -e \".[models]\""
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 51,
+          "text": "python -m generative_ai_studio train-vae --epochs 20 --batch-size 8 --latent-dim 4 --seed 42",
+          "label": "README.md: python -m generative_ai_studio train-vae --epochs 20 --batch-size 8 --latent-dim 4 --"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 52,
+          "text": "python -m unittest discover -s tests -v",
+          "label": "README.md: python -m unittest discover -s tests -v"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 53,
+          "text": "```",
+          "label": "README.md: ```"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 54,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 55,
+          "text": "The CPU model maps a 64-pixel vector to a learned four-dimensional mean and log variance,",
+          "label": "README.md: The CPU model maps a 64-pixel vector to a learned four-dimensional mean and log varia"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 56,
+          "text": "samples a latent vector through reparameterization, then decodes raw logits.",
+          "label": "README.md: samples a latent vector through reparameterization, then decodes raw logits."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 57,
+          "text": "Training minimizes binary cross-entropy with logits plus KL divergence per image.",
+          "label": "README.md: Training minimizes binary cross-entropy with logits plus KL divergence per image."
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 58,
+          "text": "Validation uses a deterministic mean-latent reconstruction plus KL proxy (not a sampled ELBO).",
+          "label": "README.md: Validation uses a deterministic mean-latent reconstruction plus KL proxy (not a sampl"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 59,
+          "text": "",
+          "label": "README.md: Separate code blocks"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 60,
+          "text": "The ignored `artifacts/vae/` folder contains model weights, epoch metrics, eight generated",
+          "label": "README.md: The ignored `artifacts/vae/` folder contains model weights, epoch metrics, eight gene"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 61,
+          "text": "samples, and validation reconstruction pairs as JSONL pixels. This tiny synthetic dataset",
+          "label": "README.md: samples, and validation reconstruction pairs as JSONL pixels. This tiny synthetic dat"
+        },
+        {
+          "kind": "add",
+          "file": "README.md",
+          "at": 62,
+          "text": "is a learning exercise, not evidence of production model quality.",
+          "label": "README.md: is a learning exercise, not evidence of production model quality."
+        },
+        {
+          "kind": "terminal",
+          "command": "python -m unittest discover -s tests -v",
+          "label": "Run the complete suite including existing CLI and dataset tests and new model tests",
+          "output": "Phase 1/2: 10 tests\nVAE: 3 tests\nRan 13 tests\nOK (illustrative)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short",
+          "label": "Inspect source changes before committing",
+          "output": " M README.md\n M pyproject.toml\n M generative_ai_studio/cli.py\n?? generative_ai_studio/image_data.py\n?? generative_ai_studio/vae.py\n?? generative_ai_studio/train_vae.py\n?? tests/test_vae.py"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add README.md pyproject.toml generative_ai_studio tests/test_vae.py",
+          "label": "Stage the VAE implementation and documented dependency"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --check",
+          "label": "Check staged changes for whitespace issues"
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --stat",
+          "label": "Review the model implementation change set",
+          "output": "7 source files changed (trained artifacts excluded)"
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Train and inspect a variational autoencoder\"",
+          "label": "Commit the VAE phase on top of the dataset foundation",
+          "output": "[main <example-hash>] Train and inspect a variational autoencoder"
+        },
+        {
+          "kind": "terminal",
+          "command": "git status --short --branch",
+          "label": "End Phase 3 with a clean working tree",
+          "output": "## main"
+        },
+        {
+          "kind": "terminal",
+          "command": "git log -3 --oneline",
+          "label": "Inspect the three continuous implementation milestones",
+          "output": "<example-hash> Train and inspect a variational autoencoder\n<example-hash> Prepare reproducible image and text datasets\n<example-hash> Initialize Generative AI Studio CLI and tests"
+        }
+      ]
     }
   ]
 };

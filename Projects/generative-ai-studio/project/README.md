@@ -42,3 +42,22 @@ Output: `artifacts/datasets/` (excluded from Git).
 These tiny fixtures are for learning and smoke tests, not production training.
 The original corpus is versioned under `data/`. Use the source checkout for the dataset command.
 No real personal information or external datasets are required.
+
+## Phase 3 — Variational Autoencoder (VAE)
+
+Continue in the same checkout and prepared dataset environment.
+
+```sh
+python -m pip install -e ".[models]"
+python -m generative_ai_studio train-vae --epochs 20 --batch-size 8 --latent-dim 4 --seed 42
+python -m unittest discover -s tests -v
+```
+
+The CPU model maps a 64-pixel vector to a learned four-dimensional mean and log variance,
+samples a latent vector through reparameterization, then decodes raw logits.
+Training minimizes binary cross-entropy with logits plus KL divergence per image.
+Validation uses a deterministic mean-latent reconstruction plus KL proxy (not a sampled ELBO).
+
+The ignored `artifacts/vae/` folder contains model weights, epoch metrics, eight generated
+samples, and validation reconstruction pairs as JSONL pixels. This tiny synthetic dataset
+is a learning exercise, not evidence of production model quality.

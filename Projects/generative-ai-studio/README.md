@@ -1,10 +1,11 @@
 # Generative AI Studio — Chapter 1 project
 
 **Book chapter:** Fundamentals of Generative AI.  
-**Current status:** Phases 1–2 implemented. The remaining ten phases are planned.
+**Current status:** Phases 1–3 implemented. The remaining nine phases are planned.
 
 - [Phase 1 — Start from scratch](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=1)
 - [Phase 2 — Resume from the Phase 1 commit](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=2)
+- [Phase 3 — Variational Autoencoder](https://sabareeshrao.github.io/Gradstudio-Version-2.0/Projects/generative-ai-studio/?phase=3)
 
 The default project link opens the latest implemented phase at its first action. The global timeline includes the entire continuous build. The Phase 2 handoff preserves the source files, Git history and simulated time from Phase 1.
 
@@ -12,6 +13,7 @@ The default project link opens the latest implemented phase at its first action.
 |---|---:|---|
 | Initialization and environment setup | 1–149 (149 actions) | D01 00:01–D01 02:29 |
 | Dataset preparation | 150–387 (238 actions) | D01 02:30–D01 06:27 |
+| Variational Autoencoder | 388–703 (316 actions) | D01 06:28–D01 11:43 |
 
 The workbench displays line-by-line edits, explicit strike/remove/replacement, terminal commands, illustrative output and staged Git milestones. Actions are derived from the actual work, not a target event count. Earlier snapshots remain available using the timeline or the Build phases sidebar.
 
@@ -34,11 +36,20 @@ python -m unittest discover -s tests -v
 
 Generated learning fixtures: 48/16 image train/validation records, 9/3 text train/validation records. They are not production-scale training data. Generated outputs are ignored by Git. Terminal output and timestamps shown in the replay are simulated examples, not actual execution logs.
 
+## Phase 3
+
+Continue in the same working directory and use the prepared datasets. Install the optional PyTorch dependency, normalize the grayscale pixels, implement the VAE encoder, reparameterization, decoder, reconstruction/KL loss, fix the logits/probabilities mismatch, train on CPU and save the checkpoint, metrics, samples and reconstructions. No trained artifacts are committed; terminal outputs are illustrative.
+
+```sh
+python -m pip install -e ".[models]"
+python -m generative_ai_studio train-vae --epochs 20 --seed 42
+```
+
 ## Phase plan
 
 1. Project initialization and environment setup — implemented
 2. Dataset preparation — implemented
-3. Variational Autoencoder (VAE) — planned
+3. Variational Autoencoder (VAE) — implemented
 4. Generative Adversarial Network (GAN) — planned
 5. Autoregressive text generation — planned
 6. Transformer architecture — planned
