@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (129)
+## Approved subject themes (128)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -122,7 +122,6 @@
 | Developer Relations | **Porcelain Developer Ecosystems** | Developer documentation and ecosystem map | Porcelain #F9FCFF, azure #3979C4, ink #244265; quickstart and feedback cycle. | [Source](../subjects/non-artificial-intelligence/developer-relations/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | Claude Code | **Silver Terminal Letterpress** | Terminal-native agent workspace | Silver #E6E9EF, graphite #515C70, ink #303744; repository, terminal, patch and verification. | [Source](../subjects/non-artificial-intelligence/claude-code/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | Codex | **Jade Software Forge** | Axonometric code-change workflow | Jade #497A6D, mint #E8F1EE, ink #233F39; repository, implementation and verification. | [Source](../subjects/non-artificial-intelligence/codex/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
-| LeetCode | Citrine Algorithmic Bauhaus | Search arrays, traversal tree and dynamic-programming grid; warm paper, citrine highlight and precise algorithmic panels. | [Source](../subjects/non-artificial-intelligence/leetcode/thumbnails/domain-cover.svg) |
 | Android | Emerald Mobile Stratigraphy | Native Android interface, Jetpack Compose, observable state and layered app/data/platform architecture in emerald and pale green. | [Source](../subjects/non-artificial-intelligence/android/thumbnails/domain-cover.svg) |
 | iOS | Frosted Cupertino Glass | Frosted native interface, Swift platform layers, concentric glass geometry and restrained glacial blue/lavender. | [Source](../subjects/non-artificial-intelligence/ios/thumbnails/domain-cover.svg) |
 | React Native | Cyan Dual-Runtime Geometry | Shared React logic connected to Android and iOS native surfaces; cyan runtime paths and paired device compositions. | [Source](../subjects/non-artificial-intelligence/react-native/thumbnails/domain-cover.svg) |
@@ -137,7 +136,7 @@
 | Cloudflare | Arctic Edge Cartography | Global edge network with DNS, CDN, WAF and Workers; arctic blue globe, network paths and edge nodes. | [Source](../subjects/non-artificial-intelligence/cloudflare/thumbnails/domain-cover.svg) |
 | Design Systems | Chromatic Swiss Design Atelier | Design tokens, reusable components and consistent experiences; Swiss modular grid, chromatic swatches and interface specimens. | [Source](../subjects/non-artificial-intelligence/design-system/thumbnails/domain-cover.svg) |
 | SEO | Cobalt Discovery Analytics | Crawl, index, ranking, search intent and organic traffic visualization; cobalt search-result panels and analytical trend lines. | [Source](../subjects/non-artificial-intelligence/seo/thumbnails/domain-cover.svg) |
-| DevSecOps | Peridot Assurance Architecture | Security gates across code, build, test, release, deploy and runtime; peridot assurance shields and continuous delivery path. | [Source](../subjects/non-artificial-intelligence/devsecops/thumbnails/domain-cover.svg) |
+| DevSecOps | **Arctic Cyber Defense** | Ice-white, electric cyan and navy secure delivery architecture: source code, security scan, signed build, deployment, runtime and feedback. | [Source](../subjects/non-artificial-intelligence/devsecops/thumbnails/domain-cover.svg) |
 | Software Design & Architecture | **Platinum Architectural Cutaway** | Exploded architectural cutaway and modular contracts | Platinum #E4ECF2, steel-blue #54758F, graphite #253B4C; application contract, modular boundaries and structural foundation. | [Source](../subjects/non-artificial-intelligence/software-design-architecture/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | Python Data Analysis | **Scientific Data Modernism** | Scientific analytical triptych | Cobalt #3479AB, ice-blue #EAF2F8, pale yellow #E6D66B, mint #E9F3F2; dataframe, group means and comparative bar chart. | [Source](../subjects/non-artificial-intelligence/python-data-analysis/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | R Programming | **Nordic Statistical Letterpress** | Letterpress R emblem with statistical specimens | Nordic blue #426BA8, silver #A7B5C8, porcelain #F9FAFD; reproducible regression, distribution and uncertainty. | [Source](../subjects/non-artificial-intelligence/r-programming/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
