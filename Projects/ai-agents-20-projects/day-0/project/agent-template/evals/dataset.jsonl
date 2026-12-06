@@ -1,0 +1,4 @@
+{"id":"known-uv","question":"What is uv?","expected_answer":"uv manages Python environments and dependencies.","expected_evidence":"fixture-uv"}
+{"id":"known-lock","question":"What is a lockfile?","expected_answer":"A lockfile records a resolved dependency set.","expected_evidence":"fixture-lock"}
+{"id":"normalized","question":" WHAT IS UV? ","expected_answer":"uv manages Python environments and dependencies.","expected_evidence":"fixture-uv"}
+{"id":"unknown","question":"What is the population of Mars?","expected_answer":"I do not have fixture evidence for that question.","expected_evidence":null}
