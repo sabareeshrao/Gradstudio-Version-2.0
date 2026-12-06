@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (130)
+## Approved subject themes (129)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -135,7 +135,6 @@
 | WordPress | Cerulean Publishing House | CMS editor, content structures, themes and published site; cerulean publishing panels and editorial geometry. | [Source](../subjects/non-artificial-intelligence/wordpress/thumbnails/domain-cover.svg) |
 | GraphQL | Fuchsia Semantic Geometry | Typed schema graph, query selection and resolver connections; fuchsia semantic nodes and structured query flow. | [Source](../subjects/non-artificial-intelligence/graphql/thumbnails/domain-cover.svg) |
 | Cloudflare | Arctic Edge Cartography | Global edge network with DNS, CDN, WAF and Workers; arctic blue globe, network paths and edge nodes. | [Source](../subjects/non-artificial-intelligence/cloudflare/thumbnails/domain-cover.svg) |
-| Server-side Game Development | Mint Multiplayer Worldcraft | Authoritative server connected to player clients and replicated world state; mint multiplayer topology and isometric server core. | [Source](../subjects/non-artificial-intelligence/server-side-game-developer/thumbnails/domain-cover.svg) |
 | Design Systems | Chromatic Swiss Design Atelier | Design tokens, reusable components and consistent experiences; Swiss modular grid, chromatic swatches and interface specimens. | [Source](../subjects/non-artificial-intelligence/design-system/thumbnails/domain-cover.svg) |
 | SEO | Cobalt Discovery Analytics | Crawl, index, ranking, search intent and organic traffic visualization; cobalt search-result panels and analytical trend lines. | [Source](../subjects/non-artificial-intelligence/seo/thumbnails/domain-cover.svg) |
 | DevSecOps | Peridot Assurance Architecture | Security gates across code, build, test, release, deploy and runtime; peridot assurance shields and continuous delivery path. | [Source](../subjects/non-artificial-intelligence/devsecops/thumbnails/domain-cover.svg) |
