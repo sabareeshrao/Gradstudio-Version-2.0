@@ -1,4 +1,4 @@
-import {mentorNotes} from './mentor.js?v=day0-phase10';
+import {mentorNotes} from './mentor.js?v=day0-mentor-expanded';
 import {project} from './timeline.js?v=day0-phase10';
 import {makeEngine} from './engine.js?v=day0-phase10';
 const engine=makeEngine(project), $=id=>document.getElementById(id);
