@@ -124,6 +124,10 @@ jobs:
           cp -R subjects _site/subjects
           cp -R content _site/content
           cp -R content-pipeline _site/content-pipeline
+          # Publish the standalone prompt viewer (no private prompt data).
+          mkdir -p _site/prompt-tools/part-6
+          cp prompt-tools/part-6/index.html _site/prompt-tools/part-6/index.html
+          test -s _site/prompt-tools/part-6/index.html
           # Include the non-AI title-card catalog and its referenced SVG assets.
           # Keep the existing lesson checks and build unchanged.
           catalog="subjects/non-artificial-intelligence/title-cards"
