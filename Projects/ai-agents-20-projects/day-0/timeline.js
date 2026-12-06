@@ -260,6 +260,32 @@ export const project = {
         1083,
         "Verify and commit the reusable template"
       ]
+    ],
+    "10": [
+      [
+        1090,
+        "Start the final acceptance review with real evidence"
+      ],
+      [
+        1094,
+        "Turn evaluation records into measured, auditable results"
+      ],
+      [
+        1159,
+        "Make the repository readable to another engineer"
+      ],
+      [
+        1190,
+        "Create reusable engineering and release standards"
+      ],
+      [
+        1264,
+        "Commit the evidence and reproduce everything in a clean clone"
+      ],
+      [
+        1279,
+        "Record the final workstation gates and Day 1 handoff"
+      ]
     ]
   },
   "stages": [
@@ -8618,6 +8644,1531 @@ export const project = {
           "command": "git status -sb; git log -1 --oneline",
           "label": "Verify repository status and prepare the final standards phase",
           "output": "Observed: ## main (clean); 5b1a651 Build reusable agent project foundation."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Engineering & Portfolio Standards",
+      "actions": [
+        {
+          "kind": "terminal",
+          "command": "git status -sb; git log -1 --oneline",
+          "label": "Review the independent template from Phase 9",
+          "output": "Observed: clean main; 5b1a651 Build reusable agent project foundation."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check; uv run --locked python -m pytest -q",
+          "label": "Recheck the dependency contract and original regression suite",
+          "output": "Observed: lock resolved 49 packages; 12 passed, one Starlette TestClient/httpx deprecation warning."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python evals/run_evals.py",
+          "label": "Regenerate the evaluation report",
+          "output": "Observed: four synthetic cases, 4 passed; pass_rate=1.0."
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content evals/results/fixture.json; Get-Content evals/results/latest.json",
+          "label": "Compare the committed report with the new run",
+          "output": "Observed: latest.json matched fixture.json byte for byte."
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/evals/report.py",
+          "language": "python",
+          "command": "New-Item -ItemType File -Path 'evals/report.py'",
+          "label": "Create report.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 0,
+          "text": "import hashlib",
+          "label": "Write report.py: import hashlib"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 1,
+          "text": "import json",
+          "label": "Write report.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 2,
+          "text": "from pathlib import Path",
+          "label": "Write report.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 3,
+          "text": "ROOT = Path(__file__).resolve().parent",
+          "label": "Write report.py: ROOT = Path(__file__).resolve().parent"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 4,
+          "text": "def summarize(dataset: Path, report: Path) -> str:",
+          "label": "Write report.py: def summarize(dataset: Path, report: Path) -> str:"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 5,
+          "text": "    raw = dataset.read_bytes()",
+          "label": "Write report.py: raw = dataset.read_bytes()"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 6,
+          "text": "    cases = [json.loads(line) for line in raw.splitlines() if line.strip()]",
+          "label": "Write report.py: cases = [json.loads(line) for line in raw.splitlines() if line.strip()]"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 7,
+          "text": "    ids = [case['id'] for case in cases]",
+          "label": "Write report.py: ids = [case['id'] for case in cases]"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 8,
+          "text": "    if not ids or len(set(ids)) != len(ids):",
+          "label": "Write report.py: if not ids or len(set(ids)) != len(ids):"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 9,
+          "text": "        raise ValueError('Dataset must contain nonempty, unique case IDs')",
+          "label": "Write report.py: raise ValueError('Dataset must contain nonempty, unique case IDs')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 10,
+          "text": "    data = json.loads(report.read_text(encoding='utf-8'))",
+          "label": "Write report.py: data = json.loads(report.read_text(encoding='utf-8'))"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 11,
+          "text": "    rows = data['results']",
+          "label": "Write report.py: rows = data['results']"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 12,
+          "text": "    if data['dataset'] != dataset.name or data['mode'] != 'fixture':",
+          "label": "Write report.py: if data['dataset'] != dataset.name or data['mode'] != 'fixture':"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 13,
+          "text": "        raise ValueError('Report is not for this fixture dataset')",
+          "label": "Write report.py: raise ValueError('Report is not for this fixture dataset')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 14,
+          "text": "    if [row['id'] for row in rows] != ids:",
+          "label": "Write report.py: if [row['id'] for row in rows] != ids:"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 15,
+          "text": "        raise ValueError('Report case IDs do not match the dataset in order')",
+          "label": "Write report.py: raise ValueError('Report case IDs do not match the dataset in order')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 16,
+          "text": "    if any(type(row[key]) is not bool for row in rows for key in ('answer_ok', 'evidence_ok')):",
+          "label": "Write report.py: if any(type(row[key]) is not bool for row in rows for key in ('answer_ok', 'evidence_ok')):"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 17,
+          "text": "        raise ValueError('Grades must be JSON booleans')",
+          "label": "Write report.py: raise ValueError('Grades must be JSON booleans')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 18,
+          "text": "    total = len(ids)",
+          "label": "Write report.py: total = len(ids)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 19,
+          "text": "    answer = sum(row['answer_ok'] for row in rows)",
+          "label": "Write report.py: answer = sum(row['answer_ok'] for row in rows)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 20,
+          "text": "    evidence = sum(row['evidence_ok'] for row in rows)",
+          "label": "Write report.py: evidence = sum(row['evidence_ok'] for row in rows)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 21,
+          "text": "    joint = sum(row['answer_ok'] and row['evidence_ok'] for row in rows)",
+          "label": "Write report.py: joint = sum(row['answer_ok'] and row['evidence_ok'] for row in rows)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 22,
+          "text": "    if (data['cases'], data['passed'], data['pass_rate']) != (total, joint, joint / total):",
+          "label": "Write report.py: if (data['cases'], data['passed'], data['pass_rate']) != (total, joint, joint / total):"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 23,
+          "text": "        raise ValueError('Report totals disagree with case grades')",
+          "label": "Write report.py: raise ValueError('Report totals disagree with case grades')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 24,
+          "text": "    fingerprint = hashlib.sha256(raw).hexdigest()",
+          "label": "Write report.py: fingerprint = hashlib.sha256(raw).hexdigest()"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 25,
+          "text": "    metrics = [('Exact answer', answer), ('Evidence contract', evidence), ('Joint contract', joint)]",
+          "label": "Write report.py: metrics = [('Exact answer', answer), ('Evidence contract', evidence), ('Joint contract', joint)]"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 26,
+          "text": "    lines = ['# Measured fixture results', '', '| Metric | Template | Original baseline |',",
+          "label": "Write report.py: lines = ['# Measured fixture results', '', '| Metric | Template | Original baseline |',"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 27,
+          "text": "             '|---|---:|---|']",
+          "label": "Write report.py: '|---|---:|---|']"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 28,
+          "text": "    for name, count in metrics:",
+          "label": "Write report.py: for name, count in metrics:"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 29,
+          "text": "        lines.append(f'| {name} | {count}/{total} ({100 * count / total:.1f}%) | Not run |')",
+          "label": "Write report.py: lines.append(f'| {name} | {count}/{total} ({100 * count / total:.1f}%) | Not run |')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 30,
+          "text": "    lines += ['', f'Dataset SHA-256: `{fingerprint}`', '',",
+          "label": "Write report.py: lines += ['', f'Dataset SHA-256: `{fingerprint}`', '',"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 31,
+          "text": "              'Scope: four synthetic fixture cases; no model-quality or before/after claim.',",
+          "label": "Write report.py: 'Scope: four synthetic fixture cases; no model-quality or before/after claim.',"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 32,
+          "text": "              'Source: `evals/dataset.jsonl` and `evals/results/fixture.json`.']",
+          "label": "Write report.py: 'Source: `evals/dataset.jsonl` and `evals/results/fixture.json`.']"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 33,
+          "text": "    return '\\n'.join(lines) + '\\n'",
+          "label": "Write report.py: return '\\n'.join(lines) + '\\n'"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 34,
+          "text": "if __name__ == '__main__':",
+          "label": "Write report.py: if __name__ == '__main__':"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 35,
+          "text": "    text = summarize(ROOT / 'dataset.jsonl', ROOT / 'results' / 'fixture.json')",
+          "label": "Write report.py: text = summarize(ROOT / 'dataset.jsonl', ROOT / 'results' / 'fixture.json')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 36,
+          "text": "    (ROOT.parent / 'results.md').write_text(text, encoding='utf-8')",
+          "label": "Write report.py: (ROOT.parent / 'results.md').write_text(text, encoding='utf-8')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/evals/report.py",
+          "at": 37,
+          "text": "    print(text, end='')",
+          "label": "Write report.py: print(text, end='')"
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/tests/test_report.py",
+          "language": "python",
+          "command": "New-Item -ItemType File -Path 'tests/test_report.py'",
+          "label": "Create test_report.py",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 0,
+          "text": "import json",
+          "label": "Write test_report.py: import json"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 1,
+          "text": "from pathlib import Path",
+          "label": "Write test_report.py: from pathlib import Path"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 2,
+          "text": "import pytest",
+          "label": "Write test_report.py: import pytest"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 3,
+          "text": "from evals.report import summarize",
+          "label": "Write test_report.py: from evals.report import summarize"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 4,
+          "text": "ROOT = Path(__file__).resolve().parents[1] / 'evals'",
+          "label": "Write test_report.py: ROOT = Path(__file__).resolve().parents[1] / 'evals'"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 5,
+          "text": "def test_report_uses_measured_counts():",
+          "label": "Write test_report.py: def test_report_uses_measured_counts():"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 6,
+          "text": "    text = summarize(ROOT / 'dataset.jsonl', ROOT / 'results/fixture.json')",
+          "label": "Write test_report.py: text = summarize(ROOT / 'dataset.jsonl', ROOT / 'results/fixture.json')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 7,
+          "text": "    assert text.count('4/4 (100.0%)') == 3",
+          "label": "Write test_report.py: assert text.count('4/4 (100.0%)') == 3"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 8,
+          "text": "    assert text.count('Not run') == 3",
+          "label": "Write test_report.py: assert text.count('Not run') == 3"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 9,
+          "text": "@pytest.mark.parametrize('change', ['missing_case', 'string_grade', 'wrong_total'])",
+          "label": "Write test_report.py: @pytest.mark.parametrize('change', ['missing_case', 'string_grade', 'wrong_total'])"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 10,
+          "text": "def test_invalid_evidence_is_rejected(tmp_path, change):",
+          "label": "Write test_report.py: def test_invalid_evidence_is_rejected(tmp_path, change):"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 11,
+          "text": "    data = json.loads((ROOT / 'results/fixture.json').read_text(encoding='utf-8'))",
+          "label": "Write test_report.py: data = json.loads((ROOT / 'results/fixture.json').read_text(encoding='utf-8'))"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 12,
+          "text": "    if change == 'missing_case':",
+          "label": "Write test_report.py: if change == 'missing_case':"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 13,
+          "text": "        data['results'].pop()",
+          "label": "Write test_report.py: data['results'].pop()"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 14,
+          "text": "    elif change == 'string_grade':",
+          "label": "Write test_report.py: elif change == 'string_grade':"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 15,
+          "text": "        data['results'][0]['answer_ok'] = 'false'",
+          "label": "Write test_report.py: data['results'][0]['answer_ok'] = 'false'"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 16,
+          "text": "    else:",
+          "label": "Write test_report.py: else:"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 17,
+          "text": "        data['passed'] = 99",
+          "label": "Write test_report.py: data['passed'] = 99"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 18,
+          "text": "    path = tmp_path / 'bad.json'",
+          "label": "Write test_report.py: path = tmp_path / 'bad.json'"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 19,
+          "text": "    path.write_text(json.dumps(data), encoding='utf-8')",
+          "label": "Write test_report.py: path.write_text(json.dumps(data), encoding='utf-8')"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 20,
+          "text": "    with pytest.raises(ValueError):",
+          "label": "Write test_report.py: with pytest.raises(ValueError):"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/tests/test_report.py",
+          "at": 21,
+          "text": "        summarize(ROOT / 'dataset.jsonl', path)",
+          "label": "Write test_report.py: summarize(ROOT / 'dataset.jsonl', path)"
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python -m pytest -q",
+          "label": "Test the reporting layer alongside the original agent",
+          "output": "Observed: 16 passed, 1 warning (Starlette TestClient/httpx deprecation)."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked python evals/report.py",
+          "label": "Generate the measured results document",
+          "output": "# Measured fixture results\n\n| Metric | Template | Original baseline |\n|---|---:|---|\n| Exact answer | 4/4 (100.0%) | Not run |\n| Evidence contract | 4/4 (100.0%) | Not run |\n| Joint contract | 4/4 (100.0%) | Not run |\n\nDataset SHA-256: `3a6fbb08d8462406e5879cf38d101017dbd72f13ca063c0822168cf08465f388`\n\nScope: four synthetic fixture cases; no model-quality or before/after claim.\nSource: `evals/dataset.jsonl` and `evals/results/fixture.json`."
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/results.md",
+          "language": "markdown",
+          "command": "Get-Content results.md",
+          "label": "Capture the generated results document",
+          "output": "Observed: generated results.md from the four reviewed case records.",
+          "generatedLines": [
+            "# Measured fixture results",
+            "",
+            "| Metric | Template | Original baseline |",
+            "|---|---:|---|",
+            "| Exact answer | 4/4 (100.0%) | Not run |",
+            "| Evidence contract | 4/4 (100.0%) | Not run |",
+            "| Joint contract | 4/4 (100.0%) | Not run |",
+            "",
+            "Dataset SHA-256: `3a6fbb08d8462406e5879cf38d101017dbd72f13ca063c0822168cf08465f388`",
+            "",
+            "Scope: four synthetic fixture cases; no model-quality or before/after claim.",
+            "Source: `evals/dataset.jsonl` and `evals/results/fixture.json`."
+          ]
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 3,
+          "text": "| Metric | Template | Original agent baseline |",
+          "label": "Update README: | Metric | Template | Original agent baseline |"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 4,
+          "text": "|---|---:|---|",
+          "label": "Update README: |---|---:|---|"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 5,
+          "text": "| Exact answer | 4/4 (100.0%) | Not run |",
+          "label": "Update README: | Exact answer | 4/4 (100.0%) | Not run |"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 6,
+          "text": "| Evidence contract | 4/4 (100.0%) | Not run |",
+          "label": "Update README: | Evidence contract | 4/4 (100.0%) | Not run |"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 7,
+          "text": "| Joint contract | 4/4 (100.0%) | Not run |",
+          "label": "Update README: | Joint contract | 4/4 (100.0%) | Not run |"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 8,
+          "text": "Four synthetic cases, not a model-quality benchmark. See [results.md](results.md) and [raw evaluation evidence](evals/results/fixture.json).",
+          "label": "Update README: Four synthetic cases, not a model-quality benchmark. See [results.md](results.md) and [raw evaluatio"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 9,
+          "text": "## Demo",
+          "label": "Extend README: ## Demo"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 10,
+          "text": "Run the UI and ask a known question, then an unknown one. Follow the [60–90 second demo script](docs/demo.md). No recorded video or hosted trace is claimed yet.",
+          "label": "Extend README: Run the UI and ask a known question, then an unknown one. Follow the [60–90 second demo script](docs/demo"
+        },
+        {
+          "kind": "strike",
+          "file": "agent-template/README.md",
+          "at": 12,
+          "label": "Mark superseded README line"
+        },
+        {
+          "kind": "remove",
+          "file": "agent-template/README.md",
+          "at": 12,
+          "label": "Retire superseded README line"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 12,
+          "text": "After cloning this project, enter its root, install uv if needed, then run `uv python install 3.12` and `uv sync --locked`.",
+          "label": "Update README: After cloning this project, enter its root, install uv if needed, then run `uv python install 3.12` "
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 13,
+          "text": "Copy `.env.example` to `.env` only when a future integration needs local configuration; the fixture requires no keys. Never commit the private file.",
+          "label": "Update README: Copy `.env.example` to `.env` only when a future integration needs local configuration; the fixture "
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 18,
+          "text": "- Report: `uv run --locked python evals/report.py` (regenerates reviewed `results.md`).",
+          "label": "Extend README: - Report: `uv run --locked python evals/report.py` (regenerates reviewed `results.md`)."
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 23,
+          "text": "- Shared typed core instead of duplicated API/UI logic: one contract to test and change.",
+          "label": "Extend README: - Shared typed core instead of duplicated API/UI logic: one contract to test and change."
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 24,
+          "text": "- Fixture instead of live LLM in the starter: deterministic, inexpensive tests; real model behavior must be evaluated later.",
+          "label": "Extend README: - Fixture instead of live LLM in the starter: deterministic, inexpensive tests; real model behavior must "
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 25,
+          "text": "- Lockfile instead of unconstrained installs: reproducible resolution, with dependency updates reviewed deliberately.",
+          "label": "Extend README: - Lockfile instead of unconstrained installs: reproducible resolution, with dependency updates reviewed d"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 26,
+          "text": "- Separate raw evaluation evidence and generated metrics: avoid hand-entered percentages and unmeasured baseline claims.",
+          "label": "Extend README: - Separate raw evaluation evidence and generated metrics: avoid hand-entered percentages and unmeasured b"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 27,
+          "text": "## Evaluation",
+          "label": "Extend README: ## Evaluation"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 28,
+          "text": "The four cases cover two known questions, normalized input and one unknown question. Exact answer and evidence ID are graded independently; a joint pass requires both.",
+          "label": "Extend README: The four cases cover two known questions, normalized input and one unknown question. Exact answer and evi"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 29,
+          "text": "No original agent was selected or run for this generic template. Compare a real baseline and improved agent only on the same held-out cases, grader, configuration and measurement conditions.",
+          "label": "Extend README: No original agent was selected or run for this generic template. Compare a real baseline and improved age"
+        },
+        {
+          "kind": "insert",
+          "file": "agent-template/README.md",
+          "at": 30,
+          "text": "See the [project standard](docs/project-standard.md) and [portfolio/interview guide](docs/portfolio.md) for adapting the measurement process to later projects.",
+          "label": "Extend README: See the [project standard](docs/project-standard.md) and [portfolio/interview guide](docs/portfolio.md) f"
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/docs/project-standard.md",
+          "language": "markdown",
+          "command": "New-Item -ItemType File -Path 'docs/project-standard.md'",
+          "label": "Create project-standard.md",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 0,
+          "text": "# Project delivery standard",
+          "label": "Write project-standard.md: # Project delivery standard"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 1,
+          "text": "## 1. Scope before implementation",
+          "label": "Write project-standard.md: ## 1. Scope before implementation"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 2,
+          "text": "- State the user problem, acceptance criteria, non-goals and failure modes.",
+          "label": "Write project-standard.md: - State the user problem, acceptance criteria, non-goals and failure modes."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 3,
+          "text": "- Identify the source agent, repository URL, exact revision, license and required resources.",
+          "label": "Write project-standard.md: - Identify the source agent, repository URL, exact revision, license and required resources."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 4,
+          "text": "## 2. Repository and reproducibility",
+          "label": "Write project-standard.md: ## 2. Repository and reproducibility"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 5,
+          "text": "- Create one independent repository; use Python 3.12 and `uv init` / `uv add` or adapt the starter.",
+          "label": "Write project-standard.md: - Create one independent repository; use Python 3.12 and `uv init` / `uv add` or adapt the starter."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 6,
+          "text": "- Commit `pyproject.toml`, `uv.lock`, `.python-version` and `.env.example`; exclude private credentials, caches and `.venv`.",
+          "label": "Write project-standard.md: - Commit `pyproject.toml`, `uv.lock`, `.python-version` and `.env.example`; exclude private credentials, "
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 7,
+          "text": "- Keep `src/`, `api/` (when needed), `ui/`, `evals/`, `tests/`, `baseline/` and `docs/` separate.",
+          "label": "Write project-standard.md: - Keep `src/`, `api/` (when needed), `ui/`, `evals/`, `tests/`, `baseline/` and `docs/` separate."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 8,
+          "text": "## 3. Baseline and evaluation design",
+          "label": "Write project-standard.md: ## 3. Baseline and evaluation design"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 9,
+          "text": "- Run the original agent at its pinned revision when permitted; store reviewed output and provenance in `baseline/`.",
+          "label": "Write project-standard.md: - Run the original agent at its pinned revision when permitted; store reviewed output and provenance in `"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 10,
+          "text": "- Freeze representative cases and grading rules before comparing; include edge cases, refusal, retrieval or tool-error cases as appropriate.",
+          "label": "Write project-standard.md: - Freeze representative cases and grading rules before comparing; include edge cases, refusal, retrieval "
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 11,
+          "text": "- Record model ID, prompts, parameters, dataset hash, grader version, retrieval/tool versions, run date and cost assumptions.",
+          "label": "Write project-standard.md: - Record model ID, prompts, parameters, dataset hash, grader version, retrieval/tool versions, run date a"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 12,
+          "text": "- Hold out a test set; do not tune on it. Use a development set or explicitly report exploratory measurements.",
+          "label": "Write project-standard.md: - Hold out a test set; do not tune on it. Use a development set or explicitly report exploratory measurem"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 13,
+          "text": "## 4. Report outcomes",
+          "label": "Write project-standard.md: ## 4. Report outcomes"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 14,
+          "text": "- Choose 3–5 relevant metrics, e.g. answer success, grounded citation rate, tool-call accuracy, p95 latency or cost per task.",
+          "label": "Write project-standard.md: - Choose 3–5 relevant metrics, e.g. answer success, grounded citation rate, tool-call accuracy, p95 laten"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 15,
+          "text": "- Report denominator and units, sampling protocol, run conditions, failure cases and missing data.",
+          "label": "Write project-standard.md: - Report denominator and units, sampling protocol, run conditions, failure cases and missing data."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 16,
+          "text": "- Apply the same case set and graders to both agents. If conditions differ, disclose the mismatch instead of calculating improvement.",
+          "label": "Write project-standard.md: - Apply the same case set and graders to both agents. If conditions differ, disclose the mismatch instead"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 17,
+          "text": "- Preserve raw outputs and reviewed metrics; `results.md` is the source of README and resume numbers.",
+          "label": "Write project-standard.md: - Preserve raw outputs and reviewed metrics; `results.md` is the source of README and resume numbers."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 18,
+          "text": "## 5. Test and observe",
+          "label": "Write project-standard.md: ## 5. Test and observe"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 19,
+          "text": "- Unit-test tools, typed schemas, guardrails and graders; test integrations with offline fixtures or controlled fakes before live calls.",
+          "label": "Write project-standard.md: - Unit-test tools, typed schemas, guardrails and graders; test integrations with offline fixtures or cont"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 20,
+          "text": "- Make live tests opt-in and bounded. Store no credentials or sensitive input in logs, traces or screenshots.",
+          "label": "Write project-standard.md: - Make live tests opt-in and bounded. Store no credentials or sensitive input in logs, traces or screensh"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 21,
+          "text": "- Review failure categories and fix a demonstrated failure; rerun tests and evals.",
+          "label": "Write project-standard.md: - Review failure categories and fix a demonstrated failure; rerun tests and evals."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 22,
+          "text": "## 6. Release gate",
+          "label": "Write project-standard.md: ## 6. Release gate"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 23,
+          "text": "- In a clean clone, run `uv sync --locked`, the test suite, evaluation runner and project startup command.",
+          "label": "Write project-standard.md: - In a clean clone, run `uv sync --locked`, the test suite, evaluation runner and project startup command"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 24,
+          "text": "- Verify container and deployment only when required and available; label pending checks instead of implying success.",
+          "label": "Write project-standard.md: - Verify container and deployment only when required and available; label pending checks instead of imply"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 25,
+          "text": "- Review git status, staged diff, secrets and licenses. Commit the exact evidence used in the README.",
+          "label": "Write project-standard.md: - Review git status, staged diff, secrets and licenses. Commit the exact evidence used in the README."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/project-standard.md",
+          "at": 26,
+          "text": "- Publish the repository only after reviewing public content; choose appropriate profile links and a concise project title.",
+          "label": "Write project-standard.md: - Publish the repository only after reviewing public content; choose appropriate profile links and a conc"
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/docs/demo.md",
+          "language": "markdown",
+          "command": "New-Item -ItemType File -Path 'docs/demo.md'",
+          "label": "Create demo.md",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 0,
+          "text": "# Demo recording plan (60–90 seconds)",
+          "label": "Write demo.md: # Demo recording plan (60–90 seconds)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 1,
+          "text": "## Before recording",
+          "label": "Write demo.md: ## Before recording"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 2,
+          "text": "- Run `uv sync --locked`, `uv run --locked python -m pytest -q` and `uv run --locked python evals/report.py`.",
+          "label": "Write demo.md: - Run `uv sync --locked`, `uv run --locked python -m pytest -q` and `uv run --locked python evals/report."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 3,
+          "text": "- Start `uv run --locked streamlit run ui/app.py --server.address 127.0.0.1`.",
+          "label": "Write demo.md: - Start `uv run --locked streamlit run ui/app.py --server.address 127.0.0.1`."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 4,
+          "text": "- Open the UI and keep `results.md` and a clean terminal ready. Hide any keys or unrelated personal data.",
+          "label": "Write demo.md: - Open the UI and keep `results.md` and a clean terminal ready. Hide any keys or unrelated personal data."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 5,
+          "text": "## Suggested sequence",
+          "label": "Write demo.md: ## Suggested sequence"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 6,
+          "text": "| Time | Show | Explain |",
+          "label": "Write demo.md: | Time | Show | Explain |"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 7,
+          "text": "|---|---|---|",
+          "label": "Write demo.md: |---|---|---|"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 8,
+          "text": "| 0–10 s | Title and problem | One core agent shared by API and UI. |",
+          "label": "Write demo.md: | 0–10 s | Title and problem | One core agent shared by API and UI. |"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 9,
+          "text": "| 10–30 s | Ask `What is uv?` | Show the exact fixture answer and evidence ID. |",
+          "label": "Write demo.md: | 10–30 s | Ask `What is uv?` | Show the exact fixture answer and evidence ID. |"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 10,
+          "text": "| 30–45 s | Ask `What is the population of Mars?` | Unknown input returns no evidence, not a fabricated citation. |",
+          "label": "Write demo.md: | 30–45 s | Ask `What is the population of Mars?` | Unknown input returns no evidence, not a fabricated c"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 11,
+          "text": "| 45–65 s | Open `results.md` | Four synthetic cases; all three measured contracts 4/4. |",
+          "label": "Write demo.md: | 45–65 s | Open `results.md` | Four synthetic cases; all three measured contracts 4/4. |"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 12,
+          "text": "| 65–85 s | Show architecture and limitations | No live model or baseline; explain what Day 1 adds. |",
+          "label": "Write demo.md: | 65–85 s | Show architecture and limitations | No live model or baseline; explain what Day 1 adds. |"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 13,
+          "text": "## After recording",
+          "label": "Write demo.md: ## After recording"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 14,
+          "text": "- Review the recording for private data, broken links and mismatched metrics; add the actual GIF/video path to the README only after it exists.",
+          "label": "Write demo.md: - Review the recording for private data, broken links and mismatched metrics; add the actual GIF/video pa"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/demo.md",
+          "at": 15,
+          "text": "- For later live projects, use a sanitized trace showing the real tool path or decision flow; never substitute a synthetic trace without labeling it.",
+          "label": "Write demo.md: - For later live projects, use a sanitized trace showing the real tool path or decision flow; never subst"
+        },
+        {
+          "kind": "create",
+          "file": "agent-template/docs/portfolio.md",
+          "language": "markdown",
+          "command": "New-Item -ItemType File -Path 'docs/portfolio.md'",
+          "label": "Create portfolio.md",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 0,
+          "text": "# Portfolio and interview method",
+          "label": "Write portfolio.md: # Portfolio and interview method"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 1,
+          "text": "## Resume: Google XYZ formula",
+          "label": "Write portfolio.md: ## Resume: Google XYZ formula"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 2,
+          "text": "Accomplished [X] as measured by [Y], by doing [Z].",
+          "label": "Write portfolio.md: Accomplished [X] as measured by [Y], by doing [Z]."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 3,
+          "text": "- X describes the outcome; Y is a measured result from `results.md`; Z is the technical decision or implementation that caused it.",
+          "label": "Write portfolio.md: - X describes the outcome; Y is a measured result from `results.md`; Z is the technical decision or imple"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 4,
+          "text": "- Replace bracketed targets only with observed numbers; avoid a percentage improvement until both baseline and after results are comparable.",
+          "label": "Write portfolio.md: - Replace bracketed targets only with observed numbers; avoid a percentage improvement until both baselin"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 5,
+          "text": "### Practice bullet (Day 0 fixture)",
+          "label": "Write portfolio.md: ### Practice bullet (Day 0 fixture)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 6,
+          "text": "Validated a reusable Python agent contract across 4/4 synthetic cases by sharing typed logic between FastAPI and Streamlit and generating audited answer/evidence results.",
+          "label": "Write portfolio.md: Validated a reusable Python agent contract across 4/4 synthetic cases by sharing typed logic between Fast"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 7,
+          "text": "Impact: one tested core reduces duplicated application behavior; no production, model-quality or numerical improvement claim is supported.",
+          "label": "Write portfolio.md: Impact: one tested core reduces duplicated application behavior; no production, model-quality or numerica"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 8,
+          "text": "## Choose projects for the role",
+          "label": "Write portfolio.md: ## Choose projects for the role"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 9,
+          "text": "- RAG / retrieval: consider Days 2, 3 and 10 if their completed work is relevant.",
+          "label": "Write portfolio.md: - RAG / retrieval: consider Days 2, 3 and 10 if their completed work is relevant."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 10,
+          "text": "- Platform / infrastructure: consider Days 17–20.",
+          "label": "Write portfolio.md: - Platform / infrastructure: consider Days 17–20."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 11,
+          "text": "- Multi-agent systems: consider Days 11–14.",
+          "label": "Write portfolio.md: - Multi-agent systems: consider Days 11–14."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 12,
+          "text": "- Select 4–6 finished, relevant projects; use actual README results and rewrite each bullet for the job.",
+          "label": "Write portfolio.md: - Select 4–6 finished, relevant projects; use actual README results and rewrite each bullet for the job."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 13,
+          "text": "## Two-minute walkthrough",
+          "label": "Write portfolio.md: ## Two-minute walkthrough"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 14,
+          "text": "- Problem (15s): one repeatable starting point for independent projects.",
+          "label": "Write portfolio.md: - Problem (15s): one repeatable starting point for independent projects."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 15,
+          "text": "- Architecture (35s): typed schemas, shared fixture tool, HTTP/UI adapters, eval runner.",
+          "label": "Write portfolio.md: - Architecture (35s): typed schemas, shared fixture tool, HTTP/UI adapters, eval runner."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 16,
+          "text": "- Hardest decision (25s): fixture versus live calls; deterministic tests now, model evaluation later.",
+          "label": "Write portfolio.md: - Hardest decision (25s): fixture versus live calls; deterministic tests now, model evaluation later."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 17,
+          "text": "- Evidence (25s): 4/4 cases pass answer and evidence contracts; state the denominator and baseline not run.",
+          "label": "Write portfolio.md: - Evidence (25s): 4/4 cases pass answer and evidence contracts; state the denominator and baseline not ru"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 18,
+          "text": "- Next step (20s): build the first real agent, run a comparable original baseline and evaluate failures.",
+          "label": "Write portfolio.md: - Next step (20s): build the first real agent, run a comparable original baseline and evaluate failures."
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 19,
+          "text": "## Practice technical answers (60–90 seconds each)",
+          "label": "Write portfolio.md: ## Practice technical answers (60–90 seconds each)"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 20,
+          "text": "1. Why separate unit tests from evaluations? Tests protect contracts; evals score defined cases for task outcomes. Both run independently in the template.",
+          "label": "Write portfolio.md: 1. Why separate unit tests from evaluations? Tests protect contracts; evals score defined cases for task "
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 21,
+          "text": "2. Why use a shared core? Adapters translate I/O while the same validated behavior is exercised by API and UI tests. An alternative is duplicating logic, which risks drift.",
+          "label": "Write portfolio.md: 2. Why use a shared core? Adapters translate I/O while the same validated behavior is exercised by API an"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 22,
+          "text": "3. Why not claim baseline improvement? The original agent has not been run on comparable cases. The 4/4 fixture result is measured; improvement is not.",
+          "label": "Write portfolio.md: 3. Why not claim baseline improvement? The original agent has not been run on comparable cases. The 4/4 f"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 23,
+          "text": "4. How do you reproduce results? Restore the locked environment, run the same dataset and compare reviewed raw grades and generated report; verify configuration and dataset identity.",
+          "label": "Write portfolio.md: 4. How do you reproduce results? Restore the locked environment, run the same dataset and compare reviewe"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 24,
+          "text": "5. What would you improve? Replace the synthetic fixture with a task-specific held-out evaluation, inspect failures, add bounded live integration, then measure outcomes.",
+          "label": "Write portfolio.md: 5. What would you improve? Replace the synthetic fixture with a task-specific held-out evaluation, inspec"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 25,
+          "text": "## Daily practice",
+          "label": "Write portfolio.md: ## Daily practice"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 26,
+          "text": "- Speak the answers aloud; time each response, note unanswered follow-ups and return to the actual project artifacts.",
+          "label": "Write portfolio.md: - Speak the answers aloud; time each response, note unanswered follow-ups and return to the actual projec"
+        },
+        {
+          "kind": "add",
+          "file": "agent-template/docs/portfolio.md",
+          "at": 27,
+          "text": "- Do not recite this guide verbatim. Explain your own decision and numbers; update results before updating the resume.",
+          "label": "Write portfolio.md: - Do not recite this guide verbatim. Explain your own decision and numbers; update results before updatin"
+        },
+        {
+          "kind": "terminal",
+          "command": "git add -- README.md evals/report.py tests/test_report.py results.md docs/project-standard.md docs/demo.md docs/portfolio.md",
+          "label": "Stage only the reviewed evidence and standards",
+          "output": "Observed: seven intended staged files."
+        },
+        {
+          "kind": "terminal",
+          "command": "git diff --cached --check; git diff --cached --stat",
+          "label": "Review the proposed commit",
+          "output": "Observed: whitespace check passed; 7 files changed, 161 insertions, 5 deletions."
+        },
+        {
+          "kind": "terminal",
+          "command": "git commit -m \"Add measured results and portfolio delivery standards\"; git status -sb",
+          "label": "Commit the final template source",
+          "output": "Observed: 9b22fa6 Add measured results and portfolio delivery standards; clean main; 32 tracked files."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ..; git clone --no-local ./agent-template ./clean-template; Set-Location clean-template",
+          "label": "Create an independent clean checkout",
+          "output": "Observed: independent clean Git clone created."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv sync --locked --offline",
+          "label": "Recreate the environment using the cached locked artifacts",
+          "output": "Observed: new .venv created; 49 packages resolved, 48 installed. Cache hardlink fallback warning; full copy succeeded."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv lock --check --offline; uv run --locked --offline python -m pytest -q",
+          "label": "Run all template tests from the fresh checkout",
+          "output": "Observed: lock valid; 16 passed, 1 Starlette TestClient/httpx deprecation warning."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --offline python evals/run_evals.py; Get-FileHash evals/results/latest.json; Get-FileHash evals/results/fixture.json",
+          "label": "Reproduce the raw grades",
+          "output": "Observed: 4/4 fixture cases passed; generated latest.json matched the tracked fixture.json byte for byte."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked --offline python evals/report.py; git diff --exit-code -- results.md",
+          "label": "Reproduce the portfolio evidence",
+          "output": "Observed: all three metrics 4/4 (100.0%); results.md unchanged."
+        },
+        {
+          "kind": "terminal",
+          "command": "git check-ignore .env .env.local .streamlit/secrets.toml evals/results/latest.json; git status -sb",
+          "label": "Confirm local-only artifacts remain outside tracked history",
+          "output": "Observed: all four paths ignored; clean main tracking origin/main."
+        },
+        {
+          "kind": "terminal",
+          "command": "uv run --locked uvicorn api.main:app --host 127.0.0.1 --port 8000",
+          "label": "Start a local API process for a real HTTP smoke test",
+          "output": "Observed: independent local Uvicorn process started on a temporary loopback port (18761)."
+        },
+        {
+          "kind": "terminal",
+          "command": "Invoke-RestMethod http://127.0.0.1:8000/health",
+          "label": "Verify the live local health endpoint",
+          "output": "Observed: {\"status\":\"ok\",\"mode\":\"fixture\"}"
+        },
+        {
+          "kind": "terminal",
+          "command": "Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/ask -ContentType 'application/json' -Body '{\"question\":\"What is uv?\"}'",
+          "label": "Exercise the known answer through HTTP",
+          "output": "Observed: {\"answer\":\"uv manages Python environments and dependencies.\",\"evidence_id\":\"fixture-uv\",\"mode\":\"fixture\"}"
+        },
+        {
+          "kind": "terminal",
+          "command": "Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/ask -ContentType 'application/json' -Body '{\"question\":\"What is the population of Mars?\"}'",
+          "label": "Verify the unsupported question boundary",
+          "output": "Observed: {\"answer\":\"I do not have fixture evidence for that question.\",\"evidence_id\":null,\"mode\":\"fixture\"}"
+        },
+        {
+          "kind": "terminal",
+          "command": "Ctrl+C (in the API server terminal)",
+          "label": "Stop only the temporary local service",
+          "output": "Observed: authoring smoke process terminated normally."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ../python-readiness; uv run --locked --offline python -m pytest -q",
+          "label": "Verify the original readiness lab still passes",
+          "output": "Observed: 19 passed."
+        },
+        {
+          "kind": "terminal",
+          "command": "Set-Location ..; Get-Command docker,ollama -ErrorAction SilentlyContinue",
+          "label": "Review remaining external environment gates",
+          "output": "Authoring limitations: Docker and actual Ollama runtime were unavailable; no live provider or tracing calls performed."
+        },
+        {
+          "kind": "create",
+          "file": "day0-handoff.md",
+          "language": "markdown",
+          "command": "New-Item -ItemType File -Path day0-handoff.md",
+          "label": "Create the Day 0 acceptance checklist",
+          "output": "(Illustrative: empty file created.)"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 0,
+          "text": "# Day 0 — acceptance and Day 1 handoff",
+          "label": "Write day0-handoff.md: # Day 0 — acceptance and Day 1 handoff"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 1,
+          "text": "## Verified in authoring",
+          "label": "Write day0-handoff.md: ## Verified in authoring"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 2,
+          "text": "- [x] Readiness lab: 19 tests passed; local toolchain smoke and source provenance verified.",
+          "label": "Write day0-handoff.md: - [x] Readiness lab: 19 tests passed; local toolchain smoke and source provenance verified."
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 3,
+          "text": "- [x] Template: fresh Git clone, independent Python 3.12 environment, locked sync and 16 regression tests passed.",
+          "label": "Write day0-handoff.md: - [x] Template: fresh Git clone, independent Python 3.12 environment, locked sync and 16 regression "
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 4,
+          "text": "- [x] Fixture: 4/4 answer, evidence and joint contract passes; regenerated grades match tracked evidence; `results.md` unchanged.",
+          "label": "Write day0-handoff.md: - [x] Fixture: 4/4 answer, evidence and joint contract passes; regenerated grades match tracked evid"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 5,
+          "text": "- [x] API: real local HTTP health, known-input and unknown-input requests verified; service stopped afterward.",
+          "label": "Write day0-handoff.md: - [x] API: real local HTTP health, known-input and unknown-input requests verified; service stopped "
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 6,
+          "text": "- [x] Reviewed source template and documentation committed; private env files and generated latest results ignored.",
+          "label": "Write day0-handoff.md: - [x] Reviewed source template and documentation committed; private env files and generated latest r"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 7,
+          "text": "- [ ] Authoring limitation: Docker build/run, real Ollama inference, live cloud calls and hosted tracing not verified.",
+          "label": "Write day0-handoff.md: - [ ] Authoring limitation: Docker build/run, real Ollama inference, live cloud calls and hosted tra"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 8,
+          "text": "- [ ] Authoring follow-up: Starlette TestClient/httpx deprecation warning; investigate the migration with the locked regression suite.",
+          "label": "Write day0-handoff.md: - [ ] Authoring follow-up: Starlette TestClient/httpx deprecation warning; investigate the migration"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 9,
+          "text": "## Learner workstation checklist",
+          "label": "Write day0-handoff.md: ## Learner workstation checklist"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 10,
+          "text": "- [ ] Python 3.12 and uv installed; `uv python list --only-installed`, `uv --version`; project lock sync and tests pass.",
+          "label": "Write day0-handoff.md: - [ ] Python 3.12 and uv installed; `uv python list --only-installed`, `uv --version`; project lock "
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 11,
+          "text": "- [ ] Git configured with intended name/email; `git --version`, `gh auth status` after login; confirm GitHub profile and public repo settings.",
+          "label": "Write day0-handoff.md: - [ ] Git configured with intended name/email; `git --version`, `gh auth status` after login; confir"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 12,
+          "text": "- [ ] Editor ready: Python and Jupyter extensions; correct `.venv` interpreter; notebook kernel verified where needed.",
+          "label": "Write day0-handoff.md: - [ ] Editor ready: Python and Jupyter extensions; correct `.venv` interpreter; notebook kernel veri"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 13,
+          "text": "- [ ] Docker engine ready for required days: `docker version`, `docker run --rm hello-world`, `docker compose config`, then project build and smoke.",
+          "label": "Write day0-handoff.md: - [ ] Docker engine ready for required days: `docker version`, `docker run --rm hello-world`, `docke"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 14,
+          "text": "- [ ] Provider dashboard: selected model IDs, budget/spend controls reviewed, private `.env`; optional bounded key test only after deliberate setup.",
+          "label": "Write day0-handoff.md: - [ ] Provider dashboard: selected model IDs, budget/spend controls reviewed, private `.env`; option"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 15,
+          "text": "- [ ] Tavily configured privately when required; tracing opt-in with privacy and trace routing reviewed.",
+          "label": "Write day0-handoff.md: - [ ] Tavily configured privately when required; tracing opt-in with privacy and trace routing revie"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 16,
+          "text": "- [ ] Ollama available for local-model days: `ollama --version`, pull intended model and verify inference/embedding on compatible hardware.",
+          "label": "Write day0-handoff.md: - [ ] Ollama available for local-model days: `ollama --version`, pull intended model and verify infe"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 17,
+          "text": "- [ ] Node/npm versions satisfy the chosen MCP Inspector release; FFmpeg and FFprobe available for media projects.",
+          "label": "Write day0-handoff.md: - [ ] Node/npm versions satisfy the chosen MCP Inspector release; FFmpeg and FFprobe available for m"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 18,
+          "text": "- [ ] Original source collection cloned, exact revision and license recorded; select a concrete source agent for Day 1.",
+          "label": "Write day0-handoff.md: - [ ] Original source collection cloned, exact revision and license recorded; select a concrete sour"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 19,
+          "text": "- [ ] Review the template's README, results.md, demo plan and portfolio guide. Record real future metrics only after evaluation.",
+          "label": "Write day0-handoff.md: - [ ] Review the template's README, results.md, demo plan and portfolio guide. Record real future me"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 20,
+          "text": "## Day 1 start",
+          "label": "Write day0-handoff.md: ## Day 1 start"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 21,
+          "text": "1. Read the Day 1 requirements and choose a specific original agent; inspect its inputs, tools, dependencies and license.",
+          "label": "Write day0-handoff.md: 1. Read the Day 1 requirements and choose a specific original agent; inspect its inputs, tools, depe"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 22,
+          "text": "2. Create a new repository from the template (without its demo fixture claims); initialize its own Git history and resolve only required dependencies.",
+          "label": "Write day0-handoff.md: 2. Create a new repository from the template (without its demo fixture claims); initialize its own G"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 23,
+          "text": "3. Define the test and evaluation cases and grading criteria; run the original baseline where permitted.",
+          "label": "Write day0-handoff.md: 3. Define the test and evaluation cases and grading criteria; run the original baseline where permit"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 24,
+          "text": "4. Build the improved agent incrementally, keep code and tests in sync, and review measurable outcomes.",
+          "label": "Write day0-handoff.md: 4. Build the improved agent incrementally, keep code and tests in sync, and review measurable outcom"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 25,
+          "text": "5. Generate the new results.md, README, real demo and interview walkthrough using the project's evidence.",
+          "label": "Write day0-handoff.md: 5. Generate the new results.md, README, real demo and interview walkthrough using the project's evid"
+        },
+        {
+          "kind": "add",
+          "file": "day0-handoff.md",
+          "at": 26,
+          "text": "Day 0 replay is complete. Real workstation readiness depends on the unchecked gates required by the next project.",
+          "label": "Write day0-handoff.md: Day 0 replay is complete. Real workstation readiness depends on the unchecked gates required by the "
+        },
+        {
+          "kind": "terminal",
+          "command": "Get-Content day0-handoff.md; git -C agent-template status -sb; git -C python-readiness status -sb",
+          "label": "Review the final handoff and independent repositories",
+          "output": "Observed: template and readiness repositories clean; Day 0 source-level checks completed; learner/external gates remain explicit."
         }
       ]
     }
