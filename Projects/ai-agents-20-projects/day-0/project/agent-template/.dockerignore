@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!.python-version
+!src/
+!src/my_agent/
+!src/my_agent/*.py
+!api/
+!api/main.py
