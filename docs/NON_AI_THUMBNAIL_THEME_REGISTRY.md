@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (96)
+## Approved subject themes (97)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -106,6 +106,8 @@
 | SciPy | **Scientific Instrument Modernism** | Scientific contour instrumentation and numerical integration | Scientific paper (#F8F6F1), limestone (#EAE9E2), steel blue (#89AFC6, #346C9E), copper (#BE724A), slate (#2E4C66); original [SciPy emblem geometry](https://github.com/simple-icons/simple-icons/blob/develop/icons/scipy.svg), optimization contours, illustrative convergence and numerical integration. Adapt optimization, integration, interpolation, signal processing, statistics and scientific algorithms into distinct section-specific compositions. | [Source](../subjects/non-artificial-intelligence/scipy/thumbnails/domain-cover.svg) |
 
 | Dart | **Crystalline Runtime Geometry** | Faceted runtime geometry and angular execution pathways | Glacial white (#F3F8F9), ice (#D4EDF2), turquoise (#00B4AB), marine blue (#0075BA), amber (#E8B36D), deep navy (#163746), custom Dart-inspired crystalline vector emblem and distinct technical illustrations. | [Source](../subjects/non-artificial-intelligence/dart/thumbnails/domain-cover.svg) · [18 section SVGs](../subjects/non-artificial-intelligence/dart/thumbnails/) |
+
+| Frontend Development | **Responsive Interface Atelier** | Responsive modular interface architecture and Swiss editorial design | Ivory (#FAF7EF), jade (#157F78), cobalt (#5367A1), terracotta (#D86D55), amber (#E7B75E), ink (#213B42); browser windows, responsive layouts and modular UI geometry. | [Source](../subjects/non-artificial-intelligence/frontend-development/thumbnails/domain-cover.svg) · [15 section SVGs](../subjects/non-artificial-intelligence/frontend-development/thumbnails/) |
 
 ## Section thumbnail authoring rules
 
@@ -210,3 +212,4 @@
 | Matplotlib | Bauhaus Statistical Geometry | 17 | SEC-1943–1959; ivory #F4EFE2, terracotta #C64A32, mustard #DDAE36, olive #728052 and brown ink #594936; section-specific statistical and scientific graphics; 720 × 405 standalone SVGs, white two-column gallery, rounded borders, no external captions; original cover and pending chapter/card allocations preserved. | [Source](../subjects/non-artificial-intelligence/matplotlib/thumbnails/index.html) |
 | Statistics | Scientific Editorial | 23 | SEC-1960–1982; ivory #F8F7F2, mist #E9EDF1, glacial blue #9FB6D4, cobalt #34598A, vermilion #AC4C3C, scientific ink #252E3A; Georgia serif titles and distinct statistical illustrations; 720 × 405 standalone SVGs, white two-column gallery, visible rounded boundaries, no external captions; original cover and pending chapter/card allocations preserved. | [Source](../subjects/non-artificial-intelligence/statistics/thumbnails/index.html) |
 | Mathematics | Skyblue Geometric Atelier | 23 | SEC-1983–2005; sky-blue #63B6E1, porcelain #F2F9FD, drafting blue #418FB9, teal #4C9A9F and ink #315C77; classical serif typography and section-specific mathematical illustrations; 720 × 405 standalone SVGs, white two-column gallery, rounded borders, no external captions; original cover and pending chapter/card allocations preserved. | [Source](../subjects/non-artificial-intelligence/mathematics/thumbnails/index.html) |
+| Frontend Development | Responsive Interface Atelier | 15 | Roadmap 01–15; ivory, jade, cobalt, terracotta, amber and ink; 720 × 405 static SVGs, white two-column gallery, rounded boundaries, no external captions; original roadmap sections preserved, no allocations added. | [Source](../subjects/non-artificial-intelligence/frontend-development/thumbnails/index.html) |
