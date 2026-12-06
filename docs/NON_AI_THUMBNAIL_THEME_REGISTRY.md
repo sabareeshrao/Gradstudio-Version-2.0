@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (97)
+## Approved subject themes (110)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -108,6 +108,20 @@
 | Dart | **Crystalline Runtime Geometry** | Faceted runtime geometry and angular execution pathways | Glacial white (#F3F8F9), ice (#D4EDF2), turquoise (#00B4AB), marine blue (#0075BA), amber (#E8B36D), deep navy (#163746), custom Dart-inspired crystalline vector emblem and distinct technical illustrations. | [Source](../subjects/non-artificial-intelligence/dart/thumbnails/domain-cover.svg) · [18 section SVGs](../subjects/non-artificial-intelligence/dart/thumbnails/) |
 
 | Frontend Development | **Responsive Interface Atelier** | Responsive modular interface architecture and Swiss editorial design | Ivory (#FAF7EF), jade (#157F78), cobalt (#5367A1), terracotta (#D86D55), amber (#E7B75E), ink (#213B42); browser windows, responsive layouts and modular UI geometry. | [Source](../subjects/non-artificial-intelligence/frontend-development/thumbnails/domain-cover.svg) · [15 section SVGs](../subjects/non-artificial-intelligence/frontend-development/thumbnails/) |
+
+| Backend Development | **Cobalt Service Blueprint** | Axonometric service architecture | Cobalt #2666C6, ice-blue #EBF2FC, navy #18345D; gateway, service stacks and persistence. | [Source](../subjects/non-artificial-intelligence/backend-development/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Full Stack Development | **Aqua Application Cutaway** | Layered application cutaway | Aqua #137F78, mint #E3F0ED, deep teal #183D3E; client, API, database and cache. | [Source](../subjects/non-artificial-intelligence/full-stack-development/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| DevOps | **Amethyst Lifecycle Cartography** | Continuous delivery topology | Amethyst #6747AE, lilac #F0ECFA, ink #29233F; CI/CD lifecycle and feedback. | [Source](../subjects/non-artificial-intelligence/devops/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Cloud Computing | **Glacial Cloud Topography** | Axonometric elastic infrastructure | Ice-blue #D8EAF7, blue #2C83BD, ink #163D5A; control plane and availability zones. | [Source](../subjects/non-artificial-intelligence/cloud-computing/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Computer Science | **Cyan Formal Modernism** | Scientific triptych and editorial type | Cyan #197F9D, pale blue #E7F0F3, ink #1F3542; binary, graph traversal and execution. | [Source](../subjects/non-artificial-intelligence/computer-science/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| AI Product Builder | **Prismatic Intelligence Architecture** | Layered intelligent product system | Violet #7651AE, lavender #F1EAF9, ink #392952; interface, model, retrieval and evaluation. | [Source](../subjects/non-artificial-intelligence/ai-product-builder/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| BI Analyst | **Emerald Analytical Editorial** | Analytical information design | Emerald #188151, mint #EAF4ED, ink #173C30; data model, trend and KPI. | [Source](../subjects/non-artificial-intelligence/bi-analyst/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Product Management | **Orchid Strategic Editorial** | Strategic roadmap editorial | Orchid #9A499A, lilac #F3EAF5, ink #482D50; value-effort matrix and roadmap. | [Source](../subjects/non-artificial-intelligence/product-management/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Engineering Management | **Slate Leadership Architecture** | Team topology and delivery analytics | Slate #526E90, mist #EDF2F7, ink #233A50; team alignment and delivery health. | [Source](../subjects/non-artificial-intelligence/engineering-management/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Forward Deployed Engineer | **Turquoise Field Systems Atlas** | Axonometric field integration | Turquoise #008B79, mint #E5F3F0, ink #16463F; customer site, solution, deployment. | [Source](../subjects/non-artificial-intelligence/forward-deployed-engineer/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Developer Relations | **Porcelain Developer Ecosystems** | Developer documentation and ecosystem map | Porcelain #F9FCFF, azure #3979C4, ink #244265; quickstart and feedback cycle. | [Source](../subjects/non-artificial-intelligence/developer-relations/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Claude Code | **Silver Terminal Letterpress** | Terminal-native agent workspace | Silver #E6E9EF, graphite #515C70, ink #303744; repository, terminal, patch and verification. | [Source](../subjects/non-artificial-intelligence/claude-code/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| Codex | **Jade Software Forge** | Axonometric code-change workflow | Jade #497A6D, mint #E8F1EE, ink #233F39; repository, implementation and verification. | [Source](../subjects/non-artificial-intelligence/codex/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 
 ## Section thumbnail authoring rules
 
