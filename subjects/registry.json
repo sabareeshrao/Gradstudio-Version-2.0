@@ -4,7 +4,7 @@
   "nextIds": {
     "subject": 131,
     "section": 2422,
-    "chapter": 513,
+    "chapter": 986,
     "ideaCard": 6690,
     "simulation": 1
   },
@@ -155,7 +155,13 @@
       "slug": "generative-ai",
       "title": "Generative AI",
       "syllabus": "artificial-intelligence/generative-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-814",
+        "last": "CH-866",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 53
     },
     {
       "id": "SUB-16",
@@ -163,7 +169,13 @@
       "slug": "large-language-models",
       "title": "Large Language Models",
       "syllabus": "artificial-intelligence/large-language-models/syllabus.json",
-      "allocationStatus": "section-titles-planned"
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-867",
+        "last": "CH-928",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 62
     },
     {
       "id": "SUB-17",
@@ -179,7 +191,13 @@
       "slug": "agentic-ai",
       "title": "Agentic AI",
       "syllabus": "artificial-intelligence/agentic-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-513",
+        "last": "CH-615",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 103
     },
     {
       "id": "SUB-19",
@@ -195,7 +213,13 @@
       "slug": "retrieval-augmented-generation",
       "title": "Retrieval-Augmented Generation (RAG)",
       "syllabus": "artificial-intelligence/retrieval-augmented-generation/syllabus.json",
-      "allocationStatus": "section-titles-planned"
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-929",
+        "last": "CH-985",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 57
     },
     {
       "id": "SUB-21",
@@ -235,7 +259,13 @@
       "slug": "ai-engineering",
       "title": "AI Engineering",
       "syllabus": "artificial-intelligence/ai-engineering/syllabus.json",
-      "allocationStatus": "section-titles-planned"
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-616",
+        "last": "CH-813",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 198
     },
     {
       "id": "SUB-26",
