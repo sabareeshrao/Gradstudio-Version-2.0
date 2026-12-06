@@ -124,7 +124,7 @@ function drawAllocation(){
  plot(svg,points.map(t=>[X(t),Y(allocationValues(K,t).capacity)]),"#3b82f6",1.7,"4 3");
  plot(svg,points.map(t=>[X(t),Y(allocationValues(K,t).data)]),"#8b5cf6",1.7,"4 3");
  line(svg,X(0),27,X(0),167,"#94a3b8",1,"4 3");line(svg,X(s),167,X(s),Y(a.loss),"#d97706",1.4,"4 3");point(svg,X(0),Y(best.loss),"#16a34a",4);point(svg,X(s),Y(a.loss),"#d97706",5);
- text(svg,50,17,"NLL / excess components","#94a3b8");text(svg,315,195,"Model-heavy ← negative shift gives more data; positive gives more model","#94a3b8","middle",10);
+ text(svg,50,17,"NLL / excess components","#94a3b8");text(svg,315,195,"Data-heavy ← allocation shift → model-heavy","#94a3b8","middle",10);
  text(svg,69,218,"Total loss","#16a34a");text(svg,239,218,"Capacity excess","#3b82f6");text(svg,425,218,"Data excess","#8b5cf6");
  $("alloc-note").textContent=(s===0?"At the toy optimum, both normalized excess terms are equal.":s<0?"More data but less capacity; capacity excess dominates.":"More capacity but fewer tokens; data excess dominates.")+" Product n×d = "+(a.n*a.d).toFixed(2)+". Excess above minimum: "+(a.loss-best.loss).toFixed(4)+".";
  svg.setAttribute("aria-label","At fixed compute multiplier "+K+", current loss "+a.loss.toFixed(3)+", minimum "+best.loss.toFixed(3));
