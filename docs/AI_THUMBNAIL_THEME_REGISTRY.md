@@ -15,7 +15,7 @@
 6. In the ongoing title-card approval workflow, publish the exact approved artwork, add its catalog entry, update this registry, verify commit and links, and create **only the next domain title card** in chat. Do not publish an unapproved next cover or generate section galleries without a separate request. User instructions take priority.
 7. On approval, change the pending theme to published and link the actual committed SVG. For a revised theme, update the correct entry and retain existing approved artwork unless replacement is requested. Keep the registry and catalog synchronized. Unregistered themes must not be described as previously approved.
 
-## A. Published main domain title cards (35)
+## A. Published main domain title cards (38)
 
 | Domain | Selected visual identity | Design cue | Approved SVG |
 | --- | --- | --- | --- |
@@ -56,6 +56,9 @@
 | Agentic AI | Computational Infrastructure | Light titanium-white and steel-blue edition; engineered orchestration core, goal input, memory, tool execution, verification and feedback | [Source](../subjects/artificial-intelligence/agentic-ai/thumbnails/domain-cover.svg) |
 
 **Multi-Agent Systems reference exception:** the user explicitly selected design **03 — LLM · Arctic Sapphire glass** from the original reference catalog. Preserve its `#dce5f1` → `#9cafd1` gradient, translucent white glass panel, white borders, `#263c60` navy typography and `#4265a0` accents. Reuse the design language, not the LLM subject illustration.
+| Vibe Coding | Iridescent Creative Computing | Prompt-to-product workflow, lavender and mint agent geometry, natural-language intent, generated interface and human review. | [Source](../subjects/artificial-intelligence/vibe-coding/thumbnails/domain-cover.svg) |
+| Prompt Engineering | Linguistic Control Blueprint | Layered instruction, context, examples and output constraints connected to a language-model interface and structured response. | [Source](../subjects/artificial-intelligence/prompt-engineering/thumbnails/domain-cover.svg) |
+| Inference Engineering | Jade Inference Microarchitecture | Queue, KV cache, scheduler, tensor execution and GPU serving architecture in a jade technical palette. | [Source](../subjects/artificial-intelligence/inference-engineering/thumbnails/domain-cover.svg) |
 
 ## B. Existing approved section-thumbnail galleries (23 domains, 346 thumbnails)
 
@@ -96,7 +99,7 @@ All registered domains in this section now have both a published main title card
 
 ## C. Title-card collection status
 
-Complete: all 35 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 23 section galleries (346 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 38 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 23 section galleries (346 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 

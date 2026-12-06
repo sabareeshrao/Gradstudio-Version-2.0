@@ -5,7 +5,7 @@
 - [Non-AI title-card catalog](../subjects/non-artificial-intelligence/title-cards/index.html)
 - [Original theme reference catalog](../templates/subject-thumbnails/internet/index.html)
 
-## Approved subject themes (110)
+## Approved subject themes (130)
 
 | Subject | Theme | Design treatment | Visual cues | Approved main title SVG |
 | --- | --- | --- | --- | --- |
@@ -122,6 +122,26 @@
 | Developer Relations | **Porcelain Developer Ecosystems** | Developer documentation and ecosystem map | Porcelain #F9FCFF, azure #3979C4, ink #244265; quickstart and feedback cycle. | [Source](../subjects/non-artificial-intelligence/developer-relations/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | Claude Code | **Silver Terminal Letterpress** | Terminal-native agent workspace | Silver #E6E9EF, graphite #515C70, ink #303744; repository, terminal, patch and verification. | [Source](../subjects/non-artificial-intelligence/claude-code/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
 | Codex | **Jade Software Forge** | Axonometric code-change workflow | Jade #497A6D, mint #E8F1EE, ink #233F39; repository, implementation and verification. | [Source](../subjects/non-artificial-intelligence/codex/thumbnails/domain-cover.svg) · Main cover only; roadmap sections preserved. |
+| LeetCode | Citrine Algorithmic Bauhaus | Search arrays, traversal tree and dynamic-programming grid; warm paper, citrine highlight and precise algorithmic panels. | [Source](../subjects/non-artificial-intelligence/leetcode/thumbnails/domain-cover.svg) |
+| Android | Emerald Mobile Stratigraphy | Native Android interface, Jetpack Compose, observable state and layered app/data/platform architecture in emerald and pale green. | [Source](../subjects/non-artificial-intelligence/android/thumbnails/domain-cover.svg) |
+| iOS | Frosted Cupertino Glass | Frosted native interface, Swift platform layers, concentric glass geometry and restrained glacial blue/lavender. | [Source](../subjects/non-artificial-intelligence/ios/thumbnails/domain-cover.svg) |
+| React Native | Cyan Dual-Runtime Geometry | Shared React logic connected to Android and iOS native surfaces; cyan runtime paths and paired device compositions. | [Source](../subjects/non-artificial-intelligence/react-native/thumbnails/domain-cover.svg) |
+| SwiftUI | Opalescent View Architecture | Declarative SwiftUI code mapped to layered native view composition; opalescent lavender, porcelain and precise view hierarchy. | [Source](../subjects/non-artificial-intelligence/swift-ui/thumbnails/domain-cover.svg) |
+| ASP.NET Core | Amethyst Pipeline Architecture | Middleware request path, routing, identity, endpoint and data; amethyst modular pipeline geometry. | [Source](../subjects/non-artificial-intelligence/aspnet-core/thumbnails/domain-cover.svg) |
+| Laravel | Porcelain MVC Atelier | MVC application layers, routing, Eloquent and Blade architecture; porcelain ground, mineral teal and clean isometric structure. | [Source](../subjects/non-artificial-intelligence/laravel/thumbnails/domain-cover.svg) |
+| Ruby | Rubellite Facet Letterpress | Ruby gem facets, expressive syntax and object-oriented programming; rubellite pink, deep berry ink and letterpress typography. | [Source](../subjects/non-artificial-intelligence/ruby/thumbnails/domain-cover.svg) |
+| Ruby on Rails | Sapphire Convention Cartography | Convention-driven MVC layers and Active Record relationship; sapphire rails, station markers and architectural paths. | [Source](../subjects/non-artificial-intelligence/ruby-on-rails/thumbnails/domain-cover.svg) |
+| Scala | Steel Functional Stratification | Typed functional transformations across map, filter and collection results; steel-blue layered computation. | [Source](../subjects/non-artificial-intelligence/scala/thumbnails/domain-cover.svg) |
+| WordPress | Cerulean Publishing House | CMS editor, content structures, themes and published site; cerulean publishing panels and editorial geometry. | [Source](../subjects/non-artificial-intelligence/wordpress/thumbnails/domain-cover.svg) |
+| GraphQL | Fuchsia Semantic Geometry | Typed schema graph, query selection and resolver connections; fuchsia semantic nodes and structured query flow. | [Source](../subjects/non-artificial-intelligence/graphql/thumbnails/domain-cover.svg) |
+| Cloudflare | Arctic Edge Cartography | Global edge network with DNS, CDN, WAF and Workers; arctic blue globe, network paths and edge nodes. | [Source](../subjects/non-artificial-intelligence/cloudflare/thumbnails/domain-cover.svg) |
+| Server-side Game Development | Mint Multiplayer Worldcraft | Authoritative server connected to player clients and replicated world state; mint multiplayer topology and isometric server core. | [Source](../subjects/non-artificial-intelligence/server-side-game-developer/thumbnails/domain-cover.svg) |
+| Design Systems | Chromatic Swiss Design Atelier | Design tokens, reusable components and consistent experiences; Swiss modular grid, chromatic swatches and interface specimens. | [Source](../subjects/non-artificial-intelligence/design-system/thumbnails/domain-cover.svg) |
+| SEO | Cobalt Discovery Analytics | Crawl, index, ranking, search intent and organic traffic visualization; cobalt search-result panels and analytical trend lines. | [Source](../subjects/non-artificial-intelligence/seo/thumbnails/domain-cover.svg) |
+| DevSecOps | Peridot Assurance Architecture | Security gates across code, build, test, release, deploy and runtime; peridot assurance shields and continuous delivery path. | [Source](../subjects/non-artificial-intelligence/devsecops/thumbnails/domain-cover.svg) |
+| Software Design & Architecture | Platinum Structural Blueprint | Modular system architecture, boundaries, dependencies and quality; platinum isometric layers and technical drafting grid. | [Source](../subjects/non-artificial-intelligence/software-design-architecture/thumbnails/domain-cover.svg) |
+| Python Data Analysis | Chromatic Data Laboratory | Dataframe cleaning, aggregation and analytical visualization; cobalt data panels, yellow highlights and scientific chart geometry. | [Source](../subjects/non-artificial-intelligence/python-data-analysis/thumbnails/domain-cover.svg) |
+| R Programming | Nordic Statistical Editorial | Regression, distributions and reproducible statistical computing; Nordic blue statistical plots and restrained editorial typography. | [Source](../subjects/non-artificial-intelligence/r-programming/thumbnails/domain-cover.svg) |
 
 ## Section thumbnail authoring rules
 
