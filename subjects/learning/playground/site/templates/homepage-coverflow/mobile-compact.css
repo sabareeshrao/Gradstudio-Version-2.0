@@ -1,0 +1,110 @@
+/* GradStudio mobile-only compact navigation. Desktop and lesson documents are untouched. */
+.gs-mobile-search-back{display:none}
+@media(max-width:760px){
+/* Search is a separate reading surface, with no discovery navigation or keyboard shortcuts. */
+body.gs-search-active{overflow:hidden!important}
+body.gs-search-active #gs-mobile-nav{display:none!important}
+body.gs-search-active #gs-global-search{position:fixed!important;inset:0 0 auto!important;width:100%!important;max-width:none!important;height:var(--gs-search-height,100dvh)!important;margin:0!important;padding:8px 12px 0!important;z-index:10000!important;box-sizing:border-box;background:#fff;color:#1d1d1f;overflow:hidden;overscroll-behavior:contain}
+body.gs-search-active #gs-global-form{display:flex;flex-direction:column;height:100%;min-height:0;gap:4px}
+body.gs-search-active #gs-global-search .gs-global-field{min-height:44px;flex:none;gap:6px;padding:2px 6px;border:1px solid #e4e4e7;border-radius:10px;box-shadow:none}
+body.gs-search-active #gs-global-search .gs-global-field>svg{display:none}
+body.gs-search-active #gs-global-search .gs-mobile-search-back{display:grid;place-items:center;flex:none;width:40px;height:40px;background:none;border:0;color:#242424;cursor:pointer}
+body.gs-search-active #gs-global-search .gs-global-submit{min-height:38px;padding:0 9px;border-radius:8px;font-size:12px}
+body.gs-search-active #gs-global-query{min-width:0;font-size:16px;flex:1}
+body.gs-search-active #gs-global-search .gs-global-dropdown:not([hidden]){position:static!important;display:flex;flex-direction:column;flex:1;min-height:0;box-shadow:none;border:0;border-radius:0;padding:0;background:transparent;overflow:hidden}
+body.gs-search-active #gs-global-search .gs-search-filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px 0 8px;gap:5px;flex:none}
+body.gs-search-active #gs-global-search .gs-search-filters button{padding:8px 10px;min-height:34px;font-size:12px;flex:none}
+body.gs-search-active #gs-global-search .gs-search-result-head{flex:none;padding:0}
+body.gs-search-active #gs-global-results{max-height:none!important;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom,0px)}
+body.gs-search-active #gs-global-results .gs-global-option{min-height:48px;padding:8px 4px;gap:9px;border-radius:6px}
+body.gs-search-active #gs-global-results .gs-search-art{width:48px;height:30px}
+body.gs-search-active #gs-global-results small{margin-top:2px;font-size:11px}
+body.gs-search-active #gs-global-search .gs-global-meta,body.gs-search-active #gs-global-search .gs-search-footer{display:none!important}
+/* Compact discovery chrome: bottom tabs already provide the main routes. */
+header.gs-main-header#gs-sticky-nav{height:52px!important;min-height:52px!important;flex-wrap:nowrap!important;justify-content:space-between!important;padding:0 12px!important;gap:8px!important}
+header#gs-sticky-nav nav{width:auto!important;flex-wrap:nowrap!important;gap:6px!important}
+header#gs-sticky-nav nav a.gs-nav-section,header#gs-sticky-nav nav .gs-nav-learning{display:none!important}
+header#gs-sticky-nav .brand{font-size:20px!important;flex:none}
+header#gs-sticky-nav #gs-account-chip{min-height:38px!important;padding:4px 8px!important;font-size:12px!important}
+main#top>#subjects.intro h2{font-size:23px!important;margin-bottom:4px!important}
+main#top>#subjects.intro p{font-size:13px!important}
+#gs-global-search{margin:12px auto 20px!important}
+#gs-mobile-nav .gs-tab{min-height:44px!important;gap:2px!important;font-size:10px!important}
+#gs-mobile-nav .gs-tab svg{width:20px!important;height:20px!important}
+/* Subject workspace overview: move original cover first; expose sections sooner. */
+body:not(.learning)[data-gs-ui06="workspace"]>nav{padding:8px 14px!important;min-height:48px;gap:10px}
+body:not(.learning)[data-gs-ui06="workspace"]>nav .brand{font-size:17px}
+body:not(.learning)[data-gs-ui06="workspace"]>nav .back{font-size:12px;line-height:1.2}
+body:not(.learning)[data-gs-ui06="workspace"]>main{padding:0 14px 40px}
+body:not(.learning) #overview>.dev-picker{display:none!important}
+body:not(.learning) #overview>.crumb{display:none!important}
+body:not(.learning) #overview>.hero{display:flex!important;flex-direction:column-reverse!important;align-items:stretch!important;gap:10px!important;padding:12px 0 14px!important}
+body:not(.learning) #overview>.hero .cover{width:100%!important;max-height:180px;object-fit:contain;border-radius:10px!important}
+body:not(.learning) #overview>.hero .eyebrow,body:not(.learning) #overview>.hero #subject-description{display:none!important}
+body:not(.learning) #overview>.hero h1{font-size:clamp(22px,6vw,28px)!important;line-height:1.2!important;letter-spacing:-.035em!important;margin:0 0 6px!important}
+body:not(.learning) #overview>.hero .stats{display:flex!important;gap:13px!important;margin:5px 0 0!important}
+body:not(.learning) #overview>.hero .stat{display:flex;align-items:baseline;gap:4px}
+body:not(.learning) #overview>.hero .stat strong{font-size:14px!important;display:inline!important;line-height:1.3!important}
+body:not(.learning) #overview>.hero .stat span{font-size:12px!important}
+body:not(.learning) #overview>.hero .stat:last-child{display:none}
+body:not(.learning) #overview .toolbar{margin:16px 0 12px!important;gap:8px!important;align-items:stretch}
+body:not(.learning) #overview .toolbar h2{font-size:20px!important}
+body:not(.learning) #overview .toolbar p{font-size:12px;margin:2px 0 0}
+body:not(.learning) #overview .search{padding:8px 10px!important;min-height:44px}
+body:not(.learning) #overview .grid{gap:12px!important}
+body:not(.learning) #overview .section-card .gs-section-caption{font-size:13px!important;padding:7px 0 0!important;gap:6px!important}
+body:not(.learning) #overview .section-card .meta{font-size:11px!important;padding:4px 0 0!important}
+body:not(.learning) #overview .section-card .go{width:24px;height:24px}
+body:not(.learning) #overview .hero #gs-ui13-save-subject{display:inline-grid!important;place-items:center;min-width:40px;min-height:40px;width:40px!important;padding:0!important;margin:0!important;gap:0!important;float:right}
+body:not(.learning) #overview .hero #gs-ui13-save-subject span{display:none!important}
+/* Primary workspace: full-width drawer; retain controls in one compact horizontal row. */
+body.learning .learn-top{display:none!important}
+body.learning .learn-layout,body.learning .learn-layout.sidebar-hidden{position:relative;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:48px minmax(0,1fr)!important}
+body.learning .gs-mobile-rail{grid-column:1!important;grid-row:1!important;flex-direction:row!important;justify-content:space-between;align-items:center;gap:1px!important;padding:2px 5px!important;overflow:visible!important;border-right:0!important;border-bottom:1px solid #303030;position:relative}
+body.learning .gs-mobile-rail>button,body.learning .gs-mobile-rail>#gs-ui13-save-lesson{width:40px!important;height:42px!important;min-width:0!important}
+body.learning .learn-main{grid-column:1!important;grid-row:2!important}
+body.learning .learn-layout.drawer-open .learn-side{position:absolute!important;inset:48px 0 0!important;width:100%!important;max-width:none!important;display:flex!important;visibility:visible!important;box-shadow:none!important;border:0!important;z-index:14}
+body.learning .learn-layout.drawer-open .learn-overlay{display:none!important}
+body.learning .learn-layout.drawer-open .gs-mobile-rail{justify-content:flex-start;gap:6px!important}
+body.learning .learn-layout.drawer-open .gs-mobile-rail>button:not([aria-label="Toggle sidebar"]):not([aria-label="Home"]):not([aria-label="All sections"]){display:none!important}
+body.learning .learn-layout.drawer-open .gs-mobile-rail:after{content:"Browse lessons";color:#aaa;font-size:13px;margin-left:auto;margin-right:8px}
+body.learning .learn-sidehead{padding:12px 14px 10px!important}
+body.learning .learn-sidehead .studio-overline{display:none}
+body.learning .learn-sidehead h2{font-size:19px!important;line-height:1.3}
+body.learning .learn-sidehead p{font-size:12px!important;margin:3px 0 0!important}
+body.learning .studio-filter{margin-top:10px!important;padding:7px 10px!important;min-height:42px}
+body.learning .studio-filter input{font-size:16px!important}
+body.learning .learn-scroll{padding:6px 10px 16px!important}
+body.learning .learn-scroll .learn-group{margin:0!important;border-bottom:1px solid #303030}
+body.learning .learn-scroll .learn-group .learn-section{min-height:48px;padding:9px 6px!important;border:0!important;border-radius:6px!important;background:transparent!important}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true]{background:#30271f!important}
+body.learning .learn-scroll .learn-group .learn-section .studio-num{border:0!important;background:transparent!important;font-size:12px!important;min-width:22px}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true] .studio-num{color:#f0a36b!important}
+body.learning .learn-scroll .learn-group .learn-section .learn-section-name{font-size:14px!important;line-height:1.35!important}
+body.learning .learn-scroll .learn-group .learn-section-meta{font-size:11px!important;margin-top:2px!important}
+body.learning .learn-scroll .learn-group .learn-children{margin:2px 0 6px 15px!important;padding-left:7px!important}
+body.learning .learn-scroll .learn-group .learn-chapter,body.learning .learn-scroll .learn-group .learn-chapter[aria-current=true]{min-height:44px;padding:9px 7px!important;font-size:13px!important;line-height:1.4!important;border-radius:6px!important}
+body.learning .gs-mobile-rail .studio-zoom,#app>.rail .studio-zoom{position:fixed!important;bottom:calc(8px + env(safe-area-inset-bottom,0px));left:8px;z-index:15;flex-direction:row!important;width:auto!important;height:36px!important;box-shadow:0 2px 8px #0005}
+body.learning .gs-mobile-rail .studio-zoom button,#app>.rail .studio-zoom button{width:36px!important;height:34px!important}
+body.learning .gs-mobile-rail .studio-zoom .zoom-value,#app>.rail .studio-zoom .zoom-value{width:42px!important;height:34px!important;border:0!important;border-left:1px solid #424242!important;border-right:1px solid #424242!important}
+body.learning .learn-layout.drawer-open .gs-mobile-rail .studio-zoom,#app:has(.sidebar:not([hidden]))>.rail .studio-zoom{display:none!important}
+/* Alternative topic workspace uses the same browsing/reading separation. */
+#app:has(>.rail) {position:relative;display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:48px minmax(0,1fr)}
+#app>.rail{grid-column:1;grid-row:1;width:100%!important;flex-direction:row!important;justify-content:space-between;gap:1px!important;padding:2px 5px!important;overflow:visible!important;border-right:0!important;border-bottom:1px solid #303030}
+#app>.rail .iconbtn,#app>.rail #gs-ui13-save-lesson{width:40px!important;height:42px!important}
+#app>.reading{grid-column:1;grid-row:2;min-width:0;min-height:0}
+#app>.reading>.top{display:none!important}
+#app>.sidebar:not([hidden]){position:absolute!important;inset:48px 0 0!important;width:100%!important;max-width:none!important;border:0;box-shadow:none!important;z-index:8}
+#app>.overlay{display:none!important}
+#app:has(.sidebar:not([hidden]))>.rail{justify-content:flex-start;gap:6px!important}
+#app:has(.sidebar:not([hidden]))>.rail>:not(#toggle):not(#home):not(#allsections){display:none!important}
+#app:has(.sidebar:not([hidden]))>.rail:after{content:"Browse lessons";color:#aaa;font-size:13px;margin-left:auto;margin-right:8px}
+#app .sidehead{padding:12px 14px 10px}
+#app .sidehead .brand,#app .sidehead .back{display:none}
+#app .sidehead .subject{font-size:19px;line-height:1.3}
+#app .sidehead .search{margin-top:10px;min-height:42px}
+#app .sidehead .search input{font-size:16px}
+#app .scroll{padding:6px 10px 16px}
+#app .section{min-height:48px;border-radius:6px;border-bottom:1px solid #303030;font-size:14px}
+#app .topic{min-height:44px;padding:9px 7px;font-size:13px}
+}
