@@ -11,7 +11,7 @@ const home=routes.home;
 const account=home+"?account=1";
 const groups=[
 ["Subjects",[["Intelligence",routes.ai],["Engineering",routes.eng],["All subjects",routes.library],["AI frameworks",routes.ai+"#row-5"]]],
-["Learning",[["How the library works",home+"#id-30"],["Idea cards and Shorts","subjects/shorts/"],["Interactive demos",home+"#id-5"],["Projects",home+"explore.html?page=projects"]]],
+["Learning",[["Idea cards and Shorts","subjects/shorts/"],["Interactive demos",home+"#id-5"],["Projects",home+"explore.html?page=projects"]]],
 ["Collections",[["AI engineering",routes.ai+"#row-4"],["Programming languages",routes.eng+"#row-1"],["Databases",routes.eng+"#row-7"],["Cloud infrastructure",routes.eng+"#row-5"]]],
 ["GradStudio",[["Home",home],["Your account",account],["Subject registry","subjects/"]]]
 ];
