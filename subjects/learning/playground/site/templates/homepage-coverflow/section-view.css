@@ -36,3 +36,17 @@
 
 /* The right-hand heading already supplies the section title in vertical view. */
 .gs-section-vertical .gs-section-left:has(img) .gs-section-caption{display:none}
+
+/* Independent semantic links: section artwork and topic panel are siblings. */
+.gs-section-vertical .gs-topic-section-row{display:grid;grid-template-columns:minmax(0,var(--gs-art-track)) minmax(0,1fr);gap:var(--gs-row-gap);align-items:start;min-width:0;width:100%;padding:22px 0;border-top:1px solid var(--line,#e7e7eb)}
+.gs-section-vertical .gs-topic-section-row:has(>a[hidden]){display:none!important}
+.gs-section-vertical .gs-topic-section-row>a.gs-topic-art{display:block;min-width:0;width:100%;padding:0;border-top:0;transform:none}
+.gs-section-vertical .gs-topic-art:has(img) .gs-section-caption{display:none}
+.gs-section-vertical .gs-topic-section-row .gs-section-topic-panel{display:block;min-width:0}
+.gs-topic-row{display:block;padding:0}
+.gs-topic-link{display:flex;align-items:baseline;gap:9px;min-width:0;width:100%;padding:8px 5px 8px 0;border-radius:4px;text-decoration:none;color:inherit}
+.gs-topic-link:hover,.gs-topic-link:focus-visible{background:var(--soft,#f1f1f3);text-decoration:none}
+.gs-topic-link:hover .gs-topic-name,.gs-topic-link:focus-visible .gs-topic-name{text-decoration:underline;text-underline-offset:3px}
+.gs-topic-link:focus-visible{outline:2px solid var(--accent,#666);outline-offset:1px}
+@media(max-width:580px){.gs-section-vertical .gs-topic-section-row{grid-template-columns:minmax(0,1fr);padding:18px 0}}
+@media(max-width:760px){#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical .gs-topic-section-row{grid-template-columns:minmax(0,1fr)}}

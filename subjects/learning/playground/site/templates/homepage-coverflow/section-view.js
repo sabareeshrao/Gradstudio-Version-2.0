@@ -6,7 +6,7 @@ let selected="vertical";
 try{if(localStorage.getItem(key)==="grid")selected="grid";}catch{}
 const mounted=new Map();
 const script=document.getElementById("gs-section-view-js");
-const dataURL=new URL("section-topic-titles.json?v=2",script?.src||location.href);
+const dataURL=new URL("topic-workspace-manifest.json?v=1",script?.src||location.href);
 let syllabus=null,loadPromise=null;
 const normalize=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/&/g," and ").replace(/[’']/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const pad=n=>String(n).padStart(2,"0");
@@ -17,22 +17,38 @@ function subjectSlug(grid){
 }
 function element(tag,cls,value){const n=document.createElement(tag);n.className=cls;if(value!==undefined)n.textContent=value;return n;}
 function getCards(grid){
- return [...grid.children].map(item=>item.matches("a.section-card,a.gs-subject-art-card,.frontend-roadmap-grid>a")?item:item.querySelector(":scope > a.gs-subject-art-card")).filter(Boolean);
+ const selector="a.section-card,a.gs-subject-art-card,.frontend-roadmap-grid>a,a.gs-topic-art";
+ return [...grid.children].map(item=>item.matches(selector)?item:item.querySelector(":scope > a.gs-subject-art-card,:scope > .gs-topic-section-row > a.gs-topic-art,:scope > a.gs-topic-art")).filter(Boolean);
 }
 function restoreCard(card){
- const left=card.querySelector(":scope > .gs-section-left"),panel=card.querySelector(":scope > .gs-section-topic-panel");
- if(left){while(left.firstChild)card.insertBefore(left.firstChild,left);left.remove();}
- if(panel)panel.remove();
+ const row=card.parentElement;
+ if(!row?.classList.contains("gs-topic-section-row"))return;
+ card.classList.remove("gs-topic-art");
+ row.replaceWith(card);
+}
+function topicURL(card,subject,section,topic){
+ const original=new URL(card.href,location.href),img=card.querySelector("img");
+ const domain=(img?.src||location.pathname).match(/\/(artificial-intelligence|non-artificial-intelligence)\//)?.[1]||original.searchParams.get("domain")||(["machine-learning","ai-engineering","pytorch","ai-agents","agentic-ai"].includes(subject)?"artificial-intelligence":"non-artificial-intelligence");
+ const sectionId=original.searchParams.get("section")||(img?.src||"").match(/\/(SEC-\d+)\.svg/i)?.[1]||"";
+ const published=["linux","ai-engineering","full-stack-development"].includes(subject);
+ if(published&&sectionId){
+  const url=new URL("../../subjects/learning/workspace/index.html",script.src);
+  url.search=new URLSearchParams({subject,domain,section:sectionId,chapter:topic.id});
+  return url.href;
+ }
+ const url=new URL("../../subjects/learning/topic-workspace/index.html",script.src);
+ const back=new URL(location.href);for(const key of ["section","chapter","topic"])back.searchParams.delete(key);
+ url.search=new URLSearchParams({subject,domain,section:pad(section.number),title:section.title,topic:topic.id,back:back.href,...(sectionId?{sectionId}:{})});
+ return url.href;
 }
 function paintCard(card,subject){
  const title=card.querySelector(".gs-section-title")?.textContent.trim(),number=card.querySelector(".gs-section-number")?.textContent.trim();
  if(!title||!number)return;
- let left=card.querySelector(":scope > .gs-section-left"),panel=card.querySelector(":scope > .gs-section-topic-panel");
- if(!left){
-  left=element("div","gs-section-left");
-  while(card.firstChild)left.append(card.firstChild);
-  panel=element("div","gs-section-topic-panel");card.append(left,panel);
- }
+ let row=card.parentElement,panel;
+ if(!row.classList.contains("gs-topic-section-row")){
+  row=element("div","gs-topic-section-row");card.before(row);card.classList.add("gs-topic-art");row.append(card);
+  panel=element("div","gs-section-topic-panel");row.append(panel);
+ }else panel=row.querySelector(":scope > .gs-section-topic-panel");
  panel.replaceChildren();
  const heading=element("div","gs-topic-heading");
  heading.append(element("span","gs-topic-section-number",number),element("span","gs-topic-section-title",title));panel.append(heading);
@@ -43,7 +59,13 @@ function paintCard(card,subject){
  }
  panel.append(element("div","gs-topic-count",entry.topics.length+" syllabus "+(entry.topics.length===1?"topic":"topics")));
  const list=element("ol","gs-topic-list"+(entry.topics.length>6?" gs-topic-list-dense":""));
- entry.topics.forEach((topic,i)=>{const li=element("li","gs-topic-row");li.append(element("span","gs-topic-index",number+"."+pad(i+1)),element("span","gs-topic-name",topic));list.append(li);});
+ entry.topics.forEach((topic,i)=>{
+  const li=element("li","gs-topic-row"),a=element("a","gs-topic-link");
+  a.href=topicURL(card,subject,entry,topic);
+  a.setAttribute("aria-label","Open topic "+number+"."+pad(i+1)+" "+topic.title);
+  a.append(element("span","gs-topic-index",number+"."+pad(i+1)),element("span","gs-topic-name",topic.title));
+  li.append(a);list.append(li);
+ });
  panel.append(list);
 }
 function refresh(grid){

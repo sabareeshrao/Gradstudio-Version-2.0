@@ -52,8 +52,8 @@ function subjectArtworkFor(path,request){
 function sectionViewFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document')return '';
  if(!/^subjects\/(?:index\.html|learning\/workspace\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
- const css=new URL('templates/homepage-coverflow/section-view.css?v=3',site).href;
- const js=new URL('templates/homepage-coverflow/section-view.js?v=5',site).href;
+ const css=new URL('templates/homepage-coverflow/section-view.css?v=4',site).href;
+ const js=new URL('templates/homepage-coverflow/section-view.js?v=6',site).href;
  return '<link id="gs-section-view-css" rel="stylesheet" href="'+css+'"><script id="gs-section-view-js" defer src="'+js+'"><'+'/script>';
 }
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
