@@ -46,7 +46,6 @@ body:not(.learning) #overview>.hero .stats{display:flex!important;gap:13px!impor
 body:not(.learning) #overview>.hero .stat{display:flex;align-items:baseline;gap:4px}
 body:not(.learning) #overview>.hero .stat strong{font-size:14px!important;display:inline!important;line-height:1.3!important}
 body:not(.learning) #overview>.hero .stat span{font-size:12px!important}
-body:not(.learning) #overview>.hero .stat:last-child{display:none}
 body:not(.learning) #overview .toolbar{margin:16px 0 12px!important;gap:8px!important;align-items:stretch}
 body:not(.learning) #overview .toolbar h2{font-size:20px!important}
 body:not(.learning) #overview .toolbar p{font-size:12px;margin:2px 0 0}
@@ -55,8 +54,6 @@ body:not(.learning) #overview .grid{gap:12px!important}
 body:not(.learning) #overview .section-card .gs-section-caption{font-size:13px!important;padding:7px 0 0!important;gap:6px!important}
 body:not(.learning) #overview .section-card .meta{font-size:11px!important;padding:4px 0 0!important}
 body:not(.learning) #overview .section-card .go{width:24px;height:24px}
-body:not(.learning) #overview .hero #gs-ui13-save-subject{display:inline-grid!important;place-items:center;min-width:40px;min-height:40px;width:40px!important;padding:0!important;margin:0!important;gap:0!important;float:right}
-body:not(.learning) #overview .hero #gs-ui13-save-subject span{display:none!important}
 /* Mobile sidebar density only: retain the original rail, reader, drawer position and zoom. */
 body.learning .learn-sidehead{padding:12px 11px 10px!important}
 body.learning .learn-sidehead .studio-overline{font-size:9px!important;margin-bottom:5px!important}
@@ -106,8 +103,4 @@ body.gs-subject-overview .gs-subject-search{padding:8px 10px;min-height:44px}
 body.gs-subject-overview .gs-subject-art-grid{gap:12px!important}
 body.gs-subject-overview .gs-subject-art-card .gs-section-caption{font-size:13px!important;padding:7px 0 0!important}
 body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;padding:4px 0 0!important}
-body.gs-subject-overview #gs-ui13-save-subject{font-size:0!important;gap:0!important;width:40px!important;height:40px!important;padding:0!important}
-body.gs-subject-overview #gs-ui13-save-subject svg{width:18px;height:18px}
-body.gs-subject-overview #gs-ui13-save-subject>:not(svg),body:not(.learning) #overview .hero #gs-ui13-save-subject>:not(svg){display:none!important}
-body:not(.learning) #overview .hero #gs-ui13-save-subject{font-size:0!important}
 }
