@@ -108,3 +108,36 @@ body.learning .learn-layout.drawer-open .gs-mobile-rail .studio-zoom,#app:has(.s
 #app .section{min-height:48px;border-radius:6px;border-bottom:1px solid #303030;font-size:14px}
 #app .topic{min-height:44px;padding:9px 7px;font-size:13px}
 }
+
+@media(max-width:760px){
+/* All subject artwork overviews, including the router's original-file fallback. */
+body.gs-subject-overview>.gs-subject-nav{padding:8px 14px!important;min-height:48px;gap:10px}
+body.gs-subject-overview .gs-subject-nav .brand{font-size:17px}
+body.gs-subject-overview .gs-subject-nav .back{font-size:12px}
+body.gs-subject-overview>main{padding:0 14px 40px!important}
+body.gs-subject-overview .gs-subject-crumb{display:none!important}
+body.gs-subject-overview .gs-subject-hero{display:flex!important;flex-direction:column-reverse!important;align-items:stretch!important;gap:10px!important;padding:12px 0 14px!important}
+body.gs-subject-overview .gs-subject-hero .gs-subject-cover{max-height:180px;border-radius:10px!important;object-fit:contain}
+body.gs-subject-overview .gs-subject-hero .gs-subject-eyebrow,body.gs-subject-overview .gs-subject-hero>div>p{display:none}
+body.gs-subject-overview .gs-subject-hero h1{font-size:clamp(22px,6vw,28px)!important;line-height:1.2!important;letter-spacing:-.035em;margin:0 0 6px!important}
+body.gs-subject-overview .gs-subject-hero .stats{gap:12px!important;margin:5px 0 0!important}
+body.gs-subject-overview .gs-subject-hero .stat{display:flex;align-items:baseline;gap:4px}
+body.gs-subject-overview .gs-subject-hero .stat strong{display:inline;font-size:14px!important}
+body.gs-subject-overview .gs-subject-hero .stat span{font-size:12px}
+body.gs-subject-overview .gs-subject-toolbar{margin:16px 0 12px!important;gap:8px!important}
+body.gs-subject-overview .gs-subject-toolbar h2{font-size:20px!important}
+body.gs-subject-overview .gs-subject-toolbar p{font-size:12px!important;margin:2px 0 0}
+body.gs-subject-overview .gs-subject-search{padding:8px 10px;min-height:44px}
+body.gs-subject-overview .gs-subject-art-grid{gap:12px!important}
+body.gs-subject-overview .gs-subject-art-card .gs-section-caption{font-size:13px!important;padding:7px 0 0!important}
+body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;padding:4px 0 0!important}
+body.gs-subject-overview #gs-ui13-save-subject{font-size:0!important;gap:0!important;width:40px!important;height:40px!important;padding:0!important}
+body.gs-subject-overview #gs-ui13-save-subject svg{width:18px;height:18px}
+body.gs-subject-overview #gs-ui13-save-subject>:not(svg),body:not(.learning) #overview .hero #gs-ui13-save-subject>:not(svg){display:none!important}
+body:not(.learning) #overview .hero #gs-ui13-save-subject{font-size:0!important}
+body.learning .gs-mobile-rail>button,#app>.rail .iconbtn{flex:0 1 42px!important;min-width:0!important}
+body.learning .learn-layout.drawer-open .gs-mobile-rail>button,#app:has(.sidebar:not([hidden]))>.rail>.iconbtn{flex:0 0 40px!important}
+/* Keep floating reading zoom away from the document's last line. */
+body.learning .learn-layout:not(.drawer-open) .learn-main,#app:has(.sidebar[hidden])>.reading{padding-bottom:44px;box-sizing:border-box}
+body.learning .learn-main:fullscreen,body.learning .learn-main.studio-focus,#app>.reading:fullscreen,#app>.reading.gs-focus{padding-bottom:0!important}
+}
