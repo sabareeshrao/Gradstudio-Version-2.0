@@ -83,7 +83,7 @@ async function serve(request){
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
    }
-   const compactMobile=request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:learning\/(?:workspace|topic-workspace)\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html|library\/index\.html|explore-(?:intelligence|engineering)\/index\.html))$/.test(path)?'<link rel="stylesheet" id="gs-mobile-compact-css" href="'+new URL('templates/homepage-coverflow/mobile-compact.css?v=2',site).href+'">':'';
+   const compactMobile=request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:learning\/(?:workspace|topic-workspace)\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html|library\/index\.html|explore-(?:intelligence|engineering)\/index\.html))$/.test(path)?'<link rel="stylesheet" id="gs-mobile-compact-css" href="'+new URL('templates/homepage-coverflow/mobile-compact.css?v=3',site).href+'">':'';
    const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request)+sectionViewFor(path,request)+compactMobile;
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
