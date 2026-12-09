@@ -78,9 +78,24 @@ function mount(grid,toolbar,search){
  if(toolbar){if(search)controls.append(search);controls.append(group);toolbar.append(controls);}
  else{controls.append(group);grid.before(controls);}
  mounted.set(grid,buttons);
- new MutationObserver(()=>refresh(grid)).observe(grid,{childList:true});
+ new MutationObserver(()=>{routeGrid(grid);refresh(grid);}).observe(grid,{childList:true});
+ routeGrid(grid);
  apply(selected,false);
 }
+function routeCard(card,grid){
+ if(card.dataset.gsTopicRoute)return;
+ const title=card.querySelector(".gs-section-title")?.textContent.trim(),number=card.querySelector(".gs-section-number")?.textContent.trim();
+ if(!title||!number)return;
+ const slug=subjectSlug(grid),img=card.querySelector("img"),domain=(img?.src||location.pathname).match(/\/(artificial-intelligence|non-artificial-intelligence)\//)?.[1]||(grid.matches(".frontend-roadmap-grid")?"non-artificial-intelligence":"");
+ if(!domain)return;
+ const root=new URL("../../subjects/learning/topic-workspace/index.html",script.src);
+ const back=new URL(location.href);back.searchParams.delete("section");back.searchParams.delete("chapter");back.searchParams.delete("topic");
+ const old=new URL(card.href,location.href);const sectionId=old.searchParams.get("section")||(img?.src||"").match(/\/(SEC-\d+)\.svg/i)?.[1]||"";
+ root.search=new URLSearchParams({subject:slug,domain,section:number,title,back:back.href,legacy:old.href,...(sectionId?{sectionId}:{})});
+ card.dataset.gsTopicRoute="1";card.href=root.href;
+ card.addEventListener("click",e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();location.assign(root.href);},true);
+}
+function routeGrid(grid){for(const card of getCards(grid))routeCard(card,grid);}
 function scan(){
  const overview=document.getElementById("overview");
  if(overview){const toolbar=overview.querySelector(".toolbar");mount(overview.querySelector(".grid"),toolbar,toolbar?.querySelector(".search"));}
