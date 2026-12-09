@@ -84,14 +84,13 @@ function mount(grid,toolbar,search){
 }
 function routeCard(card,grid){
  if(card.dataset.gsTopicRoute)return;
- const title=card.querySelector(".gs-section-title")?.textContent.trim(),number=card.querySelector(".gs-section-number")?.textContent.trim();
- if(!title||!number)return;
- const slug=subjectSlug(grid),img=card.querySelector("img"),domain=(img?.src||location.pathname).match(/\/(artificial-intelligence|non-artificial-intelligence)\//)?.[1]||(grid.matches(".frontend-roadmap-grid")?"non-artificial-intelligence":"");
- if(!domain)return;
- const root=new URL("../../subjects/learning/topic-workspace/index.html",script.src);
- const back=new URL(location.href);back.searchParams.delete("section");back.searchParams.delete("chapter");back.searchParams.delete("topic");
- const old=new URL(card.href,location.href);const sectionId=old.searchParams.get("section")||(img?.src||"").match(/\/(SEC-\d+)\.svg/i)?.[1]||"";
- root.search=new URLSearchParams({subject:slug,domain,section:number,title,back:back.href,legacy:old.href,...(sectionId?{sectionId}:{})});
+ const slug=subjectSlug(grid),img=card.querySelector("img"),domain=(img?.src||location.pathname).match(/\/(artificial-intelligence|non-artificial-intelligence)\//)?.[1];
+ const old=new URL(card.href,location.href);
+ // Dedicated Machine Learning and shared workspace cards already have the original routes.
+ if(grid.matches("#overview>.grid"))return;
+ const sectionId=old.searchParams.get("section")||(img?.src||"").match(/\/(SEC-\d+)\.svg/i)?.[1];
+ if(!domain||!sectionId)return;
+ const root=new URL("../../subjects/learning/workspace/index.html",script.src);root.search=new URLSearchParams({subject:slug,domain,section:sectionId});
  card.dataset.gsTopicRoute="1";card.href=root.href;
  card.addEventListener("click",e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();location.assign(root.href);},true);
 }
