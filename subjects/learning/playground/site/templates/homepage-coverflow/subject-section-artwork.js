@@ -10,6 +10,7 @@ if(!h1||!stats||!q||!rows.length)return;
 const byId=new Map();
 for(const row of rows){const scope=row.tagName==="DETAILS"?(row.querySelector(":scope > summary")||row):row;const id=[...scope.querySelectorAll(".id")].map(n=>n.textContent.trim()).find(x=>/^SEC-\d+$/.test(x));if(id)byId.set(id,row);}
 if(!byId.size)return;
+const sequenceById=new Map([...byId.keys()].map((id,index)=>[id,String(index+1).padStart(2,"0")]));
 const title=h1.textContent.trim(),ai=match[1]==="artificial-intelligence",explore=ai?"Explore Intelligence":"Explore Engineering",backURL=new URL("../../"+(ai?"explore-intelligence/":"explore-engineering/"),location.href);
 const galleryURL=new URL("thumbnails/index.html",location.href),galleryDir=new URL("./",galleryURL);
 const sameParent=rows.every(row=>row.parentElement===rows[0].parentElement);
@@ -45,8 +46,8 @@ function safeSrc(value){try{const u=new URL(value,galleryURL);if(u.origin!==loca
 function rowTitle(row){return (row.tagName==="DETAILS"?row.querySelector(":scope > summary strong"):row.querySelector("strong"))?.textContent.trim()||"";}
 function metaText(row){if(row.tagName==="DETAILS"){const sm=row.querySelector(":scope > summary .subtotal,:scope > summary .meta");if(sm)return sm.textContent.trim();}return row.querySelector(".muted")?.textContent.trim()||"Chapter allocation pending";}
 function card(id,entry,row,detailsPanel){
- const a=node("a","gs-subject-art-card"),art=node("div","art"),img=node("img"),meta=node("div","meta"),go=node("span","go");go.setAttribute("aria-hidden","true");go.append(svgIcon("arrow"));img.src=entry.url.href;img.alt=entry.title;img.width=720;img.height=405;img.loading="lazy";img.decoding="async";art.append(img);meta.append(node("span","",metaText(row)),go);a.append(art,meta);
- const detail=row.tagName==="DETAILS";a.setAttribute("aria-label",entry.title+(detail?" — open chapters":" — section details"));a.href=new URL("#"+id,galleryURL).href;
+ const a=node("a","gs-subject-art-card"),art=node("div","art"),img=node("img"),meta=node("div","meta"),go=node("span","go");go.setAttribute("aria-hidden","true");go.append(svgIcon("arrow"));img.src=entry.url.href;img.alt=entry.title;img.width=720;img.height=405;img.loading="lazy";img.decoding="async";art.append(img);meta.append(node("span","",metaText(row)),go);const titleText=rowTitle(row)||entry.title,number=sequenceById.get(id);const caption=node("div","gs-section-caption");caption.append(node("span","gs-section-number",number),node("span","gs-section-title",titleText));a.append(art,caption,meta);
+ const detail=row.tagName==="DETAILS";a.setAttribute("aria-label",number+" "+titleText+(detail?" — open chapters":" — section details"));a.href=new URL("#"+id,galleryURL).href;
  if(detail){if(!row.id)row.id="gs-subject-"+id;row.classList.add("gs-subject-art-detail-target");a.href="#"+row.id;a.addEventListener("click",ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||ev.button!==0)return;ev.preventDefault();if(detailsPanel)detailsPanel.open=true;row.open=true;row.scrollIntoView({block:"start"});row.querySelector(":scope > summary")?.focus({preventScroll:true});});}
  else if(row.matches("a"))a.href=row.href;else if(row.querySelector("a[href]"))a.href=row.querySelector("a[href]").href;
  return {a,img};
