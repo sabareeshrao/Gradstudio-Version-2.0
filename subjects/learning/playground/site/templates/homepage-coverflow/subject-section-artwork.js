@@ -19,14 +19,14 @@ const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.classNa
 const svgIcon=(kind)=>{const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox",kind==="search"?"0 0 24 24":"0 0 20 20");svg.setAttribute("width",kind==="search"?"18":"16");svg.setAttribute("height",kind==="search"?"18":"16");svg.setAttribute("fill","none");svg.setAttribute("aria-hidden","true");if(kind==="search"){const c=document.createElementNS(svg.namespaceURI,"circle");for(const [k,v] of Object.entries({cx:10.5,cy:10.5,r:6.5,stroke:"currentColor","stroke-width":1.7}))c.setAttribute(k,v);svg.append(c);}const p=document.createElementNS(svg.namespaceURI,"path");p.setAttribute("d",kind==="search"?"m16 16 5 5":"M5 15 15 5M6 5h9v9");p.setAttribute("stroke","currentColor");p.setAttribute("stroke-width",kind==="search"?"1.7":"1.6");p.setAttribute("stroke-linecap","round");p.setAttribute("stroke-linejoin","round");svg.append(p);return svg;};
 const link=(href,cls,label)=>{const a=node("a",cls,label);a.href=href;return a;};
 const oldHero=h1.closest("header.hero"),oldEyebrow=(oldHero||main).querySelector(".eyebrow,.id"),oldDescription=oldHero?.querySelector("p")||[...main.children].find(n=>n.tagName==="P"&&n.compareDocumentPosition(stats)&Node.DOCUMENT_POSITION_FOLLOWING);
-const oldAction=main.querySelector(".gs-personal-subject-action");
+for(const item of stats.querySelectorAll(".stat")){if(/^(?:planned\s+)?idea cards$/i.test(item.querySelector("span")?.textContent.trim()||""))item.remove();}
 const id=oldEyebrow?.textContent.match(/SUB-\d+/)?.[0];
 const nav=node("nav","gs-subject-nav");nav.append(link(new URL("../../../templates/homepage-coverflow/",location.href),"brand","GradStudio"),link(backURL,"back","← "+explore));
 document.body.insertBefore(nav,main);
 const crumb=node("div","gs-subject-crumb");crumb.append(link(backURL,"",explore),node("span","","/"),node("span","",title));main.prepend(crumb);
 const hero=node("header","gs-subject-hero"),copy=node("div"),eyebrow=node("div","gs-subject-eyebrow",title+(id?" · "+id:""));
 const anchor=oldHero||h1;anchor.before(hero);
-copy.append(eyebrow,h1);if(oldAction)copy.append(oldAction);
+copy.append(eyebrow,h1);
 if(oldDescription)copy.append(oldDescription);
 copy.append(stats);hero.append(copy);
 const cover=node("img","gs-subject-cover");cover.src=new URL("thumbnails/domain-cover.svg",location.href).href;cover.alt=title+" subject cover";cover.width=640;cover.height=360;cover.addEventListener("error",()=>{cover.remove();hero.style.gridTemplateColumns="1fr";},{once:true});hero.append(cover);
