@@ -6,7 +6,7 @@ let selected="vertical";
 try{if(localStorage.getItem(key)==="grid")selected="grid";}catch{}
 const mounted=new Map();
 const script=document.getElementById("gs-section-view-js");
-const dataURL=new URL("topic-workspace-manifest.json?v=1",script?.src||location.href);
+const dataURL=new URL("topic-workspace-manifest.json?v=2",script?.src||location.href);
 let syllabus=null,loadPromise=null;
 const normalize=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/&/g," and ").replace(/[’']/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const pad=n=>String(n).padStart(2,"0");
@@ -30,7 +30,7 @@ function topicURL(card,subject,section,topic){
  const original=new URL(card.href,location.href),img=card.querySelector("img");
  const domain=(img?.src||location.pathname).match(/\/(artificial-intelligence|non-artificial-intelligence)\//)?.[1]||original.searchParams.get("domain")||(["machine-learning","ai-engineering","pytorch","ai-agents","agentic-ai"].includes(subject)?"artificial-intelligence":"non-artificial-intelligence");
  const sectionId=original.searchParams.get("section")||(img?.src||"").match(/\/(SEC-\d+)\.svg/i)?.[1]||"";
- const published=["linux","ai-engineering","full-stack-development"].includes(subject);
+ const published=["linux","ai-engineering","full-stack-development","backend-development","sql"].includes(subject);
  if(published&&sectionId){
   const url=new URL("../../subjects/learning/workspace/index.html",script.src);
   url.search=new URLSearchParams({subject,domain,section:sectionId,chapter:topic.id});
