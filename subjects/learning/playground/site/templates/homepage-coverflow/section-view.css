@@ -33,3 +33,6 @@
 @media(max-width:850px){#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical{--gs-art-track:calc((100% - 15px)/2);--gs-row-gap:15px}.gs-topic-list-dense{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{--gs-art-track:100%;--gs-row-gap:14px}#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical>a{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:580px){.gs-section-view-controls{width:100%;justify-content:flex-start}.gs-section-view-controls>.search,.gs-section-view-controls>.gs-subject-search{flex:1 1 100%;width:100%}.gs-section-view-standalone{justify-content:flex-end}#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical{--gs-art-track:100%;--gs-row-gap:14px}.gs-section-vertical .section-card,.gs-section-vertical .gs-subject-art-card{grid-template-columns:minmax(0,1fr);padding:18px 0}.gs-topic-section-title{font-size:18px}}
+
+/* The right-hand heading already supplies the section title in vertical view. */
+.gs-section-vertical .gs-section-left:has(img) .gs-section-caption{display:none}

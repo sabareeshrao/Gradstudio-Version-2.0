@@ -1,9 +1,9 @@
 /* Shared section presentation. Topic titles are a pinned, verified syllabus snapshot. */
 (()=>{
 "use strict";
-const key="gradstudio-playground-section-view";
-let selected="grid";
-try{if(localStorage.getItem(key)==="vertical")selected="vertical";}catch{}
+const key="gradstudio-playground-section-view-v2";
+let selected="vertical";
+try{if(localStorage.getItem(key)==="grid")selected="grid";}catch{}
 const mounted=new Map();
 const script=document.getElementById("gs-section-view-js");
 const dataURL=new URL("section-topic-titles.json?v=2",script?.src||location.href);

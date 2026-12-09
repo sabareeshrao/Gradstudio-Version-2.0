@@ -292,7 +292,7 @@ if(initial){
 
   if(chapter.file&&publishedManifest){
    try{
-    const url="https://raw.githubusercontent.com/sabareeshrao/Gradstudio-Syllabus-Only/"+publishedManifest.sourceCommit+"/"+chapter.file.split("/").map(encodeURIComponent).join("/");
+    const url=new URL("../../../"+chapter.file.split("/").map(encodeURIComponent).join("/"),location.href).href;
     const response=await fetch(url);if(!response.ok)throw Error("Source lesson unavailable");
     let html=await response.text(),doc=new DOMParser().parseFromString(html,"text/html");
     const compressed=doc.getElementById("cge-document-gzip");
