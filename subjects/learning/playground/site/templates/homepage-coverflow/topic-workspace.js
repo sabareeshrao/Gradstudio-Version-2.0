@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id),p=new URLSearchParams(location.search),slug=p.get("subject")||"machine-learning",domain=p.get("domain")||"artificial-intelligence",base=new URL("../../"+domain+"/"+slug+"/",location.href),assets=new URL("../../../templates/homepage-coverflow/",location.href);
 if(!/^[a-z0-9-]+$/.test(slug)||!["artificial-intelligence","non-artificial-intelligence"].includes(domain)){$("title").textContent="Invalid subject";return;}
 const fallback=new URL("index.html",base),pad=n=>String(n).padStart(2,"0"),norm=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/&/g," and ").replace(/[’']/g,"").replace(/[^a-z0-9]+/g," ").trim();
-function localURL(s){try{const u=new URL(s,location.href);if(u.origin===location.origin&&u.pathname.includes("/subjects/learning/playground/site/"))return u;}catch{}return null;}
+function localURL(s){if(!s)return null;try{const u=new URL(s,location.href);if(u.origin===location.origin&&u.pathname.includes("/subjects/learning/playground/site/"))return u;}catch{}return null;}
 const back=localURL(p.get("back"))||fallback;back.searchParams.delete("section");back.searchParams.delete("chapter");back.searchParams.delete("topic");$("home").href=$("back").href=back.href;
 const media=matchMedia("(max-width:760px)");function side(open){$("sidebar").hidden=!open;$("toggle").setAttribute("aria-expanded",String(open));$("overlay").classList.toggle("visible",open&&media.matches);}
 $("toggle").onclick=()=>side($("sidebar").hidden);$("close").onclick=$("overlay").onclick=()=>side(false);document.addEventListener("keydown",e=>{if(e.key==="Escape")side(false);});media.addEventListener("change",()=>side(!media.matches));side(true);
