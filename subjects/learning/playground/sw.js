@@ -38,14 +38,14 @@ function personalLibraryFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document')return '';
  if(!/^(?:templates\/homepage-coverflow\/index\.html|subjects\/learning\/(?:workspace|topic-workspace)\/index\.html|subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
  const css=new URL('templates/homepage-coverflow/personal-library-ui11-13.css?v=account-3',site).href;
- const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=account-3',site).href;
+ const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=account-4',site).href;
  return '<link id="gs-dev-personal-library-css" rel="stylesheet" href="'+css+'"><script id="gs-dev-personal-library-js" src="'+js+'"><'+'/script>';
 }
 /* Shared subject section artwork (development namespace only). */
 function subjectArtworkFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document'||!/^subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/index\.html$/.test(path))return '';
  const css=new URL('templates/homepage-coverflow/subject-section-artwork.css?v=3',site).href;
- const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=4',site).href;
+ const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=5',site).href;
  return '<link id="gs-subject-art-css" rel="stylesheet" href="'+css+'"><script id="gs-subject-art-js" defer src="'+js+'"><'+'/script>';
 }
 /* Grid / Vertical is a presentation-only preference for section overviews. */
@@ -83,7 +83,7 @@ async function serve(request){
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
    }
-   const compactMobile=request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:learning\/(?:workspace|topic-workspace)\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html|library\/index\.html|explore-(?:intelligence|engineering)\/index\.html))$/.test(path)?'<link rel="stylesheet" id="gs-mobile-compact-css" href="'+new URL('templates/homepage-coverflow/mobile-compact.css?v=3',site).href+'">':'';
+   const compactMobile=request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:learning\/(?:workspace|topic-workspace)\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html|library\/index\.html|explore-(?:intelligence|engineering)\/index\.html))$/.test(path)?'<link rel="stylesheet" id="gs-mobile-compact-css" href="'+new URL('templates/homepage-coverflow/mobile-compact.css?v=4',site).href+'">':'';
    const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request)+sectionViewFor(path,request)+compactMobile;
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
