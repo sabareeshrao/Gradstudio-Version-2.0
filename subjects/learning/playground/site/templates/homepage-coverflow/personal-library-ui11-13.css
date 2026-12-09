@@ -40,3 +40,8 @@
 #gs-account-panel .gs-account-signout:hover{background:#f5f5f7}
 #gs-account-panel :is(a,button,input):focus-visible,#gs-sticky-nav #gs-account-chip:focus-visible{outline:2px solid #e66b24;outline-offset:2px}
 @media(max-width:650px){#gs-sticky-nav #gs-account-chip{max-width:115px;padding:6px 8px}#gs-account-chip .gs-account-chevron{display:none}}
+
+/* Lesson bookmark is always icon-only, even on older workspace entrypoints. */
+#gs-ui13-save-lesson{font-size:0!important;line-height:0!important;gap:0!important;width:38px;height:40px;min-width:0;padding:0!important;display:grid;place-items:center;overflow:hidden}
+#gs-ui13-save-lesson svg{display:block;width:19px;height:19px;flex:none}
+#gs-ui13-save-lesson > :not(svg){display:none!important}

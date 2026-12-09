@@ -37,8 +37,8 @@ function ui09For(path,request){return request.mode==='navigate'&&request.destina
 function personalLibraryFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document')return '';
  if(!/^(?:templates\/homepage-coverflow\/index\.html|subjects\/learning\/(?:workspace|topic-workspace)\/index\.html|subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
- const css=new URL('templates/homepage-coverflow/personal-library-ui11-13.css?v=account-1',site).href;
- const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=account-2',site).href;
+ const css=new URL('templates/homepage-coverflow/personal-library-ui11-13.css?v=account-3',site).href;
+ const js=new URL('templates/homepage-coverflow/personal-library-ui11-13.js?v=account-3',site).href;
  return '<link id="gs-dev-personal-library-css" rel="stylesheet" href="'+css+'"><script id="gs-dev-personal-library-js" src="'+js+'"><'+'/script>';
 }
 /* Shared subject section artwork (development namespace only). */
