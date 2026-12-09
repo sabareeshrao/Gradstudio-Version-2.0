@@ -45,8 +45,16 @@ function personalLibraryFor(path,request){
 function subjectArtworkFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document'||!/^subjects\/(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/index\.html$/.test(path))return '';
  const css=new URL('templates/homepage-coverflow/subject-section-artwork.css?v=3',site).href;
- const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=3',site).href;
+ const js=new URL('templates/homepage-coverflow/subject-section-artwork.js?v=4',site).href;
  return '<link id="gs-subject-art-css" rel="stylesheet" href="'+css+'"><script id="gs-subject-art-js" defer src="'+js+'"><'+'/script>';
+}
+/* Grid / Vertical is a presentation-only preference for section overviews. */
+function sectionViewFor(path,request){
+ if(request.mode!=='navigate'||request.destination!=='document')return '';
+ if(!/^subjects\/(?:index\.html|learning\/workspace\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
+ const css=new URL('templates/homepage-coverflow/section-view.css?v=1',site).href;
+ const js=new URL('templates/homepage-coverflow/section-view.js?v=1',site).href;
+ return '<link id="gs-section-view-css" rel="stylesheet" href="'+css+'"><script id="gs-section-view-js" defer src="'+js+'"><'+'/script>';
 }
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
@@ -75,7 +83,7 @@ async function serve(request){
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
    }
-   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request);
+   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request)+sectionViewFor(path,request);
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }

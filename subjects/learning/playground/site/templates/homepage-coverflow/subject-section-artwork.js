@@ -62,6 +62,7 @@ function mount(entries){
   for(const [id,row] of byId){const entry=entries.get(id);if(!entry){if(panel)panel.open=true;continue;}const {a,img}=card(id,entry,row,panel);a.hidden=row.hidden;grid.append(a);img.addEventListener("error",()=>{a.remove();if(panel)panel.open=true;},{once:true});new MutationObserver(()=>{a.hidden=row.hidden;countUpdate();}).observe(row,{attributes:true,attributeFilter:["hidden"]});}
  }
  countUpdate();
+ document.dispatchEvent(new Event("gs-section-artwork-ready"));
 }
 fetch(galleryURL.href,{cache:"no-cache"}).then(response=>{if(!response.ok)throw Error("No published section artwork");return response.text()}).then(html=>{
  const doc=new DOMParser().parseFromString(html,"text/html"),entries=new Map();

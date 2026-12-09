@@ -1,0 +1,17 @@
+/* Compact section view control, with one-card-per-row vertical mode. */
+.gs-section-view-controls{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px;min-width:0}
+.toolbar:has(>.gs-section-view-controls),.gs-subject-toolbar:has(>.gs-section-view-controls){flex-wrap:wrap}
+.gs-section-view-controls>.search,.gs-section-view-controls>.gs-subject-search{width:min(300px,100%);flex:1 1 220px;min-width:0}
+.gs-section-view-toggle{display:inline-flex;align-items:center;gap:3px;background:#f1f1f3;border:1px solid #e5e5e8;border-radius:10px;padding:3px;flex:none;white-space:nowrap}
+.gs-section-view-toggle .gs-section-view-button,body.gs-subject-overview .gs-section-view-toggle .gs-section-view-button:not(.gs-personal-bookmark){display:inline-flex;align-items:center;justify-content:center;gap:7px;font:600 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;padding:8px 11px;border:1px solid transparent;border-radius:7px;background:transparent;color:#64646a;cursor:pointer;white-space:nowrap}
+.gs-section-view-toggle .gs-section-view-button[aria-pressed="true"],body.gs-subject-overview .gs-section-view-toggle .gs-section-view-button[aria-pressed="true"]:not(.gs-personal-bookmark){background:#fff;color:#1d1d1f;border-color:#dedee3;box-shadow:0 1px 2px #0000000c}
+.gs-section-view-button:focus-visible{outline:2px solid #666;outline-offset:2px}
+.gs-section-view-icon{display:grid;width:14px;height:14px;gap:2px;flex:none}
+.gs-section-view-icon-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr)}
+.gs-section-view-icon-vertical{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr)}
+.gs-section-view-icon i{display:block;border:1px solid currentColor;border-radius:1px}
+.gs-section-view-standalone{margin:12px 0}
+#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical,#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{grid-template-columns:minmax(0,720px);justify-content:center;gap:28px}
+.gs-section-vertical .section-card,.gs-section-vertical .gs-subject-art-card,.frontend-roadmap-grid.gs-section-vertical>a{min-width:0;width:100%}
+.gs-section-vertical .gs-section-caption{font-size:16px}
+@media(max-width:580px){.gs-section-view-controls{width:100%;justify-content:flex-start}.gs-section-view-controls>.search,.gs-section-view-controls>.gs-subject-search{flex:1 1 100%;width:100%}.gs-section-view-standalone{justify-content:flex-end}#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical,#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{gap:24px}}
