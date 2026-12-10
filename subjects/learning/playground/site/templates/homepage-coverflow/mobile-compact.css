@@ -104,3 +104,17 @@ body.gs-subject-overview .gs-subject-art-grid{gap:12px!important}
 body.gs-subject-overview .gs-subject-art-card .gs-section-caption{font-size:13px!important;padding:7px 0 0!important}
 body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;padding:4px 0 0!important}
 }
+
+/* Mobile: keep fullscreen directly above the existing stacked zoom controls. */
+@media(max-width:760px){
+  body.learning .gs-mobile-rail > button[aria-label="Fullscreen"],
+  #app > .rail > #fullscreen{
+    order:1;
+    margin-top:auto;
+  }
+  body.learning .gs-mobile-rail > .studio-zoom,
+  #app > .rail > .studio-zoom{
+    order:2;
+    margin-top:0;
+  }
+}
