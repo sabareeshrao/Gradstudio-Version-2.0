@@ -3573,6 +3573,677 @@
           ]
         }
       ]
+    },
+    "python": {
+      "source": "Non AI Completed/Python.md",
+      "sourceCommit": "01bbbd61f3ab6f730fd1af761d53509bcb6e28a5",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Python Foundations and Execution Model",
+          "topics": [
+            {
+              "id": "PY-1",
+              "title": "Python Interpreter and Program Execution",
+              "file": "content/python/001 - PY-1 - Python Interpreter and Program Execution.html"
+            },
+            {
+              "id": "PY-2",
+              "title": "Basic Syntax",
+              "file": "content/python/002 - PY-2 - Basic Syntax.html"
+            },
+            {
+              "id": "PY-3",
+              "title": "Comments and Readable Code",
+              "file": "content/python/003 - PY-3 - Comments and Readable Code.html"
+            },
+            {
+              "id": "PY-4",
+              "title": "Programming Paradigms",
+              "file": "content/python/004 - PY-4 - Programming Paradigms.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Variables, Built-in Types and Operators",
+          "topics": [
+            {
+              "id": "PY-5",
+              "title": "Variables and Built-in Data Types",
+              "file": "content/python/005 - PY-5 - Variables and Built-in Data Types.html"
+            },
+            {
+              "id": "PY-6",
+              "title": "Type Casting and Conversion",
+              "file": "content/python/006 - PY-6 - Type Casting and Conversion.html"
+            },
+            {
+              "id": "PY-7",
+              "title": "Arithmetic, Comparison and Logical Operators",
+              "file": "content/python/007 - PY-7 - Arithmetic, Comparison and Logical Operators.html"
+            },
+            {
+              "id": "PY-8",
+              "title": "Object Identity, Mutability and Copying",
+              "file": "content/python/008 - PY-8 - Object Identity, Mutability and Copying.html"
+            },
+            {
+              "id": "PY-9",
+              "title": "Numerical Precision and Special Values",
+              "file": "content/python/009 - PY-9 - Numerical Precision and Special Values.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Strings, Text Processing and Unicode",
+          "topics": [
+            {
+              "id": "PY-10",
+              "title": "Working with Strings",
+              "file": "content/python/010 - PY-10 - Working with Strings.html"
+            },
+            {
+              "id": "PY-11",
+              "title": "Unicode, Encodings and Bytes",
+              "file": "content/python/011 - PY-11 - Unicode, Encodings and Bytes.html"
+            },
+            {
+              "id": "PY-12",
+              "title": "Regular Expressions",
+              "file": "content/python/012 - PY-12 - Regular Expressions.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Control Flow and Iteration",
+          "topics": [
+            {
+              "id": "PY-13",
+              "title": "Conditionals and Boolean Decisions",
+              "file": "content/python/013 - PY-13 - Conditionals and Boolean Decisions.html"
+            },
+            {
+              "id": "PY-14",
+              "title": "Loops and Iteration Control",
+              "file": "content/python/014 - PY-14 - Loops and Iteration Control.html"
+            },
+            {
+              "id": "PY-15",
+              "title": "Structural Pattern Matching",
+              "file": "content/python/015 - PY-15 - Structural Pattern Matching.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Lists, Tuples, Sets and Dictionaries",
+          "topics": [
+            {
+              "id": "PY-16",
+              "title": "Lists and Dynamic Sequences",
+              "file": "content/python/016 - PY-16 - Lists and Dynamic Sequences.html"
+            },
+            {
+              "id": "PY-17",
+              "title": "Tuples, Packing and Unpacking",
+              "file": "content/python/017 - PY-17 - Tuples, Packing and Unpacking.html"
+            },
+            {
+              "id": "PY-18",
+              "title": "Sets and Set Algebra",
+              "file": "content/python/018 - PY-18 - Sets and Set Algebra.html"
+            },
+            {
+              "id": "PY-19",
+              "title": "Dictionaries and Key-Value Records",
+              "file": "content/python/019 - PY-19 - Dictionaries and Key-Value Records.html"
+            },
+            {
+              "id": "PY-20",
+              "title": "Arrays and Linked Lists",
+              "file": "content/python/020 - PY-20 - Arrays and Linked Lists.html"
+            },
+            {
+              "id": "PY-21",
+              "title": "Heaps, Stacks and Queues",
+              "file": "content/python/021 - PY-21 - Heaps, Stacks and Queues.html"
+            },
+            {
+              "id": "PY-22",
+              "title": "Hash Maps and Collision Resolution",
+              "file": "content/python/022 - PY-22 - Hash Maps and Collision Resolution.html"
+            },
+            {
+              "id": "PY-23",
+              "title": "Binary Search Trees",
+              "file": "content/python/023 - PY-23 - Binary Search Trees.html"
+            },
+            {
+              "id": "PY-24",
+              "title": "Sorting Algorithms and Python Sorting",
+              "file": "content/python/024 - PY-24 - Sorting Algorithms and Python Sorting.html"
+            },
+            {
+              "id": "PY-25",
+              "title": "Algorithm Complexity and Searching",
+              "file": "content/python/025 - PY-25 - Algorithm Complexity and Searching.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Functions, Scope and Closures",
+          "topics": [
+            {
+              "id": "PY-26",
+              "title": "Functions and Built-in Functions",
+              "file": "content/python/026 - PY-26 - Functions and Built-in Functions.html"
+            },
+            {
+              "id": "PY-27",
+              "title": "Function Arguments and Call Semantics",
+              "file": "content/python/027 - PY-27 - Function Arguments and Call Semantics.html"
+            },
+            {
+              "id": "PY-28",
+              "title": "Variable Scope and Name Resolution",
+              "file": "content/python/028 - PY-28 - Variable Scope and Name Resolution.html"
+            },
+            {
+              "id": "PY-29",
+              "title": "Recursion and the Call Stack",
+              "file": "content/python/029 - PY-29 - Recursion and the Call Stack.html"
+            },
+            {
+              "id": "PY-30",
+              "title": "Closures and Function Factories",
+              "file": "content/python/030 - PY-30 - Closures and Function Factories.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Modules, Packages and Import System",
+          "topics": [
+            {
+              "id": "PY-31",
+              "title": "Modules and Namespaces",
+              "file": "content/python/031 - PY-31 - Modules and Namespaces.html"
+            },
+            {
+              "id": "PY-32",
+              "title": "Built-in and Standard-Library Modules",
+              "file": "content/python/032 - PY-32 - Built-in and Standard-Library Modules.html"
+            },
+            {
+              "id": "PY-33",
+              "title": "Custom Modules and Packages",
+              "file": "content/python/033 - PY-33 - Custom Modules and Packages.html"
+            },
+            {
+              "id": "PY-34",
+              "title": "Import Resolution, Caching and Circular Dependencies",
+              "file": "content/python/034 - PY-34 - Import Resolution, Caching and Circular Dependencies.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Object-Oriented Programming and Python Data Model",
+          "topics": [
+            {
+              "id": "PY-35",
+              "title": "Classes and Objects",
+              "file": "content/python/035 - PY-35 - Classes and Objects.html"
+            },
+            {
+              "id": "PY-36",
+              "title": "Methods and Method Binding",
+              "file": "content/python/036 - PY-36 - Methods and Method Binding.html"
+            },
+            {
+              "id": "PY-37",
+              "title": "Inheritance and Polymorphism",
+              "file": "content/python/037 - PY-37 - Inheritance and Polymorphism.html"
+            },
+            {
+              "id": "PY-38",
+              "title": "Encapsulation, Properties and Composition",
+              "file": "content/python/038 - PY-38 - Encapsulation, Properties and Composition.html"
+            },
+            {
+              "id": "PY-39",
+              "title": "Special Methods and Python Data Model",
+              "file": "content/python/039 - PY-39 - Special Methods and Python Data Model.html"
+            },
+            {
+              "id": "PY-40",
+              "title": "Dataclasses and Value Objects",
+              "file": "content/python/040 - PY-40 - Dataclasses and Value Objects.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Exceptions, Context Managers and Resource Handling",
+          "topics": [
+            {
+              "id": "PY-41",
+              "title": "Exceptions and Tracebacks",
+              "file": "content/python/041 - PY-41 - Exceptions and Tracebacks.html"
+            },
+            {
+              "id": "PY-42",
+              "title": "Error Handling and Exception Design",
+              "file": "content/python/042 - PY-42 - Error Handling and Exception Design.html"
+            },
+            {
+              "id": "PY-43",
+              "title": "Context Managers and Resource Lifetimes",
+              "file": "content/python/043 - PY-43 - Context Managers and Resource Lifetimes.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Iterators, Generators and Comprehensions",
+          "topics": [
+            {
+              "id": "PY-44",
+              "title": "Iterable and Iterator Protocols",
+              "file": "content/python/044 - PY-44 - Iterable and Iterator Protocols.html"
+            },
+            {
+              "id": "PY-45",
+              "title": "List Comprehensions",
+              "file": "content/python/045 - PY-45 - List Comprehensions.html"
+            },
+            {
+              "id": "PY-46",
+              "title": "Generators and yield",
+              "file": "content/python/046 - PY-46 - Generators and yield.html"
+            },
+            {
+              "id": "PY-47",
+              "title": "Generator Expressions",
+              "file": "content/python/047 - PY-47 - Generator Expressions.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Functional Programming and Decorators",
+          "topics": [
+            {
+              "id": "PY-48",
+              "title": "Lambda Expressions",
+              "file": "content/python/048 - PY-48 - Lambda Expressions.html"
+            },
+            {
+              "id": "PY-49",
+              "title": "Decorators and the @ Syntax",
+              "file": "content/python/049 - PY-49 - Decorators and the @ Syntax.html"
+            },
+            {
+              "id": "PY-50",
+              "title": "Higher-Order Functions and Functional Composition",
+              "file": "content/python/050 - PY-50 - Higher-Order Functions and Functional Composition.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Files, Serialization and Data Formats",
+          "topics": [
+            {
+              "id": "PY-51",
+              "title": "File Handling and Stream Operations",
+              "file": "content/python/051 - PY-51 - File Handling and Stream Operations.html"
+            },
+            {
+              "id": "PY-52",
+              "title": "CSV and JSON Data Formats",
+              "file": "content/python/052 - PY-52 - CSV and JSON Data Formats.html"
+            },
+            {
+              "id": "PY-53",
+              "title": "Serialization, Pickle and Data Trust",
+              "file": "content/python/053 - PY-53 - Serialization, Pickle and Data Trust.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Standard Library and Operating System Integration",
+          "topics": [
+            {
+              "id": "PY-54",
+              "title": "Pathlib, os and Filesystem Operations",
+              "file": "content/python/054 - PY-54 - Pathlib, os and Filesystem Operations.html"
+            },
+            {
+              "id": "PY-55",
+              "title": "Glob Patterns and File Discovery",
+              "file": "content/python/055 - PY-55 - Glob Patterns and File Discovery.html"
+            },
+            {
+              "id": "PY-56",
+              "title": "Processes, Environment Variables and Command Execution",
+              "file": "content/python/056 - PY-56 - Processes, Environment Variables and Command Execution.html"
+            },
+            {
+              "id": "PY-57",
+              "title": "Common Python Packages and Library Selection",
+              "file": "content/python/057 - PY-57 - Common Python Packages and Library Selection.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Type Hints, Protocols and Static Analysis",
+          "topics": [
+            {
+              "id": "PY-58",
+              "title": "Type Annotations and Static Typing",
+              "file": "content/python/058 - PY-58 - Type Annotations and Static Typing.html"
+            },
+            {
+              "id": "PY-59",
+              "title": "Typing, Generics and Protocols",
+              "file": "content/python/059 - PY-59 - Typing, Generics and Protocols.html"
+            },
+            {
+              "id": "PY-60",
+              "title": "Pydantic and Runtime Data Validation",
+              "file": "content/python/060 - PY-60 - Pydantic and Runtime Data Validation.html"
+            },
+            {
+              "id": "PY-61",
+              "title": "mypy Static Analysis",
+              "file": "content/python/061 - PY-61 - mypy Static Analysis.html"
+            },
+            {
+              "id": "PY-62",
+              "title": "Pyright Static Analysis",
+              "file": "content/python/062 - PY-62 - Pyright Static Analysis.html"
+            },
+            {
+              "id": "PY-63",
+              "title": "Pyre Static Analysis",
+              "file": "content/python/063 - PY-63 - Pyre Static Analysis.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Concurrency, Multiprocessing and Async IO",
+          "topics": [
+            {
+              "id": "PY-64",
+              "title": "Global Interpreter Lock and Free-Threaded CPython",
+              "file": "content/python/064 - PY-64 - Global Interpreter Lock and Free-Threaded CPython.html"
+            },
+            {
+              "id": "PY-65",
+              "title": "Threading and Synchronization",
+              "file": "content/python/065 - PY-65 - Threading and Synchronization.html"
+            },
+            {
+              "id": "PY-66",
+              "title": "Multiprocessing and Process Pools",
+              "file": "content/python/066 - PY-66 - Multiprocessing and Process Pools.html"
+            },
+            {
+              "id": "PY-67",
+              "title": "Async IO, Coroutines and Event Loops",
+              "file": "content/python/067 - PY-67 - Async IO, Coroutines and Event Loops.html"
+            },
+            {
+              "id": "PY-68",
+              "title": "Structured Concurrency, Cancellation and Backpressure",
+              "file": "content/python/068 - PY-68 - Structured Concurrency, Cancellation and Backpressure.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Networking, HTTP and API Integration",
+          "topics": [
+            {
+              "id": "PY-69",
+              "title": "Sockets, TCP and Client-Server Communication",
+              "file": "content/python/069 - PY-69 - Sockets, TCP and Client-Server Communication.html"
+            },
+            {
+              "id": "PY-70",
+              "title": "HTTP Requests, Responses and Sessions",
+              "file": "content/python/070 - PY-70 - HTTP Requests, Responses and Sessions.html"
+            },
+            {
+              "id": "PY-71",
+              "title": "API Integration and Web Framework Contracts",
+              "file": "content/python/071 - PY-71 - API Integration and Web Framework Contracts.html"
+            },
+            {
+              "id": "PY-72",
+              "title": "Pyramid Web Framework",
+              "file": "content/python/072 - PY-72 - Pyramid Web Framework.html"
+            },
+            {
+              "id": "PY-73",
+              "title": "Plotly Dash Applications",
+              "file": "content/python/073 - PY-73 - Plotly Dash Applications.html"
+            },
+            {
+              "id": "PY-74",
+              "title": "gevent and Cooperative Greenlets",
+              "file": "content/python/074 - PY-74 - gevent and Cooperative Greenlets.html"
+            },
+            {
+              "id": "PY-75",
+              "title": "aiohttp Asynchronous Client and Server",
+              "file": "content/python/075 - PY-75 - aiohttp Asynchronous Client and Server.html"
+            },
+            {
+              "id": "PY-76",
+              "title": "Tornado Web Server and Asynchronous Networking",
+              "file": "content/python/076 - PY-76 - Tornado Web Server and Asynchronous Networking.html"
+            },
+            {
+              "id": "PY-77",
+              "title": "Sanic Asynchronous Web Applications",
+              "file": "content/python/077 - PY-77 - Sanic Asynchronous Web Applications.html"
+            },
+            {
+              "id": "PY-78",
+              "title": "FastAPI and Typed API Development",
+              "file": "content/python/078 - PY-78 - FastAPI and Typed API Development.html"
+            },
+            {
+              "id": "PY-79",
+              "title": "Django Web Applications",
+              "file": "content/python/079 - PY-79 - Django Web Applications.html"
+            },
+            {
+              "id": "PY-80",
+              "title": "Flask Microframework",
+              "file": "content/python/080 - PY-80 - Flask Microframework.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Virtual Environments, Dependencies and Packaging",
+          "topics": [
+            {
+              "id": "PY-81",
+              "title": "Python Environments and Dependency Isolation",
+              "file": "content/python/081 - PY-81 - Python Environments and Dependency Isolation.html"
+            },
+            {
+              "id": "PY-82",
+              "title": "virtualenv and venv",
+              "file": "content/python/082 - PY-82 - virtualenv and venv.html"
+            },
+            {
+              "id": "PY-83",
+              "title": "pyenv and Python Version Management",
+              "file": "content/python/083 - PY-83 - pyenv and Python Version Management.html"
+            },
+            {
+              "id": "PY-84",
+              "title": "Python Package Index (PyPI)",
+              "file": "content/python/084 - PY-84 - Python Package Index (PyPI).html"
+            },
+            {
+              "id": "PY-85",
+              "title": "pip and Dependency Installation",
+              "file": "content/python/085 - PY-85 - pip and Dependency Installation.html"
+            },
+            {
+              "id": "PY-86",
+              "title": "pyproject.toml and Project Configuration",
+              "file": "content/python/086 - PY-86 - pyproject.toml and Project Configuration.html"
+            },
+            {
+              "id": "PY-87",
+              "title": "Conda Environments and Packages",
+              "file": "content/python/087 - PY-87 - Conda Environments and Packages.html"
+            },
+            {
+              "id": "PY-88",
+              "title": "Poetry Dependency Management and Packaging",
+              "file": "content/python/088 - PY-88 - Poetry Dependency Management and Packaging.html"
+            },
+            {
+              "id": "PY-89",
+              "title": "uv Project and Tool Management",
+              "file": "content/python/089 - PY-89 - uv Project and Tool Management.html"
+            },
+            {
+              "id": "PY-90",
+              "title": "Pipenv Project Workflows",
+              "file": "content/python/090 - PY-90 - Pipenv Project Workflows.html"
+            },
+            {
+              "id": "PY-91",
+              "title": "PDM Project and Dependency Workflows",
+              "file": "content/python/091 - PY-91 - PDM Project and Dependency Workflows.html"
+            },
+            {
+              "id": "PY-92",
+              "title": "Building, Distributing and Securing Python Packages",
+              "file": "content/python/092 - PY-92 - Building, Distributing and Securing Python Packages.html"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Testing, Debugging and Logging",
+          "topics": [
+            {
+              "id": "PY-93",
+              "title": "doctest and Executable Examples",
+              "file": "content/python/093 - PY-93 - doctest and Executable Examples.html"
+            },
+            {
+              "id": "PY-94",
+              "title": "unittest and pyUnit",
+              "file": "content/python/094 - PY-94 - unittest and pyUnit.html"
+            },
+            {
+              "id": "PY-95",
+              "title": "pytest and Test Fixtures",
+              "file": "content/python/095 - PY-95 - pytest and Test Fixtures.html"
+            },
+            {
+              "id": "PY-96",
+              "title": "tox and Environment Test Matrices",
+              "file": "content/python/096 - PY-96 - tox and Environment Test Matrices.html"
+            },
+            {
+              "id": "PY-97",
+              "title": "Ruff Linting and Formatting",
+              "file": "content/python/097 - PY-97 - Ruff Linting and Formatting.html"
+            },
+            {
+              "id": "PY-98",
+              "title": "Black Code Formatting",
+              "file": "content/python/098 - PY-98 - Black Code Formatting.html"
+            },
+            {
+              "id": "PY-99",
+              "title": "YAPF Code Formatting",
+              "file": "content/python/099 - PY-99 - YAPF Code Formatting.html"
+            },
+            {
+              "id": "PY-100",
+              "title": "Sphinx and Python Documentation",
+              "file": "content/python/100 - PY-100 - Sphinx and Python Documentation.html"
+            },
+            {
+              "id": "PY-101",
+              "title": "Debugging and Program State Inspection",
+              "file": "content/python/101 - PY-101 - Debugging and Program State Inspection.html"
+            },
+            {
+              "id": "PY-102",
+              "title": "Structured Logging and Observability",
+              "file": "content/python/102 - PY-102 - Structured Logging and Observability.html"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Performance, Memory Management and CPython Internals",
+          "topics": [
+            {
+              "id": "PY-103",
+              "title": "CPython Bytecode and Execution Internals",
+              "file": "content/python/103 - PY-103 - CPython Bytecode and Execution Internals.html"
+            },
+            {
+              "id": "PY-104",
+              "title": "Object Memory, Reference Counting and Garbage Collection",
+              "file": "content/python/104 - PY-104 - Object Memory, Reference Counting and Garbage Collection.html"
+            },
+            {
+              "id": "PY-105",
+              "title": "Benchmarking and Profiling",
+              "file": "content/python/105 - PY-105 - Benchmarking and Profiling.html"
+            },
+            {
+              "id": "PY-106",
+              "title": "Performance Optimization and Resource Trade-offs",
+              "file": "content/python/106 - PY-106 - Performance Optimization and Resource Trade-offs.html"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Automation, Data Processing and Production Python Projects",
+          "topics": [
+            {
+              "id": "PY-107",
+              "title": "Command-Line Automation Project",
+              "file": "content/python/107 - PY-107 - Command-Line Automation Project.html"
+            },
+            {
+              "id": "PY-108",
+              "title": "Data Processing and Streaming Pipeline Project",
+              "file": "content/python/108 - PY-108 - Data Processing and Streaming Pipeline Project.html"
+            },
+            {
+              "id": "PY-109",
+              "title": "Production Python Service Project",
+              "file": "content/python/109 - PY-109 - Production Python Service Project.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -9588,6 +9588,660 @@
       "title": "Capstone: Independent Production-Oriented Full Stack System",
       "id": "FS-120",
       "level": "Beginner"
+    },
+    "PY-1": {
+      "subject": "Python",
+      "title": "Python Interpreter and Program Execution",
+      "id": "PY-1",
+      "level": "Beginner"
+    },
+    "PY-2": {
+      "subject": "Python",
+      "title": "Basic Syntax",
+      "id": "PY-2",
+      "level": "Beginner"
+    },
+    "PY-3": {
+      "subject": "Python",
+      "title": "Comments and Readable Code",
+      "id": "PY-3",
+      "level": "Beginner"
+    },
+    "PY-4": {
+      "subject": "Python",
+      "title": "Programming Paradigms",
+      "id": "PY-4",
+      "level": "Beginner"
+    },
+    "PY-5": {
+      "subject": "Python",
+      "title": "Variables and Built-in Data Types",
+      "id": "PY-5",
+      "level": "Beginner"
+    },
+    "PY-6": {
+      "subject": "Python",
+      "title": "Type Casting and Conversion",
+      "id": "PY-6",
+      "level": "Beginner"
+    },
+    "PY-7": {
+      "subject": "Python",
+      "title": "Arithmetic, Comparison and Logical Operators",
+      "id": "PY-7",
+      "level": "Beginner"
+    },
+    "PY-8": {
+      "subject": "Python",
+      "title": "Object Identity, Mutability and Copying",
+      "id": "PY-8",
+      "level": "Beginner"
+    },
+    "PY-9": {
+      "subject": "Python",
+      "title": "Numerical Precision and Special Values",
+      "id": "PY-9",
+      "level": "Beginner"
+    },
+    "PY-10": {
+      "subject": "Python",
+      "title": "Working with Strings",
+      "id": "PY-10",
+      "level": "Beginner"
+    },
+    "PY-11": {
+      "subject": "Python",
+      "title": "Unicode, Encodings and Bytes",
+      "id": "PY-11",
+      "level": "Beginner"
+    },
+    "PY-12": {
+      "subject": "Python",
+      "title": "Regular Expressions",
+      "id": "PY-12",
+      "level": "Beginner"
+    },
+    "PY-13": {
+      "subject": "Python",
+      "title": "Conditionals and Boolean Decisions",
+      "id": "PY-13",
+      "level": "Beginner"
+    },
+    "PY-14": {
+      "subject": "Python",
+      "title": "Loops and Iteration Control",
+      "id": "PY-14",
+      "level": "Beginner"
+    },
+    "PY-15": {
+      "subject": "Python",
+      "title": "Structural Pattern Matching",
+      "id": "PY-15",
+      "level": "Beginner"
+    },
+    "PY-16": {
+      "subject": "Python",
+      "title": "Lists and Dynamic Sequences",
+      "id": "PY-16",
+      "level": "Beginner"
+    },
+    "PY-17": {
+      "subject": "Python",
+      "title": "Tuples, Packing and Unpacking",
+      "id": "PY-17",
+      "level": "Beginner"
+    },
+    "PY-18": {
+      "subject": "Python",
+      "title": "Sets and Set Algebra",
+      "id": "PY-18",
+      "level": "Beginner"
+    },
+    "PY-19": {
+      "subject": "Python",
+      "title": "Dictionaries and Key-Value Records",
+      "id": "PY-19",
+      "level": "Beginner"
+    },
+    "PY-20": {
+      "subject": "Python",
+      "title": "Arrays and Linked Lists",
+      "id": "PY-20",
+      "level": "Beginner"
+    },
+    "PY-21": {
+      "subject": "Python",
+      "title": "Heaps, Stacks and Queues",
+      "id": "PY-21",
+      "level": "Beginner"
+    },
+    "PY-22": {
+      "subject": "Python",
+      "title": "Hash Maps and Collision Resolution",
+      "id": "PY-22",
+      "level": "Beginner"
+    },
+    "PY-23": {
+      "subject": "Python",
+      "title": "Binary Search Trees",
+      "id": "PY-23",
+      "level": "Beginner"
+    },
+    "PY-24": {
+      "subject": "Python",
+      "title": "Sorting Algorithms and Python Sorting",
+      "id": "PY-24",
+      "level": "Beginner"
+    },
+    "PY-25": {
+      "subject": "Python",
+      "title": "Algorithm Complexity and Searching",
+      "id": "PY-25",
+      "level": "Beginner"
+    },
+    "PY-26": {
+      "subject": "Python",
+      "title": "Functions and Built-in Functions",
+      "id": "PY-26",
+      "level": "Beginner"
+    },
+    "PY-27": {
+      "subject": "Python",
+      "title": "Function Arguments and Call Semantics",
+      "id": "PY-27",
+      "level": "Beginner"
+    },
+    "PY-28": {
+      "subject": "Python",
+      "title": "Variable Scope and Name Resolution",
+      "id": "PY-28",
+      "level": "Beginner"
+    },
+    "PY-29": {
+      "subject": "Python",
+      "title": "Recursion and the Call Stack",
+      "id": "PY-29",
+      "level": "Beginner"
+    },
+    "PY-30": {
+      "subject": "Python",
+      "title": "Closures and Function Factories",
+      "id": "PY-30",
+      "level": "Beginner"
+    },
+    "PY-31": {
+      "subject": "Python",
+      "title": "Modules and Namespaces",
+      "id": "PY-31",
+      "level": "Beginner"
+    },
+    "PY-32": {
+      "subject": "Python",
+      "title": "Built-in and Standard-Library Modules",
+      "id": "PY-32",
+      "level": "Beginner"
+    },
+    "PY-33": {
+      "subject": "Python",
+      "title": "Custom Modules and Packages",
+      "id": "PY-33",
+      "level": "Beginner"
+    },
+    "PY-34": {
+      "subject": "Python",
+      "title": "Import Resolution, Caching and Circular Dependencies",
+      "id": "PY-34",
+      "level": "Beginner"
+    },
+    "PY-35": {
+      "subject": "Python",
+      "title": "Classes and Objects",
+      "id": "PY-35",
+      "level": "Beginner"
+    },
+    "PY-36": {
+      "subject": "Python",
+      "title": "Methods and Method Binding",
+      "id": "PY-36",
+      "level": "Beginner"
+    },
+    "PY-37": {
+      "subject": "Python",
+      "title": "Inheritance and Polymorphism",
+      "id": "PY-37",
+      "level": "Beginner"
+    },
+    "PY-38": {
+      "subject": "Python",
+      "title": "Encapsulation, Properties and Composition",
+      "id": "PY-38",
+      "level": "Beginner"
+    },
+    "PY-39": {
+      "subject": "Python",
+      "title": "Special Methods and Python Data Model",
+      "id": "PY-39",
+      "level": "Beginner"
+    },
+    "PY-40": {
+      "subject": "Python",
+      "title": "Dataclasses and Value Objects",
+      "id": "PY-40",
+      "level": "Beginner"
+    },
+    "PY-41": {
+      "subject": "Python",
+      "title": "Exceptions and Tracebacks",
+      "id": "PY-41",
+      "level": "Beginner"
+    },
+    "PY-42": {
+      "subject": "Python",
+      "title": "Error Handling and Exception Design",
+      "id": "PY-42",
+      "level": "Beginner"
+    },
+    "PY-43": {
+      "subject": "Python",
+      "title": "Context Managers and Resource Lifetimes",
+      "id": "PY-43",
+      "level": "Beginner"
+    },
+    "PY-44": {
+      "subject": "Python",
+      "title": "Iterable and Iterator Protocols",
+      "id": "PY-44",
+      "level": "Beginner"
+    },
+    "PY-45": {
+      "subject": "Python",
+      "title": "List Comprehensions",
+      "id": "PY-45",
+      "level": "Beginner"
+    },
+    "PY-46": {
+      "subject": "Python",
+      "title": "Generators and yield",
+      "id": "PY-46",
+      "level": "Beginner"
+    },
+    "PY-47": {
+      "subject": "Python",
+      "title": "Generator Expressions",
+      "id": "PY-47",
+      "level": "Beginner"
+    },
+    "PY-48": {
+      "subject": "Python",
+      "title": "Lambda Expressions",
+      "id": "PY-48",
+      "level": "Beginner"
+    },
+    "PY-49": {
+      "subject": "Python",
+      "title": "Decorators and the @ Syntax",
+      "id": "PY-49",
+      "level": "Beginner"
+    },
+    "PY-50": {
+      "subject": "Python",
+      "title": "Higher-Order Functions and Functional Composition",
+      "id": "PY-50",
+      "level": "Beginner"
+    },
+    "PY-51": {
+      "subject": "Python",
+      "title": "File Handling and Stream Operations",
+      "id": "PY-51",
+      "level": "Beginner"
+    },
+    "PY-52": {
+      "subject": "Python",
+      "title": "CSV and JSON Data Formats",
+      "id": "PY-52",
+      "level": "Beginner"
+    },
+    "PY-53": {
+      "subject": "Python",
+      "title": "Serialization, Pickle and Data Trust",
+      "id": "PY-53",
+      "level": "Beginner"
+    },
+    "PY-54": {
+      "subject": "Python",
+      "title": "Pathlib, os and Filesystem Operations",
+      "id": "PY-54",
+      "level": "Beginner"
+    },
+    "PY-55": {
+      "subject": "Python",
+      "title": "Glob Patterns and File Discovery",
+      "id": "PY-55",
+      "level": "Beginner"
+    },
+    "PY-56": {
+      "subject": "Python",
+      "title": "Processes, Environment Variables and Command Execution",
+      "id": "PY-56",
+      "level": "Beginner"
+    },
+    "PY-57": {
+      "subject": "Python",
+      "title": "Common Python Packages and Library Selection",
+      "id": "PY-57",
+      "level": "Beginner"
+    },
+    "PY-58": {
+      "subject": "Python",
+      "title": "Type Annotations and Static Typing",
+      "id": "PY-58",
+      "level": "Beginner"
+    },
+    "PY-59": {
+      "subject": "Python",
+      "title": "Typing, Generics and Protocols",
+      "id": "PY-59",
+      "level": "Beginner"
+    },
+    "PY-60": {
+      "subject": "Python",
+      "title": "Pydantic and Runtime Data Validation",
+      "id": "PY-60",
+      "level": "Beginner"
+    },
+    "PY-61": {
+      "subject": "Python",
+      "title": "mypy Static Analysis",
+      "id": "PY-61",
+      "level": "Beginner"
+    },
+    "PY-62": {
+      "subject": "Python",
+      "title": "Pyright Static Analysis",
+      "id": "PY-62",
+      "level": "Beginner"
+    },
+    "PY-63": {
+      "subject": "Python",
+      "title": "Pyre Static Analysis",
+      "id": "PY-63",
+      "level": "Beginner"
+    },
+    "PY-64": {
+      "subject": "Python",
+      "title": "Global Interpreter Lock and Free-Threaded CPython",
+      "id": "PY-64",
+      "level": "Beginner"
+    },
+    "PY-65": {
+      "subject": "Python",
+      "title": "Threading and Synchronization",
+      "id": "PY-65",
+      "level": "Beginner"
+    },
+    "PY-66": {
+      "subject": "Python",
+      "title": "Multiprocessing and Process Pools",
+      "id": "PY-66",
+      "level": "Beginner"
+    },
+    "PY-67": {
+      "subject": "Python",
+      "title": "Async IO, Coroutines and Event Loops",
+      "id": "PY-67",
+      "level": "Beginner"
+    },
+    "PY-68": {
+      "subject": "Python",
+      "title": "Structured Concurrency, Cancellation and Backpressure",
+      "id": "PY-68",
+      "level": "Beginner"
+    },
+    "PY-69": {
+      "subject": "Python",
+      "title": "Sockets, TCP and Client-Server Communication",
+      "id": "PY-69",
+      "level": "Beginner"
+    },
+    "PY-70": {
+      "subject": "Python",
+      "title": "HTTP Requests, Responses and Sessions",
+      "id": "PY-70",
+      "level": "Beginner"
+    },
+    "PY-71": {
+      "subject": "Python",
+      "title": "API Integration and Web Framework Contracts",
+      "id": "PY-71",
+      "level": "Beginner"
+    },
+    "PY-72": {
+      "subject": "Python",
+      "title": "Pyramid Web Framework",
+      "id": "PY-72",
+      "level": "Beginner"
+    },
+    "PY-73": {
+      "subject": "Python",
+      "title": "Plotly Dash Applications",
+      "id": "PY-73",
+      "level": "Beginner"
+    },
+    "PY-74": {
+      "subject": "Python",
+      "title": "gevent and Cooperative Greenlets",
+      "id": "PY-74",
+      "level": "Beginner"
+    },
+    "PY-75": {
+      "subject": "Python",
+      "title": "aiohttp Asynchronous Client and Server",
+      "id": "PY-75",
+      "level": "Beginner"
+    },
+    "PY-76": {
+      "subject": "Python",
+      "title": "Tornado Web Server and Asynchronous Networking",
+      "id": "PY-76",
+      "level": "Beginner"
+    },
+    "PY-77": {
+      "subject": "Python",
+      "title": "Sanic Asynchronous Web Applications",
+      "id": "PY-77",
+      "level": "Beginner"
+    },
+    "PY-78": {
+      "subject": "Python",
+      "title": "FastAPI and Typed API Development",
+      "id": "PY-78",
+      "level": "Beginner"
+    },
+    "PY-79": {
+      "subject": "Python",
+      "title": "Django Web Applications",
+      "id": "PY-79",
+      "level": "Beginner"
+    },
+    "PY-80": {
+      "subject": "Python",
+      "title": "Flask Microframework",
+      "id": "PY-80",
+      "level": "Beginner"
+    },
+    "PY-81": {
+      "subject": "Python",
+      "title": "Python Environments and Dependency Isolation",
+      "id": "PY-81",
+      "level": "Beginner"
+    },
+    "PY-82": {
+      "subject": "Python",
+      "title": "virtualenv and venv",
+      "id": "PY-82",
+      "level": "Beginner"
+    },
+    "PY-83": {
+      "subject": "Python",
+      "title": "pyenv and Python Version Management",
+      "id": "PY-83",
+      "level": "Beginner"
+    },
+    "PY-84": {
+      "subject": "Python",
+      "title": "Python Package Index (PyPI)",
+      "id": "PY-84",
+      "level": "Beginner"
+    },
+    "PY-85": {
+      "subject": "Python",
+      "title": "pip and Dependency Installation",
+      "id": "PY-85",
+      "level": "Beginner"
+    },
+    "PY-86": {
+      "subject": "Python",
+      "title": "pyproject.toml and Project Configuration",
+      "id": "PY-86",
+      "level": "Beginner"
+    },
+    "PY-87": {
+      "subject": "Python",
+      "title": "Conda Environments and Packages",
+      "id": "PY-87",
+      "level": "Beginner"
+    },
+    "PY-88": {
+      "subject": "Python",
+      "title": "Poetry Dependency Management and Packaging",
+      "id": "PY-88",
+      "level": "Beginner"
+    },
+    "PY-89": {
+      "subject": "Python",
+      "title": "uv Project and Tool Management",
+      "id": "PY-89",
+      "level": "Beginner"
+    },
+    "PY-90": {
+      "subject": "Python",
+      "title": "Pipenv Project Workflows",
+      "id": "PY-90",
+      "level": "Beginner"
+    },
+    "PY-91": {
+      "subject": "Python",
+      "title": "PDM Project and Dependency Workflows",
+      "id": "PY-91",
+      "level": "Beginner"
+    },
+    "PY-92": {
+      "subject": "Python",
+      "title": "Building, Distributing and Securing Python Packages",
+      "id": "PY-92",
+      "level": "Beginner"
+    },
+    "PY-93": {
+      "subject": "Python",
+      "title": "doctest and Executable Examples",
+      "id": "PY-93",
+      "level": "Beginner"
+    },
+    "PY-94": {
+      "subject": "Python",
+      "title": "unittest and pyUnit",
+      "id": "PY-94",
+      "level": "Beginner"
+    },
+    "PY-95": {
+      "subject": "Python",
+      "title": "pytest and Test Fixtures",
+      "id": "PY-95",
+      "level": "Beginner"
+    },
+    "PY-96": {
+      "subject": "Python",
+      "title": "tox and Environment Test Matrices",
+      "id": "PY-96",
+      "level": "Beginner"
+    },
+    "PY-97": {
+      "subject": "Python",
+      "title": "Ruff Linting and Formatting",
+      "id": "PY-97",
+      "level": "Beginner"
+    },
+    "PY-98": {
+      "subject": "Python",
+      "title": "Black Code Formatting",
+      "id": "PY-98",
+      "level": "Beginner"
+    },
+    "PY-99": {
+      "subject": "Python",
+      "title": "YAPF Code Formatting",
+      "id": "PY-99",
+      "level": "Beginner"
+    },
+    "PY-100": {
+      "subject": "Python",
+      "title": "Sphinx and Python Documentation",
+      "id": "PY-100",
+      "level": "Beginner"
+    },
+    "PY-101": {
+      "subject": "Python",
+      "title": "Debugging and Program State Inspection",
+      "id": "PY-101",
+      "level": "Beginner"
+    },
+    "PY-102": {
+      "subject": "Python",
+      "title": "Structured Logging and Observability",
+      "id": "PY-102",
+      "level": "Beginner"
+    },
+    "PY-103": {
+      "subject": "Python",
+      "title": "CPython Bytecode and Execution Internals",
+      "id": "PY-103",
+      "level": "Beginner"
+    },
+    "PY-104": {
+      "subject": "Python",
+      "title": "Object Memory, Reference Counting and Garbage Collection",
+      "id": "PY-104",
+      "level": "Beginner"
+    },
+    "PY-105": {
+      "subject": "Python",
+      "title": "Benchmarking and Profiling",
+      "id": "PY-105",
+      "level": "Beginner"
+    },
+    "PY-106": {
+      "subject": "Python",
+      "title": "Performance Optimization and Resource Trade-offs",
+      "id": "PY-106",
+      "level": "Beginner"
+    },
+    "PY-107": {
+      "subject": "Python",
+      "title": "Command-Line Automation Project",
+      "id": "PY-107",
+      "level": "Beginner"
+    },
+    "PY-108": {
+      "subject": "Python",
+      "title": "Data Processing and Streaming Pipeline Project",
+      "id": "PY-108",
+      "level": "Beginner"
+    },
+    "PY-109": {
+      "subject": "Python",
+      "title": "Production Python Service Project",
+      "id": "PY-109",
+      "level": "Beginner"
     }
   }
 }
