@@ -10872,6 +10872,636 @@
       "title": "End-to-End Enterprise Java Project",
       "id": "JV-105",
       "level": "Beginner"
+    },
+    "SB-1": {
+      "subject": "Spring Boot",
+      "title": "Why Spring and Spring Boot Exist",
+      "id": "SB-1",
+      "level": "Beginner"
+    },
+    "SB-2": {
+      "subject": "Spring Boot",
+      "title": "Spring Terminology and Ecosystem Architecture",
+      "id": "SB-2",
+      "level": "Beginner"
+    },
+    "SB-3": {
+      "subject": "Spring Boot",
+      "title": "Java 21, JDK Toolchain and Modern Language Features",
+      "id": "SB-3",
+      "level": "Beginner"
+    },
+    "SB-4": {
+      "subject": "Spring Boot",
+      "title": "Spring Initializr, Maven and Gradle Development Workflow",
+      "id": "SB-4",
+      "level": "Beginner"
+    },
+    "SB-5": {
+      "subject": "Spring Boot",
+      "title": "Inversion of Control and the Spring IoC Container",
+      "id": "SB-5",
+      "level": "Beginner"
+    },
+    "SB-6": {
+      "subject": "Spring Boot",
+      "title": "Dependency Injection and Constructor-Based Wiring",
+      "id": "SB-6",
+      "level": "Beginner"
+    },
+    "SB-7": {
+      "subject": "Spring Boot",
+      "title": "Component Scanning and Spring Annotations",
+      "id": "SB-7",
+      "level": "Beginner"
+    },
+    "SB-8": {
+      "subject": "Spring Boot",
+      "title": "Bean Resolution, Qualifiers and Dependency Cycles",
+      "id": "SB-8",
+      "level": "Beginner"
+    },
+    "SB-9": {
+      "subject": "Spring Boot",
+      "title": "Spring AOP, Advice and Proxy Boundaries",
+      "id": "SB-9",
+      "level": "Beginner"
+    },
+    "SB-10": {
+      "subject": "Spring Boot",
+      "title": "Java Configuration and Bean Definitions",
+      "id": "SB-10",
+      "level": "Beginner"
+    },
+    "SB-11": {
+      "subject": "Spring Boot",
+      "title": "Bean Scopes and Shared-State Safety",
+      "id": "SB-11",
+      "level": "Beginner"
+    },
+    "SB-12": {
+      "subject": "Spring Boot",
+      "title": "Bean Lifecycle and Initialization Callbacks",
+      "id": "SB-12",
+      "level": "Beginner"
+    },
+    "SB-13": {
+      "subject": "Spring Boot",
+      "title": "ApplicationContext, Environment and Container Services",
+      "id": "SB-13",
+      "level": "Beginner"
+    },
+    "SB-14": {
+      "subject": "Spring Boot",
+      "title": "Conditional Beans, Imports and Modular Configuration",
+      "id": "SB-14",
+      "level": "Beginner"
+    },
+    "SB-15": {
+      "subject": "Spring Boot",
+      "title": "Spring Boot Starters and Managed Dependencies",
+      "id": "SB-15",
+      "level": "Beginner"
+    },
+    "SB-16": {
+      "subject": "Spring Boot",
+      "title": "Spring Boot Auto-Configuration and Conditional Backoff",
+      "id": "SB-16",
+      "level": "Beginner"
+    },
+    "SB-17": {
+      "subject": "Spring Boot",
+      "title": "Embedded Servers and Application Packaging",
+      "id": "SB-17",
+      "level": "Beginner"
+    },
+    "SB-18": {
+      "subject": "Spring Boot",
+      "title": "SpringApplication, Startup Events and Application Readiness",
+      "id": "SB-18",
+      "level": "Beginner"
+    },
+    "SB-19": {
+      "subject": "Spring Boot",
+      "title": "Custom Starters, Auto-Configuration Modules and AOT Boundaries",
+      "id": "SB-19",
+      "level": "Beginner"
+    },
+    "SB-20": {
+      "subject": "Spring Boot",
+      "title": "External Properties, YAML and Configuration Precedence",
+      "id": "SB-20",
+      "level": "Beginner"
+    },
+    "SB-21": {
+      "subject": "Spring Boot",
+      "title": "Profiles and Environment-Specific Configuration",
+      "id": "SB-21",
+      "level": "Beginner"
+    },
+    "SB-22": {
+      "subject": "Spring Boot",
+      "title": "Typed Configuration Properties and Validation",
+      "id": "SB-22",
+      "level": "Beginner"
+    },
+    "SB-23": {
+      "subject": "Spring Boot",
+      "title": "Spring MVC Architecture and Request Dispatch",
+      "id": "SB-23",
+      "level": "Beginner"
+    },
+    "SB-24": {
+      "subject": "Spring Boot",
+      "title": "Jakarta Servlet Lifecycle and Servlet Container",
+      "id": "SB-24",
+      "level": "Beginner"
+    },
+    "SB-25": {
+      "subject": "Spring Boot",
+      "title": "Spring MVC Components and Handler Infrastructure",
+      "id": "SB-25",
+      "level": "Beginner"
+    },
+    "SB-26": {
+      "subject": "Spring Boot",
+      "title": "Servlet Filters, MVC Interceptors and Request Context",
+      "id": "SB-26",
+      "level": "Beginner"
+    },
+    "SB-27": {
+      "subject": "Spring Boot",
+      "title": "JSP Files, Server-Side Views and Template Rendering",
+      "id": "SB-27",
+      "level": "Beginner"
+    },
+    "SB-28": {
+      "subject": "Spring Boot",
+      "title": "Spring WebFlux, Reactor and Reactive Request Processing",
+      "id": "SB-28",
+      "level": "Beginner"
+    },
+    "SB-29": {
+      "subject": "Spring Boot",
+      "title": "REST Resource Design and HTTP Method Semantics",
+      "id": "SB-29",
+      "level": "Beginner"
+    },
+    "SB-30": {
+      "subject": "Spring Boot",
+      "title": "Controller Mappings and Request Data Binding",
+      "id": "SB-30",
+      "level": "Beginner"
+    },
+    "SB-31": {
+      "subject": "Spring Boot",
+      "title": "DTOs, Records and Entity-to-API Mapping",
+      "id": "SB-31",
+      "level": "Beginner"
+    },
+    "SB-32": {
+      "subject": "Spring Boot",
+      "title": "Jackson, JSON Serialization and Content Negotiation",
+      "id": "SB-32",
+      "level": "Beginner"
+    },
+    "SB-33": {
+      "subject": "Spring Boot",
+      "title": "OpenAPI Documentation, Compatibility and API Versioning",
+      "id": "SB-33",
+      "level": "Beginner"
+    },
+    "SB-34": {
+      "subject": "Spring Boot",
+      "title": "Jakarta Bean Validation and Constraint Violations",
+      "id": "SB-34",
+      "level": "Beginner"
+    },
+    "SB-35": {
+      "subject": "Spring Boot",
+      "title": "Custom Validators and Domain Invariants",
+      "id": "SB-35",
+      "level": "Beginner"
+    },
+    "SB-36": {
+      "subject": "Spring Boot",
+      "title": "Global Exception Handling and ProblemDetail Responses",
+      "id": "SB-36",
+      "level": "Beginner"
+    },
+    "SB-37": {
+      "subject": "Spring Boot",
+      "title": "Request Limits, Defensive Binding and Idempotent Error Recovery",
+      "id": "SB-37",
+      "level": "Beginner"
+    },
+    "SB-38": {
+      "subject": "Spring Boot",
+      "title": "Spring Data JPA and Repository Abstraction",
+      "id": "SB-38",
+      "level": "Beginner"
+    },
+    "SB-39": {
+      "subject": "Spring Boot",
+      "title": "Hibernate ORM and Entity Mapping",
+      "id": "SB-39",
+      "level": "Beginner"
+    },
+    "SB-40": {
+      "subject": "Spring Boot",
+      "title": "JPA Relationships, Ownership and Cascading",
+      "id": "SB-40",
+      "level": "Beginner"
+    },
+    "SB-41": {
+      "subject": "Spring Boot",
+      "title": "Entity Lifecycle, Managed State and Dirty Checking",
+      "id": "SB-41",
+      "level": "Beginner"
+    },
+    "SB-42": {
+      "subject": "Spring Boot",
+      "title": "Spring Data MongoDB and Document Persistence",
+      "id": "SB-42",
+      "level": "Beginner"
+    },
+    "SB-43": {
+      "subject": "Spring Boot",
+      "title": "Spring Data JDBC and Aggregate Persistence",
+      "id": "SB-43",
+      "level": "Beginner"
+    },
+    "SB-44": {
+      "subject": "Spring Boot",
+      "title": "Repository Interfaces and Spring Data Query Derivation",
+      "id": "SB-44",
+      "level": "Beginner"
+    },
+    "SB-45": {
+      "subject": "Spring Boot",
+      "title": "JPQL, Native SQL, Projections and Specifications",
+      "id": "SB-45",
+      "level": "Beginner"
+    },
+    "SB-46": {
+      "subject": "Spring Boot",
+      "title": "Pagination, Sorting and Stable Result Windows",
+      "id": "SB-46",
+      "level": "Beginner"
+    },
+    "SB-47": {
+      "subject": "Spring Boot",
+      "title": "Persistence Context, Fetch Plans and the N+1 Problem",
+      "id": "SB-47",
+      "level": "Beginner"
+    },
+    "SB-48": {
+      "subject": "Spring Boot",
+      "title": "Database Writes, Flush Ordering and Batch Operations",
+      "id": "SB-48",
+      "level": "Beginner"
+    },
+    "SB-49": {
+      "subject": "Spring Boot",
+      "title": "Auditing, Entity Equality and Persistence Data Integrity",
+      "id": "SB-49",
+      "level": "Beginner"
+    },
+    "SB-50": {
+      "subject": "Spring Boot",
+      "title": "Spring Transaction Management and @Transactional",
+      "id": "SB-50",
+      "level": "Beginner"
+    },
+    "SB-51": {
+      "subject": "Spring Boot",
+      "title": "Transaction Propagation and Nested Service Calls",
+      "id": "SB-51",
+      "level": "Beginner"
+    },
+    "SB-52": {
+      "subject": "Spring Boot",
+      "title": "Transaction Isolation and Database Concurrency Anomalies",
+      "id": "SB-52",
+      "level": "Beginner"
+    },
+    "SB-53": {
+      "subject": "Spring Boot",
+      "title": "Optimistic Locking, Pessimistic Locking and Retry Safety",
+      "id": "SB-53",
+      "level": "Beginner"
+    },
+    "SB-54": {
+      "subject": "Spring Boot",
+      "title": "Flyway and Versioned Schema Migrations",
+      "id": "SB-54",
+      "level": "Beginner"
+    },
+    "SB-55": {
+      "subject": "Spring Boot",
+      "title": "Liquibase and Declarative Database Change Management",
+      "id": "SB-55",
+      "level": "Beginner"
+    },
+    "SB-56": {
+      "subject": "Spring Boot",
+      "title": "HikariCP, DataSource and Connection Pool Sizing",
+      "id": "SB-56",
+      "level": "Beginner"
+    },
+    "SB-57": {
+      "subject": "Spring Boot",
+      "title": "Spring Security Architecture and Security Filter Chains",
+      "id": "SB-57",
+      "level": "Beginner"
+    },
+    "SB-58": {
+      "subject": "Spring Boot",
+      "title": "Authentication, UserDetails and Authentication Providers",
+      "id": "SB-58",
+      "level": "Beginner"
+    },
+    "SB-59": {
+      "subject": "Spring Boot",
+      "title": "Authorization, Roles and Method Security",
+      "id": "SB-59",
+      "level": "Beginner"
+    },
+    "SB-60": {
+      "subject": "Spring Boot",
+      "title": "Password Encoding and Secure Credential Storage",
+      "id": "SB-60",
+      "level": "Beginner"
+    },
+    "SB-61": {
+      "subject": "Spring Boot",
+      "title": "Sessions, Cookies, CSRF and Browser Security",
+      "id": "SB-61",
+      "level": "Beginner"
+    },
+    "SB-62": {
+      "subject": "Spring Boot",
+      "title": "CORS, Security Headers and API Access Boundaries",
+      "id": "SB-62",
+      "level": "Beginner"
+    },
+    "SB-63": {
+      "subject": "Spring Boot",
+      "title": "OAuth 2.0 Roles, Authorization Grants and Scopes",
+      "id": "SB-63",
+      "level": "Beginner"
+    },
+    "SB-64": {
+      "subject": "Spring Boot",
+      "title": "JWT Structure, Signature Validation and Authentication",
+      "id": "SB-64",
+      "level": "Beginner"
+    },
+    "SB-65": {
+      "subject": "Spring Boot",
+      "title": "Spring Security Resource Server and Token Authorization",
+      "id": "SB-65",
+      "level": "Beginner"
+    },
+    "SB-66": {
+      "subject": "Spring Boot",
+      "title": "OAuth Client, OpenID Connect Login and Token Lifecycle",
+      "id": "SB-66",
+      "level": "Beginner"
+    },
+    "SB-67": {
+      "subject": "Spring Boot",
+      "title": "Spring Cache Abstraction and Cache Annotations",
+      "id": "SB-67",
+      "level": "Beginner"
+    },
+    "SB-68": {
+      "subject": "Spring Boot",
+      "title": "Redis and Distributed Application Caching",
+      "id": "SB-68",
+      "level": "Beginner"
+    },
+    "SB-69": {
+      "subject": "Spring Boot",
+      "title": "Performance Measurement, Profiling and Cache Consistency",
+      "id": "SB-69",
+      "level": "Beginner"
+    },
+    "SB-70": {
+      "subject": "Spring Boot",
+      "title": "Async Methods, Executors and CompletableFuture",
+      "id": "SB-70",
+      "level": "Beginner"
+    },
+    "SB-71": {
+      "subject": "Spring Boot",
+      "title": "Scheduled Tasks, Timing Policies and Distributed Coordination",
+      "id": "SB-71",
+      "level": "Beginner"
+    },
+    "SB-72": {
+      "subject": "Spring Boot",
+      "title": "Java 21 Virtual Threads and Concurrency Resource Limits",
+      "id": "SB-72",
+      "level": "Beginner"
+    },
+    "SB-73": {
+      "subject": "Spring Boot",
+      "title": "Spring Application Events and Domain Event Boundaries",
+      "id": "SB-73",
+      "level": "Beginner"
+    },
+    "SB-74": {
+      "subject": "Spring Boot",
+      "title": "Apache Kafka and Event Streaming with Spring Kafka",
+      "id": "SB-74",
+      "level": "Beginner"
+    },
+    "SB-75": {
+      "subject": "Spring Boot",
+      "title": "RabbitMQ and Spring AMQP Messaging",
+      "id": "SB-75",
+      "level": "Beginner"
+    },
+    "SB-76": {
+      "subject": "Spring Boot",
+      "title": "Outbox, Idempotent Consumers and Integration Workflows",
+      "id": "SB-76",
+      "level": "Beginner"
+    },
+    "SB-77": {
+      "subject": "Spring Boot",
+      "title": "RestClient and Synchronous HTTP Integration",
+      "id": "SB-77",
+      "level": "Beginner"
+    },
+    "SB-78": {
+      "subject": "Spring Boot",
+      "title": "WebClient and Reactive External API Calls",
+      "id": "SB-78",
+      "level": "Beginner"
+    },
+    "SB-79": {
+      "subject": "Spring Boot",
+      "title": "Spring Cloud OpenFeign and Declarative HTTP Service Interfaces",
+      "id": "SB-79",
+      "level": "Beginner"
+    },
+    "SB-80": {
+      "subject": "Spring Boot",
+      "title": "Timeout Budgets, Retries and Idempotency",
+      "id": "SB-80",
+      "level": "Beginner"
+    },
+    "SB-81": {
+      "subject": "Spring Boot",
+      "title": "Spring Cloud Circuit Breaker and Resilience4j",
+      "id": "SB-81",
+      "level": "Beginner"
+    },
+    "SB-82": {
+      "subject": "Spring Boot",
+      "title": "Microservice Boundaries and Modular Architecture",
+      "id": "SB-82",
+      "level": "Beginner"
+    },
+    "SB-83": {
+      "subject": "Spring Boot",
+      "title": "Spring Cloud Ecosystem and Compatible Release Trains",
+      "id": "SB-83",
+      "level": "Beginner"
+    },
+    "SB-84": {
+      "subject": "Spring Boot",
+      "title": "Spring Cloud Gateway and Edge Routing",
+      "id": "SB-84",
+      "level": "Beginner"
+    },
+    "SB-85": {
+      "subject": "Spring Boot",
+      "title": "Spring Cloud Config and Centralized Configuration",
+      "id": "SB-85",
+      "level": "Beginner"
+    },
+    "SB-86": {
+      "subject": "Spring Boot",
+      "title": "Eureka Service Registration and Discovery",
+      "id": "SB-86",
+      "level": "Beginner"
+    },
+    "SB-87": {
+      "subject": "Spring Boot",
+      "title": "Distributed Transactions, Sagas and Service Integration",
+      "id": "SB-87",
+      "level": "Beginner"
+    },
+    "SB-88": {
+      "subject": "Spring Boot",
+      "title": "Spring Boot Actuator and Health Endpoints",
+      "id": "SB-88",
+      "level": "Beginner"
+    },
+    "SB-89": {
+      "subject": "Spring Boot",
+      "title": "Micrometer, Metrics and Service-Level Indicators",
+      "id": "SB-89",
+      "level": "Beginner"
+    },
+    "SB-90": {
+      "subject": "Spring Boot",
+      "title": "Structured Logging, Correlation and Diagnostic Context",
+      "id": "SB-90",
+      "level": "Beginner"
+    },
+    "SB-91": {
+      "subject": "Spring Boot",
+      "title": "Distributed Tracing, Micrometer Observation and OpenTelemetry",
+      "id": "SB-91",
+      "level": "Beginner"
+    },
+    "SB-92": {
+      "subject": "Spring Boot",
+      "title": "JUnit, Mockito and Isolated Service Unit Tests",
+      "id": "SB-92",
+      "level": "Beginner"
+    },
+    "SB-93": {
+      "subject": "Spring Boot",
+      "title": "JPA Test Slices and Real Database Testing",
+      "id": "SB-93",
+      "level": "Beginner"
+    },
+    "SB-94": {
+      "subject": "Spring Boot",
+      "title": "MockMvc and Web Layer Test Slices",
+      "id": "SB-94",
+      "level": "Beginner"
+    },
+    "SB-95": {
+      "subject": "Spring Boot",
+      "title": "@SpringBootTest, End-to-End Integration and Contract Tests",
+      "id": "SB-95",
+      "level": "Beginner"
+    },
+    "SB-96": {
+      "subject": "Spring Boot",
+      "title": "@MockBean Migration to @MockitoBean and Context Bean Overrides",
+      "id": "SB-96",
+      "level": "Beginner"
+    },
+    "SB-97": {
+      "subject": "Spring Boot",
+      "title": "Executable JARs, WARs, Build Plugins and Native Images",
+      "id": "SB-97",
+      "level": "Beginner"
+    },
+    "SB-98": {
+      "subject": "Spring Boot",
+      "title": "Docker Images, Buildpacks and Containerized Spring Boot",
+      "id": "SB-98",
+      "level": "Beginner"
+    },
+    "SB-99": {
+      "subject": "Spring Boot",
+      "title": "CI/CD, Kubernetes and Cloud Deployment Workflows",
+      "id": "SB-99",
+      "level": "Beginner"
+    },
+    "SB-100": {
+      "subject": "Spring Boot",
+      "title": "Production Security Hardening and Secret Management",
+      "id": "SB-100",
+      "level": "Beginner"
+    },
+    "SB-101": {
+      "subject": "Spring Boot",
+      "title": "Graceful Shutdown, Resource Limits and Production Reliability",
+      "id": "SB-101",
+      "level": "Beginner"
+    },
+    "SB-102": {
+      "subject": "Spring Boot",
+      "title": "Spring Boot Troubleshooting and Production Incident Analysis",
+      "id": "SB-102",
+      "level": "Beginner"
+    },
+    "SB-103": {
+      "subject": "Spring Boot",
+      "title": "Project: Secure Transactional Order Management API",
+      "id": "SB-103",
+      "level": "Beginner"
+    },
+    "SB-104": {
+      "subject": "Spring Boot",
+      "title": "Project: Distributed Order Workflow with Spring Cloud and Messaging",
+      "id": "SB-104",
+      "level": "Beginner"
+    },
+    "SB-105": {
+      "subject": "Spring Boot",
+      "title": "Project: Production-Ready Spring Boot Service and Operational Readiness",
+      "id": "SB-105",
+      "level": "Beginner"
     }
   }
 }

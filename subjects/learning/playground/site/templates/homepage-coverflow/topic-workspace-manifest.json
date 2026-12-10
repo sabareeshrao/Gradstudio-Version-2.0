@@ -9843,6 +9843,681 @@
           ]
         }
       ]
+    },
+    "spring-boot": {
+      "source": "Non AI Completed/Spring Boot.md",
+      "sourceCommit": "239cb73ce4c461ecbb817e5a17103dd50ca12423",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Spring Boot Foundations and Java 21 Development Environment",
+          "topics": [
+            {
+              "id": "SB-1",
+              "title": "Why Spring and Spring Boot Exist",
+              "file": "content/spring-boot/001 - SB-1 - Why Spring and Spring Boot Exist.html"
+            },
+            {
+              "id": "SB-2",
+              "title": "Spring Terminology and Ecosystem Architecture",
+              "file": "content/spring-boot/002 - SB-2 - Spring Terminology and Ecosystem Architecture.html"
+            },
+            {
+              "id": "SB-3",
+              "title": "Java 21, JDK Toolchain and Modern Language Features",
+              "file": "content/spring-boot/003 - SB-3 - Java 21, JDK Toolchain and Modern Language Features.html"
+            },
+            {
+              "id": "SB-4",
+              "title": "Spring Initializr, Maven and Gradle Development Workflow",
+              "file": "content/spring-boot/004 - SB-4 - Spring Initializr, Maven and Gradle Development Workflow.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Spring Core, IoC and Dependency Injection",
+          "topics": [
+            {
+              "id": "SB-5",
+              "title": "Inversion of Control and the Spring IoC Container",
+              "file": "content/spring-boot/005 - SB-5 - Inversion of Control and the Spring IoC Container.html"
+            },
+            {
+              "id": "SB-6",
+              "title": "Dependency Injection and Constructor-Based Wiring",
+              "file": "content/spring-boot/006 - SB-6 - Dependency Injection and Constructor-Based Wiring.html"
+            },
+            {
+              "id": "SB-7",
+              "title": "Component Scanning and Spring Annotations",
+              "file": "content/spring-boot/007 - SB-7 - Component Scanning and Spring Annotations.html"
+            },
+            {
+              "id": "SB-8",
+              "title": "Bean Resolution, Qualifiers and Dependency Cycles",
+              "file": "content/spring-boot/008 - SB-8 - Bean Resolution, Qualifiers and Dependency Cycles.html"
+            },
+            {
+              "id": "SB-9",
+              "title": "Spring AOP, Advice and Proxy Boundaries",
+              "file": "content/spring-boot/009 - SB-9 - Spring AOP, Advice and Proxy Boundaries.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Beans, Configuration and Application Context",
+          "topics": [
+            {
+              "id": "SB-10",
+              "title": "Java Configuration and Bean Definitions",
+              "file": "content/spring-boot/010 - SB-10 - Java Configuration and Bean Definitions.html"
+            },
+            {
+              "id": "SB-11",
+              "title": "Bean Scopes and Shared-State Safety",
+              "file": "content/spring-boot/011 - SB-11 - Bean Scopes and Shared-State Safety.html"
+            },
+            {
+              "id": "SB-12",
+              "title": "Bean Lifecycle and Initialization Callbacks",
+              "file": "content/spring-boot/012 - SB-12 - Bean Lifecycle and Initialization Callbacks.html"
+            },
+            {
+              "id": "SB-13",
+              "title": "ApplicationContext, Environment and Container Services",
+              "file": "content/spring-boot/013 - SB-13 - ApplicationContext, Environment and Container Services.html"
+            },
+            {
+              "id": "SB-14",
+              "title": "Conditional Beans, Imports and Modular Configuration",
+              "file": "content/spring-boot/014 - SB-14 - Conditional Beans, Imports and Modular Configuration.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Auto-Configuration, Starters and Application Lifecycle",
+          "topics": [
+            {
+              "id": "SB-15",
+              "title": "Spring Boot Starters and Managed Dependencies",
+              "file": "content/spring-boot/015 - SB-15 - Spring Boot Starters and Managed Dependencies.html"
+            },
+            {
+              "id": "SB-16",
+              "title": "Spring Boot Auto-Configuration and Conditional Backoff",
+              "file": "content/spring-boot/016 - SB-16 - Spring Boot Auto-Configuration and Conditional Backoff.html"
+            },
+            {
+              "id": "SB-17",
+              "title": "Embedded Servers and Application Packaging",
+              "file": "content/spring-boot/017 - SB-17 - Embedded Servers and Application Packaging.html"
+            },
+            {
+              "id": "SB-18",
+              "title": "SpringApplication, Startup Events and Application Readiness",
+              "file": "content/spring-boot/018 - SB-18 - SpringApplication, Startup Events and Application Readiness.html"
+            },
+            {
+              "id": "SB-19",
+              "title": "Custom Starters, Auto-Configuration Modules and AOT Boundaries",
+              "file": "content/spring-boot/019 - SB-19 - Custom Starters, Auto-Configuration Modules and AOT Boundaries.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Properties, Profiles and External Configuration",
+          "topics": [
+            {
+              "id": "SB-20",
+              "title": "External Properties, YAML and Configuration Precedence",
+              "file": "content/spring-boot/020 - SB-20 - External Properties, YAML and Configuration Precedence.html"
+            },
+            {
+              "id": "SB-21",
+              "title": "Profiles and Environment-Specific Configuration",
+              "file": "content/spring-boot/021 - SB-21 - Profiles and Environment-Specific Configuration.html"
+            },
+            {
+              "id": "SB-22",
+              "title": "Typed Configuration Properties and Validation",
+              "file": "content/spring-boot/022 - SB-22 - Typed Configuration Properties and Validation.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Spring MVC and HTTP Request Lifecycle",
+          "topics": [
+            {
+              "id": "SB-23",
+              "title": "Spring MVC Architecture and Request Dispatch",
+              "file": "content/spring-boot/023 - SB-23 - Spring MVC Architecture and Request Dispatch.html"
+            },
+            {
+              "id": "SB-24",
+              "title": "Jakarta Servlet Lifecycle and Servlet Container",
+              "file": "content/spring-boot/024 - SB-24 - Jakarta Servlet Lifecycle and Servlet Container.html"
+            },
+            {
+              "id": "SB-25",
+              "title": "Spring MVC Components and Handler Infrastructure",
+              "file": "content/spring-boot/025 - SB-25 - Spring MVC Components and Handler Infrastructure.html"
+            },
+            {
+              "id": "SB-26",
+              "title": "Servlet Filters, MVC Interceptors and Request Context",
+              "file": "content/spring-boot/026 - SB-26 - Servlet Filters, MVC Interceptors and Request Context.html"
+            },
+            {
+              "id": "SB-27",
+              "title": "JSP Files, Server-Side Views and Template Rendering",
+              "file": "content/spring-boot/027 - SB-27 - JSP Files, Server-Side Views and Template Rendering.html"
+            },
+            {
+              "id": "SB-28",
+              "title": "Spring WebFlux, Reactor and Reactive Request Processing",
+              "file": "content/spring-boot/028 - SB-28 - Spring WebFlux, Reactor and Reactive Request Processing.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "REST Controllers, DTOs and API Contracts",
+          "topics": [
+            {
+              "id": "SB-29",
+              "title": "REST Resource Design and HTTP Method Semantics",
+              "file": "content/spring-boot/029 - SB-29 - REST Resource Design and HTTP Method Semantics.html"
+            },
+            {
+              "id": "SB-30",
+              "title": "Controller Mappings and Request Data Binding",
+              "file": "content/spring-boot/030 - SB-30 - Controller Mappings and Request Data Binding.html"
+            },
+            {
+              "id": "SB-31",
+              "title": "DTOs, Records and Entity-to-API Mapping",
+              "file": "content/spring-boot/031 - SB-31 - DTOs, Records and Entity-to-API Mapping.html"
+            },
+            {
+              "id": "SB-32",
+              "title": "Jackson, JSON Serialization and Content Negotiation",
+              "file": "content/spring-boot/032 - SB-32 - Jackson, JSON Serialization and Content Negotiation.html"
+            },
+            {
+              "id": "SB-33",
+              "title": "OpenAPI Documentation, Compatibility and API Versioning",
+              "file": "content/spring-boot/033 - SB-33 - OpenAPI Documentation, Compatibility and API Versioning.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Validation, Exception Handling and Error Responses",
+          "topics": [
+            {
+              "id": "SB-34",
+              "title": "Jakarta Bean Validation and Constraint Violations",
+              "file": "content/spring-boot/034 - SB-34 - Jakarta Bean Validation and Constraint Violations.html"
+            },
+            {
+              "id": "SB-35",
+              "title": "Custom Validators and Domain Invariants",
+              "file": "content/spring-boot/035 - SB-35 - Custom Validators and Domain Invariants.html"
+            },
+            {
+              "id": "SB-36",
+              "title": "Global Exception Handling and ProblemDetail Responses",
+              "file": "content/spring-boot/036 - SB-36 - Global Exception Handling and ProblemDetail Responses.html"
+            },
+            {
+              "id": "SB-37",
+              "title": "Request Limits, Defensive Binding and Idempotent Error Recovery",
+              "file": "content/spring-boot/037 - SB-37 - Request Limits, Defensive Binding and Idempotent Error Recovery.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Spring Data JPA, Hibernate and Entity Mapping",
+          "topics": [
+            {
+              "id": "SB-38",
+              "title": "Spring Data JPA and Repository Abstraction",
+              "file": "content/spring-boot/038 - SB-38 - Spring Data JPA and Repository Abstraction.html"
+            },
+            {
+              "id": "SB-39",
+              "title": "Hibernate ORM and Entity Mapping",
+              "file": "content/spring-boot/039 - SB-39 - Hibernate ORM and Entity Mapping.html"
+            },
+            {
+              "id": "SB-40",
+              "title": "JPA Relationships, Ownership and Cascading",
+              "file": "content/spring-boot/040 - SB-40 - JPA Relationships, Ownership and Cascading.html"
+            },
+            {
+              "id": "SB-41",
+              "title": "Entity Lifecycle, Managed State and Dirty Checking",
+              "file": "content/spring-boot/041 - SB-41 - Entity Lifecycle, Managed State and Dirty Checking.html"
+            },
+            {
+              "id": "SB-42",
+              "title": "Spring Data MongoDB and Document Persistence",
+              "file": "content/spring-boot/042 - SB-42 - Spring Data MongoDB and Document Persistence.html"
+            },
+            {
+              "id": "SB-43",
+              "title": "Spring Data JDBC and Aggregate Persistence",
+              "file": "content/spring-boot/043 - SB-43 - Spring Data JDBC and Aggregate Persistence.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Repositories, Queries, Pagination and Persistence Context",
+          "topics": [
+            {
+              "id": "SB-44",
+              "title": "Repository Interfaces and Spring Data Query Derivation",
+              "file": "content/spring-boot/044 - SB-44 - Repository Interfaces and Spring Data Query Derivation.html"
+            },
+            {
+              "id": "SB-45",
+              "title": "JPQL, Native SQL, Projections and Specifications",
+              "file": "content/spring-boot/045 - SB-45 - JPQL, Native SQL, Projections and Specifications.html"
+            },
+            {
+              "id": "SB-46",
+              "title": "Pagination, Sorting and Stable Result Windows",
+              "file": "content/spring-boot/046 - SB-46 - Pagination, Sorting and Stable Result Windows.html"
+            },
+            {
+              "id": "SB-47",
+              "title": "Persistence Context, Fetch Plans and the N+1 Problem",
+              "file": "content/spring-boot/047 - SB-47 - Persistence Context, Fetch Plans and the N+1 Problem.html"
+            },
+            {
+              "id": "SB-48",
+              "title": "Database Writes, Flush Ordering and Batch Operations",
+              "file": "content/spring-boot/048 - SB-48 - Database Writes, Flush Ordering and Batch Operations.html"
+            },
+            {
+              "id": "SB-49",
+              "title": "Auditing, Entity Equality and Persistence Data Integrity",
+              "file": "content/spring-boot/049 - SB-49 - Auditing, Entity Equality and Persistence Data Integrity.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Transactions, Isolation and Concurrency",
+          "topics": [
+            {
+              "id": "SB-50",
+              "title": "Spring Transaction Management and @Transactional",
+              "file": "content/spring-boot/050 - SB-50 - Spring Transaction Management and @Transactional.html"
+            },
+            {
+              "id": "SB-51",
+              "title": "Transaction Propagation and Nested Service Calls",
+              "file": "content/spring-boot/051 - SB-51 - Transaction Propagation and Nested Service Calls.html"
+            },
+            {
+              "id": "SB-52",
+              "title": "Transaction Isolation and Database Concurrency Anomalies",
+              "file": "content/spring-boot/052 - SB-52 - Transaction Isolation and Database Concurrency Anomalies.html"
+            },
+            {
+              "id": "SB-53",
+              "title": "Optimistic Locking, Pessimistic Locking and Retry Safety",
+              "file": "content/spring-boot/053 - SB-53 - Optimistic Locking, Pessimistic Locking and Retry Safety.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Database Migrations and Connection Pool Management",
+          "topics": [
+            {
+              "id": "SB-54",
+              "title": "Flyway and Versioned Schema Migrations",
+              "file": "content/spring-boot/054 - SB-54 - Flyway and Versioned Schema Migrations.html"
+            },
+            {
+              "id": "SB-55",
+              "title": "Liquibase and Declarative Database Change Management",
+              "file": "content/spring-boot/055 - SB-55 - Liquibase and Declarative Database Change Management.html"
+            },
+            {
+              "id": "SB-56",
+              "title": "HikariCP, DataSource and Connection Pool Sizing",
+              "file": "content/spring-boot/056 - SB-56 - HikariCP, DataSource and Connection Pool Sizing.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Spring Security, Authentication and Authorization",
+          "topics": [
+            {
+              "id": "SB-57",
+              "title": "Spring Security Architecture and Security Filter Chains",
+              "file": "content/spring-boot/057 - SB-57 - Spring Security Architecture and Security Filter Chains.html"
+            },
+            {
+              "id": "SB-58",
+              "title": "Authentication, UserDetails and Authentication Providers",
+              "file": "content/spring-boot/058 - SB-58 - Authentication, UserDetails and Authentication Providers.html"
+            },
+            {
+              "id": "SB-59",
+              "title": "Authorization, Roles and Method Security",
+              "file": "content/spring-boot/059 - SB-59 - Authorization, Roles and Method Security.html"
+            },
+            {
+              "id": "SB-60",
+              "title": "Password Encoding and Secure Credential Storage",
+              "file": "content/spring-boot/060 - SB-60 - Password Encoding and Secure Credential Storage.html"
+            },
+            {
+              "id": "SB-61",
+              "title": "Sessions, Cookies, CSRF and Browser Security",
+              "file": "content/spring-boot/061 - SB-61 - Sessions, Cookies, CSRF and Browser Security.html"
+            },
+            {
+              "id": "SB-62",
+              "title": "CORS, Security Headers and API Access Boundaries",
+              "file": "content/spring-boot/062 - SB-62 - CORS, Security Headers and API Access Boundaries.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "OAuth 2.0, Resource Servers and JWT Integration",
+          "topics": [
+            {
+              "id": "SB-63",
+              "title": "OAuth 2.0 Roles, Authorization Grants and Scopes",
+              "file": "content/spring-boot/063 - SB-63 - OAuth 2.0 Roles, Authorization Grants and Scopes.html"
+            },
+            {
+              "id": "SB-64",
+              "title": "JWT Structure, Signature Validation and Authentication",
+              "file": "content/spring-boot/064 - SB-64 - JWT Structure, Signature Validation and Authentication.html"
+            },
+            {
+              "id": "SB-65",
+              "title": "Spring Security Resource Server and Token Authorization",
+              "file": "content/spring-boot/065 - SB-65 - Spring Security Resource Server and Token Authorization.html"
+            },
+            {
+              "id": "SB-66",
+              "title": "OAuth Client, OpenID Connect Login and Token Lifecycle",
+              "file": "content/spring-boot/066 - SB-66 - OAuth Client, OpenID Connect Login and Token Lifecycle.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Caching and Application Performance",
+          "topics": [
+            {
+              "id": "SB-67",
+              "title": "Spring Cache Abstraction and Cache Annotations",
+              "file": "content/spring-boot/067 - SB-67 - Spring Cache Abstraction and Cache Annotations.html"
+            },
+            {
+              "id": "SB-68",
+              "title": "Redis and Distributed Application Caching",
+              "file": "content/spring-boot/068 - SB-68 - Redis and Distributed Application Caching.html"
+            },
+            {
+              "id": "SB-69",
+              "title": "Performance Measurement, Profiling and Cache Consistency",
+              "file": "content/spring-boot/069 - SB-69 - Performance Measurement, Profiling and Cache Consistency.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Asynchronous Processing, Scheduling and Virtual Threads",
+          "topics": [
+            {
+              "id": "SB-70",
+              "title": "Async Methods, Executors and CompletableFuture",
+              "file": "content/spring-boot/070 - SB-70 - Async Methods, Executors and CompletableFuture.html"
+            },
+            {
+              "id": "SB-71",
+              "title": "Scheduled Tasks, Timing Policies and Distributed Coordination",
+              "file": "content/spring-boot/071 - SB-71 - Scheduled Tasks, Timing Policies and Distributed Coordination.html"
+            },
+            {
+              "id": "SB-72",
+              "title": "Java 21 Virtual Threads and Concurrency Resource Limits",
+              "file": "content/spring-boot/072 - SB-72 - Java 21 Virtual Threads and Concurrency Resource Limits.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Messaging, Events and Integration Patterns",
+          "topics": [
+            {
+              "id": "SB-73",
+              "title": "Spring Application Events and Domain Event Boundaries",
+              "file": "content/spring-boot/073 - SB-73 - Spring Application Events and Domain Event Boundaries.html"
+            },
+            {
+              "id": "SB-74",
+              "title": "Apache Kafka and Event Streaming with Spring Kafka",
+              "file": "content/spring-boot/074 - SB-74 - Apache Kafka and Event Streaming with Spring Kafka.html"
+            },
+            {
+              "id": "SB-75",
+              "title": "RabbitMQ and Spring AMQP Messaging",
+              "file": "content/spring-boot/075 - SB-75 - RabbitMQ and Spring AMQP Messaging.html"
+            },
+            {
+              "id": "SB-76",
+              "title": "Outbox, Idempotent Consumers and Integration Workflows",
+              "file": "content/spring-boot/076 - SB-76 - Outbox, Idempotent Consumers and Integration Workflows.html"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "External API Clients, Timeouts and Resilience",
+          "topics": [
+            {
+              "id": "SB-77",
+              "title": "RestClient and Synchronous HTTP Integration",
+              "file": "content/spring-boot/077 - SB-77 - RestClient and Synchronous HTTP Integration.html"
+            },
+            {
+              "id": "SB-78",
+              "title": "WebClient and Reactive External API Calls",
+              "file": "content/spring-boot/078 - SB-78 - WebClient and Reactive External API Calls.html"
+            },
+            {
+              "id": "SB-79",
+              "title": "Spring Cloud OpenFeign and Declarative HTTP Service Interfaces",
+              "file": "content/spring-boot/079 - SB-79 - Spring Cloud OpenFeign and Declarative HTTP Service Interfaces.html"
+            },
+            {
+              "id": "SB-80",
+              "title": "Timeout Budgets, Retries and Idempotency",
+              "file": "content/spring-boot/080 - SB-80 - Timeout Budgets, Retries and Idempotency.html"
+            },
+            {
+              "id": "SB-81",
+              "title": "Spring Cloud Circuit Breaker and Resilience4j",
+              "file": "content/spring-boot/081 - SB-81 - Spring Cloud Circuit Breaker and Resilience4j.html"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Microservice Architecture and Distributed Integration",
+          "topics": [
+            {
+              "id": "SB-82",
+              "title": "Microservice Boundaries and Modular Architecture",
+              "file": "content/spring-boot/082 - SB-82 - Microservice Boundaries and Modular Architecture.html"
+            },
+            {
+              "id": "SB-83",
+              "title": "Spring Cloud Ecosystem and Compatible Release Trains",
+              "file": "content/spring-boot/083 - SB-83 - Spring Cloud Ecosystem and Compatible Release Trains.html"
+            },
+            {
+              "id": "SB-84",
+              "title": "Spring Cloud Gateway and Edge Routing",
+              "file": "content/spring-boot/084 - SB-84 - Spring Cloud Gateway and Edge Routing.html"
+            },
+            {
+              "id": "SB-85",
+              "title": "Spring Cloud Config and Centralized Configuration",
+              "file": "content/spring-boot/085 - SB-85 - Spring Cloud Config and Centralized Configuration.html"
+            },
+            {
+              "id": "SB-86",
+              "title": "Eureka Service Registration and Discovery",
+              "file": "content/spring-boot/086 - SB-86 - Eureka Service Registration and Discovery.html"
+            },
+            {
+              "id": "SB-87",
+              "title": "Distributed Transactions, Sagas and Service Integration",
+              "file": "content/spring-boot/087 - SB-87 - Distributed Transactions, Sagas and Service Integration.html"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Actuator, Metrics, Logging and Distributed Tracing",
+          "topics": [
+            {
+              "id": "SB-88",
+              "title": "Spring Boot Actuator and Health Endpoints",
+              "file": "content/spring-boot/088 - SB-88 - Spring Boot Actuator and Health Endpoints.html"
+            },
+            {
+              "id": "SB-89",
+              "title": "Micrometer, Metrics and Service-Level Indicators",
+              "file": "content/spring-boot/089 - SB-89 - Micrometer, Metrics and Service-Level Indicators.html"
+            },
+            {
+              "id": "SB-90",
+              "title": "Structured Logging, Correlation and Diagnostic Context",
+              "file": "content/spring-boot/090 - SB-90 - Structured Logging, Correlation and Diagnostic Context.html"
+            },
+            {
+              "id": "SB-91",
+              "title": "Distributed Tracing, Micrometer Observation and OpenTelemetry",
+              "file": "content/spring-boot/091 - SB-91 - Distributed Tracing, Micrometer Observation and OpenTelemetry.html"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Unit, Integration and Contract Testing",
+          "topics": [
+            {
+              "id": "SB-92",
+              "title": "JUnit, Mockito and Isolated Service Unit Tests",
+              "file": "content/spring-boot/092 - SB-92 - JUnit, Mockito and Isolated Service Unit Tests.html"
+            },
+            {
+              "id": "SB-93",
+              "title": "JPA Test Slices and Real Database Testing",
+              "file": "content/spring-boot/093 - SB-93 - JPA Test Slices and Real Database Testing.html"
+            },
+            {
+              "id": "SB-94",
+              "title": "MockMvc and Web Layer Test Slices",
+              "file": "content/spring-boot/094 - SB-94 - MockMvc and Web Layer Test Slices.html"
+            },
+            {
+              "id": "SB-95",
+              "title": "@SpringBootTest, End-to-End Integration and Contract Tests",
+              "file": "content/spring-boot/095 - SB-95 - @SpringBootTest, End-to-End Integration and Contract Tests.html"
+            },
+            {
+              "id": "SB-96",
+              "title": "@MockBean Migration to @MockitoBean and Context Bean Overrides",
+              "file": "content/spring-boot/096 - SB-96 - @MockBean Migration to @MockitoBean and Context Bean Overrides.html"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "title": "Build, Packaging, Containers and Cloud Deployment",
+          "topics": [
+            {
+              "id": "SB-97",
+              "title": "Executable JARs, WARs, Build Plugins and Native Images",
+              "file": "content/spring-boot/097 - SB-97 - Executable JARs, WARs, Build Plugins and Native Images.html"
+            },
+            {
+              "id": "SB-98",
+              "title": "Docker Images, Buildpacks and Containerized Spring Boot",
+              "file": "content/spring-boot/098 - SB-98 - Docker Images, Buildpacks and Containerized Spring Boot.html"
+            },
+            {
+              "id": "SB-99",
+              "title": "CI/CD, Kubernetes and Cloud Deployment Workflows",
+              "file": "content/spring-boot/099 - SB-99 - CI-CD, Kubernetes and Cloud Deployment Workflows.html"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Production Security, Reliability and Troubleshooting",
+          "topics": [
+            {
+              "id": "SB-100",
+              "title": "Production Security Hardening and Secret Management",
+              "file": "content/spring-boot/100 - SB-100 - Production Security Hardening and Secret Management.html"
+            },
+            {
+              "id": "SB-101",
+              "title": "Graceful Shutdown, Resource Limits and Production Reliability",
+              "file": "content/spring-boot/101 - SB-101 - Graceful Shutdown, Resource Limits and Production Reliability.html"
+            },
+            {
+              "id": "SB-102",
+              "title": "Spring Boot Troubleshooting and Production Incident Analysis",
+              "file": "content/spring-boot/102 - SB-102 - Spring Boot Troubleshooting and Production Incident Analysis.html"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "title": "End-to-End Enterprise Spring Boot Projects",
+          "topics": [
+            {
+              "id": "SB-103",
+              "title": "Project: Secure Transactional Order Management API",
+              "file": "content/spring-boot/103 - SB-103 - Project - Secure Transactional Order Management API.html"
+            },
+            {
+              "id": "SB-104",
+              "title": "Project: Distributed Order Workflow with Spring Cloud and Messaging",
+              "file": "content/spring-boot/104 - SB-104 - Project - Distributed Order Workflow with Spring Cloud and Messaging.html"
+            },
+            {
+              "id": "SB-105",
+              "title": "Project: Production-Ready Spring Boot Service and Operational Readiness",
+              "file": "content/spring-boot/105 - SB-105 - Project - Production-Ready Spring Boot Service and Operational Readiness.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }
