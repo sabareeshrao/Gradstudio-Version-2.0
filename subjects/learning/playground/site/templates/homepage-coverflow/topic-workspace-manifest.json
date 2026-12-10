@@ -9168,6 +9168,681 @@
           ]
         }
       ]
+    },
+    "java": {
+      "source": "Non AI Completed/Java.md",
+      "sourceCommit": "4ad776da0081e16360d5ad63edafb20d73fa8615",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Java Foundations, JDK 21 and Program Execution",
+          "topics": [
+            {
+              "id": "JV-1",
+              "title": "JDK 21, JVM and Development Environment",
+              "file": "content/java/001 - JV-1 - JDK 21, JVM and Development Environment.html"
+            },
+            {
+              "id": "JV-2",
+              "title": "Basic Java Syntax",
+              "file": "content/java/002 - JV-2 - Basic Java Syntax.html"
+            },
+            {
+              "id": "JV-3",
+              "title": "Lifecycle of a Java Program",
+              "file": "content/java/003 - JV-3 - Lifecycle of a Java Program.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Variables, Primitive Types, References and Operators",
+          "topics": [
+            {
+              "id": "JV-4",
+              "title": "Primitive Types, Reference Types and Values",
+              "file": "content/java/004 - JV-4 - Primitive Types, Reference Types and Values.html"
+            },
+            {
+              "id": "JV-5",
+              "title": "Type Casting and Numeric Conversion",
+              "file": "content/java/005 - JV-5 - Type Casting and Numeric Conversion.html"
+            },
+            {
+              "id": "JV-6",
+              "title": "Operators, Expressions and Evaluation",
+              "file": "content/java/006 - JV-6 - Operators, Expressions and Evaluation.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Control Flow, Arrays and Strings",
+          "topics": [
+            {
+              "id": "JV-7",
+              "title": "Conditionals and Switch Expressions",
+              "file": "content/java/007 - JV-7 - Conditionals and Switch Expressions.html"
+            },
+            {
+              "id": "JV-8",
+              "title": "Arrays and Indexed Storage",
+              "file": "content/java/008 - JV-8 - Arrays and Indexed Storage.html"
+            },
+            {
+              "id": "JV-9",
+              "title": "Loops and Iteration Control",
+              "file": "content/java/009 - JV-9 - Loops and Iteration Control.html"
+            },
+            {
+              "id": "JV-10",
+              "title": "Strings and String Methods",
+              "file": "content/java/010 - JV-10 - Strings and String Methods.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Methods, Scope and Parameter Passing",
+          "topics": [
+            {
+              "id": "JV-11",
+              "title": "Variables, Scope and Lifetime",
+              "file": "content/java/011 - JV-11 - Variables, Scope and Lifetime.html"
+            },
+            {
+              "id": "JV-12",
+              "title": "Pass by Value and Reference Aliasing",
+              "file": "content/java/012 - JV-12 - Pass by Value and Reference Aliasing.html"
+            },
+            {
+              "id": "JV-13",
+              "title": "Method Chaining and Fluent Interfaces",
+              "file": "content/java/013 - JV-13 - Method Chaining and Fluent Interfaces.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Classes, Objects and Constructors",
+          "topics": [
+            {
+              "id": "JV-14",
+              "title": "Classes, Objects and Constructors",
+              "file": "content/java/014 - JV-14 - Classes, Objects and Constructors.html"
+            },
+            {
+              "id": "JV-15",
+              "title": "Attributes and Methods",
+              "file": "content/java/015 - JV-15 - Attributes and Methods.html"
+            },
+            {
+              "id": "JV-16",
+              "title": "Static Keyword and Class-Level State",
+              "file": "content/java/016 - JV-16 - Static Keyword and Class-Level State.html"
+            },
+            {
+              "id": "JV-17",
+              "title": "Nested, Inner and Anonymous Classes",
+              "file": "content/java/017 - JV-17 - Nested, Inner and Anonymous Classes.html"
+            },
+            {
+              "id": "JV-18",
+              "title": "Initializer Blocks and Initialization Order",
+              "file": "content/java/018 - JV-18 - Initializer Blocks and Initialization Order.html"
+            },
+            {
+              "id": "JV-19",
+              "title": "Object Lifecycle and Reachability",
+              "file": "content/java/019 - JV-19 - Object Lifecycle and Reachability.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Encapsulation, Inheritance, Polymorphism and Abstraction",
+          "topics": [
+            {
+              "id": "JV-20",
+              "title": "Encapsulation and Invariants",
+              "file": "content/java/020 - JV-20 - Encapsulation and Invariants.html"
+            },
+            {
+              "id": "JV-21",
+              "title": "Inheritance and Polymorphism",
+              "file": "content/java/021 - JV-21 - Inheritance and Polymorphism.html"
+            },
+            {
+              "id": "JV-22",
+              "title": "Abstraction and Abstract Classes",
+              "file": "content/java/022 - JV-22 - Abstraction and Abstract Classes.html"
+            },
+            {
+              "id": "JV-23",
+              "title": "Method Overloading and Overriding",
+              "file": "content/java/023 - JV-23 - Method Overloading and Overriding.html"
+            },
+            {
+              "id": "JV-24",
+              "title": "Static and Dynamic Binding",
+              "file": "content/java/024 - JV-24 - Static and Dynamic Binding.html"
+            },
+            {
+              "id": "JV-25",
+              "title": "Final Keyword and Immutability",
+              "file": "content/java/025 - JV-25 - Final Keyword and Immutability.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Interfaces, Abstract Classes and Object Contracts",
+          "topics": [
+            {
+              "id": "JV-26",
+              "title": "Interfaces and Behavioral Contracts",
+              "file": "content/java/026 - JV-26 - Interfaces and Behavioral Contracts.html"
+            },
+            {
+              "id": "JV-27",
+              "title": "Object Equality, Hashing and Ordering Contracts",
+              "file": "content/java/027 - JV-27 - Object Equality, Hashing and Ordering Contracts.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Packages, Access Control and Modules",
+          "topics": [
+            {
+              "id": "JV-28",
+              "title": "Packages, Imports and Namespaces",
+              "file": "content/java/028 - JV-28 - Packages, Imports and Namespaces.html"
+            },
+            {
+              "id": "JV-29",
+              "title": "Access Specifiers and Visibility",
+              "file": "content/java/029 - JV-29 - Access Specifiers and Visibility.html"
+            },
+            {
+              "id": "JV-30",
+              "title": "Java Platform Module System",
+              "file": "content/java/030 - JV-30 - Java Platform Module System.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Exception Handling and Resource Management",
+          "topics": [
+            {
+              "id": "JV-31",
+              "title": "Exception Handling and Error Propagation",
+              "file": "content/java/031 - JV-31 - Exception Handling and Error Propagation.html"
+            },
+            {
+              "id": "JV-32",
+              "title": "Try-with-Resources and Resource Ownership",
+              "file": "content/java/032 - JV-32 - Try-with-Resources and Resource Ownership.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Generics, Type Erasure and Wildcards",
+          "topics": [
+            {
+              "id": "JV-33",
+              "title": "Generic Types, Methods and Collections",
+              "file": "content/java/033 - JV-33 - Generic Types, Methods and Collections.html"
+            },
+            {
+              "id": "JV-34",
+              "title": "Wildcards, Bounds and Variance",
+              "file": "content/java/034 - JV-34 - Wildcards, Bounds and Variance.html"
+            },
+            {
+              "id": "JV-35",
+              "title": "Type Erasure and Generic Runtime Limitations",
+              "file": "content/java/035 - JV-35 - Type Erasure and Generic Runtime Limitations.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Collections Framework and Data Structures",
+          "topics": [
+            {
+              "id": "JV-36",
+              "title": "Collections Framework and Collection Contracts",
+              "file": "content/java/036 - JV-36 - Collections Framework and Collection Contracts.html"
+            },
+            {
+              "id": "JV-37",
+              "title": "Arrays versus ArrayList",
+              "file": "content/java/037 - JV-37 - Arrays versus ArrayList.html"
+            },
+            {
+              "id": "JV-38",
+              "title": "Set Implementations and Membership",
+              "file": "content/java/038 - JV-38 - Set Implementations and Membership.html"
+            },
+            {
+              "id": "JV-39",
+              "title": "Map Implementations and Key-Value Lookup",
+              "file": "content/java/039 - JV-39 - Map Implementations and Key-Value Lookup.html"
+            },
+            {
+              "id": "JV-40",
+              "title": "Queue and PriorityQueue",
+              "file": "content/java/040 - JV-40 - Queue and PriorityQueue.html"
+            },
+            {
+              "id": "JV-41",
+              "title": "Stacks and LIFO Operations",
+              "file": "content/java/041 - JV-41 - Stacks and LIFO Operations.html"
+            },
+            {
+              "id": "JV-42",
+              "title": "Deque and Double-Ended Operations",
+              "file": "content/java/042 - JV-42 - Deque and Double-Ended Operations.html"
+            },
+            {
+              "id": "JV-43",
+              "title": "Iterators and Iterable Traversal",
+              "file": "content/java/043 - JV-43 - Iterators and Iterable Traversal.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Lambda Expressions, Functional Interfaces and Streams",
+          "topics": [
+            {
+              "id": "JV-44",
+              "title": "Lambda Expressions",
+              "file": "content/java/044 - JV-44 - Lambda Expressions.html"
+            },
+            {
+              "id": "JV-45",
+              "title": "Functional Interfaces and Method References",
+              "file": "content/java/045 - JV-45 - Functional Interfaces and Method References.html"
+            },
+            {
+              "id": "JV-46",
+              "title": "Higher-Order Functions and Behavior Parameterization",
+              "file": "content/java/046 - JV-46 - Higher-Order Functions and Behavior Parameterization.html"
+            },
+            {
+              "id": "JV-47",
+              "title": "Functional Composition",
+              "file": "content/java/047 - JV-47 - Functional Composition.html"
+            },
+            {
+              "id": "JV-48",
+              "title": "Stream API and Lazy Pipelines",
+              "file": "content/java/048 - JV-48 - Stream API and Lazy Pipelines.html"
+            },
+            {
+              "id": "JV-49",
+              "title": "Optional and Explicit Absence",
+              "file": "content/java/049 - JV-49 - Optional and Explicit Absence.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Records, Sealed Classes and Pattern Matching",
+          "topics": [
+            {
+              "id": "JV-50",
+              "title": "Enums and Finite State Models",
+              "file": "content/java/050 - JV-50 - Enums and Finite State Models.html"
+            },
+            {
+              "id": "JV-51",
+              "title": "Records and Transparent Data Carriers",
+              "file": "content/java/051 - JV-51 - Records and Transparent Data Carriers.html"
+            },
+            {
+              "id": "JV-52",
+              "title": "Sealed Classes and Controlled Hierarchies",
+              "file": "content/java/052 - JV-52 - Sealed Classes and Controlled Hierarchies.html"
+            },
+            {
+              "id": "JV-53",
+              "title": "Pattern Matching and Exhaustive Switch",
+              "file": "content/java/053 - JV-53 - Pattern Matching and Exhaustive Switch.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Date-Time, Numbers and Core Standard Library",
+          "topics": [
+            {
+              "id": "JV-54",
+              "title": "Math Operations and Numerical Accuracy",
+              "file": "content/java/054 - JV-54 - Math Operations and Numerical Accuracy.html"
+            },
+            {
+              "id": "JV-55",
+              "title": "Date and Time with java.time",
+              "file": "content/java/055 - JV-55 - Date and Time with java.time.html"
+            },
+            {
+              "id": "JV-56",
+              "title": "Regular Expressions",
+              "file": "content/java/056 - JV-56 - Regular Expressions.html"
+            },
+            {
+              "id": "JV-57",
+              "title": "Cryptography and Java Security APIs",
+              "file": "content/java/057 - JV-57 - Cryptography and Java Security APIs.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "File I/O, NIO and Serialization",
+          "topics": [
+            {
+              "id": "JV-58",
+              "title": "Java I/O Streams and Readers",
+              "file": "content/java/058 - JV-58 - Java I-O Streams and Readers.html"
+            },
+            {
+              "id": "JV-59",
+              "title": "File Operations, Paths and NIO",
+              "file": "content/java/059 - JV-59 - File Operations, Paths and NIO.html"
+            },
+            {
+              "id": "JV-60",
+              "title": "Serialization and Persistent Data Formats",
+              "file": "content/java/060 - JV-60 - Serialization and Persistent Data Formats.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Threads, Synchronization and Java Memory Model",
+          "topics": [
+            {
+              "id": "JV-61",
+              "title": "Threads, Locks and Synchronization",
+              "file": "content/java/061 - JV-61 - Threads, Locks and Synchronization.html"
+            },
+            {
+              "id": "JV-62",
+              "title": "Java Memory Model and Happens-Before",
+              "file": "content/java/062 - JV-62 - Java Memory Model and Happens-Before.html"
+            },
+            {
+              "id": "JV-63",
+              "title": "Volatile Fields and Atomic Operations",
+              "file": "content/java/063 - JV-63 - Volatile Fields and Atomic Operations.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Executors, CompletableFuture and Virtual Threads",
+          "topics": [
+            {
+              "id": "JV-64",
+              "title": "Executor Services and Task Scheduling",
+              "file": "content/java/064 - JV-64 - Executor Services and Task Scheduling.html"
+            },
+            {
+              "id": "JV-65",
+              "title": "CompletableFuture and Asynchronous Composition",
+              "file": "content/java/065 - JV-65 - CompletableFuture and Asynchronous Composition.html"
+            },
+            {
+              "id": "JV-66",
+              "title": "Virtual Threads in Java 21",
+              "file": "content/java/066 - JV-66 - Virtual Threads in Java 21.html"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Networking, Sockets and HTTP Client",
+          "topics": [
+            {
+              "id": "JV-67",
+              "title": "Networking, TCP and Socket Communication",
+              "file": "content/java/067 - JV-67 - Networking, TCP and Socket Communication.html"
+            },
+            {
+              "id": "JV-68",
+              "title": "Java HTTP Client and API Integration",
+              "file": "content/java/068 - JV-68 - Java HTTP Client and API Integration.html"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "JDBC, SQL Integration and Transaction Boundaries",
+          "topics": [
+            {
+              "id": "JV-69",
+              "title": "JDBC Connections, Statements and Result Sets",
+              "file": "content/java/069 - JV-69 - JDBC Connections, Statements and Result Sets.html"
+            },
+            {
+              "id": "JV-70",
+              "title": "SQL Transactions, Isolation and Connection Pools",
+              "file": "content/java/070 - JV-70 - SQL Transactions, Isolation and Connection Pools.html"
+            },
+            {
+              "id": "JV-71",
+              "title": "Spring Data JPA Repositories",
+              "file": "content/java/071 - JV-71 - Spring Data JPA Repositories.html"
+            },
+            {
+              "id": "JV-72",
+              "title": "Hibernate ORM and Persistence Contexts",
+              "file": "content/java/072 - JV-72 - Hibernate ORM and Persistence Contexts.html"
+            },
+            {
+              "id": "JV-73",
+              "title": "Ebean ORM",
+              "file": "content/java/073 - JV-73 - Ebean ORM.html"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Annotations, Reflection and Class Loading",
+          "topics": [
+            {
+              "id": "JV-74",
+              "title": "Annotations and Metadata Processing",
+              "file": "content/java/074 - JV-74 - Annotations and Metadata Processing.html"
+            },
+            {
+              "id": "JV-75",
+              "title": "Reflection and Class Loading",
+              "file": "content/java/075 - JV-75 - Reflection and Class Loading.html"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "title": "JVM Architecture, Garbage Collection and Runtime Internals",
+          "topics": [
+            {
+              "id": "JV-76",
+              "title": "JVM Runtime Areas, Bytecode and Execution",
+              "file": "content/java/076 - JV-76 - JVM Runtime Areas, Bytecode and Execution.html"
+            },
+            {
+              "id": "JV-77",
+              "title": "Garbage Collection and Heap Management",
+              "file": "content/java/077 - JV-77 - Garbage Collection and Heap Management.html"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "title": "IntelliJ IDEA, Maven, Gradle and Dependency Management",
+          "topics": [
+            {
+              "id": "JV-78",
+              "title": "IntelliJ IDEA and Java Project Workflows",
+              "file": "content/java/078 - JV-78 - IntelliJ IDEA and Java Project Workflows.html"
+            },
+            {
+              "id": "JV-79",
+              "title": "Maven Build Lifecycle and Dependencies",
+              "file": "content/java/079 - JV-79 - Maven Build Lifecycle and Dependencies.html"
+            },
+            {
+              "id": "JV-80",
+              "title": "Gradle Build Automation",
+              "file": "content/java/080 - JV-80 - Gradle Build Automation.html"
+            },
+            {
+              "id": "JV-81",
+              "title": "Bazel and Reproducible Build Graphs",
+              "file": "content/java/081 - JV-81 - Bazel and Reproducible Build Graphs.html"
+            },
+            {
+              "id": "JV-82",
+              "title": "Dependency Management, Version Conflicts and Artifact Security",
+              "file": "content/java/082 - JV-82 - Dependency Management, Version Conflicts and Artifact Security.html"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Testing, Debugging, Logging and Profiling",
+          "topics": [
+            {
+              "id": "JV-83",
+              "title": "Unit Testing and Behavioral Contracts",
+              "file": "content/java/083 - JV-83 - Unit Testing and Behavioral Contracts.html"
+            },
+            {
+              "id": "JV-84",
+              "title": "JUnit and Parameterized Tests",
+              "file": "content/java/084 - JV-84 - JUnit and Parameterized Tests.html"
+            },
+            {
+              "id": "JV-85",
+              "title": "TestNG Testing and Suite Configuration",
+              "file": "content/java/085 - JV-85 - TestNG Testing and Suite Configuration.html"
+            },
+            {
+              "id": "JV-86",
+              "title": "Mockito and Test Doubles",
+              "file": "content/java/086 - JV-86 - Mockito and Test Doubles.html"
+            },
+            {
+              "id": "JV-87",
+              "title": "Integration Testing and Test Environments",
+              "file": "content/java/087 - JV-87 - Integration Testing and Test Environments.html"
+            },
+            {
+              "id": "JV-88",
+              "title": "REST Assured and HTTP API Testing",
+              "file": "content/java/088 - JV-88 - REST Assured and HTTP API Testing.html"
+            },
+            {
+              "id": "JV-89",
+              "title": "JMeter and Performance Testing",
+              "file": "content/java/089 - JV-89 - JMeter and Performance Testing.html"
+            },
+            {
+              "id": "JV-90",
+              "title": "Behavior Testing and Acceptance Criteria",
+              "file": "content/java/090 - JV-90 - Behavior Testing and Acceptance Criteria.html"
+            },
+            {
+              "id": "JV-91",
+              "title": "Cucumber-JVM and Executable Specifications",
+              "file": "content/java/091 - JV-91 - Cucumber-JVM and Executable Specifications.html"
+            },
+            {
+              "id": "JV-92",
+              "title": "SLF4J Logging Facade",
+              "file": "content/java/092 - JV-92 - SLF4J Logging Facade.html"
+            },
+            {
+              "id": "JV-93",
+              "title": "Logback Configuration and Structured Logging",
+              "file": "content/java/093 - JV-93 - Logback Configuration and Structured Logging.html"
+            },
+            {
+              "id": "JV-94",
+              "title": "Log4j2 Logging Architecture",
+              "file": "content/java/094 - JV-94 - Log4j2 Logging Architecture.html"
+            },
+            {
+              "id": "JV-95",
+              "title": "TinyLog and Lightweight Logging",
+              "file": "content/java/095 - JV-95 - TinyLog and Lightweight Logging.html"
+            },
+            {
+              "id": "JV-96",
+              "title": "Javadoc and API Documentation",
+              "file": "content/java/096 - JV-96 - Javadoc and API Documentation.html"
+            },
+            {
+              "id": "JV-97",
+              "title": "Debugging, Breakpoints and Diagnostic Workflows",
+              "file": "content/java/097 - JV-97 - Debugging, Breakpoints and Diagnostic Workflows.html"
+            },
+            {
+              "id": "JV-98",
+              "title": "Runtime Profiling with JFR and Diagnostic Tools",
+              "file": "content/java/098 - JV-98 - Runtime Profiling with JFR and Diagnostic Tools.html"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Design Patterns, Clean Code and Enterprise Java Projects",
+          "topics": [
+            {
+              "id": "JV-99",
+              "title": "Dependency Injection and Inversion of Control",
+              "file": "content/java/099 - JV-99 - Dependency Injection and Inversion of Control.html"
+            },
+            {
+              "id": "JV-100",
+              "title": "Spring Framework and Spring Boot",
+              "file": "content/java/100 - JV-100 - Spring Framework and Spring Boot.html"
+            },
+            {
+              "id": "JV-101",
+              "title": "Play Framework",
+              "file": "content/java/101 - JV-101 - Play Framework.html"
+            },
+            {
+              "id": "JV-102",
+              "title": "Quarkus and Build-Time Application Architecture",
+              "file": "content/java/102 - JV-102 - Quarkus and Build-Time Application Architecture.html"
+            },
+            {
+              "id": "JV-103",
+              "title": "Javalin and Lightweight HTTP Services",
+              "file": "content/java/103 - JV-103 - Javalin and Lightweight HTTP Services.html"
+            },
+            {
+              "id": "JV-104",
+              "title": "Design Patterns, SOLID and Clean Code",
+              "file": "content/java/104 - JV-104 - Design Patterns, SOLID and Clean Code.html"
+            },
+            {
+              "id": "JV-105",
+              "title": "End-to-End Enterprise Java Project",
+              "file": "content/java/105 - JV-105 - End-to-End Enterprise Java Project.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

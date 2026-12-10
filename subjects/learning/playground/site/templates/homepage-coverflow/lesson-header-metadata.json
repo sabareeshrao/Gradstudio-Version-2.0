@@ -10242,6 +10242,636 @@
       "title": "Production Python Service Project",
       "id": "PY-109",
       "level": "Beginner"
+    },
+    "JV-1": {
+      "subject": "Java",
+      "title": "JDK 21, JVM and Development Environment",
+      "id": "JV-1",
+      "level": "Beginner"
+    },
+    "JV-2": {
+      "subject": "Java",
+      "title": "Basic Java Syntax",
+      "id": "JV-2",
+      "level": "Beginner"
+    },
+    "JV-3": {
+      "subject": "Java",
+      "title": "Lifecycle of a Java Program",
+      "id": "JV-3",
+      "level": "Beginner"
+    },
+    "JV-4": {
+      "subject": "Java",
+      "title": "Primitive Types, Reference Types and Values",
+      "id": "JV-4",
+      "level": "Beginner"
+    },
+    "JV-5": {
+      "subject": "Java",
+      "title": "Type Casting and Numeric Conversion",
+      "id": "JV-5",
+      "level": "Beginner"
+    },
+    "JV-6": {
+      "subject": "Java",
+      "title": "Operators, Expressions and Evaluation",
+      "id": "JV-6",
+      "level": "Beginner"
+    },
+    "JV-7": {
+      "subject": "Java",
+      "title": "Conditionals and Switch Expressions",
+      "id": "JV-7",
+      "level": "Beginner"
+    },
+    "JV-8": {
+      "subject": "Java",
+      "title": "Arrays and Indexed Storage",
+      "id": "JV-8",
+      "level": "Beginner"
+    },
+    "JV-9": {
+      "subject": "Java",
+      "title": "Loops and Iteration Control",
+      "id": "JV-9",
+      "level": "Beginner"
+    },
+    "JV-10": {
+      "subject": "Java",
+      "title": "Strings and String Methods",
+      "id": "JV-10",
+      "level": "Beginner"
+    },
+    "JV-11": {
+      "subject": "Java",
+      "title": "Variables, Scope and Lifetime",
+      "id": "JV-11",
+      "level": "Beginner"
+    },
+    "JV-12": {
+      "subject": "Java",
+      "title": "Pass by Value and Reference Aliasing",
+      "id": "JV-12",
+      "level": "Beginner"
+    },
+    "JV-13": {
+      "subject": "Java",
+      "title": "Method Chaining and Fluent Interfaces",
+      "id": "JV-13",
+      "level": "Beginner"
+    },
+    "JV-14": {
+      "subject": "Java",
+      "title": "Classes, Objects and Constructors",
+      "id": "JV-14",
+      "level": "Beginner"
+    },
+    "JV-15": {
+      "subject": "Java",
+      "title": "Attributes and Methods",
+      "id": "JV-15",
+      "level": "Beginner"
+    },
+    "JV-16": {
+      "subject": "Java",
+      "title": "Static Keyword and Class-Level State",
+      "id": "JV-16",
+      "level": "Beginner"
+    },
+    "JV-17": {
+      "subject": "Java",
+      "title": "Nested, Inner and Anonymous Classes",
+      "id": "JV-17",
+      "level": "Beginner"
+    },
+    "JV-18": {
+      "subject": "Java",
+      "title": "Initializer Blocks and Initialization Order",
+      "id": "JV-18",
+      "level": "Beginner"
+    },
+    "JV-19": {
+      "subject": "Java",
+      "title": "Object Lifecycle and Reachability",
+      "id": "JV-19",
+      "level": "Beginner"
+    },
+    "JV-20": {
+      "subject": "Java",
+      "title": "Encapsulation and Invariants",
+      "id": "JV-20",
+      "level": "Beginner"
+    },
+    "JV-21": {
+      "subject": "Java",
+      "title": "Inheritance and Polymorphism",
+      "id": "JV-21",
+      "level": "Beginner"
+    },
+    "JV-22": {
+      "subject": "Java",
+      "title": "Abstraction and Abstract Classes",
+      "id": "JV-22",
+      "level": "Beginner"
+    },
+    "JV-23": {
+      "subject": "Java",
+      "title": "Method Overloading and Overriding",
+      "id": "JV-23",
+      "level": "Beginner"
+    },
+    "JV-24": {
+      "subject": "Java",
+      "title": "Static and Dynamic Binding",
+      "id": "JV-24",
+      "level": "Beginner"
+    },
+    "JV-25": {
+      "subject": "Java",
+      "title": "Final Keyword and Immutability",
+      "id": "JV-25",
+      "level": "Beginner"
+    },
+    "JV-26": {
+      "subject": "Java",
+      "title": "Interfaces and Behavioral Contracts",
+      "id": "JV-26",
+      "level": "Beginner"
+    },
+    "JV-27": {
+      "subject": "Java",
+      "title": "Object Equality, Hashing and Ordering Contracts",
+      "id": "JV-27",
+      "level": "Beginner"
+    },
+    "JV-28": {
+      "subject": "Java",
+      "title": "Packages, Imports and Namespaces",
+      "id": "JV-28",
+      "level": "Beginner"
+    },
+    "JV-29": {
+      "subject": "Java",
+      "title": "Access Specifiers and Visibility",
+      "id": "JV-29",
+      "level": "Beginner"
+    },
+    "JV-30": {
+      "subject": "Java",
+      "title": "Java Platform Module System",
+      "id": "JV-30",
+      "level": "Beginner"
+    },
+    "JV-31": {
+      "subject": "Java",
+      "title": "Exception Handling and Error Propagation",
+      "id": "JV-31",
+      "level": "Beginner"
+    },
+    "JV-32": {
+      "subject": "Java",
+      "title": "Try-with-Resources and Resource Ownership",
+      "id": "JV-32",
+      "level": "Beginner"
+    },
+    "JV-33": {
+      "subject": "Java",
+      "title": "Generic Types, Methods and Collections",
+      "id": "JV-33",
+      "level": "Beginner"
+    },
+    "JV-34": {
+      "subject": "Java",
+      "title": "Wildcards, Bounds and Variance",
+      "id": "JV-34",
+      "level": "Beginner"
+    },
+    "JV-35": {
+      "subject": "Java",
+      "title": "Type Erasure and Generic Runtime Limitations",
+      "id": "JV-35",
+      "level": "Beginner"
+    },
+    "JV-36": {
+      "subject": "Java",
+      "title": "Collections Framework and Collection Contracts",
+      "id": "JV-36",
+      "level": "Beginner"
+    },
+    "JV-37": {
+      "subject": "Java",
+      "title": "Arrays versus ArrayList",
+      "id": "JV-37",
+      "level": "Beginner"
+    },
+    "JV-38": {
+      "subject": "Java",
+      "title": "Set Implementations and Membership",
+      "id": "JV-38",
+      "level": "Beginner"
+    },
+    "JV-39": {
+      "subject": "Java",
+      "title": "Map Implementations and Key-Value Lookup",
+      "id": "JV-39",
+      "level": "Beginner"
+    },
+    "JV-40": {
+      "subject": "Java",
+      "title": "Queue and PriorityQueue",
+      "id": "JV-40",
+      "level": "Beginner"
+    },
+    "JV-41": {
+      "subject": "Java",
+      "title": "Stacks and LIFO Operations",
+      "id": "JV-41",
+      "level": "Beginner"
+    },
+    "JV-42": {
+      "subject": "Java",
+      "title": "Deque and Double-Ended Operations",
+      "id": "JV-42",
+      "level": "Beginner"
+    },
+    "JV-43": {
+      "subject": "Java",
+      "title": "Iterators and Iterable Traversal",
+      "id": "JV-43",
+      "level": "Beginner"
+    },
+    "JV-44": {
+      "subject": "Java",
+      "title": "Lambda Expressions",
+      "id": "JV-44",
+      "level": "Beginner"
+    },
+    "JV-45": {
+      "subject": "Java",
+      "title": "Functional Interfaces and Method References",
+      "id": "JV-45",
+      "level": "Beginner"
+    },
+    "JV-46": {
+      "subject": "Java",
+      "title": "Higher-Order Functions and Behavior Parameterization",
+      "id": "JV-46",
+      "level": "Beginner"
+    },
+    "JV-47": {
+      "subject": "Java",
+      "title": "Functional Composition",
+      "id": "JV-47",
+      "level": "Beginner"
+    },
+    "JV-48": {
+      "subject": "Java",
+      "title": "Stream API and Lazy Pipelines",
+      "id": "JV-48",
+      "level": "Beginner"
+    },
+    "JV-49": {
+      "subject": "Java",
+      "title": "Optional and Explicit Absence",
+      "id": "JV-49",
+      "level": "Beginner"
+    },
+    "JV-50": {
+      "subject": "Java",
+      "title": "Enums and Finite State Models",
+      "id": "JV-50",
+      "level": "Beginner"
+    },
+    "JV-51": {
+      "subject": "Java",
+      "title": "Records and Transparent Data Carriers",
+      "id": "JV-51",
+      "level": "Beginner"
+    },
+    "JV-52": {
+      "subject": "Java",
+      "title": "Sealed Classes and Controlled Hierarchies",
+      "id": "JV-52",
+      "level": "Beginner"
+    },
+    "JV-53": {
+      "subject": "Java",
+      "title": "Pattern Matching and Exhaustive Switch",
+      "id": "JV-53",
+      "level": "Beginner"
+    },
+    "JV-54": {
+      "subject": "Java",
+      "title": "Math Operations and Numerical Accuracy",
+      "id": "JV-54",
+      "level": "Beginner"
+    },
+    "JV-55": {
+      "subject": "Java",
+      "title": "Date and Time with java.time",
+      "id": "JV-55",
+      "level": "Beginner"
+    },
+    "JV-56": {
+      "subject": "Java",
+      "title": "Regular Expressions",
+      "id": "JV-56",
+      "level": "Beginner"
+    },
+    "JV-57": {
+      "subject": "Java",
+      "title": "Cryptography and Java Security APIs",
+      "id": "JV-57",
+      "level": "Beginner"
+    },
+    "JV-58": {
+      "subject": "Java",
+      "title": "Java I/O Streams and Readers",
+      "id": "JV-58",
+      "level": "Beginner"
+    },
+    "JV-59": {
+      "subject": "Java",
+      "title": "File Operations, Paths and NIO",
+      "id": "JV-59",
+      "level": "Beginner"
+    },
+    "JV-60": {
+      "subject": "Java",
+      "title": "Serialization and Persistent Data Formats",
+      "id": "JV-60",
+      "level": "Beginner"
+    },
+    "JV-61": {
+      "subject": "Java",
+      "title": "Threads, Locks and Synchronization",
+      "id": "JV-61",
+      "level": "Beginner"
+    },
+    "JV-62": {
+      "subject": "Java",
+      "title": "Java Memory Model and Happens-Before",
+      "id": "JV-62",
+      "level": "Beginner"
+    },
+    "JV-63": {
+      "subject": "Java",
+      "title": "Volatile Fields and Atomic Operations",
+      "id": "JV-63",
+      "level": "Beginner"
+    },
+    "JV-64": {
+      "subject": "Java",
+      "title": "Executor Services and Task Scheduling",
+      "id": "JV-64",
+      "level": "Beginner"
+    },
+    "JV-65": {
+      "subject": "Java",
+      "title": "CompletableFuture and Asynchronous Composition",
+      "id": "JV-65",
+      "level": "Beginner"
+    },
+    "JV-66": {
+      "subject": "Java",
+      "title": "Virtual Threads in Java 21",
+      "id": "JV-66",
+      "level": "Beginner"
+    },
+    "JV-67": {
+      "subject": "Java",
+      "title": "Networking, TCP and Socket Communication",
+      "id": "JV-67",
+      "level": "Beginner"
+    },
+    "JV-68": {
+      "subject": "Java",
+      "title": "Java HTTP Client and API Integration",
+      "id": "JV-68",
+      "level": "Beginner"
+    },
+    "JV-69": {
+      "subject": "Java",
+      "title": "JDBC Connections, Statements and Result Sets",
+      "id": "JV-69",
+      "level": "Beginner"
+    },
+    "JV-70": {
+      "subject": "Java",
+      "title": "SQL Transactions, Isolation and Connection Pools",
+      "id": "JV-70",
+      "level": "Beginner"
+    },
+    "JV-71": {
+      "subject": "Java",
+      "title": "Spring Data JPA Repositories",
+      "id": "JV-71",
+      "level": "Beginner"
+    },
+    "JV-72": {
+      "subject": "Java",
+      "title": "Hibernate ORM and Persistence Contexts",
+      "id": "JV-72",
+      "level": "Beginner"
+    },
+    "JV-73": {
+      "subject": "Java",
+      "title": "Ebean ORM",
+      "id": "JV-73",
+      "level": "Beginner"
+    },
+    "JV-74": {
+      "subject": "Java",
+      "title": "Annotations and Metadata Processing",
+      "id": "JV-74",
+      "level": "Beginner"
+    },
+    "JV-75": {
+      "subject": "Java",
+      "title": "Reflection and Class Loading",
+      "id": "JV-75",
+      "level": "Beginner"
+    },
+    "JV-76": {
+      "subject": "Java",
+      "title": "JVM Runtime Areas, Bytecode and Execution",
+      "id": "JV-76",
+      "level": "Beginner"
+    },
+    "JV-77": {
+      "subject": "Java",
+      "title": "Garbage Collection and Heap Management",
+      "id": "JV-77",
+      "level": "Beginner"
+    },
+    "JV-78": {
+      "subject": "Java",
+      "title": "IntelliJ IDEA and Java Project Workflows",
+      "id": "JV-78",
+      "level": "Beginner"
+    },
+    "JV-79": {
+      "subject": "Java",
+      "title": "Maven Build Lifecycle and Dependencies",
+      "id": "JV-79",
+      "level": "Beginner"
+    },
+    "JV-80": {
+      "subject": "Java",
+      "title": "Gradle Build Automation",
+      "id": "JV-80",
+      "level": "Beginner"
+    },
+    "JV-81": {
+      "subject": "Java",
+      "title": "Bazel and Reproducible Build Graphs",
+      "id": "JV-81",
+      "level": "Beginner"
+    },
+    "JV-82": {
+      "subject": "Java",
+      "title": "Dependency Management, Version Conflicts and Artifact Security",
+      "id": "JV-82",
+      "level": "Beginner"
+    },
+    "JV-83": {
+      "subject": "Java",
+      "title": "Unit Testing and Behavioral Contracts",
+      "id": "JV-83",
+      "level": "Beginner"
+    },
+    "JV-84": {
+      "subject": "Java",
+      "title": "JUnit and Parameterized Tests",
+      "id": "JV-84",
+      "level": "Beginner"
+    },
+    "JV-85": {
+      "subject": "Java",
+      "title": "TestNG Testing and Suite Configuration",
+      "id": "JV-85",
+      "level": "Beginner"
+    },
+    "JV-86": {
+      "subject": "Java",
+      "title": "Mockito and Test Doubles",
+      "id": "JV-86",
+      "level": "Beginner"
+    },
+    "JV-87": {
+      "subject": "Java",
+      "title": "Integration Testing and Test Environments",
+      "id": "JV-87",
+      "level": "Beginner"
+    },
+    "JV-88": {
+      "subject": "Java",
+      "title": "REST Assured and HTTP API Testing",
+      "id": "JV-88",
+      "level": "Beginner"
+    },
+    "JV-89": {
+      "subject": "Java",
+      "title": "JMeter and Performance Testing",
+      "id": "JV-89",
+      "level": "Beginner"
+    },
+    "JV-90": {
+      "subject": "Java",
+      "title": "Behavior Testing and Acceptance Criteria",
+      "id": "JV-90",
+      "level": "Beginner"
+    },
+    "JV-91": {
+      "subject": "Java",
+      "title": "Cucumber-JVM and Executable Specifications",
+      "id": "JV-91",
+      "level": "Beginner"
+    },
+    "JV-92": {
+      "subject": "Java",
+      "title": "SLF4J Logging Facade",
+      "id": "JV-92",
+      "level": "Beginner"
+    },
+    "JV-93": {
+      "subject": "Java",
+      "title": "Logback Configuration and Structured Logging",
+      "id": "JV-93",
+      "level": "Beginner"
+    },
+    "JV-94": {
+      "subject": "Java",
+      "title": "Log4j2 Logging Architecture",
+      "id": "JV-94",
+      "level": "Beginner"
+    },
+    "JV-95": {
+      "subject": "Java",
+      "title": "TinyLog and Lightweight Logging",
+      "id": "JV-95",
+      "level": "Beginner"
+    },
+    "JV-96": {
+      "subject": "Java",
+      "title": "Javadoc and API Documentation",
+      "id": "JV-96",
+      "level": "Beginner"
+    },
+    "JV-97": {
+      "subject": "Java",
+      "title": "Debugging, Breakpoints and Diagnostic Workflows",
+      "id": "JV-97",
+      "level": "Beginner"
+    },
+    "JV-98": {
+      "subject": "Java",
+      "title": "Runtime Profiling with JFR and Diagnostic Tools",
+      "id": "JV-98",
+      "level": "Beginner"
+    },
+    "JV-99": {
+      "subject": "Java",
+      "title": "Dependency Injection and Inversion of Control",
+      "id": "JV-99",
+      "level": "Beginner"
+    },
+    "JV-100": {
+      "subject": "Java",
+      "title": "Spring Framework and Spring Boot",
+      "id": "JV-100",
+      "level": "Beginner"
+    },
+    "JV-101": {
+      "subject": "Java",
+      "title": "Play Framework",
+      "id": "JV-101",
+      "level": "Beginner"
+    },
+    "JV-102": {
+      "subject": "Java",
+      "title": "Quarkus and Build-Time Application Architecture",
+      "id": "JV-102",
+      "level": "Beginner"
+    },
+    "JV-103": {
+      "subject": "Java",
+      "title": "Javalin and Lightweight HTTP Services",
+      "id": "JV-103",
+      "level": "Beginner"
+    },
+    "JV-104": {
+      "subject": "Java",
+      "title": "Design Patterns, SOLID and Clean Code",
+      "id": "JV-104",
+      "level": "Beginner"
+    },
+    "JV-105": {
+      "subject": "Java",
+      "title": "End-to-End Enterprise Java Project",
+      "id": "JV-105",
+      "level": "Beginner"
     }
   }
 }
