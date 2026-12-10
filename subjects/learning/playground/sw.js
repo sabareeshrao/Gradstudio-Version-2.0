@@ -56,6 +56,12 @@ function sectionViewFor(path,request){
  const js=new URL('templates/homepage-coverflow/section-view.js?v=7',site).href;
  return '<link id="gs-section-view-css" rel="stylesheet" href="'+css+'"><script id="gs-section-view-js" defer src="'+js+'"><'+'/script>';
 }
+/* Subject introductions are scoped to overview pages, never embedded lessons. */
+function subjectIntroductionFor(path,request){
+ if(request.mode!=='navigate'||request.destination!=='document'||!/^subjects\/(?:index\.html|learning\/workspace\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
+ const js=new URL('templates/homepage-coverflow/subject-introductions.js?v=1',site).href;
+ return '<style id="gs-subject-introduction-css">.gs-subject-introduction{margin:12px 0 16px;max-width:570px}.gs-subject-intro-copy{font:inherit;font-size:15px;line-height:1.65;overflow-wrap:break-word;color:inherit;opacity:.82}.gs-wikipedia-chip{display:inline-flex;align-items:center;min-height:32px;margin-top:12px;padding:5px 11px;box-sizing:border-box;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 22%,transparent);border-radius:999px;font-size:12px;line-height:1.3;font-weight:550;color:inherit;text-decoration:none;background:color-mix(in srgb,currentColor 4%,transparent)}.gs-wikipedia-chip:hover{background:color-mix(in srgb,currentColor 9%,transparent)}.gs-wikipedia-chip:focus-visible{outline:2px solid currentColor;outline-offset:3px}.missing-detail .gs-subject-introduction{max-width:650px}@media(max-width:760px){.gs-subject-introduction{margin:7px 0 10px}.gs-subject-intro-copy{font-size:13px;line-height:1.5}.gs-wikipedia-chip{min-height:36px;margin-top:8px}}</style><script id="gs-subject-introduction-js" defer src="'+js+'"><'+'/script>';
+}
 function rewrite(text){return text.split(sourcePrefix).map((part,i)=>i===0?part:part.startsWith('subjects/learning/playground/')?sourcePrefix+part:prefix+part).join('');}
 function mime(path){if(path.endsWith('.html'))return 'text/html; charset=utf-8';if(path.endsWith('.js'))return 'text/javascript; charset=utf-8';if(path.endsWith('.css'))return 'text/css; charset=utf-8';if(path.endsWith('.json'))return 'application/json; charset=utf-8';return '';}
 async function read(url,request){const h=new Headers();if(request.headers.has('range'))h.set('range',request.headers.get('range'));return fetch(url,{credentials:'same-origin',cache:'no-cache',headers:h});}
@@ -84,7 +90,7 @@ async function serve(request){
     else html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+'<meta name="viewport" content="width=device-width, initial-scale=1">'+viewTag);
    }
    const compactMobile=request.mode==='navigate'&&request.destination==='document'&&/^(?:templates\/homepage-coverflow\/index\.html|subjects\/(?:learning\/(?:workspace|topic-workspace)\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html|library\/index\.html|explore-(?:intelligence|engineering)\/index\.html))$/.test(path)?'<link rel="stylesheet" id="gs-mobile-compact-css" href="'+new URL('templates/homepage-coverflow/mobile-compact.css?v=6',site).href+'">':'';
-   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request)+sectionViewFor(path,request)+compactMobile;
+   const loadingUI=ui08For(path,request)+ui09For(path,request)+personalLibraryFor(path,request)+subjectArtworkFor(path,request)+sectionViewFor(path,request)+compactMobile+subjectIntroductionFor(path,request);
    if(loadingUI)html=/<\/head\s*>/i.test(html)?html.replace(/<\/head\s*>/i,m=>loadingUI+m):loadingUI+html;
    return new Response(html,{status:response.status,headers});
   }
