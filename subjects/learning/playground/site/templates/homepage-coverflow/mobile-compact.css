@@ -118,3 +118,15 @@ body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;pad
     margin-top:0;
   }
 }
+
+/* Mobile fullscreen exit: bottom-right, clear of the device safe area. */
+@media(max-width:760px){
+  body.learning .learn-main:fullscreen .studio-fullscreen-exit,
+  body.learning .learn-main.studio-focus .studio-fullscreen-exit,
+  #app .reading:fullscreen #exitfullscreen,
+  #app .reading.gs-focus #exitfullscreen{
+    top:auto!important;
+    right:calc(12px + env(safe-area-inset-right,0px))!important;
+    bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;
+  }
+}
