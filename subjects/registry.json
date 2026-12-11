@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 131,
-    "section": 2422,
+    "subject": 155,
+    "section": 2438,
     "chapter": 986,
     "ideaCard": 6690,
     "simulation": 1
@@ -1205,6 +1205,15 @@
       "slug": "high-performance-computing",
       "title": "High-Performance Computing (HPC)",
       "syllabus": "non-artificial-intelligence/high-performance-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-154",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "selenium",
+      "title": "Selenium",
+      "syllabus": "non-artificial-intelligence/selenium/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
