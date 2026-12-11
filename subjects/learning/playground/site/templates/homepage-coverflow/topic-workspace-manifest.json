@@ -1283,7 +1283,7 @@
       ]
     },
     "pytorch": {
-      "source": "AI Completed/Frameworks and Libraries/PyTorch.md",
+      "source": "AI Completed/PyTorch.md",
       "sections": [
         {
           "number": 1,
@@ -1291,31 +1291,38 @@
           "topics": [
             {
               "title": "Python Values and Control Flow",
-              "id": "PT-1"
+              "id": "PT-1",
+              "file": "content/pytorch/001 - PT-1 - Python Values and Control Flow.html"
             },
             {
               "title": "Functions and Object-Oriented Python",
-              "id": "PT-2"
+              "id": "PT-2",
+              "file": "content/pytorch/002 - PT-2 - Functions and Object-Oriented Python.html"
             },
             {
               "title": "Iterators and Generators",
-              "id": "PT-3"
+              "id": "PT-3",
+              "file": "content/pytorch/003 - PT-3 - Iterators and Generators.html"
             },
             {
               "title": "Python Environments and Dependencies",
-              "id": "PT-4"
+              "id": "PT-4",
+              "file": "content/pytorch/004 - PT-4 - Python Environments and Dependencies.html"
             },
             {
               "title": "Supervised and Unsupervised Learning",
-              "id": "PT-5"
+              "id": "PT-5",
+              "file": "content/pytorch/005 - PT-5 - Supervised and Unsupervised Learning.html"
             },
             {
               "title": "Training, Inference and Evaluation",
-              "id": "PT-6"
+              "id": "PT-6",
+              "file": "content/pytorch/006 - PT-6 - Training, Inference and Evaluation.html"
             },
             {
               "title": "Linear Algebra and Random Sampling",
-              "id": "PT-7"
+              "id": "PT-7",
+              "file": "content/pytorch/007 - PT-7 - Linear Algebra and Random Sampling.html"
             }
           ]
         },
@@ -1325,23 +1332,28 @@
           "topics": [
             {
               "title": "Tensor Rank and Representations",
-              "id": "PT-8"
+              "id": "PT-8",
+              "file": "content/pytorch/008 - PT-8 - Tensor Rank and Representations.html"
             },
             {
               "title": "Tensor Factories and Conversion",
-              "id": "PT-9"
+              "id": "PT-9",
+              "file": "content/pytorch/009 - PT-9 - Tensor Factories and Conversion.html"
             },
             {
               "title": "Tensor Shape and Data Types",
-              "id": "PT-10"
+              "id": "PT-10",
+              "file": "content/pytorch/010 - PT-10 - Tensor Shape and Data Types.html"
             },
             {
               "title": "Tensor Devices and Gradient Eligibility",
-              "id": "PT-11"
+              "id": "PT-11",
+              "file": "content/pytorch/011 - PT-11 - Tensor Devices and Gradient Eligibility.html"
             },
             {
               "title": "Tensor Storage, Strides and Layout",
-              "id": "PT-12"
+              "id": "PT-12",
+              "file": "content/pytorch/012 - PT-12 - Tensor Storage, Strides and Layout.html"
             }
           ]
         },
@@ -1351,23 +1363,28 @@
           "topics": [
             {
               "title": "NumPy Arrays and Broadcasting",
-              "id": "PT-13"
+              "id": "PT-13",
+              "file": "content/pytorch/013 - PT-13 - NumPy Arrays and Broadcasting.html"
             },
             {
               "title": "Tensor Arithmetic and Comparisons",
-              "id": "PT-14"
+              "id": "PT-14",
+              "file": "content/pytorch/014 - PT-14 - Tensor Arithmetic and Comparisons.html"
             },
             {
               "title": "Tensor Reductions",
-              "id": "PT-15"
+              "id": "PT-15",
+              "file": "content/pytorch/015 - PT-15 - Tensor Reductions.html"
             },
             {
               "title": "Tensor Reshaping, Joining and Splitting",
-              "id": "PT-16"
+              "id": "PT-16",
+              "file": "content/pytorch/016 - PT-16 - Tensor Reshaping, Joining and Splitting.html"
             },
             {
               "title": "Tensor Indexing and Masking",
-              "id": "PT-17"
+              "id": "PT-17",
+              "file": "content/pytorch/017 - PT-17 - Tensor Indexing and Masking.html"
             }
           ]
         },
@@ -1377,39 +1394,48 @@
           "topics": [
             {
               "title": "Computational Graphs and Forward Computation",
-              "id": "PT-18"
+              "id": "PT-18",
+              "file": "content/pytorch/018 - PT-18 - Computational Graphs and Forward Computation.html"
             },
             {
               "title": "Backpropagation and the Chain Rule",
-              "id": "PT-19"
+              "id": "PT-19",
+              "file": "content/pytorch/019 - PT-19 - Backpropagation and the Chain Rule.html"
             },
             {
               "title": "Gradient Accumulation",
-              "id": "PT-20"
+              "id": "PT-20",
+              "file": "content/pytorch/020 - PT-20 - Gradient Accumulation.html"
             },
             {
               "title": "Leaf Tensors and Gradient Inspection",
-              "id": "PT-21"
+              "id": "PT-21",
+              "file": "content/pytorch/021 - PT-21 - Leaf Tensors and Gradient Inspection.html"
             },
             {
               "title": "Gradient Tracking and Detaching",
-              "id": "PT-22"
+              "id": "PT-22",
+              "file": "content/pytorch/022 - PT-22 - Gradient Tracking and Detaching.html"
             },
             {
               "title": "No-Gradient Contexts and Inference Mode",
-              "id": "PT-23"
+              "id": "PT-23",
+              "file": "content/pytorch/023 - PT-23 - No-Gradient Contexts and Inference Mode.html"
             },
             {
               "title": "Retained Graphs and In-Place Safety",
-              "id": "PT-24"
+              "id": "PT-24",
+              "file": "content/pytorch/024 - PT-24 - Retained Graphs and In-Place Safety.html"
             },
             {
               "title": "Custom Autograd, Saved Tensors and Gradient Validation",
-              "id": "PT-25"
+              "id": "PT-25",
+              "file": "content/pytorch/025 - PT-25 - Custom Autograd, Saved Tensors and Gradient Validation.html"
             },
             {
               "title": "Higher-Order Gradients",
-              "id": "PT-26"
+              "id": "PT-26",
+              "file": "content/pytorch/026 - PT-26 - Higher-Order Gradients.html"
             }
           ]
         },
@@ -1419,31 +1445,38 @@
           "topics": [
             {
               "title": "Module Inheritance and Forward Methods",
-              "id": "PT-27"
+              "id": "PT-27",
+              "file": "content/pytorch/027 - PT-27 - Module Inheritance and Forward Methods.html"
             },
             {
               "title": "Parameters and Buffers",
-              "id": "PT-28"
+              "id": "PT-28",
+              "file": "content/pytorch/028 - PT-28 - Parameters and Buffers.html"
             },
             {
               "title": "Submodules and Module Composition",
-              "id": "PT-29"
+              "id": "PT-29",
+              "file": "content/pytorch/029 - PT-29 - Submodules and Module Composition.html"
             },
             {
               "title": "Linear and Embedding Layers",
-              "id": "PT-30"
+              "id": "PT-30",
+              "file": "content/pytorch/030 - PT-30 - Linear and Embedding Layers.html"
             },
             {
               "title": "Normalization Layers",
-              "id": "PT-31"
+              "id": "PT-31",
+              "file": "content/pytorch/031 - PT-31 - Normalization Layers.html"
             },
             {
               "title": "Named Parameters, Buffers and Traversal",
-              "id": "PT-32"
+              "id": "PT-32",
+              "file": "content/pytorch/032 - PT-32 - Named Parameters, Buffers and Traversal.html"
             },
             {
               "title": "State Dictionaries, Summaries and Parameter Counts",
-              "id": "PT-33"
+              "id": "PT-33",
+              "file": "content/pytorch/033 - PT-33 - State Dictionaries, Summaries and Parameter Counts.html"
             }
           ]
         },
@@ -1453,35 +1486,43 @@
           "topics": [
             {
               "title": "Regression and Reduction Modes",
-              "id": "PT-34"
+              "id": "PT-34",
+              "file": "content/pytorch/034 - PT-34 - Regression and Reduction Modes.html"
             },
             {
               "title": "Classification Losses",
-              "id": "PT-35"
+              "id": "PT-35",
+              "file": "content/pytorch/035 - PT-35 - Classification Losses.html"
             },
             {
               "title": "Ranking and Distribution Losses",
-              "id": "PT-36"
+              "id": "PT-36",
+              "file": "content/pytorch/036 - PT-36 - Ranking and Distribution Losses.html"
             },
             {
               "title": "Custom Loss Functions",
-              "id": "PT-37"
+              "id": "PT-37",
+              "file": "content/pytorch/037 - PT-37 - Custom Loss Functions.html"
             },
             {
               "title": "Stochastic Gradient Descent and Momentum",
-              "id": "PT-38"
+              "id": "PT-38",
+              "file": "content/pytorch/038 - PT-38 - Stochastic Gradient Descent and Momentum.html"
             },
             {
               "title": "Adam and AdamW",
-              "id": "PT-39"
+              "id": "PT-39",
+              "file": "content/pytorch/039 - PT-39 - Adam and AdamW.html"
             },
             {
               "title": "Learning-Rate Scheduling and Gradient Clipping",
-              "id": "PT-40"
+              "id": "PT-40",
+              "file": "content/pytorch/040 - PT-40 - Learning-Rate Scheduling and Gradient Clipping.html"
             },
             {
               "title": "Training Loop Data and Gradient Flow",
-              "id": "PT-41"
+              "id": "PT-41",
+              "file": "content/pytorch/041 - PT-41 - Training Loop Data and Gradient Flow.html"
             }
           ]
         },
@@ -1491,35 +1532,43 @@
           "topics": [
             {
               "title": "Map-Style and Iterable Datasets",
-              "id": "PT-42"
+              "id": "PT-42",
+              "file": "content/pytorch/042 - PT-42 - Map-Style and Iterable Datasets.html"
             },
             {
               "title": "Dataset Composition and Synthetic Data",
-              "id": "PT-43"
+              "id": "PT-43",
+              "file": "content/pytorch/043 - PT-43 - Dataset Composition and Synthetic Data.html"
             },
             {
               "title": "Transform Pipelines, Validation and Input Normalization",
-              "id": "PT-44"
+              "id": "PT-44",
+              "file": "content/pytorch/044 - PT-44 - Transform Pipelines, Validation and Input Normalization.html"
             },
             {
               "title": "DataLoader, Batching and Shuffling",
-              "id": "PT-45"
+              "id": "PT-45",
+              "file": "content/pytorch/045 - PT-45 - DataLoader, Batching and Shuffling.html"
             },
             {
               "title": "Worker Processes, Pinned Memory and Prefetching",
-              "id": "PT-46"
+              "id": "PT-46",
+              "file": "content/pytorch/046 - PT-46 - Worker Processes, Pinned Memory and Prefetching.html"
             },
             {
               "title": "Missing Data and Class Imbalance",
-              "id": "PT-47"
+              "id": "PT-47",
+              "file": "content/pytorch/047 - PT-47 - Missing Data and Class Imbalance.html"
             },
             {
               "title": "Data Leakage and Reproducible Splits",
-              "id": "PT-48"
+              "id": "PT-48",
+              "file": "content/pytorch/048 - PT-48 - Data Leakage and Reproducible Splits.html"
             },
             {
               "title": "Data Augmentation",
-              "id": "PT-49"
+              "id": "PT-49",
+              "file": "content/pytorch/049 - PT-49 - Data Augmentation.html"
             }
           ]
         },
@@ -1529,35 +1578,43 @@
           "topics": [
             {
               "title": "Image Tensor Layouts and Normalization",
-              "id": "PT-50"
+              "id": "PT-50",
+              "file": "content/pytorch/050 - PT-50 - Image Tensor Layouts and Normalization.html"
             },
             {
               "title": "Geometric and Color Augmentation with Vision Collation",
-              "id": "PT-51"
+              "id": "PT-51",
+              "file": "content/pytorch/051 - PT-51 - Geometric and Color Augmentation with Vision Collation.html"
             },
             {
               "title": "Convolutional Layers",
-              "id": "PT-52"
+              "id": "PT-52",
+              "file": "content/pytorch/052 - PT-52 - Convolutional Layers.html"
             },
             {
               "title": "Convolutional Networks",
-              "id": "PT-53"
+              "id": "PT-53",
+              "file": "content/pytorch/053 - PT-53 - Convolutional Networks.html"
             },
             {
               "title": "Residual Networks and Transfer Learning",
-              "id": "PT-54"
+              "id": "PT-54",
+              "file": "content/pytorch/054 - PT-54 - Residual Networks and Transfer Learning.html"
             },
             {
               "title": "Object Detection Models",
-              "id": "PT-55"
+              "id": "PT-55",
+              "file": "content/pytorch/055 - PT-55 - Object Detection Models.html"
             },
             {
               "title": "Segmentation Models",
-              "id": "PT-56"
+              "id": "PT-56",
+              "file": "content/pytorch/056 - PT-56 - Segmentation Models.html"
             },
             {
               "title": "Vision Evaluation and Error Analysis",
-              "id": "PT-57"
+              "id": "PT-57",
+              "file": "content/pytorch/057 - PT-57 - Vision Evaluation and Error Analysis.html"
             }
           ]
         },
@@ -1567,27 +1624,33 @@
           "topics": [
             {
               "title": "Tokenization and Vocabulary Design",
-              "id": "PT-58"
+              "id": "PT-58",
+              "file": "content/pytorch/058 - PT-58 - Tokenization and Vocabulary Design.html"
             },
             {
               "title": "Text Batching, Embedding Indices and Attention Masks",
-              "id": "PT-59"
+              "id": "PT-59",
+              "file": "content/pytorch/059 - PT-59 - Text Batching, Embedding Indices and Attention Masks.html"
             },
             {
               "title": "Recurrent Layers and Sequence Networks",
-              "id": "PT-60"
+              "id": "PT-60",
+              "file": "content/pytorch/060 - PT-60 - Recurrent Layers and Sequence Networks.html"
             },
             {
               "title": "Long Short-Term Memory",
-              "id": "PT-61"
+              "id": "PT-61",
+              "file": "content/pytorch/061 - PT-61 - Long Short-Term Memory.html"
             },
             {
               "title": "Gated Recurrent Units",
-              "id": "PT-62"
+              "id": "PT-62",
+              "file": "content/pytorch/062 - PT-62 - Gated Recurrent Units.html"
             },
             {
               "title": "Attention Layers",
-              "id": "PT-63"
+              "id": "PT-63",
+              "file": "content/pytorch/063 - PT-63 - Attention Layers.html"
             }
           ]
         },
@@ -1597,23 +1660,28 @@
           "topics": [
             {
               "title": "Transformer Encoders",
-              "id": "PT-64"
+              "id": "PT-64",
+              "file": "content/pytorch/064 - PT-64 - Transformer Encoders.html"
             },
             {
               "title": "Transformer Decoders and Sequence Masking",
-              "id": "PT-65"
+              "id": "PT-65",
+              "file": "content/pytorch/065 - PT-65 - Transformer Decoders and Sequence Masking.html"
             },
             {
               "title": "Vision Transformers",
-              "id": "PT-66"
+              "id": "PT-66",
+              "file": "content/pytorch/066 - PT-66 - Vision Transformers.html"
             },
             {
               "title": "Teacher Forcing and Next-Token Training",
-              "id": "PT-67"
+              "id": "PT-67",
+              "file": "content/pytorch/067 - PT-67 - Teacher Forcing and Next-Token Training.html"
             },
             {
               "title": "Sampling, Perplexity and Fine-Tuning",
-              "id": "PT-68"
+              "id": "PT-68",
+              "file": "content/pytorch/068 - PT-68 - Sampling, Perplexity and Fine-Tuning.html"
             }
           ]
         },
@@ -1623,23 +1691,28 @@
           "topics": [
             {
               "title": "Training Metrics and Learning Curves",
-              "id": "PT-69"
+              "id": "PT-69",
+              "file": "content/pytorch/069 - PT-69 - Training Metrics and Learning Curves.html"
             },
             {
               "title": "Regularization and Generalization",
-              "id": "PT-70"
+              "id": "PT-70",
+              "file": "content/pytorch/070 - PT-70 - Regularization and Generalization.html"
             },
             {
               "title": "Training and Evaluation Modes and Validation Loops",
-              "id": "PT-71"
+              "id": "PT-71",
+              "file": "content/pytorch/071 - PT-71 - Training and Evaluation Modes and Validation Loops.html"
             },
             {
               "title": "Test-Set Discipline and Metric Aggregation",
-              "id": "PT-72"
+              "id": "PT-72",
+              "file": "content/pytorch/072 - PT-72 - Test-Set Discipline and Metric Aggregation.html"
             },
             {
               "title": "Calibration and Statistical Uncertainty",
-              "id": "PT-73"
+              "id": "PT-73",
+              "file": "content/pytorch/073 - PT-73 - Calibration and Statistical Uncertainty.html"
             }
           ]
         },
@@ -1649,27 +1722,33 @@
           "topics": [
             {
               "title": "CPU and CUDA Device Management",
-              "id": "PT-74"
+              "id": "PT-74",
+              "file": "content/pytorch/074 - PT-74 - CPU and CUDA Device Management.html"
             },
             {
               "title": "Device Transfers and Synchronization",
-              "id": "PT-75"
+              "id": "PT-75",
+              "file": "content/pytorch/075 - PT-75 - Device Transfers and Synchronization.html"
             },
             {
               "title": "Device Memory Accounting",
-              "id": "PT-76"
+              "id": "PT-76",
+              "file": "content/pytorch/076 - PT-76 - Device Memory Accounting.html"
             },
             {
               "title": "Batch Size and Data Transfer Overlap",
-              "id": "PT-77"
+              "id": "PT-77",
+              "file": "content/pytorch/077 - PT-77 - Batch Size and Data Transfer Overlap.html"
             },
             {
               "title": "Mixed Precision, Gradient Scaling and Numerical Diagnostics",
-              "id": "PT-78"
+              "id": "PT-78",
+              "file": "content/pytorch/078 - PT-78 - Mixed Precision, Gradient Scaling and Numerical Diagnostics.html"
             },
             {
               "title": "Activation Checkpointing, Fragmentation and Sparse Tensors",
-              "id": "PT-79"
+              "id": "PT-79",
+              "file": "content/pytorch/079 - PT-79 - Activation Checkpointing, Fragmentation and Sparse Tensors.html"
             }
           ]
         },
@@ -1679,15 +1758,18 @@
           "topics": [
             {
               "title": "Process Groups, Rank and World Size",
-              "id": "PT-80"
+              "id": "PT-80",
+              "file": "content/pytorch/080 - PT-80 - Process Groups, Rank and World Size.html"
             },
             {
               "title": "Distributed Data Parallel and Gradient Synchronization",
-              "id": "PT-81"
+              "id": "PT-81",
+              "file": "content/pytorch/081 - PT-81 - Distributed Data Parallel and Gradient Synchronization.html"
             },
             {
               "title": "Distributed Sampling and Checkpoint Coordination",
-              "id": "PT-82"
+              "id": "PT-82",
+              "file": "content/pytorch/082 - PT-82 - Distributed Sampling and Checkpoint Coordination.html"
             }
           ]
         },
@@ -1697,23 +1779,28 @@
           "topics": [
             {
               "title": "State-Dictionary Saving and Checkpoint Contents",
-              "id": "PT-83"
+              "id": "PT-83",
+              "file": "content/pytorch/083 - PT-83 - State-Dictionary Saving and Checkpoint Contents.html"
             },
             {
               "title": "Optimizer State and Checkpoint Recovery",
-              "id": "PT-84"
+              "id": "PT-84",
+              "file": "content/pytorch/084 - PT-84 - Optimizer State and Checkpoint Recovery.html"
             },
             {
               "title": "Safe Loading and Version Compatibility",
-              "id": "PT-85"
+              "id": "PT-85",
+              "file": "content/pytorch/085 - PT-85 - Safe Loading and Version Compatibility.html"
             },
             {
               "title": "Random Seeds and Deterministic Algorithms",
-              "id": "PT-86"
+              "id": "PT-86",
+              "file": "content/pytorch/086 - PT-86 - Random Seeds and Deterministic Algorithms.html"
             },
             {
               "title": "Reproducible Environments, Data and Experiment Tracking",
-              "id": "PT-87"
+              "id": "PT-87",
+              "file": "content/pytorch/087 - PT-87 - Reproducible Environments, Data and Experiment Tracking.html"
             }
           ]
         },
@@ -1723,19 +1810,23 @@
           "topics": [
             {
               "title": "Kernel and Memory Profiling",
-              "id": "PT-88"
+              "id": "PT-88",
+              "file": "content/pytorch/088 - PT-88 - Kernel and Memory Profiling.html"
             },
             {
               "title": "torch.compile and Graph Capture",
-              "id": "PT-89"
+              "id": "PT-89",
+              "file": "content/pytorch/089 - PT-89 - torch.compile and Graph Capture.html"
             },
             {
               "title": "Compiler Backends and Dynamic Shapes",
-              "id": "PT-90"
+              "id": "PT-90",
+              "file": "content/pytorch/090 - PT-90 - Compiler Backends and Dynamic Shapes.html"
             },
             {
               "title": "Compilation Overhead and Performance Comparison",
-              "id": "PT-91"
+              "id": "PT-91",
+              "file": "content/pytorch/091 - PT-91 - Compilation Overhead and Performance Comparison.html"
             }
           ]
         },
@@ -1745,27 +1836,33 @@
           "topics": [
             {
               "title": "Model Quantization and Quantization-Aware Training",
-              "id": "PT-92"
+              "id": "PT-92",
+              "file": "content/pytorch/092 - PT-92 - Model Quantization and Quantization-Aware Training.html"
             },
             {
               "title": "Inference Modes, Batched Prediction and Input Validation",
-              "id": "PT-93"
+              "id": "PT-93",
+              "file": "content/pytorch/093 - PT-93 - Inference Modes, Batched Prediction and Input Validation.html"
             },
             {
               "title": "Output Postprocessing and Latency Measurement",
-              "id": "PT-94"
+              "id": "PT-94",
+              "file": "content/pytorch/094 - PT-94 - Output Postprocessing and Latency Measurement.html"
             },
             {
               "title": "TorchScript and Legacy Model Migration",
-              "id": "PT-95"
+              "id": "PT-95",
+              "file": "content/pytorch/095 - PT-95 - TorchScript and Legacy Model Migration.html"
             },
             {
               "title": "torch.export and Dynamic Shape Constraints",
-              "id": "PT-96"
+              "id": "PT-96",
+              "file": "content/pytorch/096 - PT-96 - torch.export and Dynamic Shape Constraints.html"
             },
             {
               "title": "ONNX Export, Operator Support and Validation",
-              "id": "PT-97"
+              "id": "PT-97",
+              "file": "content/pytorch/097 - PT-97 - ONNX Export, Operator Support and Validation.html"
             }
           ]
         },
@@ -1775,15 +1872,18 @@
           "topics": [
             {
               "title": "Operator Registration and Dispatch",
-              "id": "PT-98"
+              "id": "PT-98",
+              "file": "content/pytorch/098 - PT-98 - Operator Registration and Dispatch.html"
             },
             {
               "title": "C++ and CUDA Extensions",
-              "id": "PT-99"
+              "id": "PT-99",
+              "file": "content/pytorch/099 - PT-99 - C++ and CUDA Extensions.html"
             },
             {
               "title": "Custom Operator Autograd and Testing",
-              "id": "PT-100"
+              "id": "PT-100",
+              "file": "content/pytorch/100 - PT-100 - Custom Operator Autograd and Testing.html"
             }
           ]
         },
@@ -1793,35 +1893,43 @@
           "topics": [
             {
               "title": "Model Debugging, Gradient Diagnostics and Data Inspection",
-              "id": "PT-101"
+              "id": "PT-101",
+              "file": "content/pytorch/101 - PT-101 - Model Debugging, Gradient Diagnostics and Data Inspection.html"
             },
             {
               "title": "PyTorch Project Structure, Dependencies and Continuous Integration",
-              "id": "PT-102"
+              "id": "PT-102",
+              "file": "content/pytorch/102 - PT-102 - PyTorch Project Structure, Dependencies and Continuous Integration.html"
             },
             {
               "title": "Model Artifacts and Structured Logging",
-              "id": "PT-103"
+              "id": "PT-103",
+              "file": "content/pytorch/103 - PT-103 - Model Artifacts and Structured Logging.html"
             },
             {
               "title": "Serving Queues, Batching, Warmup and Resource Limits",
-              "id": "PT-104"
+              "id": "PT-104",
+              "file": "content/pytorch/104 - PT-104 - Serving Queues, Batching, Warmup and Resource Limits.html"
             },
             {
               "title": "Health Checks and Rollback Strategies",
-              "id": "PT-105"
+              "id": "PT-105",
+              "file": "content/pytorch/105 - PT-105 - Health Checks and Rollback Strategies.html"
             },
             {
               "title": "Latency and Throughput Monitoring",
-              "id": "PT-106"
+              "id": "PT-106",
+              "file": "content/pytorch/106 - PT-106 - Latency and Throughput Monitoring.html"
             },
             {
               "title": "Error Rates and Input Drift",
-              "id": "PT-107"
+              "id": "PT-107",
+              "file": "content/pytorch/107 - PT-107 - Error Rates and Input Drift.html"
             },
             {
               "title": "Prediction Quality and Model Version Tracking",
-              "id": "PT-108"
+              "id": "PT-108",
+              "file": "content/pytorch/108 - PT-108 - Prediction Quality and Model Version Tracking.html"
             }
           ]
         },
@@ -1831,15 +1939,18 @@
           "topics": [
             {
               "title": "End-to-End Project: Vision Classifier from Data to Deployment",
-              "id": "PT-109"
+              "id": "PT-109",
+              "file": "content/pytorch/109 - PT-109 - End-to-End Project - Vision Classifier from Data to Deployment.html"
             },
             {
               "title": "End-to-End Project: Sequence Model and Transformer Adaptation",
-              "id": "PT-110"
+              "id": "PT-110",
+              "file": "content/pytorch/110 - PT-110 - End-to-End Project - Sequence Model and Transformer Adaptation.html"
             }
           ]
         }
-      ]
+      ],
+      "sourceCommit": "eab9fdfd69b28a85bbfe660e00ac7d49421dd9d0"
     },
     "ai-agents": {
       "source": "AI Completed/Generative and Agentic AI/AI Agents.md",
