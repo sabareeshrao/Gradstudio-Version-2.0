@@ -53,7 +53,7 @@ def inspect(data,topic,subject,section):
     original=text(h)
     actual=norm(SUFFIX.sub("",original))
     expected=norm(topic["title"])
-    if expected not in actual and actual not in expected:
+    if not actual or (expected not in actual and actual not in expected):
         raise ValueError("original title mismatch: "+original)
     labels=[]; review=[]; first=[]
     def scan(n):
@@ -137,12 +137,12 @@ def main():
     paths=[BASE/"published-learning-lessons.json",BASE/"topic-workspace-manifest.json",BASE/"lesson-header-metadata.json"]
     published,topic_manifest,metadata=[json.loads(p.read_text(encoding="utf-8")) for p in paths]
     for slug,sub in manifest["subjects"].items():
-        value={"source":sub["source"],"sections":[{"number":s["number"],"title":s["title"],"topics":[{"id":t["id"],"title":t["title"],"file":t["file"]} for t in s["topics"]]} for s in sub["sections"]]}
+        value={"source":sub["source"],"sourceCommit":manifest["sourceCommit"],"sections":[{"number":s["number"],"title":s["title"],"topics":[{"id":t["id"],"title":t["title"],"file":t["file"]} for t in s["topics"]]} for s in sub["sections"]]}
         published["subjects"][slug]=value;topic_manifest["subjects"][slug]=value
     for t,path,row in verified:
         sub=manifest["subjects"][row["slug"]]
         metadata["byId"][t["id"]]={"id":t["id"],"subject":sub["title"],"title":t["title"],"level":t["level"],"sectionTitle":row["section"],"headerLabels":row["headerLabels"]}
-    for obj in (published,topic_manifest,metadata):obj["sourceCommit"]=manifest["sourceCommit"]
+    # Preserve the old top-level sourceCommit for unrelated legacy raw-file routes.
     old='["linux","ai-engineering","full-stack-development","backend-development","sql","python","java","spring-boot","pytorch"]'
     new=old[:-1]+","+ ",".join(json.dumps(x) for x in manifest["subjects"])+"]"
     edits={}
