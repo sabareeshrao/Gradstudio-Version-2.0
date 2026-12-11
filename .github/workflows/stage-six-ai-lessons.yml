@@ -11,8 +11,6 @@ jobs:
   import:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      HAS_SOURCE_TOKEN: ${{ secrets.SYLLABUS_READ_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,39 +19,21 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install lxml
-      - name: Audit originals already staged
-        run: python scripts/import_six_ai_lessons.py --audit-staged
-      - name: Checkout pinned private syllabus
-        if: env.HAS_SOURCE_TOKEN == 'true'
-        uses: actions/checkout@v4
-        with:
-          repository: sabareeshrao/Gradstudio-Syllabus-Only
-          ref: f2d003b4d28e7fe0788e7a6b02bb64006cc36a01
-          token: ${{ secrets.SYLLABUS_READ_TOKEN }}
-          path: .source-syllabus
-          persist-credentials: false
-      - name: Report missing cross-repository authorization
-        if: env.HAS_SOURCE_TOKEN != 'true'
-        run: |
-          echo "::notice::No SYLLABUS_READ_TOKEN configured. Only staged originals were audited; production unchanged."
-      - name: Copy, audit and integrate all 695 originals
-        if: env.HAS_SOURCE_TOKEN == 'true'
-        run: python scripts/import_six_ai_lessons.py --source .source-syllabus
+      - name: Audit and integrate 120 locally staged Agentic AI originals
+        run: python scripts/import_six_ai_lessons.py --subject agentic-ai --source subjects/learning/playground/site
       - name: Check generated scripts
-        if: env.HAS_SOURCE_TOKEN == 'true'
         run: |
           node --check subjects/learning/playground/site/templates/homepage-coverflow/lesson-header.js
           node --check subjects/learning/playground/site/templates/homepage-coverflow/topic-workspace.js
-      - name: Commit verified source import to staging only
-        if: env.HAS_SOURCE_TOKEN == 'true'
+      - name: Commit verified subject integration to staging
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add subjects/learning/playground/site/content subjects/learning/playground/site/templates/homepage-coverflow subjects/learning/playground/site/subjects
-          git diff --cached --quiet || git commit -m "Stage 695 verified AI lesson originals and audited title-only integration"
+          git add subjects/learning/playground/site/templates/homepage-coverflow subjects/learning/playground/site/subjects
+          git diff --cached --quiet || git commit -m "Integrate 120 hash-verified Agentic AI lessons and audited headers"
           git push origin HEAD:import-six-ai-lessons-20261211
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: six-ai-header-audit
+          name: agentic-ai-header-audit
           path: lesson-header-audit/
