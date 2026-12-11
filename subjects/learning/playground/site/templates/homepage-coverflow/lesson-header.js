@@ -1,7 +1,7 @@
 /* Display-only header normalization. The original learning content remains unchanged. */
 (()=>{
 "use strict";
-const url=new URL("lesson-header-metadata.json?v=4",document.currentScript.src);
+const url=new URL("lesson-header-metadata.json?v=5",document.currentScript.src);
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -29,7 +29,7 @@ function metadataMatcher(record,lesson){
  const compact=s=>norm(s).replace(/\s/g,"");
  const section=norm(lesson.sectionTitle||record.sectionTitle||"");
  const known=new Set((auditedHeaderLabels[record.id]||auditedHeaderLabels[lesson.id]||[]).map(compact));
- const tokens=[record.id,record.subject,record.level,lesson.subject,subjectKey(record.subject),subjectKey(lesson.subject),"beginner","intermediate","advanced","expert","foundational","introductory"].map(compact).filter(Boolean);
+ const tokens=[record.id,record.legacyId,record.subject,record.level,lesson.subject,subjectKey(record.subject),subjectKey(lesson.subject),"beginner","intermediate","advanced","expert","foundational","introductory"].map(compact).filter(Boolean);
  const esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
  const atom=[...new Set(tokens)].sort((a,b)=>b.length-a.length).map(esc).concat(["\\d{1,3}(?:static)?ideacards?"]);
  const pattern=new RegExp("^(?:"+atom.join("|")+")+$","i");

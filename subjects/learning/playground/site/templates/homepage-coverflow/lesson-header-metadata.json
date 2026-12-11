@@ -715,714 +715,6 @@
       "id": "AIE-119",
       "level": "Beginner"
     },
-    "ML-1": {
-      "subject": "Machine Learning",
-      "title": "Machine Learning Engineering and Learning Paradigms",
-      "id": "ML-1",
-      "level": "Beginner"
-    },
-    "ML-31": {
-      "subject": "Machine Learning",
-      "title": "Generalization, Bias-Variance and Dimensionality",
-      "id": "ML-31",
-      "level": "Beginner"
-    },
-    "ML-32": {
-      "subject": "Machine Learning",
-      "title": "Statistical Learning Theory",
-      "id": "ML-32",
-      "level": "Beginner"
-    },
-    "ML-2": {
-      "subject": "Machine Learning",
-      "title": "Linear Algebra and Vector Geometry",
-      "id": "ML-2",
-      "level": "Beginner"
-    },
-    "ML-3": {
-      "subject": "Machine Learning",
-      "title": "Eigenvalues and Singular Value Decomposition",
-      "id": "ML-3",
-      "level": "Beginner"
-    },
-    "ML-4": {
-      "subject": "Machine Learning",
-      "title": "Calculus and Differentiation",
-      "id": "ML-4",
-      "level": "Beginner"
-    },
-    "ML-5": {
-      "subject": "Machine Learning",
-      "title": "Discrete Mathematics and Optimization Foundations",
-      "id": "ML-5",
-      "level": "Beginner"
-    },
-    "ML-6": {
-      "subject": "Machine Learning",
-      "title": "Probability and Bayes' Theorem",
-      "id": "ML-6",
-      "level": "Beginner"
-    },
-    "ML-7": {
-      "subject": "Machine Learning",
-      "title": "Random Variables and Distributions",
-      "id": "ML-7",
-      "level": "Beginner"
-    },
-    "ML-8": {
-      "subject": "Machine Learning",
-      "title": "Descriptive Statistics and Visualization",
-      "id": "ML-8",
-      "level": "Beginner"
-    },
-    "ML-9": {
-      "subject": "Machine Learning",
-      "title": "Sampling and Inferential Statistics",
-      "id": "ML-9",
-      "level": "Beginner"
-    },
-    "ML-10": {
-      "subject": "Machine Learning",
-      "title": "Hypothesis Testing and Statistical Uncertainty",
-      "id": "ML-10",
-      "level": "Beginner"
-    },
-    "ML-11": {
-      "subject": "Machine Learning",
-      "title": "Likelihood and Bayesian Inference",
-      "id": "ML-11",
-      "level": "Beginner"
-    },
-    "ML-12": {
-      "subject": "Machine Learning",
-      "title": "Sampling and Variational Inference",
-      "id": "ML-12",
-      "level": "Beginner"
-    },
-    "ML-13": {
-      "subject": "Machine Learning",
-      "title": "Information Theory and Numerical Stability",
-      "id": "ML-13",
-      "level": "Beginner"
-    },
-    "ML-14": {
-      "subject": "Machine Learning",
-      "title": "Python Programming for ML",
-      "id": "ML-14",
-      "level": "Beginner"
-    },
-    "ML-15": {
-      "subject": "Machine Learning",
-      "title": "Scientific Computing and DataFrames",
-      "id": "ML-15",
-      "level": "Beginner"
-    },
-    "ML-16": {
-      "subject": "Machine Learning",
-      "title": "Visualization and Reproducible Python Workflows",
-      "id": "ML-16",
-      "level": "Beginner"
-    },
-    "ML-17": {
-      "subject": "Machine Learning",
-      "title": "Data Sources, Databases and SQL",
-      "id": "ML-17",
-      "level": "Beginner"
-    },
-    "ML-18": {
-      "subject": "Machine Learning",
-      "title": "Data Formats",
-      "id": "ML-18",
-      "level": "Beginner"
-    },
-    "ML-19": {
-      "subject": "Machine Learning",
-      "title": "Data Cleaning and Missing Values",
-      "id": "ML-19",
-      "level": "Beginner"
-    },
-    "ML-20": {
-      "subject": "Machine Learning",
-      "title": "Exploratory Data Analysis",
-      "id": "ML-20",
-      "level": "Beginner"
-    },
-    "ML-21": {
-      "subject": "Machine Learning",
-      "title": "Data Labeling and Sampling",
-      "id": "ML-21",
-      "level": "Beginner"
-    },
-    "ML-22": {
-      "subject": "Machine Learning",
-      "title": "Feature Engineering and Encoding",
-      "id": "ML-22",
-      "level": "Beginner"
-    },
-    "ML-23": {
-      "subject": "Machine Learning",
-      "title": "Scaling, Feature Selection and Reduction",
-      "id": "ML-23",
-      "level": "Beginner"
-    },
-    "ML-24": {
-      "subject": "Machine Learning",
-      "title": "Data Validation, Versioning and Lineage",
-      "id": "ML-24",
-      "level": "Beginner"
-    },
-    "ML-25": {
-      "subject": "Machine Learning",
-      "title": "Scikit-learn Pipelines",
-      "id": "ML-25",
-      "level": "Beginner"
-    },
-    "ML-26": {
-      "subject": "Machine Learning",
-      "title": "Data Splits and Leakage Prevention",
-      "id": "ML-26",
-      "level": "Beginner"
-    },
-    "ML-27": {
-      "subject": "Machine Learning",
-      "title": "Loss Functions and Empirical Risk",
-      "id": "ML-27",
-      "level": "Beginner"
-    },
-    "ML-28": {
-      "subject": "Machine Learning",
-      "title": "Gradient Descent and Mini-Batch Learning",
-      "id": "ML-28",
-      "level": "Beginner"
-    },
-    "ML-29": {
-      "subject": "Machine Learning",
-      "title": "Second-Order and Coordinate Optimization",
-      "id": "ML-29",
-      "level": "Beginner"
-    },
-    "ML-30": {
-      "subject": "Machine Learning",
-      "title": "Optimizers, Learning Rates and Early Stopping",
-      "id": "ML-30",
-      "level": "Beginner"
-    },
-    "ML-33": {
-      "subject": "Machine Learning",
-      "title": "Regularization",
-      "id": "ML-33",
-      "level": "Beginner"
-    },
-    "ML-36": {
-      "subject": "Machine Learning",
-      "title": "Linear, Weighted and Polynomial Regression",
-      "id": "ML-36",
-      "level": "Beginner"
-    },
-    "ML-37": {
-      "subject": "Machine Learning",
-      "title": "Ridge, Lasso and Elastic Net",
-      "id": "ML-37",
-      "level": "Beginner"
-    },
-    "ML-38": {
-      "subject": "Machine Learning",
-      "title": "Generalized Linear Models and Exponential Families",
-      "id": "ML-38",
-      "level": "Beginner"
-    },
-    "ML-39": {
-      "subject": "Machine Learning",
-      "title": "Bayesian Regression and Gaussian Processes",
-      "id": "ML-39",
-      "level": "Beginner"
-    },
-    "ML-40": {
-      "subject": "Machine Learning",
-      "title": "Robust and Quantile Regression",
-      "id": "ML-40",
-      "level": "Beginner"
-    },
-    "ML-35": {
-      "subject": "Machine Learning",
-      "title": "Prediction and Decision Thresholds",
-      "id": "ML-35",
-      "level": "Beginner"
-    },
-    "ML-41": {
-      "subject": "Machine Learning",
-      "title": "Classification and Output Strategies",
-      "id": "ML-41",
-      "level": "Beginner"
-    },
-    "ML-42": {
-      "subject": "Machine Learning",
-      "title": "K-Nearest Neighbors (KNN)",
-      "id": "ML-42",
-      "level": "Beginner"
-    },
-    "ML-43": {
-      "subject": "Machine Learning",
-      "title": "Logistic Regression",
-      "id": "ML-43",
-      "level": "Beginner"
-    },
-    "ML-44": {
-      "subject": "Machine Learning",
-      "title": "Naive Bayes and Generative Classification",
-      "id": "ML-44",
-      "level": "Beginner"
-    },
-    "ML-45": {
-      "subject": "Machine Learning",
-      "title": "Linear and Quadratic Discriminant Analysis",
-      "id": "ML-45",
-      "level": "Beginner"
-    },
-    "ML-46": {
-      "subject": "Machine Learning",
-      "title": "Support Vector Machines and Kernel Regression",
-      "id": "ML-46",
-      "level": "Beginner"
-    },
-    "ML-50": {
-      "subject": "Machine Learning",
-      "title": "Imbalanced Classification",
-      "id": "ML-50",
-      "level": "Beginner"
-    },
-    "ML-51": {
-      "subject": "Machine Learning",
-      "title": "Probability Calibration",
-      "id": "ML-51",
-      "level": "Beginner"
-    },
-    "ML-47": {
-      "subject": "Machine Learning",
-      "title": "Decision Trees",
-      "id": "ML-47",
-      "level": "Beginner"
-    },
-    "ML-48": {
-      "subject": "Machine Learning",
-      "title": "Random Forests and Ensembles",
-      "id": "ML-48",
-      "level": "Beginner"
-    },
-    "ML-49": {
-      "subject": "Machine Learning",
-      "title": "Boosting and Tree Libraries",
-      "id": "ML-49",
-      "level": "Beginner"
-    },
-    "ML-52": {
-      "subject": "Machine Learning",
-      "title": "Clustering and K-Means",
-      "id": "ML-52",
-      "level": "Beginner"
-    },
-    "ML-53": {
-      "subject": "Machine Learning",
-      "title": "Soft and Hierarchical Clustering",
-      "id": "ML-53",
-      "level": "Beginner"
-    },
-    "ML-54": {
-      "subject": "Machine Learning",
-      "title": "Gaussian Mixtures and EM",
-      "id": "ML-54",
-      "level": "Beginner"
-    },
-    "ML-55": {
-      "subject": "Machine Learning",
-      "title": "Density Clustering and Cluster Evaluation",
-      "id": "ML-55",
-      "level": "Beginner"
-    },
-    "ML-56": {
-      "subject": "Machine Learning",
-      "title": "Kernel Density Estimation",
-      "id": "ML-56",
-      "level": "Beginner"
-    },
-    "ML-60": {
-      "subject": "Machine Learning",
-      "title": "Anomalies and Association Rules",
-      "id": "ML-60",
-      "level": "Beginner"
-    },
-    "ML-57": {
-      "subject": "Machine Learning",
-      "title": "Principal Component Analysis (PCA)",
-      "id": "ML-57",
-      "level": "Beginner"
-    },
-    "ML-58": {
-      "subject": "Machine Learning",
-      "title": "Factorization and Nonlinear Projections",
-      "id": "ML-58",
-      "level": "Beginner"
-    },
-    "ML-59": {
-      "subject": "Machine Learning",
-      "title": "Autoencoders for Dimensionality Reduction",
-      "id": "ML-59",
-      "level": "Beginner"
-    },
-    "ML-34": {
-      "subject": "Machine Learning",
-      "title": "Model Selection, Tuning and AutoML",
-      "id": "ML-34",
-      "level": "Beginner"
-    },
-    "ML-61": {
-      "subject": "Machine Learning",
-      "title": "Classification Evaluation",
-      "id": "ML-61",
-      "level": "Beginner"
-    },
-    "ML-62": {
-      "subject": "Machine Learning",
-      "title": "ROC and Precision-Recall Curves",
-      "id": "ML-62",
-      "level": "Beginner"
-    },
-    "ML-63": {
-      "subject": "Machine Learning",
-      "title": "Probabilistic and Regression Metrics",
-      "id": "ML-63",
-      "level": "Beginner"
-    },
-    "ML-64": {
-      "subject": "Machine Learning",
-      "title": "Cross-Validation and Reliable Splits",
-      "id": "ML-64",
-      "level": "Beginner"
-    },
-    "ML-65": {
-      "subject": "Machine Learning",
-      "title": "Learning Curves and Error Analysis",
-      "id": "ML-65",
-      "level": "Beginner"
-    },
-    "ML-66": {
-      "subject": "Machine Learning",
-      "title": "Uncertainty, Distribution Shift and Abstention",
-      "id": "ML-66",
-      "level": "Beginner"
-    },
-    "ML-67": {
-      "subject": "Machine Learning",
-      "title": "Experiment Tracking and Model Registry",
-      "id": "ML-67",
-      "level": "Beginner"
-    },
-    "ML-68": {
-      "subject": "Machine Learning",
-      "title": "Model Comparison and Online Experiments",
-      "id": "ML-68",
-      "level": "Beginner"
-    },
-    "ML-69": {
-      "subject": "Machine Learning",
-      "title": "Neural Networks and Forward Propagation",
-      "id": "ML-69",
-      "level": "Beginner"
-    },
-    "ML-70": {
-      "subject": "Machine Learning",
-      "title": "Backpropagation and Automatic Differentiation",
-      "id": "ML-70",
-      "level": "Beginner"
-    },
-    "ML-71": {
-      "subject": "Machine Learning",
-      "title": "Activations and Neural Losses",
-      "id": "ML-71",
-      "level": "Beginner"
-    },
-    "ML-72": {
-      "subject": "Machine Learning",
-      "title": "Initialization and Gradient Stability",
-      "id": "ML-72",
-      "level": "Beginner"
-    },
-    "ML-73": {
-      "subject": "Machine Learning",
-      "title": "Normalization, Residuals and Dropout",
-      "id": "ML-73",
-      "level": "Beginner"
-    },
-    "ML-74": {
-      "subject": "Machine Learning",
-      "title": "Deep Learning Frameworks",
-      "id": "ML-74",
-      "level": "Beginner"
-    },
-    "ML-75": {
-      "subject": "Machine Learning",
-      "title": "Accelerators and Distributed Training",
-      "id": "ML-75",
-      "level": "Beginner"
-    },
-    "ML-76": {
-      "subject": "Machine Learning",
-      "title": "Transfer, Adaptation and Continual Learning",
-      "id": "ML-76",
-      "level": "Beginner"
-    },
-    "ML-77": {
-      "subject": "Machine Learning",
-      "title": "Convolutional Networks",
-      "id": "ML-77",
-      "level": "Beginner"
-    },
-    "ML-81": {
-      "subject": "Machine Learning",
-      "title": "Recurrent Networks, LSTM and GRU",
-      "id": "ML-81",
-      "level": "Beginner"
-    },
-    "ML-82": {
-      "subject": "Machine Learning",
-      "title": "Attention and Multi-Head Attention",
-      "id": "ML-82",
-      "level": "Beginner"
-    },
-    "ML-83": {
-      "subject": "Machine Learning",
-      "title": "Transformers and Sequence-to-Sequence Models",
-      "id": "ML-83",
-      "level": "Beginner"
-    },
-    "ML-84": {
-      "subject": "Machine Learning",
-      "title": "NLP Features, Tokenization and Embeddings",
-      "id": "ML-84",
-      "level": "Beginner"
-    },
-    "ML-85": {
-      "subject": "Machine Learning",
-      "title": "Sequence Labeling and Probabilistic Models",
-      "id": "ML-85",
-      "level": "Beginner"
-    },
-    "ML-86": {
-      "subject": "Machine Learning",
-      "title": "Language Modeling",
-      "id": "ML-86",
-      "level": "Beginner"
-    },
-    "ML-87": {
-      "subject": "Machine Learning",
-      "title": "Generative Adversarial Networks (GANs)",
-      "id": "ML-87",
-      "level": "Beginner"
-    },
-    "ML-88": {
-      "subject": "Machine Learning",
-      "title": "Variational Autoencoders (VAEs)",
-      "id": "ML-88",
-      "level": "Beginner"
-    },
-    "ML-89": {
-      "subject": "Machine Learning",
-      "title": "Diffusion, Flows and Flow Matching",
-      "id": "ML-89",
-      "level": "Beginner"
-    },
-    "ML-90": {
-      "subject": "Machine Learning",
-      "title": "Generative Model Evaluation",
-      "id": "ML-90",
-      "level": "Beginner"
-    },
-    "ML-91": {
-      "subject": "Machine Learning",
-      "title": "Reinforcement Learning and Decision Processes",
-      "id": "ML-91",
-      "level": "Beginner"
-    },
-    "ML-92": {
-      "subject": "Machine Learning",
-      "title": "Value Functions and Policy Evaluation",
-      "id": "ML-92",
-      "level": "Beginner"
-    },
-    "ML-93": {
-      "subject": "Machine Learning",
-      "title": "Exploration and Multi-Armed Bandits",
-      "id": "ML-93",
-      "level": "Beginner"
-    },
-    "ML-94": {
-      "subject": "Machine Learning",
-      "title": "Temporal-Difference Learning and Deep Q-Networks",
-      "id": "ML-94",
-      "level": "Beginner"
-    },
-    "ML-95": {
-      "subject": "Machine Learning",
-      "title": "Policy Gradients and Actor-Critic",
-      "id": "ML-95",
-      "level": "Beginner"
-    },
-    "ML-96": {
-      "subject": "Machine Learning",
-      "title": "Modern Policy Optimization and Continuous Control",
-      "id": "ML-96",
-      "level": "Beginner"
-    },
-    "ML-97": {
-      "subject": "Machine Learning",
-      "title": "Offline, Model-Based and Imitation Learning",
-      "id": "ML-97",
-      "level": "Beginner"
-    },
-    "ML-104": {
-      "subject": "Machine Learning",
-      "title": "Online and Active Learning",
-      "id": "ML-104",
-      "level": "Beginner"
-    },
-    "ML-78": {
-      "subject": "Machine Learning",
-      "title": "Image and Video Recognition",
-      "id": "ML-78",
-      "level": "Beginner"
-    },
-    "ML-79": {
-      "subject": "Machine Learning",
-      "title": "Object Detection",
-      "id": "ML-79",
-      "level": "Beginner"
-    },
-    "ML-80": {
-      "subject": "Machine Learning",
-      "title": "Image Segmentation and U-Net",
-      "id": "ML-80",
-      "level": "Beginner"
-    },
-    "ML-98": {
-      "subject": "Machine Learning",
-      "title": "Time-Series and State-Space Models",
-      "id": "ML-98",
-      "level": "Beginner"
-    },
-    "ML-99": {
-      "subject": "Machine Learning",
-      "title": "Machine Learning and Probabilistic Forecasting",
-      "id": "ML-99",
-      "level": "Beginner"
-    },
-    "ML-100": {
-      "subject": "Machine Learning",
-      "title": "Recommendation and Ranking",
-      "id": "ML-100",
-      "level": "Beginner"
-    },
-    "ML-101": {
-      "subject": "Machine Learning",
-      "title": "Graph ML and Graph Neural Networks",
-      "id": "ML-101",
-      "level": "Beginner"
-    },
-    "ML-102": {
-      "subject": "Machine Learning",
-      "title": "Survival Analysis and Time-to-Event Prediction",
-      "id": "ML-102",
-      "level": "Beginner"
-    },
-    "ML-103": {
-      "subject": "Machine Learning",
-      "title": "Causal Inference",
-      "id": "ML-103",
-      "level": "Beginner"
-    },
-    "ML-105": {
-      "subject": "Machine Learning",
-      "title": "Audio and Multimodal Learning",
-      "id": "ML-105",
-      "level": "Beginner"
-    },
-    "ML-106": {
-      "subject": "Machine Learning",
-      "title": "Explainability and Feature Attribution",
-      "id": "ML-106",
-      "level": "Beginner"
-    },
-    "ML-107": {
-      "subject": "Machine Learning",
-      "title": "Fairness and Bias",
-      "id": "ML-107",
-      "level": "Beginner"
-    },
-    "ML-108": {
-      "subject": "Machine Learning",
-      "title": "Privacy and Federated Learning",
-      "id": "ML-108",
-      "level": "Beginner"
-    },
-    "ML-109": {
-      "subject": "Machine Learning",
-      "title": "Robustness, Security and Documentation",
-      "id": "ML-109",
-      "level": "Beginner"
-    },
-    "ML-110": {
-      "subject": "Machine Learning",
-      "title": "Production ML Architecture and CI/CD",
-      "id": "ML-110",
-      "level": "Beginner"
-    },
-    "ML-111": {
-      "subject": "Machine Learning",
-      "title": "Model Serving and Inference Optimization",
-      "id": "ML-111",
-      "level": "Beginner"
-    },
-    "ML-112": {
-      "subject": "Machine Learning",
-      "title": "Feature Stores and Training-Serving Skew",
-      "id": "ML-112",
-      "level": "Beginner"
-    },
-    "ML-113": {
-      "subject": "Machine Learning",
-      "title": "Drift and Production Monitoring",
-      "id": "ML-113",
-      "level": "Beginner"
-    },
-    "ML-114": {
-      "subject": "Machine Learning",
-      "title": "Retraining and Safe Releases",
-      "id": "ML-114",
-      "level": "Beginner"
-    },
-    "ML-115": {
-      "subject": "Machine Learning",
-      "title": "Model Compression, Deployment and Reliability",
-      "id": "ML-115",
-      "level": "Beginner"
-    },
-    "ML-116": {
-      "subject": "Machine Learning",
-      "title": "Classical ML Capstone",
-      "id": "ML-116",
-      "level": "Beginner"
-    },
-    "ML-117": {
-      "subject": "Machine Learning",
-      "title": "Deep Learning and Applied ML Capstone",
-      "id": "ML-117",
-      "level": "Beginner"
-    },
-    "ML-118": {
-      "subject": "Machine Learning",
-      "title": "Build and Operate a Production ML Service",
-      "id": "ML-118",
-      "level": "Beginner"
-    },
     "PT-1": {
       "subject": "PyTorch",
       "title": "Python Values and Control Flow",
@@ -11502,6 +10794,950 @@
       "title": "Project: Production-Ready Spring Boot Service and Operational Readiness",
       "id": "SB-105",
       "level": "Beginner"
+    },
+    "ML-1": {
+      "subject": "Machine Learning",
+      "title": "Machine Learning Engineering and Learning Paradigms",
+      "id": "ML-1",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Foundations",
+      "legacyId": "ML-1"
+    },
+    "ML-2": {
+      "subject": "Machine Learning",
+      "title": "Generalization, Bias-Variance and Dimensionality",
+      "id": "ML-2",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Foundations",
+      "legacyId": "ML-31"
+    },
+    "ML-3": {
+      "subject": "Machine Learning",
+      "title": "Statistical Learning Theory",
+      "id": "ML-3",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Foundations",
+      "legacyId": "ML-32"
+    },
+    "ML-4": {
+      "subject": "Machine Learning",
+      "title": "Linear Algebra and Vector Geometry",
+      "id": "ML-4",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-2"
+    },
+    "ML-5": {
+      "subject": "Machine Learning",
+      "title": "Eigenvalues and Singular Value Decomposition",
+      "id": "ML-5",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-3"
+    },
+    "ML-6": {
+      "subject": "Machine Learning",
+      "title": "Calculus and Differentiation",
+      "id": "ML-6",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-4"
+    },
+    "ML-7": {
+      "subject": "Machine Learning",
+      "title": "Discrete Mathematics and Optimization Foundations",
+      "id": "ML-7",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-5"
+    },
+    "ML-8": {
+      "subject": "Machine Learning",
+      "title": "Probability and Bayes' Theorem",
+      "id": "ML-8",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-6"
+    },
+    "ML-9": {
+      "subject": "Machine Learning",
+      "title": "Random Variables and Distributions",
+      "id": "ML-9",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-7"
+    },
+    "ML-10": {
+      "subject": "Machine Learning",
+      "title": "Descriptive Statistics and Visualization",
+      "id": "ML-10",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-8"
+    },
+    "ML-11": {
+      "subject": "Machine Learning",
+      "title": "Sampling and Inferential Statistics",
+      "id": "ML-11",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-9"
+    },
+    "ML-12": {
+      "subject": "Machine Learning",
+      "title": "Hypothesis Testing and Statistical Uncertainty",
+      "id": "ML-12",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-10"
+    },
+    "ML-13": {
+      "subject": "Machine Learning",
+      "title": "Likelihood and Bayesian Inference",
+      "id": "ML-13",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-11"
+    },
+    "ML-14": {
+      "subject": "Machine Learning",
+      "title": "Sampling and Variational Inference",
+      "id": "ML-14",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-12"
+    },
+    "ML-15": {
+      "subject": "Machine Learning",
+      "title": "Information Theory and Numerical Stability",
+      "id": "ML-15",
+      "level": "Beginner",
+      "sectionTitle": "Mathematics for Machine Learning",
+      "legacyId": "ML-13"
+    },
+    "ML-16": {
+      "subject": "Machine Learning",
+      "title": "Python Programming for ML",
+      "id": "ML-16",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-14"
+    },
+    "ML-17": {
+      "subject": "Machine Learning",
+      "title": "Scientific Computing and DataFrames",
+      "id": "ML-17",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-15"
+    },
+    "ML-18": {
+      "subject": "Machine Learning",
+      "title": "Visualization and Reproducible Python Workflows",
+      "id": "ML-18",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-16"
+    },
+    "ML-19": {
+      "subject": "Machine Learning",
+      "title": "Data Sources, Databases and SQL",
+      "id": "ML-19",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-17"
+    },
+    "ML-20": {
+      "subject": "Machine Learning",
+      "title": "Data Formats",
+      "id": "ML-20",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-18"
+    },
+    "ML-21": {
+      "subject": "Machine Learning",
+      "title": "Data Cleaning and Missing Values",
+      "id": "ML-21",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-19"
+    },
+    "ML-22": {
+      "subject": "Machine Learning",
+      "title": "Exploratory Data Analysis",
+      "id": "ML-22",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-20"
+    },
+    "ML-23": {
+      "subject": "Machine Learning",
+      "title": "Data Labeling and Sampling",
+      "id": "ML-23",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-21"
+    },
+    "ML-24": {
+      "subject": "Machine Learning",
+      "title": "Feature Engineering and Encoding",
+      "id": "ML-24",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-22"
+    },
+    "ML-25": {
+      "subject": "Machine Learning",
+      "title": "Scaling, Feature Selection and Reduction",
+      "id": "ML-25",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-23"
+    },
+    "ML-26": {
+      "subject": "Machine Learning",
+      "title": "Data Validation, Versioning and Lineage",
+      "id": "ML-26",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-24"
+    },
+    "ML-27": {
+      "subject": "Machine Learning",
+      "title": "Scikit-learn Pipelines",
+      "id": "ML-27",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-25"
+    },
+    "ML-28": {
+      "subject": "Machine Learning",
+      "title": "Data Splits and Leakage Prevention",
+      "id": "ML-28",
+      "level": "Beginner",
+      "sectionTitle": "Data Understanding and Preparation",
+      "legacyId": "ML-26"
+    },
+    "ML-29": {
+      "subject": "Machine Learning",
+      "title": "Loss Functions and Empirical Risk",
+      "id": "ML-29",
+      "level": "Beginner",
+      "sectionTitle": "Learning and Optimization",
+      "legacyId": "ML-27"
+    },
+    "ML-30": {
+      "subject": "Machine Learning",
+      "title": "Gradient Descent and Mini-Batch Learning",
+      "id": "ML-30",
+      "level": "Beginner",
+      "sectionTitle": "Learning and Optimization",
+      "legacyId": "ML-28"
+    },
+    "ML-31": {
+      "subject": "Machine Learning",
+      "title": "Second-Order and Coordinate Optimization",
+      "id": "ML-31",
+      "level": "Beginner",
+      "sectionTitle": "Learning and Optimization",
+      "legacyId": "ML-29"
+    },
+    "ML-32": {
+      "subject": "Machine Learning",
+      "title": "Optimizers, Learning Rates and Early Stopping",
+      "id": "ML-32",
+      "level": "Beginner",
+      "sectionTitle": "Learning and Optimization",
+      "legacyId": "ML-30"
+    },
+    "ML-33": {
+      "subject": "Machine Learning",
+      "title": "Regularization",
+      "id": "ML-33",
+      "level": "Beginner",
+      "sectionTitle": "Learning and Optimization",
+      "legacyId": "ML-33"
+    },
+    "ML-34": {
+      "subject": "Machine Learning",
+      "title": "Linear, Weighted and Polynomial Regression",
+      "id": "ML-34",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Regression",
+      "legacyId": "ML-36"
+    },
+    "ML-35": {
+      "subject": "Machine Learning",
+      "title": "Ridge, Lasso and Elastic Net",
+      "id": "ML-35",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Regression",
+      "legacyId": "ML-37"
+    },
+    "ML-36": {
+      "subject": "Machine Learning",
+      "title": "Generalized Linear Models and Exponential Families",
+      "id": "ML-36",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Regression",
+      "legacyId": "ML-38"
+    },
+    "ML-37": {
+      "subject": "Machine Learning",
+      "title": "Bayesian Regression and Gaussian Processes",
+      "id": "ML-37",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Regression",
+      "legacyId": "ML-39"
+    },
+    "ML-38": {
+      "subject": "Machine Learning",
+      "title": "Robust and Quantile Regression",
+      "id": "ML-38",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Regression",
+      "legacyId": "ML-40"
+    },
+    "ML-39": {
+      "subject": "Machine Learning",
+      "title": "Prediction and Decision Thresholds",
+      "id": "ML-39",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-35"
+    },
+    "ML-40": {
+      "subject": "Machine Learning",
+      "title": "Classification and Output Strategies",
+      "id": "ML-40",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-41"
+    },
+    "ML-41": {
+      "subject": "Machine Learning",
+      "title": "K-Nearest Neighbors (KNN)",
+      "id": "ML-41",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-42"
+    },
+    "ML-42": {
+      "subject": "Machine Learning",
+      "title": "Logistic Regression",
+      "id": "ML-42",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-43"
+    },
+    "ML-43": {
+      "subject": "Machine Learning",
+      "title": "Naive Bayes and Generative Classification",
+      "id": "ML-43",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-44"
+    },
+    "ML-44": {
+      "subject": "Machine Learning",
+      "title": "Linear and Quadratic Discriminant Analysis",
+      "id": "ML-44",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-45"
+    },
+    "ML-45": {
+      "subject": "Machine Learning",
+      "title": "Support Vector Machines and Kernel Regression",
+      "id": "ML-45",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-46"
+    },
+    "ML-46": {
+      "subject": "Machine Learning",
+      "title": "Imbalanced Classification",
+      "id": "ML-46",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-50"
+    },
+    "ML-47": {
+      "subject": "Machine Learning",
+      "title": "Probability Calibration",
+      "id": "ML-47",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Learning — Classification",
+      "legacyId": "ML-51"
+    },
+    "ML-48": {
+      "subject": "Machine Learning",
+      "title": "Decision Trees",
+      "id": "ML-48",
+      "level": "Beginner",
+      "sectionTitle": "Decision Trees and Ensemble Learning",
+      "legacyId": "ML-47"
+    },
+    "ML-49": {
+      "subject": "Machine Learning",
+      "title": "Random Forests and Ensembles",
+      "id": "ML-49",
+      "level": "Beginner",
+      "sectionTitle": "Decision Trees and Ensemble Learning",
+      "legacyId": "ML-48"
+    },
+    "ML-50": {
+      "subject": "Machine Learning",
+      "title": "Boosting and Tree Libraries",
+      "id": "ML-50",
+      "level": "Beginner",
+      "sectionTitle": "Decision Trees and Ensemble Learning",
+      "legacyId": "ML-49"
+    },
+    "ML-51": {
+      "subject": "Machine Learning",
+      "title": "Clustering and K-Means",
+      "id": "ML-51",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-52"
+    },
+    "ML-52": {
+      "subject": "Machine Learning",
+      "title": "Soft and Hierarchical Clustering",
+      "id": "ML-52",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-53"
+    },
+    "ML-53": {
+      "subject": "Machine Learning",
+      "title": "Gaussian Mixtures and EM",
+      "id": "ML-53",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-54"
+    },
+    "ML-54": {
+      "subject": "Machine Learning",
+      "title": "Density Clustering and Cluster Evaluation",
+      "id": "ML-54",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-55"
+    },
+    "ML-55": {
+      "subject": "Machine Learning",
+      "title": "Kernel Density Estimation",
+      "id": "ML-55",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-56"
+    },
+    "ML-56": {
+      "subject": "Machine Learning",
+      "title": "Anomalies and Association Rules",
+      "id": "ML-56",
+      "level": "Beginner",
+      "sectionTitle": "Unsupervised Learning",
+      "legacyId": "ML-60"
+    },
+    "ML-57": {
+      "subject": "Machine Learning",
+      "title": "Principal Component Analysis (PCA)",
+      "id": "ML-57",
+      "level": "Beginner",
+      "sectionTitle": "Dimensionality Reduction",
+      "legacyId": "ML-57"
+    },
+    "ML-58": {
+      "subject": "Machine Learning",
+      "title": "Factorization and Nonlinear Projections",
+      "id": "ML-58",
+      "level": "Beginner",
+      "sectionTitle": "Dimensionality Reduction",
+      "legacyId": "ML-58"
+    },
+    "ML-59": {
+      "subject": "Machine Learning",
+      "title": "Autoencoders for Dimensionality Reduction",
+      "id": "ML-59",
+      "level": "Beginner",
+      "sectionTitle": "Dimensionality Reduction",
+      "legacyId": "ML-59"
+    },
+    "ML-60": {
+      "subject": "Machine Learning",
+      "title": "Model Selection, Tuning and AutoML",
+      "id": "ML-60",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-34"
+    },
+    "ML-61": {
+      "subject": "Machine Learning",
+      "title": "Classification Evaluation",
+      "id": "ML-61",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-61"
+    },
+    "ML-62": {
+      "subject": "Machine Learning",
+      "title": "ROC and Precision-Recall Curves",
+      "id": "ML-62",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-62"
+    },
+    "ML-63": {
+      "subject": "Machine Learning",
+      "title": "Probabilistic and Regression Metrics",
+      "id": "ML-63",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-63"
+    },
+    "ML-64": {
+      "subject": "Machine Learning",
+      "title": "Cross-Validation and Reliable Splits",
+      "id": "ML-64",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-64"
+    },
+    "ML-65": {
+      "subject": "Machine Learning",
+      "title": "Learning Curves and Error Analysis",
+      "id": "ML-65",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-65"
+    },
+    "ML-66": {
+      "subject": "Machine Learning",
+      "title": "Uncertainty, Distribution Shift and Abstention",
+      "id": "ML-66",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-66"
+    },
+    "ML-67": {
+      "subject": "Machine Learning",
+      "title": "Experiment Tracking and Model Registry",
+      "id": "ML-67",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-67"
+    },
+    "ML-68": {
+      "subject": "Machine Learning",
+      "title": "Model Comparison and Online Experiments",
+      "id": "ML-68",
+      "level": "Beginner",
+      "sectionTitle": "Model Evaluation and Improvement",
+      "legacyId": "ML-68"
+    },
+    "ML-69": {
+      "subject": "Machine Learning",
+      "title": "Neural Networks and Forward Propagation",
+      "id": "ML-69",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-69"
+    },
+    "ML-70": {
+      "subject": "Machine Learning",
+      "title": "Backpropagation and Automatic Differentiation",
+      "id": "ML-70",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-70"
+    },
+    "ML-71": {
+      "subject": "Machine Learning",
+      "title": "Activations and Neural Losses",
+      "id": "ML-71",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-71"
+    },
+    "ML-72": {
+      "subject": "Machine Learning",
+      "title": "Initialization and Gradient Stability",
+      "id": "ML-72",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-72"
+    },
+    "ML-73": {
+      "subject": "Machine Learning",
+      "title": "Normalization, Residuals and Dropout",
+      "id": "ML-73",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-73"
+    },
+    "ML-74": {
+      "subject": "Machine Learning",
+      "title": "Deep Learning Frameworks",
+      "id": "ML-74",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-74"
+    },
+    "ML-75": {
+      "subject": "Machine Learning",
+      "title": "Accelerators and Distributed Training",
+      "id": "ML-75",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-75"
+    },
+    "ML-76": {
+      "subject": "Machine Learning",
+      "title": "Transfer, Adaptation and Continual Learning",
+      "id": "ML-76",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-76"
+    },
+    "ML-77": {
+      "subject": "Machine Learning",
+      "title": "Convolutional Networks",
+      "id": "ML-77",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-77"
+    },
+    "ML-78": {
+      "subject": "Machine Learning",
+      "title": "Recurrent Networks, LSTM and GRU",
+      "id": "ML-78",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-81"
+    },
+    "ML-79": {
+      "subject": "Machine Learning",
+      "title": "Attention and Multi-Head Attention",
+      "id": "ML-79",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-82"
+    },
+    "ML-80": {
+      "subject": "Machine Learning",
+      "title": "Transformers and Sequence-to-Sequence Models",
+      "id": "ML-80",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-83"
+    },
+    "ML-81": {
+      "subject": "Machine Learning",
+      "title": "NLP Features, Tokenization and Embeddings",
+      "id": "ML-81",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-84"
+    },
+    "ML-82": {
+      "subject": "Machine Learning",
+      "title": "Sequence Labeling and Probabilistic Models",
+      "id": "ML-82",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-85"
+    },
+    "ML-83": {
+      "subject": "Machine Learning",
+      "title": "Language Modeling",
+      "id": "ML-83",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-86"
+    },
+    "ML-84": {
+      "subject": "Machine Learning",
+      "title": "Generative Adversarial Networks (GANs)",
+      "id": "ML-84",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-87"
+    },
+    "ML-85": {
+      "subject": "Machine Learning",
+      "title": "Variational Autoencoders (VAEs)",
+      "id": "ML-85",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-88"
+    },
+    "ML-86": {
+      "subject": "Machine Learning",
+      "title": "Diffusion, Flows and Flow Matching",
+      "id": "ML-86",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-89"
+    },
+    "ML-87": {
+      "subject": "Machine Learning",
+      "title": "Generative Model Evaluation",
+      "id": "ML-87",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-90"
+    },
+    "ML-88": {
+      "subject": "Machine Learning",
+      "title": "Reinforcement Learning and Decision Processes",
+      "id": "ML-88",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-91"
+    },
+    "ML-89": {
+      "subject": "Machine Learning",
+      "title": "Value Functions and Policy Evaluation",
+      "id": "ML-89",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-92"
+    },
+    "ML-90": {
+      "subject": "Machine Learning",
+      "title": "Exploration and Multi-Armed Bandits",
+      "id": "ML-90",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-93"
+    },
+    "ML-91": {
+      "subject": "Machine Learning",
+      "title": "Temporal-Difference Learning and Deep Q-Networks",
+      "id": "ML-91",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-94"
+    },
+    "ML-92": {
+      "subject": "Machine Learning",
+      "title": "Policy Gradients and Actor-Critic",
+      "id": "ML-92",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-95"
+    },
+    "ML-93": {
+      "subject": "Machine Learning",
+      "title": "Modern Policy Optimization and Continuous Control",
+      "id": "ML-93",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-96"
+    },
+    "ML-94": {
+      "subject": "Machine Learning",
+      "title": "Offline, Model-Based and Imitation Learning",
+      "id": "ML-94",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-97"
+    },
+    "ML-95": {
+      "subject": "Machine Learning",
+      "title": "Online and Active Learning",
+      "id": "ML-95",
+      "level": "Beginner",
+      "sectionTitle": "Advanced Learning Paradigms",
+      "legacyId": "ML-104"
+    },
+    "ML-96": {
+      "subject": "Machine Learning",
+      "title": "Image and Video Recognition",
+      "id": "ML-96",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-78"
+    },
+    "ML-97": {
+      "subject": "Machine Learning",
+      "title": "Object Detection",
+      "id": "ML-97",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-79"
+    },
+    "ML-98": {
+      "subject": "Machine Learning",
+      "title": "Image Segmentation and U-Net",
+      "id": "ML-98",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-80"
+    },
+    "ML-99": {
+      "subject": "Machine Learning",
+      "title": "Time-Series and State-Space Models",
+      "id": "ML-99",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-98"
+    },
+    "ML-100": {
+      "subject": "Machine Learning",
+      "title": "Machine Learning and Probabilistic Forecasting",
+      "id": "ML-100",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-99"
+    },
+    "ML-101": {
+      "subject": "Machine Learning",
+      "title": "Recommendation and Ranking",
+      "id": "ML-101",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-100"
+    },
+    "ML-102": {
+      "subject": "Machine Learning",
+      "title": "Graph ML and Graph Neural Networks",
+      "id": "ML-102",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-101"
+    },
+    "ML-103": {
+      "subject": "Machine Learning",
+      "title": "Survival Analysis and Time-to-Event Prediction",
+      "id": "ML-103",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-102"
+    },
+    "ML-104": {
+      "subject": "Machine Learning",
+      "title": "Causal Inference",
+      "id": "ML-104",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-103"
+    },
+    "ML-105": {
+      "subject": "Machine Learning",
+      "title": "Audio and Multimodal Learning",
+      "id": "ML-105",
+      "level": "Beginner",
+      "sectionTitle": "Applied Machine Learning",
+      "legacyId": "ML-105"
+    },
+    "ML-106": {
+      "subject": "Machine Learning",
+      "title": "Explainability and Feature Attribution",
+      "id": "ML-106",
+      "level": "Beginner",
+      "sectionTitle": "Explainable and Responsible ML",
+      "legacyId": "ML-106"
+    },
+    "ML-107": {
+      "subject": "Machine Learning",
+      "title": "Fairness and Bias",
+      "id": "ML-107",
+      "level": "Beginner",
+      "sectionTitle": "Explainable and Responsible ML",
+      "legacyId": "ML-107"
+    },
+    "ML-108": {
+      "subject": "Machine Learning",
+      "title": "Privacy and Federated Learning",
+      "id": "ML-108",
+      "level": "Beginner",
+      "sectionTitle": "Explainable and Responsible ML",
+      "legacyId": "ML-108"
+    },
+    "ML-109": {
+      "subject": "Machine Learning",
+      "title": "Robustness, Security and Documentation",
+      "id": "ML-109",
+      "level": "Beginner",
+      "sectionTitle": "Explainable and Responsible ML",
+      "legacyId": "ML-109"
+    },
+    "ML-110": {
+      "subject": "Machine Learning",
+      "title": "Production ML Architecture and CI/CD",
+      "id": "ML-110",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-110"
+    },
+    "ML-111": {
+      "subject": "Machine Learning",
+      "title": "Model Serving and Inference Optimization",
+      "id": "ML-111",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-111"
+    },
+    "ML-112": {
+      "subject": "Machine Learning",
+      "title": "Feature Stores and Training-Serving Skew",
+      "id": "ML-112",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-112"
+    },
+    "ML-113": {
+      "subject": "Machine Learning",
+      "title": "Drift and Production Monitoring",
+      "id": "ML-113",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-113"
+    },
+    "ML-114": {
+      "subject": "Machine Learning",
+      "title": "Retraining and Safe Releases",
+      "id": "ML-114",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-114"
+    },
+    "ML-115": {
+      "subject": "Machine Learning",
+      "title": "Model Compression, Deployment and Reliability",
+      "id": "ML-115",
+      "level": "Beginner",
+      "sectionTitle": "Machine Learning Engineering",
+      "legacyId": "ML-115"
+    },
+    "ML-116": {
+      "subject": "Machine Learning",
+      "title": "Classical ML Capstone",
+      "id": "ML-116",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Machine Learning Projects",
+      "legacyId": "ML-116"
+    },
+    "ML-117": {
+      "subject": "Machine Learning",
+      "title": "Deep Learning and Applied ML Capstone",
+      "id": "ML-117",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Machine Learning Projects",
+      "legacyId": "ML-117"
+    },
+    "ML-118": {
+      "subject": "Machine Learning",
+      "title": "Build and Operate a Production ML Service",
+      "id": "ML-118",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Machine Learning Projects",
+      "legacyId": "ML-118"
     }
   }
 }

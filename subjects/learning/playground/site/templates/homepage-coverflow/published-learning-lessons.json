@@ -6972,6 +6972,692 @@
         }
       ],
       "sourceCommit": "78b72eca4e3513a126d32bf64adea1a17891dde5"
+    },
+    "machine-learning": {
+      "source": "AI Completed/002 - Machine Learning ✅.md",
+      "sourceCommit": "78b72eca4e3513a126d32bf64adea1a17891dde5",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Machine Learning Foundations",
+          "topics": [
+            {
+              "id": "ML-1",
+              "title": "Machine Learning Engineering and Learning Paradigms",
+              "file": "content/machine-learning/ML-1 - Machine Learning Engineering and Learning Paradigms.html"
+            },
+            {
+              "id": "ML-2",
+              "title": "Generalization, Bias-Variance and Dimensionality",
+              "file": "content/machine-learning/ML-2 - Generalization, Bias-Variance and Dimensionality.html"
+            },
+            {
+              "id": "ML-3",
+              "title": "Statistical Learning Theory",
+              "file": "content/machine-learning/ML-3 - Statistical Learning Theory.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Mathematics for Machine Learning",
+          "topics": [
+            {
+              "id": "ML-4",
+              "title": "Linear Algebra and Vector Geometry",
+              "file": "content/machine-learning/ML-4 - Linear Algebra and Vector Geometry.html"
+            },
+            {
+              "id": "ML-5",
+              "title": "Eigenvalues and Singular Value Decomposition",
+              "file": "content/machine-learning/ML-5 - Eigenvalues and Singular Value Decomposition.html"
+            },
+            {
+              "id": "ML-6",
+              "title": "Calculus and Differentiation",
+              "file": "content/machine-learning/ML-6 - Calculus and Differentiation.html"
+            },
+            {
+              "id": "ML-7",
+              "title": "Discrete Mathematics and Optimization Foundations",
+              "file": "content/machine-learning/ML-7 - Discrete Mathematics and Optimization Foundations.html"
+            },
+            {
+              "id": "ML-8",
+              "title": "Probability and Bayes' Theorem",
+              "file": "content/machine-learning/ML-8 - Probability and Bayes' Theorem.html"
+            },
+            {
+              "id": "ML-9",
+              "title": "Random Variables and Distributions",
+              "file": "content/machine-learning/ML-9 - Random Variables and Distributions.html"
+            },
+            {
+              "id": "ML-10",
+              "title": "Descriptive Statistics and Visualization",
+              "file": "content/machine-learning/ML-10 - Descriptive Statistics and Visualization.html"
+            },
+            {
+              "id": "ML-11",
+              "title": "Sampling and Inferential Statistics",
+              "file": "content/machine-learning/ML-11 - Sampling and Inferential Statistics.html"
+            },
+            {
+              "id": "ML-12",
+              "title": "Hypothesis Testing and Statistical Uncertainty",
+              "file": "content/machine-learning/ML-12 - Hypothesis Testing and Statistical Uncertainty.html"
+            },
+            {
+              "id": "ML-13",
+              "title": "Likelihood and Bayesian Inference",
+              "file": "content/machine-learning/ML-13 - Likelihood and Bayesian Inference.html"
+            },
+            {
+              "id": "ML-14",
+              "title": "Sampling and Variational Inference",
+              "file": "content/machine-learning/ML-14 - Sampling and Variational Inference.html"
+            },
+            {
+              "id": "ML-15",
+              "title": "Information Theory and Numerical Stability",
+              "file": "content/machine-learning/ML-15 - Information Theory and Numerical Stability.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Data Understanding and Preparation",
+          "topics": [
+            {
+              "id": "ML-16",
+              "title": "Python Programming for ML",
+              "file": "content/machine-learning/ML-16 - Python Programming for ML.html"
+            },
+            {
+              "id": "ML-17",
+              "title": "Scientific Computing and DataFrames",
+              "file": "content/machine-learning/ML-17 - Scientific Computing and DataFrames.html"
+            },
+            {
+              "id": "ML-18",
+              "title": "Visualization and Reproducible Python Workflows",
+              "file": "content/machine-learning/ML-18 - Visualization and Reproducible Python Workflows.html"
+            },
+            {
+              "id": "ML-19",
+              "title": "Data Sources, Databases and SQL",
+              "file": "content/machine-learning/ML-19 - Data Sources, Databases and SQL.html"
+            },
+            {
+              "id": "ML-20",
+              "title": "Data Formats",
+              "file": "content/machine-learning/ML-20 - Data Formats.html"
+            },
+            {
+              "id": "ML-21",
+              "title": "Data Cleaning and Missing Values",
+              "file": "content/machine-learning/ML-21 - Data Cleaning and Missing Values.html"
+            },
+            {
+              "id": "ML-22",
+              "title": "Exploratory Data Analysis",
+              "file": "content/machine-learning/ML-22 - Exploratory Data Analysis.html"
+            },
+            {
+              "id": "ML-23",
+              "title": "Data Labeling and Sampling",
+              "file": "content/machine-learning/ML-23 - Data Labeling and Sampling.html"
+            },
+            {
+              "id": "ML-24",
+              "title": "Feature Engineering and Encoding",
+              "file": "content/machine-learning/ML-24 - Feature Engineering and Encoding.html"
+            },
+            {
+              "id": "ML-25",
+              "title": "Scaling, Feature Selection and Reduction",
+              "file": "content/machine-learning/ML-25 - Scaling, Feature Selection and Reduction.html"
+            },
+            {
+              "id": "ML-26",
+              "title": "Data Validation, Versioning and Lineage",
+              "file": "content/machine-learning/ML-26 - Data Validation, Versioning and Lineage.html"
+            },
+            {
+              "id": "ML-27",
+              "title": "Scikit-learn Pipelines",
+              "file": "content/machine-learning/ML-27 - Scikit-learn Pipelines.html"
+            },
+            {
+              "id": "ML-28",
+              "title": "Data Splits and Leakage Prevention",
+              "file": "content/machine-learning/ML-28 - Data Splits and Leakage Prevention.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Learning and Optimization",
+          "topics": [
+            {
+              "id": "ML-29",
+              "title": "Loss Functions and Empirical Risk",
+              "file": "content/machine-learning/ML-29 - Loss Functions and Empirical Risk.html"
+            },
+            {
+              "id": "ML-30",
+              "title": "Gradient Descent and Mini-Batch Learning",
+              "file": "content/machine-learning/ML-30 - Gradient Descent and Mini-Batch Learning.html"
+            },
+            {
+              "id": "ML-31",
+              "title": "Second-Order and Coordinate Optimization",
+              "file": "content/machine-learning/ML-31 - Second-Order and Coordinate Optimization.html"
+            },
+            {
+              "id": "ML-32",
+              "title": "Optimizers, Learning Rates and Early Stopping",
+              "file": "content/machine-learning/ML-32 - Optimizers, Learning Rates and Early Stopping.html"
+            },
+            {
+              "id": "ML-33",
+              "title": "Regularization",
+              "file": "content/machine-learning/ML-33 - Regularization.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Supervised Learning — Regression",
+          "topics": [
+            {
+              "id": "ML-34",
+              "title": "Linear, Weighted and Polynomial Regression",
+              "file": "content/machine-learning/ML-34 - Linear, Weighted and Polynomial Regression.html"
+            },
+            {
+              "id": "ML-35",
+              "title": "Ridge, Lasso and Elastic Net",
+              "file": "content/machine-learning/ML-35 - Ridge, Lasso and Elastic Net.html"
+            },
+            {
+              "id": "ML-36",
+              "title": "Generalized Linear Models and Exponential Families",
+              "file": "content/machine-learning/ML-36 - Generalized Linear Models and Exponential Families.html"
+            },
+            {
+              "id": "ML-37",
+              "title": "Bayesian Regression and Gaussian Processes",
+              "file": "content/machine-learning/ML-37 - Bayesian Regression and Gaussian Processes.html"
+            },
+            {
+              "id": "ML-38",
+              "title": "Robust and Quantile Regression",
+              "file": "content/machine-learning/ML-38 - Robust and Quantile Regression.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Supervised Learning — Classification",
+          "topics": [
+            {
+              "id": "ML-39",
+              "title": "Prediction and Decision Thresholds",
+              "file": "content/machine-learning/ML-39 - Prediction and Decision Thresholds.html"
+            },
+            {
+              "id": "ML-40",
+              "title": "Classification and Output Strategies",
+              "file": "content/machine-learning/ML-40 - Classification and Output Strategies.html"
+            },
+            {
+              "id": "ML-41",
+              "title": "K-Nearest Neighbors (KNN)",
+              "file": "content/machine-learning/ML-41 - K-Nearest Neighbors (KNN).html"
+            },
+            {
+              "id": "ML-42",
+              "title": "Logistic Regression",
+              "file": "content/machine-learning/ML-42 - Logistic Regression.html"
+            },
+            {
+              "id": "ML-43",
+              "title": "Naive Bayes and Generative Classification",
+              "file": "content/machine-learning/ML-43 - Naive Bayes and Generative Classification.html"
+            },
+            {
+              "id": "ML-44",
+              "title": "Linear and Quadratic Discriminant Analysis",
+              "file": "content/machine-learning/ML-44 - Linear and Quadratic Discriminant Analysis.html"
+            },
+            {
+              "id": "ML-45",
+              "title": "Support Vector Machines and Kernel Regression",
+              "file": "content/machine-learning/ML-45 - Support Vector Machines and Kernel Regression.html"
+            },
+            {
+              "id": "ML-46",
+              "title": "Imbalanced Classification",
+              "file": "content/machine-learning/ML-46 - Imbalanced Classification.html"
+            },
+            {
+              "id": "ML-47",
+              "title": "Probability Calibration",
+              "file": "content/machine-learning/ML-47 - Probability Calibration.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Decision Trees and Ensemble Learning",
+          "topics": [
+            {
+              "id": "ML-48",
+              "title": "Decision Trees",
+              "file": "content/machine-learning/ML-48 - Decision Trees.html"
+            },
+            {
+              "id": "ML-49",
+              "title": "Random Forests and Ensembles",
+              "file": "content/machine-learning/ML-49 - Random Forests and Ensembles.html"
+            },
+            {
+              "id": "ML-50",
+              "title": "Boosting and Tree Libraries",
+              "file": "content/machine-learning/ML-50 - Boosting and Tree Libraries.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Unsupervised Learning",
+          "topics": [
+            {
+              "id": "ML-51",
+              "title": "Clustering and K-Means",
+              "file": "content/machine-learning/ML-51 - Clustering and K-Means.html"
+            },
+            {
+              "id": "ML-52",
+              "title": "Soft and Hierarchical Clustering",
+              "file": "content/machine-learning/ML-52 - Soft and Hierarchical Clustering.html"
+            },
+            {
+              "id": "ML-53",
+              "title": "Gaussian Mixtures and EM",
+              "file": "content/machine-learning/ML-53 - Gaussian Mixtures and EM.html"
+            },
+            {
+              "id": "ML-54",
+              "title": "Density Clustering and Cluster Evaluation",
+              "file": "content/machine-learning/ML-54 - Density Clustering and Cluster Evaluation.html"
+            },
+            {
+              "id": "ML-55",
+              "title": "Kernel Density Estimation",
+              "file": "content/machine-learning/ML-55 - Kernel Density Estimation.html"
+            },
+            {
+              "id": "ML-56",
+              "title": "Anomalies and Association Rules",
+              "file": "content/machine-learning/ML-56 - Anomalies and Association Rules.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Dimensionality Reduction",
+          "topics": [
+            {
+              "id": "ML-57",
+              "title": "Principal Component Analysis (PCA)",
+              "file": "content/machine-learning/ML-57 - Principal Component Analysis (PCA).html"
+            },
+            {
+              "id": "ML-58",
+              "title": "Factorization and Nonlinear Projections",
+              "file": "content/machine-learning/ML-58 - Factorization and Nonlinear Projections.html"
+            },
+            {
+              "id": "ML-59",
+              "title": "Autoencoders for Dimensionality Reduction",
+              "file": "content/machine-learning/ML-59 - Autoencoders for Dimensionality Reduction.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Model Evaluation and Improvement",
+          "topics": [
+            {
+              "id": "ML-60",
+              "title": "Model Selection, Tuning and AutoML",
+              "file": "content/machine-learning/ML-60 - Model Selection, Tuning and AutoML.html"
+            },
+            {
+              "id": "ML-61",
+              "title": "Classification Evaluation",
+              "file": "content/machine-learning/ML-61 - Classification Evaluation.html"
+            },
+            {
+              "id": "ML-62",
+              "title": "ROC and Precision-Recall Curves",
+              "file": "content/machine-learning/ML-62 - ROC and Precision-Recall Curves.html"
+            },
+            {
+              "id": "ML-63",
+              "title": "Probabilistic and Regression Metrics",
+              "file": "content/machine-learning/ML-63 - Probabilistic and Regression Metrics.html"
+            },
+            {
+              "id": "ML-64",
+              "title": "Cross-Validation and Reliable Splits",
+              "file": "content/machine-learning/ML-64 - Cross-Validation and Reliable Splits.html"
+            },
+            {
+              "id": "ML-65",
+              "title": "Learning Curves and Error Analysis",
+              "file": "content/machine-learning/ML-65 - Learning Curves and Error Analysis.html"
+            },
+            {
+              "id": "ML-66",
+              "title": "Uncertainty, Distribution Shift and Abstention",
+              "file": "content/machine-learning/ML-66 - Uncertainty, Distribution Shift and Abstention.html"
+            },
+            {
+              "id": "ML-67",
+              "title": "Experiment Tracking and Model Registry",
+              "file": "content/machine-learning/ML-67 - Experiment Tracking and Model Registry.html"
+            },
+            {
+              "id": "ML-68",
+              "title": "Model Comparison and Online Experiments",
+              "file": "content/machine-learning/ML-68 - Model Comparison and Online Experiments.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Advanced Learning Paradigms",
+          "topics": [
+            {
+              "id": "ML-69",
+              "title": "Neural Networks and Forward Propagation",
+              "file": "content/machine-learning/ML-69 - Neural Networks and Forward Propagation.html"
+            },
+            {
+              "id": "ML-70",
+              "title": "Backpropagation and Automatic Differentiation",
+              "file": "content/machine-learning/ML-70 - Backpropagation and Automatic Differentiation.html"
+            },
+            {
+              "id": "ML-71",
+              "title": "Activations and Neural Losses",
+              "file": "content/machine-learning/ML-71 - Activations and Neural Losses.html"
+            },
+            {
+              "id": "ML-72",
+              "title": "Initialization and Gradient Stability",
+              "file": "content/machine-learning/ML-72 - Initialization and Gradient Stability.html"
+            },
+            {
+              "id": "ML-73",
+              "title": "Normalization, Residuals and Dropout",
+              "file": "content/machine-learning/ML-73 - Normalization, Residuals and Dropout.html"
+            },
+            {
+              "id": "ML-74",
+              "title": "Deep Learning Frameworks",
+              "file": "content/machine-learning/ML-74 - Deep Learning Frameworks.html"
+            },
+            {
+              "id": "ML-75",
+              "title": "Accelerators and Distributed Training",
+              "file": "content/machine-learning/ML-75 - Accelerators and Distributed Training.html"
+            },
+            {
+              "id": "ML-76",
+              "title": "Transfer, Adaptation and Continual Learning",
+              "file": "content/machine-learning/ML-76 - Transfer, Adaptation and Continual Learning.html"
+            },
+            {
+              "id": "ML-77",
+              "title": "Convolutional Networks",
+              "file": "content/machine-learning/ML-77 - Convolutional Networks.html"
+            },
+            {
+              "id": "ML-78",
+              "title": "Recurrent Networks, LSTM and GRU",
+              "file": "content/machine-learning/ML-78 - Recurrent Networks, LSTM and GRU.html"
+            },
+            {
+              "id": "ML-79",
+              "title": "Attention and Multi-Head Attention",
+              "file": "content/machine-learning/ML-79 - Attention and Multi-Head Attention.html"
+            },
+            {
+              "id": "ML-80",
+              "title": "Transformers and Sequence-to-Sequence Models",
+              "file": "content/machine-learning/ML-80 - Transformers and Sequence-to-Sequence Models.html"
+            },
+            {
+              "id": "ML-81",
+              "title": "NLP Features, Tokenization and Embeddings",
+              "file": "content/machine-learning/ML-81 - NLP Features, Tokenization and Embeddings.html"
+            },
+            {
+              "id": "ML-82",
+              "title": "Sequence Labeling and Probabilistic Models",
+              "file": "content/machine-learning/ML-82 - Sequence Labeling and Probabilistic Models.html"
+            },
+            {
+              "id": "ML-83",
+              "title": "Language Modeling",
+              "file": "content/machine-learning/ML-83 - Language Modeling.html"
+            },
+            {
+              "id": "ML-84",
+              "title": "Generative Adversarial Networks (GANs)",
+              "file": "content/machine-learning/ML-84 - Generative Adversarial Networks (GANs).html"
+            },
+            {
+              "id": "ML-85",
+              "title": "Variational Autoencoders (VAEs)",
+              "file": "content/machine-learning/ML-85 - Variational Autoencoders (VAEs).html"
+            },
+            {
+              "id": "ML-86",
+              "title": "Diffusion, Flows and Flow Matching",
+              "file": "content/machine-learning/ML-86 - Diffusion, Flows and Flow Matching.html"
+            },
+            {
+              "id": "ML-87",
+              "title": "Generative Model Evaluation",
+              "file": "content/machine-learning/ML-87 - Generative Model Evaluation.html"
+            },
+            {
+              "id": "ML-88",
+              "title": "Reinforcement Learning and Decision Processes",
+              "file": "content/machine-learning/ML-88 - Reinforcement Learning and Decision Processes.html"
+            },
+            {
+              "id": "ML-89",
+              "title": "Value Functions and Policy Evaluation",
+              "file": "content/machine-learning/ML-89 - Value Functions and Policy Evaluation.html"
+            },
+            {
+              "id": "ML-90",
+              "title": "Exploration and Multi-Armed Bandits",
+              "file": "content/machine-learning/ML-90 - Exploration and Multi-Armed Bandits.html"
+            },
+            {
+              "id": "ML-91",
+              "title": "Temporal-Difference Learning and Deep Q-Networks",
+              "file": "content/machine-learning/ML-91 - Temporal-Difference Learning and Deep Q-Networks.html"
+            },
+            {
+              "id": "ML-92",
+              "title": "Policy Gradients and Actor-Critic",
+              "file": "content/machine-learning/ML-92 - Policy Gradients and Actor-Critic.html"
+            },
+            {
+              "id": "ML-93",
+              "title": "Modern Policy Optimization and Continuous Control",
+              "file": "content/machine-learning/ML-93 - Modern Policy Optimization and Continuous Control.html"
+            },
+            {
+              "id": "ML-94",
+              "title": "Offline, Model-Based and Imitation Learning",
+              "file": "content/machine-learning/ML-94 - Offline, Model-Based and Imitation Learning.html"
+            },
+            {
+              "id": "ML-95",
+              "title": "Online and Active Learning",
+              "file": "content/machine-learning/ML-95 - Online and Active Learning.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Applied Machine Learning",
+          "topics": [
+            {
+              "id": "ML-96",
+              "title": "Image and Video Recognition",
+              "file": "content/machine-learning/ML-96 - Image and Video Recognition.html"
+            },
+            {
+              "id": "ML-97",
+              "title": "Object Detection",
+              "file": "content/machine-learning/ML-97 - Object Detection.html"
+            },
+            {
+              "id": "ML-98",
+              "title": "Image Segmentation and U-Net",
+              "file": "content/machine-learning/ML-98 - Image Segmentation and U-Net.html"
+            },
+            {
+              "id": "ML-99",
+              "title": "Time-Series and State-Space Models",
+              "file": "content/machine-learning/ML-99 - Time-Series and State-Space Models.html"
+            },
+            {
+              "id": "ML-100",
+              "title": "Machine Learning and Probabilistic Forecasting",
+              "file": "content/machine-learning/ML-100 - Machine Learning and Probabilistic Forecasting.html"
+            },
+            {
+              "id": "ML-101",
+              "title": "Recommendation and Ranking",
+              "file": "content/machine-learning/ML-101 - Recommendation and Ranking.html"
+            },
+            {
+              "id": "ML-102",
+              "title": "Graph ML and Graph Neural Networks",
+              "file": "content/machine-learning/ML-102 - Graph ML and Graph Neural Networks.html"
+            },
+            {
+              "id": "ML-103",
+              "title": "Survival Analysis and Time-to-Event Prediction",
+              "file": "content/machine-learning/ML-103 - Survival Analysis and Time-to-Event Prediction.html"
+            },
+            {
+              "id": "ML-104",
+              "title": "Causal Inference",
+              "file": "content/machine-learning/ML-104 - Causal Inference.html"
+            },
+            {
+              "id": "ML-105",
+              "title": "Audio and Multimodal Learning",
+              "file": "content/machine-learning/ML-105 - Audio and Multimodal Learning.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Explainable and Responsible ML",
+          "topics": [
+            {
+              "id": "ML-106",
+              "title": "Explainability and Feature Attribution",
+              "file": "content/machine-learning/ML-106 - Explainability and Feature Attribution.html"
+            },
+            {
+              "id": "ML-107",
+              "title": "Fairness and Bias",
+              "file": "content/machine-learning/ML-107 - Fairness and Bias.html"
+            },
+            {
+              "id": "ML-108",
+              "title": "Privacy and Federated Learning",
+              "file": "content/machine-learning/ML-108 - Privacy and Federated Learning.html"
+            },
+            {
+              "id": "ML-109",
+              "title": "Robustness, Security and Documentation",
+              "file": "content/machine-learning/ML-109 - Robustness, Security and Documentation.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Machine Learning Engineering",
+          "topics": [
+            {
+              "id": "ML-110",
+              "title": "Production ML Architecture and CI/CD",
+              "file": "content/machine-learning/ML-110 - Production ML Architecture and CI-CD.html"
+            },
+            {
+              "id": "ML-111",
+              "title": "Model Serving and Inference Optimization",
+              "file": "content/machine-learning/ML-111 - Model Serving and Inference Optimization.html"
+            },
+            {
+              "id": "ML-112",
+              "title": "Feature Stores and Training-Serving Skew",
+              "file": "content/machine-learning/ML-112 - Feature Stores and Training-Serving Skew.html"
+            },
+            {
+              "id": "ML-113",
+              "title": "Drift and Production Monitoring",
+              "file": "content/machine-learning/ML-113 - Drift and Production Monitoring.html"
+            },
+            {
+              "id": "ML-114",
+              "title": "Retraining and Safe Releases",
+              "file": "content/machine-learning/ML-114 - Retraining and Safe Releases.html"
+            },
+            {
+              "id": "ML-115",
+              "title": "Model Compression, Deployment and Reliability",
+              "file": "content/machine-learning/ML-115 - Model Compression, Deployment and Reliability.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "End-to-End Machine Learning Projects",
+          "topics": [
+            {
+              "id": "ML-116",
+              "title": "Classical ML Capstone",
+              "file": "content/machine-learning/ML-116 - Classical ML Capstone.html"
+            },
+            {
+              "id": "ML-117",
+              "title": "Deep Learning and Applied ML Capstone",
+              "file": "content/machine-learning/ML-117 - Deep Learning and Applied ML Capstone.html"
+            },
+            {
+              "id": "ML-118",
+              "title": "Build and Operate a Production ML Service",
+              "file": "content/machine-learning/ML-118 - Build and Operate a Production ML Service.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }
