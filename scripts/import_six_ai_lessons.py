@@ -104,9 +104,12 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--source",type=Path,help="local checkout of Gradstudio-Syllabus-Only")
     ap.add_argument("--audit-staged",action="store_true",help="read only existing staged originals; never modify routes")
+    ap.add_argument("--subject",help="process only one verified subject")
     a=ap.parse_args()
     if not a.source and not a.audit_staged:ap.error("--source or --audit-staged is required")
     manifest=json.loads(MANIFEST.read_text(encoding="utf-8"))
+    if a.subject:
+        manifest["subjects"]={a.subject:manifest["subjects"][a.subject]}
     report=[]; verified=[]; errors=[]; reviews=[]
     for slug,sub in manifest["subjects"].items():
         syllabus=json.loads((Path("subjects/artificial-intelligence")/slug/"syllabus.json").read_text(encoding="utf-8"))
