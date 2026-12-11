@@ -2496,39 +2496,47 @@
       ]
     },
     "agentic-ai": {
-      "source": "AI Completed/Generative and Agentic AI/Agentic AI.md",
+      "source": "AI Completed/003 - Agentic AI ✅.md",
+      "sourceCommit": "f2d003b4d28e7fe0788e7a6b02bb64006cc36a01",
       "sections": [
         {
           "number": 1,
           "title": "Agentic AI Foundations and Autonomy",
           "topics": [
             {
+              "id": "AAI-1",
               "title": "AI and Language Model Foundations",
-              "id": "AAI-1"
+              "file": "content/agentic-ai/AAI-1 - AI and Language Model Foundations.html"
             },
             {
+              "id": "AAI-2",
               "title": "Agent Definitions, Goals and Autonomy",
-              "id": "AAI-2"
+              "file": "content/agentic-ai/AAI-2 - Agent Definitions, Goals and Autonomy.html"
             },
             {
+              "id": "AAI-3",
               "title": "Feedback Control and Rational Agents",
-              "id": "AAI-4"
+              "file": "content/agentic-ai/AAI-3 - Feedback Control and Rational Agents.html"
             },
             {
+              "id": "AAI-4",
               "title": "Agents, Workflows and Lifecycle",
-              "id": "AAI-5"
+              "file": "content/agentic-ai/AAI-4 - Agents, Workflows and Lifecycle.html"
             },
             {
+              "id": "AAI-5",
               "title": "Single-Agent vs Multi-Agent Systems",
-              "id": "AAI-7"
+              "file": "content/agentic-ai/AAI-5 - Single-Agent vs Multi-Agent Systems.html"
             },
             {
+              "id": "AAI-6",
               "title": "Model Limitations and Uncertainty",
-              "id": "AAI-12"
+              "file": "content/agentic-ai/AAI-6 - Model Limitations and Uncertainty.html"
             },
             {
+              "id": "AAI-7",
               "title": "Model Selection and Evaluation",
-              "id": "AAI-13"
+              "file": "content/agentic-ai/AAI-7 - Model Selection and Evaluation.html"
             }
           ]
         },
@@ -2537,32 +2545,39 @@
           "title": "Agent Architecture and Agentic Execution Loops",
           "topics": [
             {
+              "id": "AAI-8",
               "title": "Agent Architectures",
-              "id": "AAI-6"
+              "file": "content/agentic-ai/AAI-8 - Agent Architectures.html"
             },
             {
+              "id": "AAI-9",
               "title": "Agent Loops",
-              "id": "AAI-8"
+              "file": "content/agentic-ai/AAI-9 - Agent Loops.html"
             },
             {
+              "id": "AAI-10",
               "title": "Partial Observability and World Models",
-              "id": "AAI-9"
+              "file": "content/agentic-ai/AAI-10 - Partial Observability and World Models.html"
             },
             {
+              "id": "AAI-11",
               "title": "Model API Message and Tool-Call Lifecycle",
-              "id": "AAI-16"
+              "file": "content/agentic-ai/AAI-11 - Model API Message and Tool-Call Lifecycle.html"
             },
             {
+              "id": "AAI-12",
               "title": "ReAct and Execution Strategies",
-              "id": "AAI-49"
+              "file": "content/agentic-ai/AAI-12 - ReAct and Execution Strategies.html"
             },
             {
+              "id": "AAI-13",
               "title": "Agent Runtime Abstractions",
-              "id": "AAI-58"
+              "file": "content/agentic-ai/AAI-13 - Agent Runtime Abstractions.html"
             },
             {
+              "id": "AAI-14",
               "title": "Agent Runtime and Harness Design",
-              "id": "AAI-103"
+              "file": "content/agentic-ai/AAI-14 - Agent Runtime and Harness Design.html"
             }
           ]
         },
@@ -2571,48 +2586,59 @@
           "title": "Goals, Tasks, Context and State Management",
           "topics": [
             {
+              "id": "AAI-15",
               "title": "State, Actions and Environment",
-              "id": "AAI-3"
+              "file": "content/agentic-ai/AAI-15 - State, Actions and Environment.html"
             },
             {
+              "id": "AAI-16",
               "title": "Tokens, Attention and Context Windows",
-              "id": "AAI-10"
+              "file": "content/agentic-ai/AAI-16 - Tokens, Attention and Context Windows.html"
             },
             {
+              "id": "AAI-17",
               "title": "Sampling and Decoding Controls",
-              "id": "AAI-11"
+              "file": "content/agentic-ai/AAI-17 - Sampling and Decoding Controls.html"
             },
             {
+              "id": "AAI-18",
               "title": "Generation Limits and Streaming",
-              "id": "AAI-14"
+              "file": "content/agentic-ai/AAI-18 - Generation Limits and Streaming.html"
             },
             {
+              "id": "AAI-19",
               "title": "Structured Outputs and Constrained Decoding",
-              "id": "AAI-15"
+              "file": "content/agentic-ai/AAI-19 - Structured Outputs and Constrained Decoding.html"
             },
             {
+              "id": "AAI-20",
               "title": "Instruction Design and Authority",
-              "id": "AAI-17"
+              "file": "content/agentic-ai/AAI-20 - Instruction Design and Authority.html"
             },
             {
+              "id": "AAI-21",
               "title": "Prompt Composition and Lifecycle",
-              "id": "AAI-20"
+              "file": "content/agentic-ai/AAI-21 - Prompt Composition and Lifecycle.html"
             },
             {
+              "id": "AAI-22",
               "title": "Context Engineering and Injection Resistance",
-              "id": "AAI-21"
+              "file": "content/agentic-ai/AAI-22 - Context Engineering and Injection Resistance.html"
             },
             {
+              "id": "AAI-23",
               "title": "Context Assembly and Token Budgeting",
-              "id": "AAI-38"
+              "file": "content/agentic-ai/AAI-23 - Context Assembly and Token Budgeting.html"
             },
             {
+              "id": "AAI-24",
               "title": "Context Compaction and Summarization",
-              "id": "AAI-39"
+              "file": "content/agentic-ai/AAI-24 - Context Compaction and Summarization.html"
             },
             {
+              "id": "AAI-25",
               "title": "State Persistence",
-              "id": "AAI-40"
+              "file": "content/agentic-ai/AAI-25 - State Persistence.html"
             }
           ]
         },
@@ -2621,56 +2647,69 @@
           "title": "Tool Calling and External System Integration",
           "topics": [
             {
+              "id": "AAI-26",
               "title": "Tool Design and Capability Contracts",
-              "id": "AAI-22"
+              "file": "content/agentic-ai/AAI-26 - Tool Design and Capability Contracts.html"
             },
             {
+              "id": "AAI-27",
               "title": "Tool Validation and Result Contracts",
-              "id": "AAI-23"
+              "file": "content/agentic-ai/AAI-27 - Tool Validation and Result Contracts.html"
             },
             {
+              "id": "AAI-28",
               "title": "Tool Selection and Calling",
-              "id": "AAI-24"
+              "file": "content/agentic-ai/AAI-28 - Tool Selection and Calling.html"
             },
             {
+              "id": "AAI-29",
               "title": "Call Sequencing and Correlation",
-              "id": "AAI-25"
+              "file": "content/agentic-ai/AAI-29 - Call Sequencing and Correlation.html"
             },
             {
+              "id": "AAI-30",
               "title": "OAuth and Delegated API Access",
-              "id": "AAI-28"
+              "file": "content/agentic-ai/AAI-30 - OAuth and Delegated API Access.html"
             },
             {
+              "id": "AAI-31",
               "title": "REST APIs and Event-Driven Integrations",
-              "id": "AAI-29"
+              "file": "content/agentic-ai/AAI-31 - REST APIs and Event-Driven Integrations.html"
             },
             {
+              "id": "AAI-32",
               "title": "Search, Database and File Tools",
-              "id": "AAI-30"
+              "file": "content/agentic-ai/AAI-32 - Search, Database and File Tools.html"
             },
             {
+              "id": "AAI-33",
               "title": "Messaging and Business Applications",
-              "id": "AAI-31"
+              "file": "content/agentic-ai/AAI-33 - Messaging and Business Applications.html"
             },
             {
+              "id": "AAI-34",
               "title": "Model Context Protocol (MCP)",
-              "id": "AAI-61"
+              "file": "content/agentic-ai/AAI-34 - Model Context Protocol (MCP).html"
             },
             {
+              "id": "AAI-35",
               "title": "MCP Messages, Lifecycle and Transports",
-              "id": "AAI-62"
+              "file": "content/agentic-ai/AAI-35 - MCP Messages, Lifecycle and Transports.html"
             },
             {
+              "id": "AAI-36",
               "title": "MCP Advanced Capabilities",
-              "id": "AAI-63"
+              "file": "content/agentic-ai/AAI-36 - MCP Advanced Capabilities.html"
             },
             {
+              "id": "AAI-37",
               "title": "Build an MCP Server and Client",
-              "id": "AAI-65"
+              "file": "content/agentic-ai/AAI-37 - Build an MCP Server and Client.html"
             },
             {
+              "id": "AAI-38",
               "title": "Agent Skills and Progressive Disclosure",
-              "id": "AAI-70"
+              "file": "content/agentic-ai/AAI-38 - Agent Skills and Progressive Disclosure.html"
             }
           ]
         },
@@ -2679,28 +2718,34 @@
           "title": "Reasoning, Planning and Task Decomposition",
           "topics": [
             {
+              "id": "AAI-39",
               "title": "Prompt-Based Task Decomposition",
-              "id": "AAI-18"
+              "file": "content/agentic-ai/AAI-39 - Prompt-Based Task Decomposition.html"
             },
             {
+              "id": "AAI-40",
               "title": "Task Planning and Dependency Mapping",
-              "id": "AAI-44"
+              "file": "content/agentic-ai/AAI-40 - Task Planning and Dependency Mapping.html"
             },
             {
+              "id": "AAI-41",
               "title": "State-Space Search",
-              "id": "AAI-45"
+              "file": "content/agentic-ai/AAI-41 - State-Space Search.html"
             },
             {
+              "id": "AAI-42",
               "title": "Monte Carlo Tree Search",
-              "id": "AAI-46"
+              "file": "content/agentic-ai/AAI-42 - Monte Carlo Tree Search.html"
             },
             {
+              "id": "AAI-43",
               "title": "Symbolic and Constraint-Based Planning",
-              "id": "AAI-47"
+              "file": "content/agentic-ai/AAI-43 - Symbolic and Constraint-Based Planning.html"
             },
             {
+              "id": "AAI-44",
               "title": "Planning Under Uncertainty and Receding-Horizon Control",
-              "id": "AAI-48"
+              "file": "content/agentic-ai/AAI-44 - Planning Under Uncertainty and Receding-Horizon Control.html"
             }
           ]
         },
@@ -2709,20 +2754,24 @@
           "title": "Working, Episodic and Semantic Memory",
           "topics": [
             {
+              "id": "AAI-45",
               "title": "Agent Memory Types",
-              "id": "AAI-34"
+              "file": "content/agentic-ai/AAI-45 - Agent Memory Types.html"
             },
             {
+              "id": "AAI-46",
               "title": "External Memory and Write Policies",
-              "id": "AAI-35"
+              "file": "content/agentic-ai/AAI-46 - External Memory and Write Policies.html"
             },
             {
+              "id": "AAI-47",
               "title": "Memory Consolidation, Correction and Deletion",
-              "id": "AAI-36"
+              "file": "content/agentic-ai/AAI-47 - Memory Consolidation, Correction and Deletion.html"
             },
             {
+              "id": "AAI-48",
               "title": "Memory Retrieval and Freshness",
-              "id": "AAI-37"
+              "file": "content/agentic-ai/AAI-48 - Memory Retrieval and Freshness.html"
             }
           ]
         },
@@ -2731,16 +2780,19 @@
           "title": "Retrieval and Knowledge-Grounded Agents",
           "topics": [
             {
+              "id": "AAI-49",
               "title": "Agentic RAG and Long Context",
-              "id": "AAI-41"
+              "file": "content/agentic-ai/AAI-49 - Agentic RAG and Long Context.html"
             },
             {
+              "id": "AAI-50",
               "title": "Embeddings and Retrieval Infrastructure",
-              "id": "AAI-42"
+              "file": "content/agentic-ai/AAI-50 - Embeddings and Retrieval Infrastructure.html"
             },
             {
+              "id": "AAI-51",
               "title": "Grounded Retrieval and Evaluation",
-              "id": "AAI-43"
+              "file": "content/agentic-ai/AAI-51 - Grounded Retrieval and Evaluation.html"
             }
           ]
         },
@@ -2749,24 +2801,29 @@
           "title": "Reflection, Verification and Error Recovery",
           "topics": [
             {
+              "id": "AAI-52",
               "title": "Self-Checking and Evaluator-Optimizer",
-              "id": "AAI-19"
+              "file": "content/agentic-ai/AAI-52 - Self-Checking and Evaluator-Optimizer.html"
             },
             {
+              "id": "AAI-53",
               "title": "Retries, Cancellation and Termination",
-              "id": "AAI-26"
+              "file": "content/agentic-ai/AAI-53 - Retries, Cancellation and Termination.html"
             },
             {
+              "id": "AAI-54",
               "title": "Dry Runs and Execution Verification",
-              "id": "AAI-27"
+              "file": "content/agentic-ai/AAI-54 - Dry Runs and Execution Verification.html"
             },
             {
+              "id": "AAI-55",
               "title": "Verification, Reflection and Candidate Search",
-              "id": "AAI-52"
+              "file": "content/agentic-ai/AAI-55 - Verification, Reflection and Candidate Search.html"
             },
             {
+              "id": "AAI-56",
               "title": "Agent Failure Modes and Recovery",
-              "id": "AAI-79"
+              "file": "content/agentic-ai/AAI-56 - Agent Failure Modes and Recovery.html"
             }
           ]
         },
@@ -2775,44 +2832,54 @@
           "title": "Workflow Orchestration and Stateful Execution",
           "topics": [
             {
+              "id": "AAI-57",
               "title": "Workflow Routing and Parallel Execution",
-              "id": "AAI-50"
+              "file": "content/agentic-ai/AAI-57 - Workflow Routing and Parallel Execution.html"
             },
             {
+              "id": "AAI-58",
               "title": "Task State, Checkpointing and Resumption",
-              "id": "AAI-53"
+              "file": "content/agentic-ai/AAI-58 - Task State, Checkpointing and Resumption.html"
             },
             {
+              "id": "AAI-59",
               "title": "Idempotency and Durable Effects",
-              "id": "AAI-54"
+              "file": "content/agentic-ai/AAI-59 - Idempotency and Durable Effects.html"
             },
             {
+              "id": "AAI-60",
               "title": "Event Logs and Event Sourcing",
-              "id": "AAI-55"
+              "file": "content/agentic-ai/AAI-60 - Event Logs and Event Sourcing.html"
             },
             {
+              "id": "AAI-61",
               "title": "Recovery, Compensation and Concurrency",
-              "id": "AAI-56"
+              "file": "content/agentic-ai/AAI-61 - Recovery, Compensation and Concurrency.html"
             },
             {
+              "id": "AAI-62",
               "title": "Workflow Timers, Waiting and External Signals",
-              "id": "AAI-57"
+              "file": "content/agentic-ai/AAI-62 - Workflow Timers, Waiting and External Signals.html"
             },
             {
+              "id": "AAI-63",
               "title": "Manual Agents vs Frameworks",
-              "id": "AAI-59"
+              "file": "content/agentic-ai/AAI-63 - Manual Agents vs Frameworks.html"
             },
             {
+              "id": "AAI-64",
               "title": "Framework Selection and Evaluation",
-              "id": "AAI-60"
+              "file": "content/agentic-ai/AAI-64 - Framework Selection and Evaluation.html"
             },
             {
+              "id": "AAI-65",
               "title": "Durable Agent Service Architecture",
-              "id": "AAI-102"
+              "file": "content/agentic-ai/AAI-65 - Durable Agent Service Architecture.html"
             },
             {
+              "id": "AAI-66",
               "title": "Long-Horizon Agent Harnesses",
-              "id": "AAI-112"
+              "file": "content/agentic-ai/AAI-66 - Long-Horizon Agent Harnesses.html"
             }
           ]
         },
@@ -2821,16 +2888,19 @@
           "title": "Human-in-the-Loop Interaction and Approval",
           "topics": [
             {
+              "id": "AAI-67",
               "title": "Bounded Autonomy and Human Approval",
-              "id": "AAI-51"
+              "file": "content/agentic-ai/AAI-67 - Bounded Autonomy and Human Approval.html"
             },
             {
+              "id": "AAI-68",
               "title": "Human Confirmation and Approval Lifecycle",
-              "id": "AAI-83"
+              "file": "content/agentic-ai/AAI-68 - Human Confirmation and Approval Lifecycle.html"
             },
             {
+              "id": "AAI-69",
               "title": "Human-Agent Interaction and Trust",
-              "id": "AAI-84"
+              "file": "content/agentic-ai/AAI-69 - Human-Agent Interaction and Trust.html"
             }
           ]
         },
@@ -2839,16 +2909,19 @@
           "title": "Computer Use, Browser and Software Agents",
           "topics": [
             {
+              "id": "AAI-70",
               "title": "Browser and Computer-Use Tools",
-              "id": "AAI-32"
+              "file": "content/agentic-ai/AAI-70 - Browser and Computer-Use Tools.html"
             },
             {
+              "id": "AAI-71",
               "title": "Code Execution and Workspaces",
-              "id": "AAI-33"
+              "file": "content/agentic-ai/AAI-71 - Code Execution and Workspaces.html"
             },
             {
+              "id": "AAI-72",
               "title": "Computer-Use, Voice and Embodied Agents",
-              "id": "AAI-111"
+              "file": "content/agentic-ai/AAI-72 - Computer-Use, Voice and Embodied Agents.html"
             }
           ]
         },
@@ -2857,56 +2930,69 @@
           "title": "Multi-Agent Collaboration and Delegation",
           "topics": [
             {
+              "id": "AAI-73",
               "title": "Agent2Agent Protocol and Discovery",
-              "id": "AAI-66"
+              "file": "content/agentic-ai/AAI-73 - Agent2Agent Protocol and Discovery.html"
             },
             {
+              "id": "AAI-74",
               "title": "A2A Tasks, Artifacts and Delivery",
-              "id": "AAI-67"
+              "file": "content/agentic-ai/AAI-74 - A2A Tasks, Artifacts and Delivery.html"
             },
             {
+              "id": "AAI-75",
               "title": "A2A Authorization and Cross-Domain Delegation",
-              "id": "AAI-68"
+              "file": "content/agentic-ai/AAI-75 - A2A Authorization and Cross-Domain Delegation.html"
             },
             {
+              "id": "AAI-76",
               "title": "Build an Interoperable A2A Client and Server",
-              "id": "AAI-69"
+              "file": "content/agentic-ai/AAI-76 - Build an Interoperable A2A Client and Server.html"
             },
             {
+              "id": "AAI-77",
               "title": "Delegation and Specialist Teams",
-              "id": "AAI-71"
+              "file": "content/agentic-ai/AAI-77 - Delegation and Specialist Teams.html"
             },
             {
+              "id": "AAI-78",
               "title": "Handoffs and Termination",
-              "id": "AAI-72"
+              "file": "content/agentic-ai/AAI-78 - Handoffs and Termination.html"
             },
             {
+              "id": "AAI-79",
               "title": "Peer Collaboration and Conflict Resolution",
-              "id": "AAI-73"
+              "file": "content/agentic-ai/AAI-79 - Peer Collaboration and Conflict Resolution.html"
             },
             {
+              "id": "AAI-80",
               "title": "Shared Workspaces and Blackboard Architecture",
-              "id": "AAI-74"
+              "file": "content/agentic-ai/AAI-80 - Shared Workspaces and Blackboard Architecture.html"
             },
             {
+              "id": "AAI-81",
               "title": "Message Protocols and Delegation Trust",
-              "id": "AAI-75"
+              "file": "content/agentic-ai/AAI-81 - Message Protocols and Delegation Trust.html"
             },
             {
+              "id": "AAI-82",
               "title": "Contract-Net and Negotiated Task Allocation",
-              "id": "AAI-76"
+              "file": "content/agentic-ai/AAI-82 - Contract-Net and Negotiated Task Allocation.html"
             },
             {
+              "id": "AAI-83",
               "title": "Distributed Coordination and Scaling",
-              "id": "AAI-77"
+              "file": "content/agentic-ai/AAI-83 - Distributed Coordination and Scaling.html"
             },
             {
+              "id": "AAI-84",
               "title": "Multi-Agent Failure Propagation",
-              "id": "AAI-78"
+              "file": "content/agentic-ai/AAI-84 - Multi-Agent Failure Propagation.html"
             },
             {
+              "id": "AAI-85",
               "title": "Interoperable Agent Ecosystems",
-              "id": "AAI-113"
+              "file": "content/agentic-ai/AAI-85 - Interoperable Agent Ecosystems.html"
             }
           ]
         },
@@ -2915,36 +3001,44 @@
           "title": "Agent Evaluation, Benchmarks and Observability",
           "topics": [
             {
+              "id": "AAI-86",
               "title": "Evaluation Design and Judge Calibration",
-              "id": "AAI-91"
+              "file": "content/agentic-ai/AAI-86 - Evaluation Design and Judge Calibration.html"
             },
             {
+              "id": "AAI-87",
               "title": "Stochastic Evaluation and Pass Rates",
-              "id": "AAI-92"
+              "file": "content/agentic-ai/AAI-87 - Stochastic Evaluation and Pass Rates.html"
             },
             {
+              "id": "AAI-88",
               "title": "Outcome and Safety Metrics",
-              "id": "AAI-93"
+              "file": "content/agentic-ai/AAI-88 - Outcome and Safety Metrics.html"
             },
             {
+              "id": "AAI-89",
               "title": "Trajectory and Human-Agent Evaluation",
-              "id": "AAI-94"
+              "file": "content/agentic-ai/AAI-89 - Trajectory and Human-Agent Evaluation.html"
             },
             {
+              "id": "AAI-90",
               "title": "Agent Testing and Fault Injection",
-              "id": "AAI-95"
+              "file": "content/agentic-ai/AAI-90 - Agent Testing and Fault Injection.html"
             },
             {
+              "id": "AAI-91",
               "title": "Benchmark Harnesses and Release Gates",
-              "id": "AAI-96"
+              "file": "content/agentic-ai/AAI-91 - Benchmark Harnesses and Release Gates.html"
             },
             {
+              "id": "AAI-92",
               "title": "Tracing and Observability",
-              "id": "AAI-97"
+              "file": "content/agentic-ai/AAI-92 - Tracing and Observability.html"
             },
             {
+              "id": "AAI-93",
               "title": "Agent Benchmarks and Proactive Systems",
-              "id": "AAI-114"
+              "file": "content/agentic-ai/AAI-93 - Agent Benchmarks and Proactive Systems.html"
             }
           ]
         },
@@ -2953,52 +3047,64 @@
           "title": "Agent Security, Permissions and Trust Boundaries",
           "topics": [
             {
+              "id": "AAI-94",
               "title": "MCP Authorization and Trust",
-              "id": "AAI-64"
+              "file": "content/agentic-ai/AAI-94 - MCP Authorization and Trust.html"
             },
             {
+              "id": "AAI-95",
               "title": "Goal Integrity and Runtime Containment",
-              "id": "AAI-80"
+              "file": "content/agentic-ai/AAI-95 - Goal Integrity and Runtime Containment.html"
             },
             {
+              "id": "AAI-96",
               "title": "Input, Output and Content Guardrails",
-              "id": "AAI-81"
+              "file": "content/agentic-ai/AAI-96 - Input, Output and Content Guardrails.html"
             },
             {
+              "id": "AAI-97",
               "title": "Policy Engines and Least Privilege",
-              "id": "AAI-82"
+              "file": "content/agentic-ai/AAI-97 - Policy Engines and Least Privilege.html"
             },
             {
+              "id": "AAI-98",
               "title": "Rate Limits and Emergency Stops",
-              "id": "AAI-85"
+              "file": "content/agentic-ai/AAI-98 - Rate Limits and Emergency Stops.html"
             },
             {
+              "id": "AAI-99",
               "title": "Prompt Injection and Memory Poisoning",
-              "id": "AAI-86"
+              "file": "content/agentic-ai/AAI-99 - Prompt Injection and Memory Poisoning.html"
             },
             {
+              "id": "AAI-100",
               "title": "Data Exposure, Secrets and Egress Controls",
-              "id": "AAI-87"
+              "file": "content/agentic-ai/AAI-100 - Data Exposure, Secrets and Egress Controls.html"
             },
             {
+              "id": "AAI-101",
               "title": "Sandboxing and Secure Artifact Handling",
-              "id": "AAI-88"
+              "file": "content/agentic-ai/AAI-101 - Sandboxing and Secure Artifact Handling.html"
             },
             {
+              "id": "AAI-102",
               "title": "Agent Identity and Threat Modeling",
-              "id": "AAI-89"
+              "file": "content/agentic-ai/AAI-102 - Agent Identity and Threat Modeling.html"
             },
             {
+              "id": "AAI-103",
               "title": "Agent Security Evaluation",
-              "id": "AAI-90"
+              "file": "content/agentic-ai/AAI-103 - Agent Security Evaluation.html"
             },
             {
+              "id": "AAI-104",
               "title": "Production Identity and Isolation",
-              "id": "AAI-104"
+              "file": "content/agentic-ai/AAI-104 - Production Identity and Isolation.html"
             },
             {
+              "id": "AAI-105",
               "title": "Data Retention and Governance",
-              "id": "AAI-107"
+              "file": "content/agentic-ai/AAI-105 - Data Retention and Governance.html"
             }
           ]
         },
@@ -3007,24 +3113,29 @@
           "title": "Reliability, Latency and Cost Optimization",
           "topics": [
             {
+              "id": "AAI-106",
               "title": "Model Routing and Fallbacks",
-              "id": "AAI-98"
+              "file": "content/agentic-ai/AAI-106 - Model Routing and Fallbacks.html"
             },
             {
+              "id": "AAI-107",
               "title": "Caching and Context Optimization",
-              "id": "AAI-99"
+              "file": "content/agentic-ai/AAI-107 - Caching and Context Optimization.html"
             },
             {
+              "id": "AAI-108",
               "title": "Execution Performance Tuning",
-              "id": "AAI-100"
+              "file": "content/agentic-ai/AAI-108 - Execution Performance Tuning.html"
             },
             {
+              "id": "AAI-109",
               "title": "Cost Management and Adaptive Budgets",
-              "id": "AAI-101"
+              "file": "content/agentic-ai/AAI-109 - Cost Management and Adaptive Budgets.html"
             },
             {
+              "id": "AAI-110",
               "title": "Operational Reliability",
-              "id": "AAI-105"
+              "file": "content/agentic-ai/AAI-110 - Operational Reliability.html"
             }
           ]
         },
@@ -3033,20 +3144,24 @@
           "title": "Production Agent Engineering and Deployment",
           "topics": [
             {
+              "id": "AAI-111",
               "title": "Release and Lifecycle Management",
-              "id": "AAI-106"
+              "file": "content/agentic-ai/AAI-111 - Release and Lifecycle Management.html"
             },
             {
+              "id": "AAI-112",
               "title": "Agent Feedback and Adaptation",
-              "id": "AAI-108"
+              "file": "content/agentic-ai/AAI-112 - Agent Feedback and Adaptation.html"
             },
             {
+              "id": "AAI-113",
               "title": "Agent Training and Reinforcement Learning",
-              "id": "AAI-109"
+              "file": "content/agentic-ai/AAI-113 - Agent Training and Reinforcement Learning.html"
             },
             {
+              "id": "AAI-114",
               "title": "Domain-Specific Agent Applications",
-              "id": "AAI-110"
+              "file": "content/agentic-ai/AAI-114 - Domain-Specific Agent Applications.html"
             }
           ]
         },
@@ -3055,28 +3170,34 @@
           "title": "End-to-End Agentic AI Projects",
           "topics": [
             {
+              "id": "AAI-115",
               "title": "Build a Tool-Calling Agent from Scratch",
-              "id": "AAI-115"
+              "file": "content/agentic-ai/AAI-115 - Build a Tool-Calling Agent from Scratch.html"
             },
             {
+              "id": "AAI-116",
               "title": "Build a Durable Research Agent",
-              "id": "AAI-116"
+              "file": "content/agentic-ai/AAI-116 - Build a Durable Research Agent.html"
             },
             {
+              "id": "AAI-117",
               "title": "Interoperability Capstone",
-              "id": "AAI-117"
+              "file": "content/agentic-ai/AAI-117 - Interoperability Capstone.html"
             },
             {
+              "id": "AAI-118",
               "title": "Build a Multi-Agent Workflow",
-              "id": "AAI-118"
+              "file": "content/agentic-ai/AAI-118 - Build a Multi-Agent Workflow.html"
             },
             {
+              "id": "AAI-119",
               "title": "Build a Secure Business Automation Agent",
-              "id": "AAI-119"
+              "file": "content/agentic-ai/AAI-119 - Build a Secure Business Automation Agent.html"
             },
             {
+              "id": "AAI-120",
               "title": "Production and Long-Horizon Agent Capstone",
-              "id": "AAI-120"
+              "file": "content/agentic-ai/AAI-120 - Production and Long-Horizon Agent Capstone.html"
             }
           ]
         }

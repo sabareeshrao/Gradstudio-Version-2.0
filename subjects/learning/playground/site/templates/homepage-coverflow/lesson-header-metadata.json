@@ -2792,724 +2792,1233 @@
       "level": "Beginner"
     },
     "AAI-1": {
+      "id": "AAI-1",
       "subject": "Agentic AI",
       "title": "AI and Language Model Foundations",
-      "id": "AAI-1",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-1 · Agentic AI · Beginner · 19 static idea cards"
+      ]
     },
     "AAI-2": {
+      "id": "AAI-2",
       "subject": "Agentic AI",
       "title": "Agent Definitions, Goals and Autonomy",
-      "id": "AAI-2",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-2 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
     "AAI-4": {
-      "subject": "Agentic AI",
-      "title": "Feedback Control and Rational Agents",
       "id": "AAI-4",
-      "level": "Beginner"
-    },
-    "AAI-5": {
       "subject": "Agentic AI",
       "title": "Agents, Workflows and Lifecycle",
-      "id": "AAI-5",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-4 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-7": {
+    "AAI-5": {
+      "id": "AAI-5",
       "subject": "Agentic AI",
       "title": "Single-Agent vs Multi-Agent Systems",
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-5 · Agentic AI · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-7": {
       "id": "AAI-7",
-      "level": "Beginner"
-    },
-    "AAI-12": {
-      "subject": "Agentic AI",
-      "title": "Model Limitations and Uncertainty",
-      "id": "AAI-12",
-      "level": "Beginner"
-    },
-    "AAI-13": {
       "subject": "Agentic AI",
       "title": "Model Selection and Evaluation",
-      "id": "AAI-13",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-7 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-6": {
-      "subject": "Agentic AI",
-      "title": "Agent Architectures",
-      "id": "AAI-6",
-      "level": "Beginner"
-    },
-    "AAI-8": {
-      "subject": "Agentic AI",
-      "title": "Agent Loops",
-      "id": "AAI-8",
-      "level": "Beginner"
-    },
-    "AAI-9": {
-      "subject": "Agentic AI",
-      "title": "Partial Observability and World Models",
-      "id": "AAI-9",
-      "level": "Beginner"
-    },
-    "AAI-16": {
-      "subject": "Agentic AI",
-      "title": "Model API Message and Tool-Call Lifecycle",
-      "id": "AAI-16",
-      "level": "Beginner"
-    },
-    "AAI-49": {
+    "AAI-12": {
+      "id": "AAI-12",
       "subject": "Agentic AI",
       "title": "ReAct and Execution Strategies",
-      "id": "AAI-49",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-12 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-58": {
+    "AAI-13": {
+      "id": "AAI-13",
       "subject": "Agentic AI",
       "title": "Agent Runtime Abstractions",
-      "id": "AAI-58",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-13 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-103": {
+    "AAI-6": {
+      "id": "AAI-6",
       "subject": "Agentic AI",
-      "title": "Agent Runtime and Harness Design",
-      "id": "AAI-103",
-      "level": "Beginner"
+      "title": "Model Limitations and Uncertainty",
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-6 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-3": {
+    "AAI-8": {
+      "id": "AAI-8",
       "subject": "Agentic AI",
-      "title": "State, Actions and Environment",
-      "id": "AAI-3",
-      "level": "Beginner"
+      "title": "Agent Architectures",
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-8 · Agentic AI · Beginner · 18 static idea cards",
+        "Module 2 — Agent Architecture and Agentic Execution Loops"
+      ]
     },
-    "AAI-10": {
+    "AAI-9": {
+      "id": "AAI-9",
+      "subject": "Agentic AI",
+      "title": "Agent Loops",
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-9 · Agentic AI · Beginner · 18 static idea cards",
+        "Module 2 — Agent Architecture and Agentic Execution Loops"
+      ]
+    },
+    "AAI-16": {
+      "id": "AAI-16",
       "subject": "Agentic AI",
       "title": "Tokens, Attention and Context Windows",
-      "id": "AAI-10",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-16 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-11": {
-      "subject": "Agentic AI",
-      "title": "Sampling and Decoding Controls",
-      "id": "AAI-11",
-      "level": "Beginner"
-    },
-    "AAI-14": {
-      "subject": "Agentic AI",
-      "title": "Generation Limits and Streaming",
-      "id": "AAI-14",
-      "level": "Beginner"
-    },
-    "AAI-15": {
-      "subject": "Agentic AI",
-      "title": "Structured Outputs and Constrained Decoding",
-      "id": "AAI-15",
-      "level": "Beginner"
-    },
-    "AAI-17": {
-      "subject": "Agentic AI",
-      "title": "Instruction Design and Authority",
-      "id": "AAI-17",
-      "level": "Beginner"
-    },
-    "AAI-20": {
-      "subject": "Agentic AI",
-      "title": "Prompt Composition and Lifecycle",
-      "id": "AAI-20",
-      "level": "Beginner"
-    },
-    "AAI-21": {
-      "subject": "Agentic AI",
-      "title": "Context Engineering and Injection Resistance",
-      "id": "AAI-21",
-      "level": "Beginner"
-    },
-    "AAI-38": {
-      "subject": "Agentic AI",
-      "title": "Context Assembly and Token Budgeting",
-      "id": "AAI-38",
-      "level": "Beginner"
-    },
-    "AAI-39": {
-      "subject": "Agentic AI",
-      "title": "Context Compaction and Summarization",
-      "id": "AAI-39",
-      "level": "Beginner"
-    },
-    "AAI-40": {
-      "subject": "Agentic AI",
-      "title": "State Persistence",
-      "id": "AAI-40",
-      "level": "Beginner"
-    },
-    "AAI-22": {
-      "subject": "Agentic AI",
-      "title": "Tool Design and Capability Contracts",
-      "id": "AAI-22",
-      "level": "Beginner"
-    },
-    "AAI-23": {
-      "subject": "Agentic AI",
-      "title": "Tool Validation and Result Contracts",
-      "id": "AAI-23",
-      "level": "Beginner"
-    },
-    "AAI-24": {
-      "subject": "Agentic AI",
-      "title": "Tool Selection and Calling",
-      "id": "AAI-24",
-      "level": "Beginner"
-    },
-    "AAI-25": {
-      "subject": "Agentic AI",
-      "title": "Call Sequencing and Correlation",
-      "id": "AAI-25",
-      "level": "Beginner"
-    },
-    "AAI-28": {
-      "subject": "Agentic AI",
-      "title": "OAuth and Delegated API Access",
-      "id": "AAI-28",
-      "level": "Beginner"
-    },
-    "AAI-29": {
-      "subject": "Agentic AI",
-      "title": "REST APIs and Event-Driven Integrations",
-      "id": "AAI-29",
-      "level": "Beginner"
-    },
-    "AAI-30": {
-      "subject": "Agentic AI",
-      "title": "Search, Database and File Tools",
-      "id": "AAI-30",
-      "level": "Beginner"
-    },
-    "AAI-31": {
-      "subject": "Agentic AI",
-      "title": "Messaging and Business Applications",
-      "id": "AAI-31",
-      "level": "Beginner"
-    },
-    "AAI-61": {
-      "subject": "Agentic AI",
-      "title": "Model Context Protocol (MCP)",
-      "id": "AAI-61",
-      "level": "Beginner"
-    },
-    "AAI-62": {
-      "subject": "Agentic AI",
-      "title": "MCP Messages, Lifecycle and Transports",
-      "id": "AAI-62",
-      "level": "Beginner"
-    },
-    "AAI-63": {
-      "subject": "Agentic AI",
-      "title": "MCP Advanced Capabilities",
-      "id": "AAI-63",
-      "level": "Beginner"
-    },
-    "AAI-65": {
-      "subject": "Agentic AI",
-      "title": "Build an MCP Server and Client",
-      "id": "AAI-65",
-      "level": "Beginner"
-    },
-    "AAI-70": {
-      "subject": "Agentic AI",
-      "title": "Agent Skills and Progressive Disclosure",
-      "id": "AAI-70",
-      "level": "Beginner"
-    },
-    "AAI-18": {
-      "subject": "Agentic AI",
-      "title": "Prompt-Based Task Decomposition",
-      "id": "AAI-18",
-      "level": "Beginner"
-    },
-    "AAI-44": {
-      "subject": "Agentic AI",
-      "title": "Task Planning and Dependency Mapping",
-      "id": "AAI-44",
-      "level": "Beginner"
-    },
-    "AAI-45": {
-      "subject": "Agentic AI",
-      "title": "State-Space Search",
-      "id": "AAI-45",
-      "level": "Beginner"
-    },
-    "AAI-46": {
-      "subject": "Agentic AI",
-      "title": "Monte Carlo Tree Search",
-      "id": "AAI-46",
-      "level": "Beginner"
-    },
-    "AAI-47": {
-      "subject": "Agentic AI",
-      "title": "Symbolic and Constraint-Based Planning",
-      "id": "AAI-47",
-      "level": "Beginner"
-    },
-    "AAI-48": {
-      "subject": "Agentic AI",
-      "title": "Planning Under Uncertainty and Receding-Horizon Control",
-      "id": "AAI-48",
-      "level": "Beginner"
-    },
-    "AAI-34": {
-      "subject": "Agentic AI",
-      "title": "Agent Memory Types",
-      "id": "AAI-34",
-      "level": "Beginner"
-    },
-    "AAI-35": {
-      "subject": "Agentic AI",
-      "title": "External Memory and Write Policies",
-      "id": "AAI-35",
-      "level": "Beginner"
-    },
-    "AAI-36": {
-      "subject": "Agentic AI",
-      "title": "Memory Consolidation, Correction and Deletion",
-      "id": "AAI-36",
-      "level": "Beginner"
-    },
-    "AAI-37": {
-      "subject": "Agentic AI",
-      "title": "Memory Retrieval and Freshness",
-      "id": "AAI-37",
-      "level": "Beginner"
-    },
-    "AAI-41": {
+    "AAI-49": {
+      "id": "AAI-49",
       "subject": "Agentic AI",
       "title": "Agentic RAG and Long Context",
-      "id": "AAI-41",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Retrieval and Knowledge-Grounded Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-49 · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-42": {
-      "subject": "Agentic AI",
-      "title": "Embeddings and Retrieval Infrastructure",
-      "id": "AAI-42",
-      "level": "Beginner"
-    },
-    "AAI-43": {
-      "subject": "Agentic AI",
-      "title": "Grounded Retrieval and Evaluation",
-      "id": "AAI-43",
-      "level": "Beginner"
-    },
-    "AAI-19": {
-      "subject": "Agentic AI",
-      "title": "Self-Checking and Evaluator-Optimizer",
-      "id": "AAI-19",
-      "level": "Beginner"
-    },
-    "AAI-26": {
-      "subject": "Agentic AI",
-      "title": "Retries, Cancellation and Termination",
-      "id": "AAI-26",
-      "level": "Beginner"
-    },
-    "AAI-27": {
-      "subject": "Agentic AI",
-      "title": "Dry Runs and Execution Verification",
-      "id": "AAI-27",
-      "level": "Beginner"
-    },
-    "AAI-52": {
-      "subject": "Agentic AI",
-      "title": "Verification, Reflection and Candidate Search",
-      "id": "AAI-52",
-      "level": "Beginner"
-    },
-    "AAI-79": {
-      "subject": "Agentic AI",
-      "title": "Agent Failure Modes and Recovery",
-      "id": "AAI-79",
-      "level": "Beginner"
-    },
-    "AAI-50": {
-      "subject": "Agentic AI",
-      "title": "Workflow Routing and Parallel Execution",
-      "id": "AAI-50",
-      "level": "Beginner"
-    },
-    "AAI-53": {
+    "AAI-58": {
+      "id": "AAI-58",
       "subject": "Agentic AI",
       "title": "Task State, Checkpointing and Resumption",
-      "id": "AAI-53",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-58 · Beginner · 18 static idea cards",
+        "Module 9 — Workflow Orchestration and Stateful Execution"
+      ]
     },
-    "AAI-54": {
-      "subject": "Agentic AI",
-      "title": "Idempotency and Durable Effects",
-      "id": "AAI-54",
-      "level": "Beginner"
-    },
-    "AAI-55": {
-      "subject": "Agentic AI",
-      "title": "Event Logs and Event Sourcing",
-      "id": "AAI-55",
-      "level": "Beginner"
-    },
-    "AAI-56": {
-      "subject": "Agentic AI",
-      "title": "Recovery, Compensation and Concurrency",
-      "id": "AAI-56",
-      "level": "Beginner"
-    },
-    "AAI-57": {
-      "subject": "Agentic AI",
-      "title": "Workflow Timers, Waiting and External Signals",
-      "id": "AAI-57",
-      "level": "Beginner"
-    },
-    "AAI-59": {
-      "subject": "Agentic AI",
-      "title": "Manual Agents vs Frameworks",
-      "id": "AAI-59",
-      "level": "Beginner"
-    },
-    "AAI-60": {
-      "subject": "Agentic AI",
-      "title": "Framework Selection and Evaluation",
-      "id": "AAI-60",
-      "level": "Beginner"
-    },
-    "AAI-102": {
-      "subject": "Agentic AI",
-      "title": "Durable Agent Service Architecture",
-      "id": "AAI-102",
-      "level": "Beginner"
-    },
-    "AAI-112": {
-      "subject": "Agentic AI",
-      "title": "Long-Horizon Agent Harnesses",
-      "id": "AAI-112",
-      "level": "Beginner"
-    },
-    "AAI-51": {
-      "subject": "Agentic AI",
-      "title": "Bounded Autonomy and Human Approval",
-      "id": "AAI-51",
-      "level": "Beginner"
-    },
-    "AAI-83": {
-      "subject": "Agentic AI",
-      "title": "Human Confirmation and Approval Lifecycle",
-      "id": "AAI-83",
-      "level": "Beginner"
-    },
-    "AAI-84": {
-      "subject": "Agentic AI",
-      "title": "Human-Agent Interaction and Trust",
-      "id": "AAI-84",
-      "level": "Beginner"
-    },
-    "AAI-32": {
-      "subject": "Agentic AI",
-      "title": "Browser and Computer-Use Tools",
-      "id": "AAI-32",
-      "level": "Beginner"
-    },
-    "AAI-33": {
-      "subject": "Agentic AI",
-      "title": "Code Execution and Workspaces",
-      "id": "AAI-33",
-      "level": "Beginner"
-    },
-    "AAI-111": {
-      "subject": "Agentic AI",
-      "title": "Computer-Use, Voice and Embodied Agents",
-      "id": "AAI-111",
-      "level": "Beginner"
-    },
-    "AAI-66": {
-      "subject": "Agentic AI",
-      "title": "Agent2Agent Protocol and Discovery",
-      "id": "AAI-66",
-      "level": "Beginner"
-    },
-    "AAI-67": {
-      "subject": "Agentic AI",
-      "title": "A2A Tasks, Artifacts and Delivery",
-      "id": "AAI-67",
-      "level": "Beginner"
-    },
-    "AAI-68": {
-      "subject": "Agentic AI",
-      "title": "A2A Authorization and Cross-Domain Delegation",
-      "id": "AAI-68",
-      "level": "Beginner"
-    },
-    "AAI-69": {
-      "subject": "Agentic AI",
-      "title": "Build an Interoperable A2A Client and Server",
-      "id": "AAI-69",
-      "level": "Beginner"
-    },
-    "AAI-71": {
-      "subject": "Agentic AI",
-      "title": "Delegation and Specialist Teams",
-      "id": "AAI-71",
-      "level": "Beginner"
-    },
-    "AAI-72": {
-      "subject": "Agentic AI",
-      "title": "Handoffs and Termination",
-      "id": "AAI-72",
-      "level": "Beginner"
-    },
-    "AAI-73": {
-      "subject": "Agentic AI",
-      "title": "Peer Collaboration and Conflict Resolution",
-      "id": "AAI-73",
-      "level": "Beginner"
-    },
-    "AAI-74": {
-      "subject": "Agentic AI",
-      "title": "Shared Workspaces and Blackboard Architecture",
-      "id": "AAI-74",
-      "level": "Beginner"
-    },
-    "AAI-75": {
-      "subject": "Agentic AI",
-      "title": "Message Protocols and Delegation Trust",
-      "id": "AAI-75",
-      "level": "Beginner"
-    },
-    "AAI-76": {
-      "subject": "Agentic AI",
-      "title": "Contract-Net and Negotiated Task Allocation",
-      "id": "AAI-76",
-      "level": "Beginner"
-    },
-    "AAI-77": {
-      "subject": "Agentic AI",
-      "title": "Distributed Coordination and Scaling",
-      "id": "AAI-77",
-      "level": "Beginner"
-    },
-    "AAI-78": {
-      "subject": "Agentic AI",
-      "title": "Multi-Agent Failure Propagation",
-      "id": "AAI-78",
-      "level": "Beginner"
-    },
-    "AAI-113": {
-      "subject": "Agentic AI",
-      "title": "Interoperable Agent Ecosystems",
-      "id": "AAI-113",
-      "level": "Beginner"
-    },
-    "AAI-91": {
-      "subject": "Agentic AI",
-      "title": "Evaluation Design and Judge Calibration",
-      "id": "AAI-91",
-      "level": "Beginner"
-    },
-    "AAI-92": {
-      "subject": "Agentic AI",
-      "title": "Stochastic Evaluation and Pass Rates",
-      "id": "AAI-92",
-      "level": "Beginner"
-    },
-    "AAI-93": {
-      "subject": "Agentic AI",
-      "title": "Outcome and Safety Metrics",
-      "id": "AAI-93",
-      "level": "Beginner"
-    },
-    "AAI-94": {
-      "subject": "Agentic AI",
-      "title": "Trajectory and Human-Agent Evaluation",
-      "id": "AAI-94",
-      "level": "Beginner"
-    },
-    "AAI-95": {
-      "subject": "Agentic AI",
-      "title": "Agent Testing and Fault Injection",
-      "id": "AAI-95",
-      "level": "Beginner"
-    },
-    "AAI-96": {
-      "subject": "Agentic AI",
-      "title": "Benchmark Harnesses and Release Gates",
-      "id": "AAI-96",
-      "level": "Beginner"
-    },
-    "AAI-97": {
-      "subject": "Agentic AI",
-      "title": "Tracing and Observability",
-      "id": "AAI-97",
-      "level": "Beginner"
-    },
-    "AAI-114": {
-      "subject": "Agentic AI",
-      "title": "Agent Benchmarks and Proactive Systems",
-      "id": "AAI-114",
-      "level": "Beginner"
-    },
-    "AAI-64": {
-      "subject": "Agentic AI",
-      "title": "MCP Authorization and Trust",
-      "id": "AAI-64",
-      "level": "Beginner"
-    },
-    "AAI-80": {
-      "subject": "Agentic AI",
-      "title": "Goal Integrity and Runtime Containment",
-      "id": "AAI-80",
-      "level": "Beginner"
-    },
-    "AAI-81": {
-      "subject": "Agentic AI",
-      "title": "Input, Output and Content Guardrails",
-      "id": "AAI-81",
-      "level": "Beginner"
-    },
-    "AAI-82": {
-      "subject": "Agentic AI",
-      "title": "Policy Engines and Least Privilege",
-      "id": "AAI-82",
-      "level": "Beginner"
-    },
-    "AAI-85": {
-      "subject": "Agentic AI",
-      "title": "Rate Limits and Emergency Stops",
-      "id": "AAI-85",
-      "level": "Beginner"
-    },
-    "AAI-86": {
-      "subject": "Agentic AI",
-      "title": "Prompt Injection and Memory Poisoning",
-      "id": "AAI-86",
-      "level": "Beginner"
-    },
-    "AAI-87": {
-      "subject": "Agentic AI",
-      "title": "Data Exposure, Secrets and Egress Controls",
-      "id": "AAI-87",
-      "level": "Beginner"
-    },
-    "AAI-88": {
-      "subject": "Agentic AI",
-      "title": "Sandboxing and Secure Artifact Handling",
-      "id": "AAI-88",
-      "level": "Beginner"
-    },
-    "AAI-89": {
-      "subject": "Agentic AI",
-      "title": "Agent Identity and Threat Modeling",
-      "id": "AAI-89",
-      "level": "Beginner"
-    },
-    "AAI-90": {
+    "AAI-103": {
+      "id": "AAI-103",
       "subject": "Agentic AI",
       "title": "Agent Security Evaluation",
-      "id": "AAI-90",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-103 · Beginner · 20 static idea cards"
+      ]
     },
-    "AAI-104": {
+    "AAI-3": {
+      "id": "AAI-3",
       "subject": "Agentic AI",
-      "title": "Production Identity and Isolation",
-      "id": "AAI-104",
-      "level": "Beginner"
+      "title": "Feedback Control and Rational Agents",
+      "level": "Beginner",
+      "sectionTitle": "Agentic AI Foundations and Autonomy",
+      "headerLabels": [
+        "AAI-3 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-107": {
+    "AAI-10": {
+      "id": "AAI-10",
       "subject": "Agentic AI",
-      "title": "Data Retention and Governance",
-      "id": "AAI-107",
-      "level": "Beginner"
+      "title": "Partial Observability and World Models",
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-10 · Agentic AI · Beginner · 18 static idea cards",
+        "Module 2 — Agent Architecture and Agentic Execution Loops"
+      ]
     },
-    "AAI-98": {
+    "AAI-11": {
+      "id": "AAI-11",
       "subject": "Agentic AI",
-      "title": "Model Routing and Fallbacks",
-      "id": "AAI-98",
-      "level": "Beginner"
+      "title": "Model API Message and Tool-Call Lifecycle",
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-11 · Agentic AI · Beginner · 20 static idea cards"
+      ]
     },
-    "AAI-99": {
+    "AAI-14": {
+      "id": "AAI-14",
       "subject": "Agentic AI",
-      "title": "Caching and Context Optimization",
-      "id": "AAI-99",
-      "level": "Beginner"
+      "title": "Agent Runtime and Harness Design",
+      "level": "Beginner",
+      "sectionTitle": "Agent Architecture and Agentic Execution Loops",
+      "headerLabels": [
+        "AAI-14 · Agentic AI · Beginner · 19 static idea cards"
+      ]
     },
-    "AAI-100": {
+    "AAI-15": {
+      "id": "AAI-15",
       "subject": "Agentic AI",
-      "title": "Execution Performance Tuning",
-      "id": "AAI-100",
-      "level": "Beginner"
+      "title": "State, Actions and Environment",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-15 · Agentic AI · Goals, Tasks, Context and State Management · 18 static idea cards"
+      ]
     },
-    "AAI-101": {
+    "AAI-17": {
+      "id": "AAI-17",
       "subject": "Agentic AI",
-      "title": "Cost Management and Adaptive Budgets",
-      "id": "AAI-101",
-      "level": "Beginner"
+      "title": "Sampling and Decoding Controls",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-17 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-105": {
+    "AAI-20": {
+      "id": "AAI-20",
       "subject": "Agentic AI",
-      "title": "Operational Reliability",
-      "id": "AAI-105",
-      "level": "Beginner"
+      "title": "Instruction Design and Authority",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-20 · Agentic AI · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-106": {
+    "AAI-21": {
+      "id": "AAI-21",
       "subject": "Agentic AI",
-      "title": "Release and Lifecycle Management",
-      "id": "AAI-106",
-      "level": "Beginner"
+      "title": "Prompt Composition and Lifecycle",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "Agentic AI · AAI-21 · Beginner · 18 static idea cards"
+      ]
     },
-    "AAI-108": {
+    "AAI-38": {
+      "id": "AAI-38",
+      "subject": "Agentic AI",
+      "title": "Agent Skills and Progressive Disclosure",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-38 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-39": {
+      "id": "AAI-39",
+      "subject": "Agentic AI",
+      "title": "Prompt-Based Task Decomposition",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-39 · Beginner · 18 static idea cards",
+        "Module 5 — Reasoning, Planning and Task Decomposition"
+      ]
+    },
+    "AAI-40": {
+      "id": "AAI-40",
+      "subject": "Agentic AI",
+      "title": "Task Planning and Dependency Mapping",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-40 · Beginner · 18 static idea cards",
+        "Module 5 — Reasoning, Planning and Task Decomposition"
+      ]
+    },
+    "AAI-22": {
+      "id": "AAI-22",
+      "subject": "Agentic AI",
+      "title": "Context Engineering and Injection Resistance",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "Agentic AI · AAI-22 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-23": {
+      "id": "AAI-23",
+      "subject": "Agentic AI",
+      "title": "Context Assembly and Token Budgeting",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "Agentic AI · AAI-23 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-24": {
+      "id": "AAI-24",
+      "subject": "Agentic AI",
+      "title": "Context Compaction and Summarization",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "Agentic AI · AAI-24 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-25": {
+      "id": "AAI-25",
+      "subject": "Agentic AI",
+      "title": "State Persistence",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "Agentic AI · AAI-25 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-28": {
+      "id": "AAI-28",
+      "subject": "Agentic AI",
+      "title": "Tool Selection and Calling",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-28 · Beginner · 16 static idea cards",
+        "Module 4 — Tool Calling and External System Integration"
+      ]
+    },
+    "AAI-29": {
+      "id": "AAI-29",
+      "subject": "Agentic AI",
+      "title": "Call Sequencing and Correlation",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-29 · Beginner · 18 static idea cards",
+        "Module 4 — Tool Calling and External System Integration"
+      ]
+    },
+    "AAI-30": {
+      "id": "AAI-30",
+      "subject": "Agentic AI",
+      "title": "OAuth and Delegated API Access",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-30 · Beginner · 18 static idea cards",
+        "Module 4 — Tool Calling and External System Integration"
+      ]
+    },
+    "AAI-31": {
+      "id": "AAI-31",
+      "subject": "Agentic AI",
+      "title": "REST APIs and Event-Driven Integrations",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-31 · Beginner · 20 idea cards"
+      ]
+    },
+    "AAI-61": {
+      "id": "AAI-61",
+      "subject": "Agentic AI",
+      "title": "Recovery, Compensation and Concurrency",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-61 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-62": {
+      "id": "AAI-62",
+      "subject": "Agentic AI",
+      "title": "Workflow Timers, Waiting and External Signals",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-62 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-63": {
+      "id": "AAI-63",
+      "subject": "Agentic AI",
+      "title": "Manual Agents vs Frameworks",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-63 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-65": {
+      "id": "AAI-65",
+      "subject": "Agentic AI",
+      "title": "Durable Agent Service Architecture",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-65 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-70": {
+      "id": "AAI-70",
+      "subject": "Agentic AI",
+      "title": "Browser and Computer-Use Tools",
+      "level": "Beginner",
+      "sectionTitle": "Computer Use, Browser and Software Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-70 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-18": {
+      "id": "AAI-18",
+      "subject": "Agentic AI",
+      "title": "Generation Limits and Streaming",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-18 · Agentic AI · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-44": {
+      "id": "AAI-44",
+      "subject": "Agentic AI",
+      "title": "Planning Under Uncertainty and Receding-Horizon Control",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-44 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-45": {
+      "id": "AAI-45",
+      "subject": "Agentic AI",
+      "title": "Agent Memory Types",
+      "level": "Beginner",
+      "sectionTitle": "Working, Episodic and Semantic Memory",
+      "headerLabels": [
+        "Agentic AI · AAI-45 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-46": {
+      "id": "AAI-46",
+      "subject": "Agentic AI",
+      "title": "External Memory and Write Policies",
+      "level": "Beginner",
+      "sectionTitle": "Working, Episodic and Semantic Memory",
+      "headerLabels": [
+        "Agentic AI · AAI-46 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-47": {
+      "id": "AAI-47",
+      "subject": "Agentic AI",
+      "title": "Memory Consolidation, Correction and Deletion",
+      "level": "Beginner",
+      "sectionTitle": "Working, Episodic and Semantic Memory",
+      "headerLabels": [
+        "Agentic AI · AAI-47 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-48": {
+      "id": "AAI-48",
+      "subject": "Agentic AI",
+      "title": "Memory Retrieval and Freshness",
+      "level": "Beginner",
+      "sectionTitle": "Working, Episodic and Semantic Memory",
+      "headerLabels": [
+        "Agentic AI · AAI-48 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-34": {
+      "id": "AAI-34",
+      "subject": "Agentic AI",
+      "title": "Model Context Protocol (MCP)",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-34 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-35": {
+      "id": "AAI-35",
+      "subject": "Agentic AI",
+      "title": "MCP Messages, Lifecycle and Transports",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-35 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-36": {
+      "id": "AAI-36",
+      "subject": "Agentic AI",
+      "title": "MCP Advanced Capabilities",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-36 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-37": {
+      "id": "AAI-37",
+      "subject": "Agentic AI",
+      "title": "Build an MCP Server and Client",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-37 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-41": {
+      "id": "AAI-41",
+      "subject": "Agentic AI",
+      "title": "State-Space Search",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-41 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-42": {
+      "id": "AAI-42",
+      "subject": "Agentic AI",
+      "title": "Monte Carlo Tree Search",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-42 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-43": {
+      "id": "AAI-43",
+      "subject": "Agentic AI",
+      "title": "Symbolic and Constraint-Based Planning",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Planning and Task Decomposition",
+      "headerLabels": [
+        "Agentic AI · AAI-43 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-19": {
+      "id": "AAI-19",
+      "subject": "Agentic AI",
+      "title": "Structured Outputs and Constrained Decoding",
+      "level": "Beginner",
+      "sectionTitle": "Goals, Tasks, Context and State Management",
+      "headerLabels": [
+        "AAI-19 · Agentic AI · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-26": {
+      "id": "AAI-26",
+      "subject": "Agentic AI",
+      "title": "Tool Design and Capability Contracts",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-26 · Beginner · 18 static idea cards",
+        "Module 4 — Tool Calling and External System Integration"
+      ]
+    },
+    "AAI-27": {
+      "id": "AAI-27",
+      "subject": "Agentic AI",
+      "title": "Tool Validation and Result Contracts",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-27 · Beginner · 18 static idea cards",
+        "Module 4 — Tool Calling and External System Integration"
+      ]
+    },
+    "AAI-52": {
+      "id": "AAI-52",
+      "subject": "Agentic AI",
+      "title": "Self-Checking and Evaluator-Optimizer",
+      "level": "Beginner",
+      "sectionTitle": "Reflection, Verification and Error Recovery",
+      "headerLabels": [
+        "Agentic AI · AAI-52 · Beginner · 18 static idea cards",
+        "Module 8 — Reflection, Verification and Error Recovery"
+      ]
+    },
+    "AAI-79": {
+      "id": "AAI-79",
+      "subject": "Agentic AI",
+      "title": "Peer Collaboration and Conflict Resolution",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-79 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-50": {
+      "id": "AAI-50",
+      "subject": "Agentic AI",
+      "title": "Embeddings and Retrieval Infrastructure",
+      "level": "Beginner",
+      "sectionTitle": "Retrieval and Knowledge-Grounded Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-50 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-53": {
+      "id": "AAI-53",
+      "subject": "Agentic AI",
+      "title": "Retries, Cancellation and Termination",
+      "level": "Beginner",
+      "sectionTitle": "Reflection, Verification and Error Recovery",
+      "headerLabels": [
+        "Agentic AI · AAI-53 · Beginner · 18 static idea cards",
+        "Module 8 — Reflection, Verification and Error Recovery"
+      ]
+    },
+    "AAI-54": {
+      "id": "AAI-54",
+      "subject": "Agentic AI",
+      "title": "Dry Runs and Execution Verification",
+      "level": "Beginner",
+      "sectionTitle": "Reflection, Verification and Error Recovery",
+      "headerLabels": [
+        "Agentic AI · AAI-54 · Beginner · 18 static idea cards",
+        "Module 8 — Reflection, Verification and Error Recovery"
+      ]
+    },
+    "AAI-55": {
+      "id": "AAI-55",
+      "subject": "Agentic AI",
+      "title": "Verification, Reflection and Candidate Search",
+      "level": "Beginner",
+      "sectionTitle": "Reflection, Verification and Error Recovery",
+      "headerLabels": [
+        "Agentic AI · AAI-55 · Beginner · 18 static idea cards",
+        "Module 8 — Reflection, Verification and Error Recovery"
+      ]
+    },
+    "AAI-56": {
+      "id": "AAI-56",
+      "subject": "Agentic AI",
+      "title": "Agent Failure Modes and Recovery",
+      "level": "Beginner",
+      "sectionTitle": "Reflection, Verification and Error Recovery",
+      "headerLabels": [
+        "Agentic AI · AAI-56 · Beginner · 18 static idea cards",
+        "Module 8 — Reflection, Verification and Error Recovery"
+      ]
+    },
+    "AAI-57": {
+      "id": "AAI-57",
+      "subject": "Agentic AI",
+      "title": "Workflow Routing and Parallel Execution",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-57 · Beginner · 18 static idea cards",
+        "Module 9 — Workflow Orchestration and Stateful Execution"
+      ]
+    },
+    "AAI-59": {
+      "id": "AAI-59",
+      "subject": "Agentic AI",
+      "title": "Idempotency and Durable Effects",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-59 · Beginner · 18 static idea cards",
+        "Module 9 — Workflow Orchestration and Stateful Execution"
+      ]
+    },
+    "AAI-60": {
+      "id": "AAI-60",
+      "subject": "Agentic AI",
+      "title": "Event Logs and Event Sourcing",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-60 · Beginner · 18 static idea cards",
+        "Module 9 — Workflow Orchestration and Stateful Execution"
+      ]
+    },
+    "AAI-102": {
+      "id": "AAI-102",
+      "subject": "Agentic AI",
+      "title": "Agent Identity and Threat Modeling",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-102 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-112": {
+      "id": "AAI-112",
       "subject": "Agentic AI",
       "title": "Agent Feedback and Adaptation",
-      "id": "AAI-108",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Production Agent Engineering and Deployment",
+      "headerLabels": [
+        "Agentic AI · AAI-112 · Beginner · 20 static idea cards"
+      ]
     },
-    "AAI-109": {
+    "AAI-51": {
+      "id": "AAI-51",
+      "subject": "Agentic AI",
+      "title": "Grounded Retrieval and Evaluation",
+      "level": "Beginner",
+      "sectionTitle": "Retrieval and Knowledge-Grounded Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-51 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-83": {
+      "id": "AAI-83",
+      "subject": "Agentic AI",
+      "title": "Distributed Coordination and Scaling",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-83 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-84": {
+      "id": "AAI-84",
+      "subject": "Agentic AI",
+      "title": "Multi-Agent Failure Propagation",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-84 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-32": {
+      "id": "AAI-32",
+      "subject": "Agentic AI",
+      "title": "Search, Database and File Tools",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-32 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-33": {
+      "id": "AAI-33",
+      "subject": "Agentic AI",
+      "title": "Messaging and Business Applications",
+      "level": "Beginner",
+      "sectionTitle": "Tool Calling and External System Integration",
+      "headerLabels": [
+        "Agentic AI · AAI-33 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-111": {
+      "id": "AAI-111",
+      "subject": "Agentic AI",
+      "title": "Release and Lifecycle Management",
+      "level": "Beginner",
+      "sectionTitle": "Production Agent Engineering and Deployment",
+      "headerLabels": [
+        "Agentic AI · AAI-111 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-66": {
+      "id": "AAI-66",
+      "subject": "Agentic AI",
+      "title": "Long-Horizon Agent Harnesses",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-66 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-67": {
+      "id": "AAI-67",
+      "subject": "Agentic AI",
+      "title": "Bounded Autonomy and Human Approval",
+      "level": "Beginner",
+      "sectionTitle": "Human-in-the-Loop Interaction and Approval",
+      "headerLabels": [
+        "Agentic AI · AAI-67 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-68": {
+      "id": "AAI-68",
+      "subject": "Agentic AI",
+      "title": "Human Confirmation and Approval Lifecycle",
+      "level": "Beginner",
+      "sectionTitle": "Human-in-the-Loop Interaction and Approval",
+      "headerLabels": [
+        "Agentic AI · AAI-68 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-69": {
+      "id": "AAI-69",
+      "subject": "Agentic AI",
+      "title": "Human-Agent Interaction and Trust",
+      "level": "Beginner",
+      "sectionTitle": "Human-in-the-Loop Interaction and Approval",
+      "headerLabels": [
+        "Agentic AI · AAI-69 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-71": {
+      "id": "AAI-71",
+      "subject": "Agentic AI",
+      "title": "Code Execution and Workspaces",
+      "level": "Beginner",
+      "sectionTitle": "Computer Use, Browser and Software Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-71 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-72": {
+      "id": "AAI-72",
+      "subject": "Agentic AI",
+      "title": "Computer-Use, Voice and Embodied Agents",
+      "level": "Beginner",
+      "sectionTitle": "Computer Use, Browser and Software Agents",
+      "headerLabels": [
+        "Agentic AI · AAI-72 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-73": {
+      "id": "AAI-73",
+      "subject": "Agentic AI",
+      "title": "Agent2Agent Protocol and Discovery",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-73 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-74": {
+      "id": "AAI-74",
+      "subject": "Agentic AI",
+      "title": "A2A Tasks, Artifacts and Delivery",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-74 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-75": {
+      "id": "AAI-75",
+      "subject": "Agentic AI",
+      "title": "A2A Authorization and Cross-Domain Delegation",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-75 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-76": {
+      "id": "AAI-76",
+      "subject": "Agentic AI",
+      "title": "Build an Interoperable A2A Client and Server",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-76 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-77": {
+      "id": "AAI-77",
+      "subject": "Agentic AI",
+      "title": "Delegation and Specialist Teams",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-77 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-78": {
+      "id": "AAI-78",
+      "subject": "Agentic AI",
+      "title": "Handoffs and Termination",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-78 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-113": {
+      "id": "AAI-113",
       "subject": "Agentic AI",
       "title": "Agent Training and Reinforcement Learning",
-      "id": "AAI-109",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "Production Agent Engineering and Deployment",
+      "headerLabels": [
+        "Agentic AI · AAI-113 · Beginner · 20 static idea cards"
+      ]
     },
-    "AAI-110": {
+    "AAI-91": {
+      "id": "AAI-91",
+      "subject": "Agentic AI",
+      "title": "Benchmark Harnesses and Release Gates",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI· AAI-91· Beginner· 20 idea cards"
+      ]
+    },
+    "AAI-92": {
+      "id": "AAI-92",
+      "subject": "Agentic AI",
+      "title": "Tracing and Observability",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-92 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-93": {
+      "id": "AAI-93",
+      "subject": "Agentic AI",
+      "title": "Agent Benchmarks and Proactive Systems",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-93 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-94": {
+      "id": "AAI-94",
+      "subject": "Agentic AI",
+      "title": "MCP Authorization and Trust",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-94 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-95": {
+      "id": "AAI-95",
+      "subject": "Agentic AI",
+      "title": "Goal Integrity and Runtime Containment",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-95 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-96": {
+      "id": "AAI-96",
+      "subject": "Agentic AI",
+      "title": "Input, Output and Content Guardrails",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-96 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-97": {
+      "id": "AAI-97",
+      "subject": "Agentic AI",
+      "title": "Policy Engines and Least Privilege",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-97 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-114": {
+      "id": "AAI-114",
       "subject": "Agentic AI",
       "title": "Domain-Specific Agent Applications",
+      "level": "Beginner",
+      "sectionTitle": "Production Agent Engineering and Deployment",
+      "headerLabels": [
+        "Agentic AI · AAI-114 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-64": {
+      "id": "AAI-64",
+      "subject": "Agentic AI",
+      "title": "Framework Selection and Evaluation",
+      "level": "Beginner",
+      "sectionTitle": "Workflow Orchestration and Stateful Execution",
+      "headerLabels": [
+        "Agentic AI · AAI-64 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-80": {
+      "id": "AAI-80",
+      "subject": "Agentic AI",
+      "title": "Shared Workspaces and Blackboard Architecture",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-80 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-81": {
+      "id": "AAI-81",
+      "subject": "Agentic AI",
+      "title": "Message Protocols and Delegation Trust",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-81 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-82": {
+      "id": "AAI-82",
+      "subject": "Agentic AI",
+      "title": "Contract-Net and Negotiated Task Allocation",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-82 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-85": {
+      "id": "AAI-85",
+      "subject": "Agentic AI",
+      "title": "Interoperable Agent Ecosystems",
+      "level": "Beginner",
+      "sectionTitle": "Multi-Agent Collaboration and Delegation",
+      "headerLabels": [
+        "Agentic AI · AAI-85 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-86": {
+      "id": "AAI-86",
+      "subject": "Agentic AI",
+      "title": "Evaluation Design and Judge Calibration",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-86 · Beginner · 18 static idea cards",
+        "Module 13 — Agent Evaluation, Benchmarks and Observability"
+      ]
+    },
+    "AAI-87": {
+      "id": "AAI-87",
+      "subject": "Agentic AI",
+      "title": "Stochastic Evaluation and Pass Rates",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-87 · Beginner · 18 static idea cards",
+        "Module 13 — Agent Evaluation, Benchmarks and Observability"
+      ]
+    },
+    "AAI-88": {
+      "id": "AAI-88",
+      "subject": "Agentic AI",
+      "title": "Outcome and Safety Metrics",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-88 · Beginner · 18 static idea cards",
+        "Module 13 — Agent Evaluation, Benchmarks and Observability"
+      ]
+    },
+    "AAI-89": {
+      "id": "AAI-89",
+      "subject": "Agentic AI",
+      "title": "Trajectory and Human-Agent Evaluation",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-89 · Beginner · 18 static idea cards",
+        "Module 13 — Agent Evaluation, Benchmarks and Observability"
+      ]
+    },
+    "AAI-90": {
+      "id": "AAI-90",
+      "subject": "Agentic AI",
+      "title": "Agent Testing and Fault Injection",
+      "level": "Beginner",
+      "sectionTitle": "Agent Evaluation, Benchmarks and Observability",
+      "headerLabels": [
+        "Agentic AI · AAI-90 · Beginner · 19 static idea cards",
+        "Module 13 — Agent Evaluation, Benchmarks and Observability"
+      ]
+    },
+    "AAI-104": {
+      "id": "AAI-104",
+      "subject": "Agentic AI",
+      "title": "Production Identity and Isolation",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-104 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-107": {
+      "id": "AAI-107",
+      "subject": "Agentic AI",
+      "title": "Caching and Context Optimization",
+      "level": "Beginner",
+      "sectionTitle": "Reliability, Latency and Cost Optimization",
+      "headerLabels": [
+        "Agentic AI · AAI-107 · Beginner · 18 static idea cards",
+        "Module 15 — Reliability, Latency and Cost Optimization"
+      ]
+    },
+    "AAI-98": {
+      "id": "AAI-98",
+      "subject": "Agentic AI",
+      "title": "Rate Limits and Emergency Stops",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-98 · Beginner · 19 static idea cards"
+      ]
+    },
+    "AAI-99": {
+      "id": "AAI-99",
+      "subject": "Agentic AI",
+      "title": "Prompt Injection and Memory Poisoning",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-99 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-100": {
+      "id": "AAI-100",
+      "subject": "Agentic AI",
+      "title": "Data Exposure, Secrets and Egress Controls",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-100 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-101": {
+      "id": "AAI-101",
+      "subject": "Agentic AI",
+      "title": "Sandboxing and Secure Artifact Handling",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-101 · Beginner · 20 static idea cards"
+      ]
+    },
+    "AAI-105": {
+      "id": "AAI-105",
+      "subject": "Agentic AI",
+      "title": "Data Retention and Governance",
+      "level": "Beginner",
+      "sectionTitle": "Agent Security, Permissions and Trust Boundaries",
+      "headerLabels": [
+        "Agentic AI · AAI-105 · Beginner · 18 static idea cards"
+      ]
+    },
+    "AAI-106": {
+      "id": "AAI-106",
+      "subject": "Agentic AI",
+      "title": "Model Routing and Fallbacks",
+      "level": "Beginner",
+      "sectionTitle": "Reliability, Latency and Cost Optimization",
+      "headerLabels": [
+        "Agentic AI · AAI-106 · Beginner · 19 static idea cards",
+        "Module 15 — Reliability, Latency and Cost Optimization"
+      ]
+    },
+    "AAI-108": {
+      "id": "AAI-108",
+      "subject": "Agentic AI",
+      "title": "Execution Performance Tuning",
+      "level": "Beginner",
+      "sectionTitle": "Reliability, Latency and Cost Optimization",
+      "headerLabels": [
+        "Agentic AI · AAI-108 · Beginner · 18 static idea cards",
+        "Module 15 — Reliability, Latency and Cost Optimization"
+      ]
+    },
+    "AAI-109": {
+      "id": "AAI-109",
+      "subject": "Agentic AI",
+      "title": "Cost Management and Adaptive Budgets",
+      "level": "Beginner",
+      "sectionTitle": "Reliability, Latency and Cost Optimization",
+      "headerLabels": [
+        "Agentic AI · AAI-109 · Beginner · 18 static idea cards",
+        "Module 15 — Reliability, Latency and Cost Optimization"
+      ]
+    },
+    "AAI-110": {
       "id": "AAI-110",
-      "level": "Beginner"
+      "subject": "Agentic AI",
+      "title": "Operational Reliability",
+      "level": "Beginner",
+      "sectionTitle": "Reliability, Latency and Cost Optimization",
+      "headerLabels": [
+        "Agentic AI · AAI-110 · Beginner · 18 static idea cards",
+        "Module 15 — Reliability, Latency and Cost Optimization"
+      ]
     },
     "AAI-115": {
+      "id": "AAI-115",
       "subject": "Agentic AI",
       "title": "Build a Tool-Calling Agent from Scratch",
-      "id": "AAI-115",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-115 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "AAI-116": {
+      "id": "AAI-116",
       "subject": "Agentic AI",
       "title": "Build a Durable Research Agent",
-      "id": "AAI-116",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-116 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "AAI-117": {
+      "id": "AAI-117",
       "subject": "Agentic AI",
       "title": "Interoperability Capstone",
-      "id": "AAI-117",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-117 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "AAI-118": {
+      "id": "AAI-118",
       "subject": "Agentic AI",
       "title": "Build a Multi-Agent Workflow",
-      "id": "AAI-118",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-118 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "AAI-119": {
+      "id": "AAI-119",
       "subject": "Agentic AI",
       "title": "Build a Secure Business Automation Agent",
-      "id": "AAI-119",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-119 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "AAI-120": {
+      "id": "AAI-120",
       "subject": "Agentic AI",
       "title": "Production and Long-Horizon Agent Capstone",
-      "id": "AAI-120",
-      "level": "Beginner"
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Agentic AI Projects",
+      "headerLabels": [
+        "Agentic AI · AAI-120 · Beginner · End-to-End Project · 20 static idea cards"
+      ]
     },
     "DSA-1": {
       "subject": "Data Structures & Algorithms",

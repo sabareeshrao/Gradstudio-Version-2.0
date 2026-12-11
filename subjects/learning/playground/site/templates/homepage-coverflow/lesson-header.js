@@ -1,7 +1,7 @@
 /* Display-only header normalization. The original learning content remains unchanged. */
 (()=>{
 "use strict";
-const url=new URL("lesson-header-metadata.json?v=4",document.currentScript.src);
+const url=new URL("lesson-header-metadata.json?v=5",document.currentScript.src);
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -28,7 +28,7 @@ const auditedHeaderLabels={"FS-1":["FS-1Full Stack · Beginner · 18 static idea
 function metadataMatcher(record,lesson){
  const compact=s=>norm(s).replace(/\s/g,"");
  const section=norm(lesson.sectionTitle||record.sectionTitle||"");
- const known=new Set((auditedHeaderLabels[record.id]||auditedHeaderLabels[lesson.id]||[]).map(compact));
+ const known=new Set([...(record.headerLabels||[]),...(auditedHeaderLabels[record.id]||auditedHeaderLabels[lesson.id]||[])].map(compact));
  const tokens=[record.id,record.subject,record.level,lesson.subject,subjectKey(record.subject),subjectKey(lesson.subject),"beginner","intermediate","advanced","expert","foundational","introductory"].map(compact).filter(Boolean);
  const esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
  const atom=[...new Set(tokens)].sort((a,b)=>b.length-a.length).map(esc).concat(["\\d{1,3}(?:static)?ideacards?"]);
@@ -106,9 +106,9 @@ async function apply(doc,lesson){
  ensureResponsiveGrid(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v10")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v11")return true;
  const all=await registry();
- if(h.getAttribute("data-gs-header-clean")==="v10")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v11")return true;
  const r=match(all,lesson)||((lesson.id&&lesson.title&&lesson.subject)?lesson:null);if(!r)return false;
  const original=clean(h.textContent);
  if(!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
@@ -124,7 +124,7 @@ async function apply(doc,lesson){
  }
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v10");
+ h.setAttribute("data-gs-header-clean","v11");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.
