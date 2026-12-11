@@ -60,7 +60,7 @@
 | Prompt Engineering | Linguistic Control Blueprint | Layered instruction, context, examples and output constraints connected to a language-model interface and structured response. | [Source](../subjects/artificial-intelligence/prompt-engineering/thumbnails/domain-cover.svg) |
 | Inference Engineering | Jade Inference Microarchitecture | Queue, KV cache, scheduler, tensor execution and GPU serving architecture in a jade technical palette. | [Source](../subjects/artificial-intelligence/inference-engineering/thumbnails/domain-cover.svg) |
 
-## B. Existing approved section-thumbnail galleries (27 domains, 400 thumbnails)
+## B. Existing approved section-thumbnail galleries (28 domains, 410 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -102,11 +102,13 @@
 
 | Vibe Coding | Iridescent Creative Computing | 6 | Approved lavender #7260DE, mint #A7E9DC and ivory-lavender #FAFAFF; AI-native development, prompts, agent tools, repository structure, testing and security; roadmap sections 01–06; 720 × 405 static SVGs, white two-column gallery with rounded boundaries and no external captions; existing cover and roadmap preserved. | [Source](../subjects/artificial-intelligence/vibe-coding/thumbnails/index.html) |
 
+| Prompt Engineering | Linguistic Control Blueprint | 10 | Approved cyan-blue #2379A5, mint #C9E6E3 and ice-blue #E9F2F9; prompt anatomy, generation, reasoning, context, grounding, tools, safety, evaluation and production; roadmap sections 01–10; 720 × 405 static SVGs, white two-column gallery with rounded boundaries and no external captions; existing cover and roadmap preserved. | [Source](../subjects/artificial-intelligence/prompt-engineering/thumbnails/index.html) |
+
 All registered domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 38 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 27 registered section galleries (400 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 38 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 28 registered section galleries (410 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
