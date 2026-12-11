@@ -13,6 +13,16 @@ const countRe=/\b(\d{1,3})\s+(?:static\s+)?idea\s+cards?\b/i;
 const idClean=s=>clean(s).replace(/[\u2010\u2011]/g,"-").replace(/\s+/g,"");
 function style(n,values){for(const [k,v] of Object.entries(values))n.style.setProperty(k,v,"important");}
 // Match only complete, compact header metadata; never remove teaching prose.
+// Legacy exports often retain a module number and name from an older syllabus.
+function legacyHeaderLabel(t){
+ const value=clean(t);
+ if(!value||value.length>220)return false;
+ // Explicit numbered labels only; do not match teaching prose or "Phase 1".
+ const m=value.match(/^(?:module|section|unit|part|chapter|lesson|topic)\s*(?:no\.?\s*)?\d{1,4}(?:[.\-]\d{1,3})?(?:\s*[:·|–—-]\s*(.+)|\s*\.\s+(.+))?$/i);
+ if(!m)return false;
+ const tail=clean(m[1]||m[2]||"");
+ return !tail||(!/[.!?;]\s*$/.test(tail)&&!/[!?]\s/.test(tail)&&tail.split(/\s+/).length<=28);
+}
 function metadataMatcher(record,lesson){
  const compact=s=>norm(s).replace(/\s/g,"");
  const section=norm(lesson.sectionTitle||record.sectionTitle||"");
@@ -30,7 +40,7 @@ function metadataMatcher(record,lesson){
  return t=>{
   const v=compact(t);
   if(!v)return false;
-  if(pattern.test(v)||sectionLabel(t))return true;
+  if(pattern.test(v)||sectionLabel(t)||legacyHeaderLabel(t))return true;
   // A compact row may combine a section label and one or more chips.
   if(section){
    const sec=compact(section),at=v.indexOf(sec);
@@ -83,9 +93,9 @@ async function apply(doc,lesson){
  ensureResponsiveGrid(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v8")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v9")return true;
  const all=await registry();
- if(h.getAttribute("data-gs-header-clean")==="v8")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v9")return true;
  const r=match(all,lesson)||((lesson.id&&lesson.title&&lesson.subject)?lesson:null);if(!r)return false;
  const original=clean(h.textContent);
  if(!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
@@ -101,7 +111,7 @@ async function apply(doc,lesson){
  }
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v8");
+ h.setAttribute("data-gs-header-clean","v9");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.
