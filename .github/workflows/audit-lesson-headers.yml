@@ -1,0 +1,27 @@
+name: Audit every published lesson header
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audit_lesson_headers.py'
+      - '.github/workflows/audit-lesson-headers.yml'
+      - 'subjects/learning/playground/site/templates/homepage-coverflow/lesson-header.js'
+      - 'subjects/learning/playground/site/templates/homepage-coverflow/published-learning-lessons.json'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml
+      - run: python scripts/audit_lesson_headers.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesson-header-audit
+          path: lesson-header-audit/
