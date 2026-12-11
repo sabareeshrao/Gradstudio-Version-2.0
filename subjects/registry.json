@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
   "nextIds": {
-    "subject": 155,
-    "section": 2438,
+    "subject": 156,
+    "section": 2456,
     "chapter": 986,
     "ideaCard": 6690,
     "simulation": 1
@@ -1214,6 +1214,15 @@
       "slug": "selenium",
       "title": "Selenium",
       "syllabus": "non-artificial-intelligence/selenium/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-155",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "big-data-and-hadoop",
+      "title": "Big Data & Hadoop",
+      "syllabus": "non-artificial-intelligence/big-data-and-hadoop/syllabus.json",
       "allocationStatus": "section-titles-planned"
     }
   ],
