@@ -1,0 +1,97 @@
+{
+  "title": "UI/UX Developer",
+  "slug": "ui-ux-developer",
+  "status": "approved-section-roadmap",
+  "sections": [
+    {
+      "id": "UXD-SECTION-1",
+      "title": "UI/UX Development Foundations",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-2",
+      "title": "User Research and Product Discovery",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-3",
+      "title": "Information Architecture and User Flows",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-4",
+      "title": "Wireframing and Rapid Prototyping",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-5",
+      "title": "Visual Design and Interface Composition",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-6",
+      "title": "Typography, Color and Design Tokens",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-7",
+      "title": "Responsive Layouts and Spatial Systems",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-8",
+      "title": "Interaction Design and Microinteractions",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-9",
+      "title": "Accessibility and Inclusive Interfaces",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-10",
+      "title": "Design Systems and Component Architecture",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-11",
+      "title": "Figma and Design-to-Code Workflows",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-12",
+      "title": "Frontend Interface Implementation",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-13",
+      "title": "Usability Testing and Product Analytics",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-14",
+      "title": "Design Quality, Performance and Developer Collaboration",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    },
+    {
+      "id": "UXD-SECTION-15",
+      "title": "End-to-End UI/UX Development Projects",
+      "allocationStatus": "chapters-pending",
+      "chapters": []
+    }
+  ]
+}
