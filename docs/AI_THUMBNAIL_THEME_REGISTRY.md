@@ -60,7 +60,7 @@
 | Prompt Engineering | Linguistic Control Blueprint | Layered instruction, context, examples and output constraints connected to a language-model interface and structured response. | [Source](../subjects/artificial-intelligence/prompt-engineering/thumbnails/domain-cover.svg) |
 | Inference Engineering | Jade Inference Microarchitecture | Queue, KV cache, scheduler, tensor execution and GPU serving architecture in a jade technical palette. | [Source](../subjects/artificial-intelligence/inference-engineering/thumbnails/domain-cover.svg) |
 
-## B. Existing approved section-thumbnail galleries (25 domains, 380 thumbnails)
+## B. Existing approved section-thumbnail galleries (26 domains, 394 thumbnails)
 
 | Domain | Selected section theme | Count | Visual cue | Gallery |
 | --- | --- | ---: | --- | --- |
@@ -98,11 +98,13 @@
 | Multi-Agent Systems | Arctic Sapphire Glass | 16 | Approved light arctic gradient, translucent glass panels and sapphire coordination diagrams; SEC-247–262; standalone 720 × 405 SVGs; two-column gallery with rounded boundaries and no external captions; chapter and card allocations pending | [Source](../subjects/artificial-intelligence/multi-agent-systems/thumbnails/index.html) |
 | Hugging Face | Modernist Model Atlas | 18 | Approved ivory, muted steel-blue and golden model weights; SEC-2135–2152; 720 × 405 static SVGs, white two-column gallery, rounded boundaries and no external captions; existing cover and pending chapter/card allocations preserved | [Source](../subjects/artificial-intelligence/hugging-face/thumbnails/index.html) |
 
+| Inference Engineering | Jade Inference Microarchitecture | 14 | Approved jade #178460, pale mint #E0F1E8 and deep green #184738; GPU execution, memory, batching, serving and edge inference; roadmap sections 01–14; 720 × 405 static SVGs, white two-column gallery with rounded boundaries and no external captions; existing cover and roadmap preserved. | [Source](../subjects/artificial-intelligence/inference-engineering/thumbnails/index.html) |
+
 All registered domains in this section now have both a published main title card and an existing section gallery. Deep Learning has an explicitly approved different main-cover theme (Chromatic Neural Field); its existing Neo-Futurism × Architectural Isomorphism section theme and gallery remain unchanged. Do not count section thumbnails as main title cards.
 
 ## C. Title-card collection status
 
-Complete: all 38 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 25 registered section galleries (380 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
+Complete: all 38 approved main domain title cards are committed and included in the dedicated catalog. No pending preview remains. The existing 26 registered section galleries (394 thumbnails) are separate, preserved deliverables. Do not generate another subject or section gallery without a new owner request.
 
 ## Maintenance
 
