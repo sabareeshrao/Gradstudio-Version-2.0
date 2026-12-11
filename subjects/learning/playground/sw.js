@@ -53,7 +53,7 @@ function sectionViewFor(path,request){
  if(request.mode!=='navigate'||request.destination!=='document')return '';
  if(!/^subjects\/(?:index\.html|learning\/workspace\/index\.html|(?:artificial-intelligence|non-artificial-intelligence)\/[^/]+\/(?:index|sections)\.html)$/.test(path))return '';
  const css=new URL('templates/homepage-coverflow/section-view.css?v=4',site).href;
- const js=new URL('templates/homepage-coverflow/section-view.js?v=11',site).href;
+ const js=new URL('templates/homepage-coverflow/section-view.js?v=agentic-1',site).href;
  return '<link id="gs-section-view-css" rel="stylesheet" href="'+css+'"><script id="gs-section-view-js" defer src="'+js+'"><'+'/script>';
 }
 /* Subject introductions are scoped to overview pages, never embedded lessons. */

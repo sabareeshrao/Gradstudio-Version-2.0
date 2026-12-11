@@ -6,7 +6,7 @@ let selected="vertical";
 try{if(localStorage.getItem(key)==="grid")selected="grid";}catch{}
 const mounted=new Map();
 const script=document.getElementById("gs-section-view-js");
-const dataURL=new URL("topic-workspace-manifest.json?v=6",script?.src||location.href);
+const dataURL=new URL("topic-workspace-manifest.json?v=7",script?.src||location.href);
 let syllabus=null,loadPromise=null;
 const normalize=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/&/g," and ").replace(/[’']/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const pad=n=>String(n).padStart(2,"0");
