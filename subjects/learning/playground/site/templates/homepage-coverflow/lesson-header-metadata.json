@@ -13442,6 +13442,942 @@
       "level": "Beginner",
       "sectionTitle": "End-to-End AWS Cloud Projects",
       "legacyId": "AWS-104"
+    },
+    "DL-1": {
+      "subject": "Deep Learning",
+      "title": "Linear Algebra for Neural Networks",
+      "id": "DL-1",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-1"
+    },
+    "DL-2": {
+      "subject": "Deep Learning",
+      "title": "Calculus and Local Sensitivity",
+      "id": "DL-2",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-2"
+    },
+    "DL-3": {
+      "subject": "Deep Learning",
+      "title": "Probability and Statistics for Learning",
+      "id": "DL-3",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-3"
+    },
+    "DL-4": {
+      "subject": "Deep Learning",
+      "title": "Information Theory and Predictive Distributions",
+      "id": "DL-4",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-4"
+    },
+    "DL-5": {
+      "subject": "Deep Learning",
+      "title": "Features, Labels and Supervised Learning",
+      "id": "DL-5",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-5"
+    },
+    "DL-6": {
+      "subject": "Deep Learning",
+      "title": "Neurons, Weights and Biases",
+      "id": "DL-6",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-6"
+    },
+    "DL-7": {
+      "subject": "Deep Learning",
+      "title": "Layers and Forward Propagation",
+      "id": "DL-7",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-7"
+    },
+    "DL-8": {
+      "subject": "Deep Learning",
+      "title": "Activation Functions, Sigmoid and Tanh",
+      "id": "DL-8",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-8"
+    },
+    "DL-9": {
+      "subject": "Deep Learning",
+      "title": "ReLU, Leaky ReLU and GELU",
+      "id": "DL-9",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-9"
+    },
+    "DL-10": {
+      "subject": "Deep Learning",
+      "title": "Softmax and Multiclass Predictions",
+      "id": "DL-10",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-10"
+    },
+    "DL-11": {
+      "subject": "Deep Learning",
+      "title": "Loss Functions and Learning Objectives",
+      "id": "DL-11",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-11"
+    },
+    "DL-12": {
+      "subject": "Deep Learning",
+      "title": "Learning Paradigms and Semi-Supervised Learning",
+      "id": "DL-12",
+      "level": "Beginner",
+      "sectionTitle": "Neural Network Foundations",
+      "legacyId": "DL-12"
+    },
+    "DL-13": {
+      "subject": "Deep Learning",
+      "title": "Optimization Landscapes and Gradient Descent",
+      "id": "DL-13",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-13"
+    },
+    "DL-14": {
+      "subject": "Deep Learning",
+      "title": "Backpropagation Through Computational Graphs",
+      "id": "DL-14",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-14"
+    },
+    "DL-15": {
+      "subject": "Deep Learning",
+      "title": "Learning Rates, Batch Sizes and Epochs",
+      "id": "DL-15",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-15"
+    },
+    "DL-16": {
+      "subject": "Deep Learning",
+      "title": "Stochastic Gradient Descent and Momentum",
+      "id": "DL-16",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-16"
+    },
+    "DL-17": {
+      "subject": "Deep Learning",
+      "title": "Adam and AdamW",
+      "id": "DL-17",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-17"
+    },
+    "DL-18": {
+      "subject": "Deep Learning",
+      "title": "Learning Rate Schedules and Warmup",
+      "id": "DL-18",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-18"
+    },
+    "DL-19": {
+      "subject": "Deep Learning",
+      "title": "Weight Initialization and Signal Propagation",
+      "id": "DL-19",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-19"
+    },
+    "DL-20": {
+      "subject": "Deep Learning",
+      "title": "Gradient Clipping and Gradient Monitoring",
+      "id": "DL-20",
+      "level": "Beginner",
+      "sectionTitle": "Backpropagation and Neural Optimization",
+      "legacyId": "DL-20"
+    },
+    "DL-21": {
+      "subject": "Deep Learning",
+      "title": "Generalization, Data Splits and Leakage",
+      "id": "DL-21",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-21"
+    },
+    "DL-22": {
+      "subject": "Deep Learning",
+      "title": "Weight Decay and Dropout",
+      "id": "DL-22",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-22"
+    },
+    "DL-23": {
+      "subject": "Deep Learning",
+      "title": "Data Augmentation and Mixup",
+      "id": "DL-23",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-23"
+    },
+    "DL-24": {
+      "subject": "Deep Learning",
+      "title": "Early Stopping and Label Smoothing",
+      "id": "DL-24",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-24"
+    },
+    "DL-25": {
+      "subject": "Deep Learning",
+      "title": "Normalization Layers and Stable Activations",
+      "id": "DL-25",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-25"
+    },
+    "DL-26": {
+      "subject": "Deep Learning",
+      "title": "Numerical Precision and Loss Scaling",
+      "id": "DL-26",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-26"
+    },
+    "DL-27": {
+      "subject": "Deep Learning",
+      "title": "Checkpointing and Training Recovery",
+      "id": "DL-27",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-27"
+    },
+    "DL-28": {
+      "subject": "Deep Learning",
+      "title": "Robustness, Calibration and Uncertainty",
+      "id": "DL-28",
+      "level": "Beginner",
+      "sectionTitle": "Generalization and Training Stability",
+      "legacyId": "DL-28"
+    },
+    "DL-29": {
+      "subject": "Deep Learning",
+      "title": "Convolution Kernels and Feature Maps",
+      "id": "DL-29",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-29"
+    },
+    "DL-30": {
+      "subject": "Deep Learning",
+      "title": "Strides and Padding in Convolutions",
+      "id": "DL-30",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-30"
+    },
+    "DL-31": {
+      "subject": "Deep Learning",
+      "title": "Pooling and Receptive Fields",
+      "id": "DL-31",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-31"
+    },
+    "DL-32": {
+      "subject": "Deep Learning",
+      "title": "LeNet and Early Convolutional Classification",
+      "id": "DL-32",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-32"
+    },
+    "DL-33": {
+      "subject": "Deep Learning",
+      "title": "AlexNet and Large-Scale Vision Learning",
+      "id": "DL-33",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-33"
+    },
+    "DL-34": {
+      "subject": "Deep Learning",
+      "title": "VGG and Deep Stacks of Small Kernels",
+      "id": "DL-34",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-34"
+    },
+    "DL-35": {
+      "subject": "Deep Learning",
+      "title": "ResNet and Residual Learning",
+      "id": "DL-35",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-35"
+    },
+    "DL-36": {
+      "subject": "Deep Learning",
+      "title": "DenseNet and Feature Reuse",
+      "id": "DL-36",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-36"
+    },
+    "DL-37": {
+      "subject": "Deep Learning",
+      "title": "EfficientNet and Compound Scaling",
+      "id": "DL-37",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-37"
+    },
+    "DL-38": {
+      "subject": "Deep Learning",
+      "title": "Image Classification and Image Retrieval",
+      "id": "DL-38",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-38"
+    },
+    "DL-39": {
+      "subject": "Deep Learning",
+      "title": "Object Detection and Visual Tracking",
+      "id": "DL-39",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-39"
+    },
+    "DL-40": {
+      "subject": "Deep Learning",
+      "title": "Image Segmentation and Pose Estimation",
+      "id": "DL-40",
+      "level": "Beginner",
+      "sectionTitle": "Convolutional Neural Networks",
+      "legacyId": "DL-40"
+    },
+    "DL-41": {
+      "subject": "Deep Learning",
+      "title": "Recurrent Neural Networks and Vanishing Gradients",
+      "id": "DL-41",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-41"
+    },
+    "DL-42": {
+      "subject": "Deep Learning",
+      "title": "Long Short-Term Memory Networks",
+      "id": "DL-42",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-42"
+    },
+    "DL-43": {
+      "subject": "Deep Learning",
+      "title": "Gated Recurrent Units",
+      "id": "DL-43",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-43"
+    },
+    "DL-44": {
+      "subject": "Deep Learning",
+      "title": "Bidirectional Networks, Text Classification and Sequence Labeling",
+      "id": "DL-44",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-44"
+    },
+    "DL-45": {
+      "subject": "Deep Learning",
+      "title": "Sequence-to-Sequence Models and Machine Translation",
+      "id": "DL-45",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-45"
+    },
+    "DL-46": {
+      "subject": "Deep Learning",
+      "title": "Time-Series Forecasting and Event Prediction",
+      "id": "DL-46",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-46"
+    },
+    "DL-47": {
+      "subject": "Deep Learning",
+      "title": "Speech Recognition and Acoustic Sequence Modeling",
+      "id": "DL-47",
+      "level": "Beginner",
+      "sectionTitle": "Sequence Models and Recurrent Networks",
+      "legacyId": "DL-47"
+    },
+    "DL-48": {
+      "subject": "Deep Learning",
+      "title": "Query, Key and Value Vectors and Scaled Dot-Product Attention",
+      "id": "DL-48",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-48"
+    },
+    "DL-49": {
+      "subject": "Deep Learning",
+      "title": "Self-Attention and Multi-Head Attention",
+      "id": "DL-49",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-49"
+    },
+    "DL-50": {
+      "subject": "Deep Learning",
+      "title": "Positional Encoding and Sequence Order",
+      "id": "DL-50",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-50"
+    },
+    "DL-51": {
+      "subject": "Deep Learning",
+      "title": "Transformer Encoder and Decoder Blocks",
+      "id": "DL-51",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-51"
+    },
+    "DL-52": {
+      "subject": "Deep Learning",
+      "title": "Tokenization and Pretraining Corpora",
+      "id": "DL-52",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-52"
+    },
+    "DL-53": {
+      "subject": "Deep Learning",
+      "title": "Next-Token Prediction and Masked Language Modeling",
+      "id": "DL-53",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-53"
+    },
+    "DL-54": {
+      "subject": "Deep Learning",
+      "title": "Fine-Tuning and Instruction Tuning",
+      "id": "DL-54",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-54"
+    },
+    "DL-55": {
+      "subject": "Deep Learning",
+      "title": "Text Generation and Summarization",
+      "id": "DL-55",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-55"
+    },
+    "DL-56": {
+      "subject": "Deep Learning",
+      "title": "Transformer Classification, Question Answering and Retrieval-Augmented Generation",
+      "id": "DL-56",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-56"
+    },
+    "DL-57": {
+      "subject": "Deep Learning",
+      "title": "Multimodal Generation and Cross-Modal Representations",
+      "id": "DL-57",
+      "level": "Beginner",
+      "sectionTitle": "Attention and Transformer Foundations",
+      "legacyId": "DL-57"
+    },
+    "DL-58": {
+      "subject": "Deep Learning",
+      "title": "Transfer Learning and Foundation Models",
+      "id": "DL-58",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-58"
+    },
+    "DL-59": {
+      "subject": "Deep Learning",
+      "title": "Self-Supervised Learning and Constructed Targets",
+      "id": "DL-59",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-59"
+    },
+    "DL-60": {
+      "subject": "Deep Learning",
+      "title": "Contrastive Learning",
+      "id": "DL-60",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-60"
+    },
+    "DL-61": {
+      "subject": "Deep Learning",
+      "title": "Metric Learning and Embedding Spaces",
+      "id": "DL-61",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-61"
+    },
+    "DL-62": {
+      "subject": "Deep Learning",
+      "title": "Self-Distillation and Teacher-Student Representations",
+      "id": "DL-62",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-62"
+    },
+    "DL-63": {
+      "subject": "Deep Learning",
+      "title": "Prototype Learning and Few-Shot Classification",
+      "id": "DL-63",
+      "level": "Beginner",
+      "sectionTitle": "Representation Learning and Self-Supervision",
+      "legacyId": "DL-63"
+    },
+    "DL-64": {
+      "subject": "Deep Learning",
+      "title": "Autoencoders, Latent Spaces and Reconstruction Losses",
+      "id": "DL-64",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-64"
+    },
+    "DL-65": {
+      "subject": "Deep Learning",
+      "title": "Variational Autoencoders and Reparameterization",
+      "id": "DL-65",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-65"
+    },
+    "DL-66": {
+      "subject": "Deep Learning",
+      "title": "Disentangled Representations and Latent Factors",
+      "id": "DL-66",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-66"
+    },
+    "DL-67": {
+      "subject": "Deep Learning",
+      "title": "Generative Adversarial Networks",
+      "id": "DL-67",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-67"
+    },
+    "DL-68": {
+      "subject": "Deep Learning",
+      "title": "Diffusion Models and Score Matching",
+      "id": "DL-68",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-68"
+    },
+    "DL-69": {
+      "subject": "Deep Learning",
+      "title": "Autoregressive Generative Models",
+      "id": "DL-69",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-69"
+    },
+    "DL-70": {
+      "subject": "Deep Learning",
+      "title": "Normalizing Flows and Invertible Transformations",
+      "id": "DL-70",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-70"
+    },
+    "DL-71": {
+      "subject": "Deep Learning",
+      "title": "Energy-Based Models",
+      "id": "DL-71",
+      "level": "Beginner",
+      "sectionTitle": "Generative Deep Learning",
+      "legacyId": "DL-71"
+    },
+    "DL-72": {
+      "subject": "Deep Learning",
+      "title": "Graph Representations and Message Passing",
+      "id": "DL-72",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-72"
+    },
+    "DL-73": {
+      "subject": "Deep Learning",
+      "title": "Graph Convolutional Networks",
+      "id": "DL-73",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-73"
+    },
+    "DL-74": {
+      "subject": "Deep Learning",
+      "title": "Graph Attention Networks",
+      "id": "DL-74",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-74"
+    },
+    "DL-75": {
+      "subject": "Deep Learning",
+      "title": "Node Classification and Link Prediction",
+      "id": "DL-75",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-75"
+    },
+    "DL-76": {
+      "subject": "Deep Learning",
+      "title": "Markov Decision Processes, Policies and Value Networks",
+      "id": "DL-76",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-76"
+    },
+    "DL-77": {
+      "subject": "Deep Learning",
+      "title": "Policy Gradients and Actor-Critic Methods",
+      "id": "DL-77",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-77"
+    },
+    "DL-78": {
+      "subject": "Deep Learning",
+      "title": "Offline Reinforcement Learning",
+      "id": "DL-78",
+      "level": "Beginner",
+      "sectionTitle": "Specialized Deep Network Architectures",
+      "legacyId": "DL-78"
+    },
+    "DL-79": {
+      "subject": "Deep Learning",
+      "title": "Python Programming for Deep Learning",
+      "id": "DL-79",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-79"
+    },
+    "DL-80": {
+      "subject": "Deep Learning",
+      "title": "Testing and Debugging Neural Network Code",
+      "id": "DL-80",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-80"
+    },
+    "DL-81": {
+      "subject": "Deep Learning",
+      "title": "NumPy, Pandas, Matplotlib and Jupyter",
+      "id": "DL-81",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-81"
+    },
+    "DL-82": {
+      "subject": "Deep Learning",
+      "title": "Virtual Environments and Package Management",
+      "id": "DL-82",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-82"
+    },
+    "DL-83": {
+      "subject": "Deep Learning",
+      "title": "Tensor Operations Across PyTorch and TensorFlow",
+      "id": "DL-83",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-83"
+    },
+    "DL-84": {
+      "subject": "Deep Learning",
+      "title": "PyTorch Modules, Optimizers and Data Loaders",
+      "id": "DL-84",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-84"
+    },
+    "DL-85": {
+      "subject": "Deep Learning",
+      "title": "TensorFlow and Keras Models, Layers, Losses and Optimizers",
+      "id": "DL-85",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-85"
+    },
+    "DL-86": {
+      "subject": "Deep Learning",
+      "title": "TensorFlow Data Pipelines and Model Saving",
+      "id": "DL-86",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-86"
+    },
+    "DL-87": {
+      "subject": "Deep Learning",
+      "title": "Training Loops and Inference Workflows",
+      "id": "DL-87",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-87"
+    },
+    "DL-88": {
+      "subject": "Deep Learning",
+      "title": "Dataset Collection, Formats, Inspection and Validation",
+      "id": "DL-88",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-88"
+    },
+    "DL-89": {
+      "subject": "Deep Learning",
+      "title": "Normalization, Standardization, Missing Values and Categorical Encoding",
+      "id": "DL-89",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-89"
+    },
+    "DL-90": {
+      "subject": "Deep Learning",
+      "title": "Input Pipelines, Batching and Streaming Data",
+      "id": "DL-90",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-90"
+    },
+    "DL-91": {
+      "subject": "Deep Learning",
+      "title": "Classification and Regression Metrics",
+      "id": "DL-91",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-91"
+    },
+    "DL-92": {
+      "subject": "Deep Learning",
+      "title": "Cross-Validation, Baseline Models and Error Analysis",
+      "id": "DL-92",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-92"
+    },
+    "DL-93": {
+      "subject": "Deep Learning",
+      "title": "Generative Model Quality, Diversity and Likelihood Metrics",
+      "id": "DL-93",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-93"
+    },
+    "DL-94": {
+      "subject": "Deep Learning",
+      "title": "Human Evaluation, Memorization Checks and Prompt Sensitivity",
+      "id": "DL-94",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-94"
+    },
+    "DL-95": {
+      "subject": "Deep Learning",
+      "title": "Experiment Tracking, Reproducibility and Version Control",
+      "id": "DL-95",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-95"
+    },
+    "DL-96": {
+      "subject": "Deep Learning",
+      "title": "Paper Reading, Reproduction Studies and Ablation Studies",
+      "id": "DL-96",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-96"
+    },
+    "DL-97": {
+      "subject": "Deep Learning",
+      "title": "Benchmark Design, Statistical Significance and Open Science",
+      "id": "DL-97",
+      "level": "Beginner",
+      "sectionTitle": "Deep Learning Implementation and Experimentation",
+      "legacyId": "DL-97"
+    },
+    "DL-98": {
+      "subject": "Deep Learning",
+      "title": "Device Placement, GPU Execution and Accelerator Selection",
+      "id": "DL-98",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-98"
+    },
+    "DL-99": {
+      "subject": "Deep Learning",
+      "title": "Gradient Accumulation",
+      "id": "DL-99",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-99"
+    },
+    "DL-100": {
+      "subject": "Deep Learning",
+      "title": "Activation Checkpointing and Recomputation",
+      "id": "DL-100",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-100"
+    },
+    "DL-101": {
+      "subject": "Deep Learning",
+      "title": "Distributed Data Parallelism",
+      "id": "DL-101",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-101"
+    },
+    "DL-102": {
+      "subject": "Deep Learning",
+      "title": "Model Parallelism and Pipeline Parallelism",
+      "id": "DL-102",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-102"
+    },
+    "DL-103": {
+      "subject": "Deep Learning",
+      "title": "Quantization for Deep Network Inference",
+      "id": "DL-103",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-103"
+    },
+    "DL-104": {
+      "subject": "Deep Learning",
+      "title": "Pruning and Network Sparsity",
+      "id": "DL-104",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-104"
+    },
+    "DL-105": {
+      "subject": "Deep Learning",
+      "title": "Knowledge Distillation and Student Networks",
+      "id": "DL-105",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-105"
+    },
+    "DL-106": {
+      "subject": "Deep Learning",
+      "title": "Model Compilation and Execution Graph Optimization",
+      "id": "DL-106",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-106"
+    },
+    "DL-107": {
+      "subject": "Deep Learning",
+      "title": "Inference Batching and Caching",
+      "id": "DL-107",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-107"
+    },
+    "DL-108": {
+      "subject": "Deep Learning",
+      "title": "Profiling, Latency and Throughput Measurement",
+      "id": "DL-108",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-108"
+    },
+    "DL-109": {
+      "subject": "Deep Learning",
+      "title": "Compute Cost Estimation and Job Scheduling",
+      "id": "DL-109",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-109"
+    },
+    "DL-110": {
+      "subject": "Deep Learning",
+      "title": "Inference APIs, Batch Inference and Online Inference",
+      "id": "DL-110",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-110"
+    },
+    "DL-111": {
+      "subject": "Deep Learning",
+      "title": "Model Formats and Containerization",
+      "id": "DL-111",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-111"
+    },
+    "DL-112": {
+      "subject": "Deep Learning",
+      "title": "Data Drift, Prediction Drift, Quality Monitoring and Alerting",
+      "id": "DL-112",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-112"
+    },
+    "DL-113": {
+      "subject": "Deep Learning",
+      "title": "Model Registries, Deployment Strategies and Rollback Procedures",
+      "id": "DL-113",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-113"
+    },
+    "DL-114": {
+      "subject": "Deep Learning",
+      "title": "Privacy Protection, Access Controls and Audit Trails",
+      "id": "DL-114",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-114"
+    },
+    "DL-115": {
+      "subject": "Deep Learning",
+      "title": "Bias Evaluation, Data Provenance, Model Documentation and Human Oversight",
+      "id": "DL-115",
+      "level": "Beginner",
+      "sectionTitle": "Scaling, Compression and Deployment",
+      "legacyId": "DL-115"
+    },
+    "DL-116": {
+      "subject": "Deep Learning",
+      "title": "End-to-End Computer Vision Deep Learning Project",
+      "id": "DL-116",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Deep Learning Projects",
+      "legacyId": "DL-116"
+    },
+    "DL-117": {
+      "subject": "Deep Learning",
+      "title": "End-to-End Sequence and Generative Deep Learning Project",
+      "id": "DL-117",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Deep Learning Projects",
+      "legacyId": "DL-117"
     }
   }
 }

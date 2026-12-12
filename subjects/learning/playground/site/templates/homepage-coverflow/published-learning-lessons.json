@@ -9005,6 +9005,669 @@
           ]
         }
       ]
+    },
+    "deep-learning": {
+      "source": "AI Completed/008 - Deep Learning ✅.md",
+      "sourceCommit": "5df91fcce3617e1dff07b208c2e05f462732c8d1",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Neural Network Foundations",
+          "topics": [
+            {
+              "title": "Linear Algebra for Neural Networks",
+              "id": "DL-1",
+              "file": "content/deep-learning/DL-1 - Linear Algebra for Neural Networks.html"
+            },
+            {
+              "title": "Calculus and Local Sensitivity",
+              "id": "DL-2",
+              "file": "content/deep-learning/DL-2 - Calculus and Local Sensitivity.html"
+            },
+            {
+              "title": "Probability and Statistics for Learning",
+              "id": "DL-3",
+              "file": "content/deep-learning/DL-3 - Probability and Statistics for Learning.html"
+            },
+            {
+              "title": "Information Theory and Predictive Distributions",
+              "id": "DL-4",
+              "file": "content/deep-learning/DL-4 - Information Theory and Predictive Distributions.html"
+            },
+            {
+              "title": "Features, Labels and Supervised Learning",
+              "id": "DL-5",
+              "file": "content/deep-learning/DL-5 - Features, Labels and Supervised Learning.html"
+            },
+            {
+              "title": "Neurons, Weights and Biases",
+              "id": "DL-6",
+              "file": "content/deep-learning/DL-6 - Neurons, Weights and Biases.html"
+            },
+            {
+              "title": "Layers and Forward Propagation",
+              "id": "DL-7",
+              "file": "content/deep-learning/DL-7 - Layers and Forward Propagation.html"
+            },
+            {
+              "title": "Activation Functions, Sigmoid and Tanh",
+              "id": "DL-8",
+              "file": "content/deep-learning/DL-8 - Activation Functions, Sigmoid and Tanh.html"
+            },
+            {
+              "title": "ReLU, Leaky ReLU and GELU",
+              "id": "DL-9",
+              "file": "content/deep-learning/DL-9 - ReLU, Leaky ReLU and GELU.html"
+            },
+            {
+              "title": "Softmax and Multiclass Predictions",
+              "id": "DL-10",
+              "file": "content/deep-learning/DL-10 - Softmax and Multiclass Predictions.html"
+            },
+            {
+              "title": "Loss Functions and Learning Objectives",
+              "id": "DL-11",
+              "file": "content/deep-learning/DL-11 - Loss Functions and Learning Objectives.html"
+            },
+            {
+              "title": "Learning Paradigms and Semi-Supervised Learning",
+              "id": "DL-12",
+              "file": "content/deep-learning/DL-12 - Learning Paradigms and Semi-Supervised Learning.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Backpropagation and Neural Optimization",
+          "topics": [
+            {
+              "title": "Optimization Landscapes and Gradient Descent",
+              "id": "DL-13",
+              "file": "content/deep-learning/DL-13 - Optimization Landscapes and Gradient Descent.html"
+            },
+            {
+              "title": "Backpropagation Through Computational Graphs",
+              "id": "DL-14",
+              "file": "content/deep-learning/DL-14 - Backpropagation Through Computational Graphs.html"
+            },
+            {
+              "title": "Learning Rates, Batch Sizes and Epochs",
+              "id": "DL-15",
+              "file": "content/deep-learning/DL-15 - Learning Rates, Batch Sizes and Epochs.html"
+            },
+            {
+              "title": "Stochastic Gradient Descent and Momentum",
+              "id": "DL-16",
+              "file": "content/deep-learning/DL-16 - Stochastic Gradient Descent and Momentum.html"
+            },
+            {
+              "title": "Adam and AdamW",
+              "id": "DL-17",
+              "file": "content/deep-learning/DL-17 - Adam and AdamW.html"
+            },
+            {
+              "title": "Learning Rate Schedules and Warmup",
+              "id": "DL-18",
+              "file": "content/deep-learning/DL-18 - Learning Rate Schedules and Warmup.html"
+            },
+            {
+              "title": "Weight Initialization and Signal Propagation",
+              "id": "DL-19",
+              "file": "content/deep-learning/DL-19 - Weight Initialization and Signal Propagation.html"
+            },
+            {
+              "title": "Gradient Clipping and Gradient Monitoring",
+              "id": "DL-20",
+              "file": "content/deep-learning/DL-20 - Gradient Clipping and Gradient Monitoring.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Generalization and Training Stability",
+          "topics": [
+            {
+              "title": "Generalization, Data Splits and Leakage",
+              "id": "DL-21",
+              "file": "content/deep-learning/DL-21 - Generalization, Data Splits and Leakage.html"
+            },
+            {
+              "title": "Weight Decay and Dropout",
+              "id": "DL-22",
+              "file": "content/deep-learning/DL-22 - Weight Decay and Dropout.html"
+            },
+            {
+              "title": "Data Augmentation and Mixup",
+              "id": "DL-23",
+              "file": "content/deep-learning/DL-23 - Data Augmentation and Mixup.html"
+            },
+            {
+              "title": "Early Stopping and Label Smoothing",
+              "id": "DL-24",
+              "file": "content/deep-learning/DL-24 - Early Stopping and Label Smoothing.html"
+            },
+            {
+              "title": "Normalization Layers and Stable Activations",
+              "id": "DL-25",
+              "file": "content/deep-learning/DL-25 - Normalization Layers and Stable Activations.html"
+            },
+            {
+              "title": "Numerical Precision and Loss Scaling",
+              "id": "DL-26",
+              "file": "content/deep-learning/DL-26 - Numerical Precision and Loss Scaling.html"
+            },
+            {
+              "title": "Checkpointing and Training Recovery",
+              "id": "DL-27",
+              "file": "content/deep-learning/DL-27 - Checkpointing and Training Recovery.html"
+            },
+            {
+              "title": "Robustness, Calibration and Uncertainty",
+              "id": "DL-28",
+              "file": "content/deep-learning/DL-28 - Robustness, Calibration and Uncertainty.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Convolutional Neural Networks",
+          "topics": [
+            {
+              "title": "Convolution Kernels and Feature Maps",
+              "id": "DL-29",
+              "file": "content/deep-learning/DL-29 - Convolution Kernels and Feature Maps.html"
+            },
+            {
+              "title": "Strides and Padding in Convolutions",
+              "id": "DL-30",
+              "file": "content/deep-learning/DL-30 - Strides and Padding in Convolutions.html"
+            },
+            {
+              "title": "Pooling and Receptive Fields",
+              "id": "DL-31",
+              "file": "content/deep-learning/DL-31 - Pooling and Receptive Fields.html"
+            },
+            {
+              "title": "LeNet and Early Convolutional Classification",
+              "id": "DL-32",
+              "file": "content/deep-learning/DL-32 - LeNet and Early Convolutional Classification.html"
+            },
+            {
+              "title": "AlexNet and Large-Scale Vision Learning",
+              "id": "DL-33",
+              "file": "content/deep-learning/DL-33 - AlexNet and Large-Scale Vision Learning.html"
+            },
+            {
+              "title": "VGG and Deep Stacks of Small Kernels",
+              "id": "DL-34",
+              "file": "content/deep-learning/DL-34 - VGG and Deep Stacks of Small Kernels.html"
+            },
+            {
+              "title": "ResNet and Residual Learning",
+              "id": "DL-35",
+              "file": "content/deep-learning/DL-35 - ResNet and Residual Learning.html"
+            },
+            {
+              "title": "DenseNet and Feature Reuse",
+              "id": "DL-36",
+              "file": "content/deep-learning/DL-36 - DenseNet and Feature Reuse.html"
+            },
+            {
+              "title": "EfficientNet and Compound Scaling",
+              "id": "DL-37",
+              "file": "content/deep-learning/DL-37 - EfficientNet and Compound Scaling.html"
+            },
+            {
+              "title": "Image Classification and Image Retrieval",
+              "id": "DL-38",
+              "file": "content/deep-learning/DL-38 - Image Classification and Image Retrieval.html"
+            },
+            {
+              "title": "Object Detection and Visual Tracking",
+              "id": "DL-39",
+              "file": "content/deep-learning/DL-39 - Object Detection and Visual Tracking.html"
+            },
+            {
+              "title": "Image Segmentation and Pose Estimation",
+              "id": "DL-40",
+              "file": "content/deep-learning/DL-40 - Image Segmentation and Pose Estimation.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Sequence Models and Recurrent Networks",
+          "topics": [
+            {
+              "title": "Recurrent Neural Networks and Vanishing Gradients",
+              "id": "DL-41",
+              "file": "content/deep-learning/DL-41 - Recurrent Neural Networks and Vanishing Gradients.html"
+            },
+            {
+              "title": "Long Short-Term Memory Networks",
+              "id": "DL-42",
+              "file": "content/deep-learning/DL-42 - Long Short-Term Memory Networks.html"
+            },
+            {
+              "title": "Gated Recurrent Units",
+              "id": "DL-43",
+              "file": "content/deep-learning/DL-43 - Gated Recurrent Units.html"
+            },
+            {
+              "title": "Bidirectional Networks, Text Classification and Sequence Labeling",
+              "id": "DL-44",
+              "file": "content/deep-learning/DL-44 - Bidirectional Networks, Text Classification and Sequence Labeling.html"
+            },
+            {
+              "title": "Sequence-to-Sequence Models and Machine Translation",
+              "id": "DL-45",
+              "file": "content/deep-learning/DL-45 - Sequence-to-Sequence Models and Machine Translation.html"
+            },
+            {
+              "title": "Time-Series Forecasting and Event Prediction",
+              "id": "DL-46",
+              "file": "content/deep-learning/DL-46 - Time-Series Forecasting and Event Prediction.html"
+            },
+            {
+              "title": "Speech Recognition and Acoustic Sequence Modeling",
+              "id": "DL-47",
+              "file": "content/deep-learning/DL-47 - Speech Recognition and Acoustic Sequence Modeling.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Attention and Transformer Foundations",
+          "topics": [
+            {
+              "title": "Query, Key and Value Vectors and Scaled Dot-Product Attention",
+              "id": "DL-48",
+              "file": "content/deep-learning/DL-48 - Query, Key and Value Vectors and Scaled Dot-Product Attention.html"
+            },
+            {
+              "title": "Self-Attention and Multi-Head Attention",
+              "id": "DL-49",
+              "file": "content/deep-learning/DL-49 - Self-Attention and Multi-Head Attention.html"
+            },
+            {
+              "title": "Positional Encoding and Sequence Order",
+              "id": "DL-50",
+              "file": "content/deep-learning/DL-50 - Positional Encoding and Sequence Order.html"
+            },
+            {
+              "title": "Transformer Encoder and Decoder Blocks",
+              "id": "DL-51",
+              "file": "content/deep-learning/DL-51 - Transformer Encoder and Decoder Blocks.html"
+            },
+            {
+              "title": "Tokenization and Pretraining Corpora",
+              "id": "DL-52",
+              "file": "content/deep-learning/DL-52 - Tokenization and Pretraining Corpora.html"
+            },
+            {
+              "title": "Next-Token Prediction and Masked Language Modeling",
+              "id": "DL-53",
+              "file": "content/deep-learning/DL-53 - Next-Token Prediction and Masked Language Modeling.html"
+            },
+            {
+              "title": "Fine-Tuning and Instruction Tuning",
+              "id": "DL-54",
+              "file": "content/deep-learning/DL-54 - Fine-Tuning and Instruction Tuning.html"
+            },
+            {
+              "title": "Text Generation and Summarization",
+              "id": "DL-55",
+              "file": "content/deep-learning/DL-55 - Text Generation and Summarization.html"
+            },
+            {
+              "title": "Transformer Classification, Question Answering and Retrieval-Augmented Generation",
+              "id": "DL-56",
+              "file": "content/deep-learning/DL-56 - Transformer Classification, Question Answering and Retrieval-Augmented Generation.html"
+            },
+            {
+              "title": "Multimodal Generation and Cross-Modal Representations",
+              "id": "DL-57",
+              "file": "content/deep-learning/DL-57 - Multimodal Generation and Cross-Modal Representations.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Representation Learning and Self-Supervision",
+          "topics": [
+            {
+              "title": "Transfer Learning and Foundation Models",
+              "id": "DL-58",
+              "file": "content/deep-learning/DL-58 - Transfer Learning and Foundation Models.html"
+            },
+            {
+              "title": "Self-Supervised Learning and Constructed Targets",
+              "id": "DL-59",
+              "file": "content/deep-learning/DL-59 - Self-Supervised Learning and Constructed Targets.html"
+            },
+            {
+              "title": "Contrastive Learning",
+              "id": "DL-60",
+              "file": "content/deep-learning/DL-60 - Contrastive Learning.html"
+            },
+            {
+              "title": "Metric Learning and Embedding Spaces",
+              "id": "DL-61",
+              "file": "content/deep-learning/DL-61 - Metric Learning and Embedding Spaces.html"
+            },
+            {
+              "title": "Self-Distillation and Teacher-Student Representations",
+              "id": "DL-62",
+              "file": "content/deep-learning/DL-62 - Self-Distillation and Teacher-Student Representations.html"
+            },
+            {
+              "title": "Prototype Learning and Few-Shot Classification",
+              "id": "DL-63",
+              "file": "content/deep-learning/DL-63 - Prototype Learning and Few-Shot Classification.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Generative Deep Learning",
+          "topics": [
+            {
+              "title": "Autoencoders, Latent Spaces and Reconstruction Losses",
+              "id": "DL-64",
+              "file": "content/deep-learning/DL-64 - Autoencoders, Latent Spaces and Reconstruction Losses.html"
+            },
+            {
+              "title": "Variational Autoencoders and Reparameterization",
+              "id": "DL-65",
+              "file": "content/deep-learning/DL-65 - Variational Autoencoders and Reparameterization.html"
+            },
+            {
+              "title": "Disentangled Representations and Latent Factors",
+              "id": "DL-66",
+              "file": "content/deep-learning/DL-66 - Disentangled Representations and Latent Factors.html"
+            },
+            {
+              "title": "Generative Adversarial Networks",
+              "id": "DL-67",
+              "file": "content/deep-learning/DL-67 - Generative Adversarial Networks.html"
+            },
+            {
+              "title": "Diffusion Models and Score Matching",
+              "id": "DL-68",
+              "file": "content/deep-learning/DL-68 - Diffusion Models and Score Matching.html"
+            },
+            {
+              "title": "Autoregressive Generative Models",
+              "id": "DL-69",
+              "file": "content/deep-learning/DL-69 - Autoregressive Generative Models.html"
+            },
+            {
+              "title": "Normalizing Flows and Invertible Transformations",
+              "id": "DL-70",
+              "file": "content/deep-learning/DL-70 - Normalizing Flows and Invertible Transformations.html"
+            },
+            {
+              "title": "Energy-Based Models",
+              "id": "DL-71",
+              "file": "content/deep-learning/DL-71 - Energy-Based Models.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Specialized Deep Network Architectures",
+          "topics": [
+            {
+              "title": "Graph Representations and Message Passing",
+              "id": "DL-72",
+              "file": "content/deep-learning/DL-72 - Graph Representations and Message Passing.html"
+            },
+            {
+              "title": "Graph Convolutional Networks",
+              "id": "DL-73",
+              "file": "content/deep-learning/DL-73 - Graph Convolutional Networks.html"
+            },
+            {
+              "title": "Graph Attention Networks",
+              "id": "DL-74",
+              "file": "content/deep-learning/DL-74 - Graph Attention Networks.html"
+            },
+            {
+              "title": "Node Classification and Link Prediction",
+              "id": "DL-75",
+              "file": "content/deep-learning/DL-75 - Node Classification and Link Prediction.html"
+            },
+            {
+              "title": "Markov Decision Processes, Policies and Value Networks",
+              "id": "DL-76",
+              "file": "content/deep-learning/DL-76 - Markov Decision Processes, Policies and Value Networks.html"
+            },
+            {
+              "title": "Policy Gradients and Actor-Critic Methods",
+              "id": "DL-77",
+              "file": "content/deep-learning/DL-77 - Policy Gradients and Actor-Critic Methods.html"
+            },
+            {
+              "title": "Offline Reinforcement Learning",
+              "id": "DL-78",
+              "file": "content/deep-learning/DL-78 - Offline Reinforcement Learning.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Deep Learning Implementation and Experimentation",
+          "topics": [
+            {
+              "title": "Python Programming for Deep Learning",
+              "id": "DL-79",
+              "file": "content/deep-learning/DL-79 - Python Programming for Deep Learning.html"
+            },
+            {
+              "title": "Testing and Debugging Neural Network Code",
+              "id": "DL-80",
+              "file": "content/deep-learning/DL-80 - Testing and Debugging Neural Network Code.html"
+            },
+            {
+              "title": "NumPy, Pandas, Matplotlib and Jupyter",
+              "id": "DL-81",
+              "file": "content/deep-learning/DL-81 - NumPy, Pandas, Matplotlib and Jupyter.html"
+            },
+            {
+              "title": "Virtual Environments and Package Management",
+              "id": "DL-82",
+              "file": "content/deep-learning/DL-82 - Virtual Environments and Package Management.html"
+            },
+            {
+              "title": "Tensor Operations Across PyTorch and TensorFlow",
+              "id": "DL-83",
+              "file": "content/deep-learning/DL-83 - Tensor Operations Across PyTorch and TensorFlow.html"
+            },
+            {
+              "title": "PyTorch Modules, Optimizers and Data Loaders",
+              "id": "DL-84",
+              "file": "content/deep-learning/DL-84 - PyTorch Modules, Optimizers and Data Loaders.html"
+            },
+            {
+              "title": "TensorFlow and Keras Models, Layers, Losses and Optimizers",
+              "id": "DL-85",
+              "file": "content/deep-learning/DL-85 - TensorFlow and Keras Models, Layers, Losses and Optimizers.html"
+            },
+            {
+              "title": "TensorFlow Data Pipelines and Model Saving",
+              "id": "DL-86",
+              "file": "content/deep-learning/DL-86 - TensorFlow Data Pipelines and Model Saving.html"
+            },
+            {
+              "title": "Training Loops and Inference Workflows",
+              "id": "DL-87",
+              "file": "content/deep-learning/DL-87 - Training Loops and Inference Workflows.html"
+            },
+            {
+              "title": "Dataset Collection, Formats, Inspection and Validation",
+              "id": "DL-88",
+              "file": "content/deep-learning/DL-88 - Dataset Collection, Formats, Inspection and Validation.html"
+            },
+            {
+              "title": "Normalization, Standardization, Missing Values and Categorical Encoding",
+              "id": "DL-89",
+              "file": "content/deep-learning/DL-89 - Normalization, Standardization, Missing Values and Categorical Encoding.html"
+            },
+            {
+              "title": "Input Pipelines, Batching and Streaming Data",
+              "id": "DL-90",
+              "file": "content/deep-learning/DL-90 - Input Pipelines, Batching and Streaming Data.html"
+            },
+            {
+              "title": "Classification and Regression Metrics",
+              "id": "DL-91",
+              "file": "content/deep-learning/DL-91 - Classification and Regression Metrics.html"
+            },
+            {
+              "title": "Cross-Validation, Baseline Models and Error Analysis",
+              "id": "DL-92",
+              "file": "content/deep-learning/DL-92 - Cross-Validation, Baseline Models and Error Analysis.html"
+            },
+            {
+              "title": "Generative Model Quality, Diversity and Likelihood Metrics",
+              "id": "DL-93",
+              "file": "content/deep-learning/DL-93 - Generative Model Quality, Diversity and Likelihood Metrics.html"
+            },
+            {
+              "title": "Human Evaluation, Memorization Checks and Prompt Sensitivity",
+              "id": "DL-94",
+              "file": "content/deep-learning/DL-94 - Human Evaluation, Memorization Checks and Prompt Sensitivity.html"
+            },
+            {
+              "title": "Experiment Tracking, Reproducibility and Version Control",
+              "id": "DL-95",
+              "file": "content/deep-learning/DL-95 - Experiment Tracking, Reproducibility and Version Control.html"
+            },
+            {
+              "title": "Paper Reading, Reproduction Studies and Ablation Studies",
+              "id": "DL-96",
+              "file": "content/deep-learning/DL-96 - Paper Reading, Reproduction Studies and Ablation Studies.html"
+            },
+            {
+              "title": "Benchmark Design, Statistical Significance and Open Science",
+              "id": "DL-97",
+              "file": "content/deep-learning/DL-97 - Benchmark Design, Statistical Significance and Open Science.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Scaling, Compression and Deployment",
+          "topics": [
+            {
+              "title": "Device Placement, GPU Execution and Accelerator Selection",
+              "id": "DL-98",
+              "file": "content/deep-learning/DL-98 - Device Placement, GPU Execution and Accelerator Selection.html"
+            },
+            {
+              "title": "Gradient Accumulation",
+              "id": "DL-99",
+              "file": "content/deep-learning/DL-99 - Gradient Accumulation.html"
+            },
+            {
+              "title": "Activation Checkpointing and Recomputation",
+              "id": "DL-100",
+              "file": "content/deep-learning/DL-100 - Activation Checkpointing and Recomputation.html"
+            },
+            {
+              "title": "Distributed Data Parallelism",
+              "id": "DL-101",
+              "file": "content/deep-learning/DL-101 - Distributed Data Parallelism.html"
+            },
+            {
+              "title": "Model Parallelism and Pipeline Parallelism",
+              "id": "DL-102",
+              "file": "content/deep-learning/DL-102 - Model Parallelism and Pipeline Parallelism.html"
+            },
+            {
+              "title": "Quantization for Deep Network Inference",
+              "id": "DL-103",
+              "file": "content/deep-learning/DL-103 - Quantization for Deep Network Inference.html"
+            },
+            {
+              "title": "Pruning and Network Sparsity",
+              "id": "DL-104",
+              "file": "content/deep-learning/DL-104 - Pruning and Network Sparsity.html"
+            },
+            {
+              "title": "Knowledge Distillation and Student Networks",
+              "id": "DL-105",
+              "file": "content/deep-learning/DL-105 - Knowledge Distillation and Student Networks.html"
+            },
+            {
+              "title": "Model Compilation and Execution Graph Optimization",
+              "id": "DL-106",
+              "file": "content/deep-learning/DL-106 - Model Compilation and Execution Graph Optimization.html"
+            },
+            {
+              "title": "Inference Batching and Caching",
+              "id": "DL-107",
+              "file": "content/deep-learning/DL-107 - Inference Batching and Caching.html"
+            },
+            {
+              "title": "Profiling, Latency and Throughput Measurement",
+              "id": "DL-108",
+              "file": "content/deep-learning/DL-108 - Profiling, Latency and Throughput Measurement.html"
+            },
+            {
+              "title": "Compute Cost Estimation and Job Scheduling",
+              "id": "DL-109",
+              "file": "content/deep-learning/DL-109 - Compute Cost Estimation and Job Scheduling.html"
+            },
+            {
+              "title": "Inference APIs, Batch Inference and Online Inference",
+              "id": "DL-110",
+              "file": "content/deep-learning/DL-110 - Inference APIs, Batch Inference and Online Inference.html"
+            },
+            {
+              "title": "Model Formats and Containerization",
+              "id": "DL-111",
+              "file": "content/deep-learning/DL-111 - Model Formats and Containerization.html"
+            },
+            {
+              "title": "Data Drift, Prediction Drift, Quality Monitoring and Alerting",
+              "id": "DL-112",
+              "file": "content/deep-learning/DL-112 - Data Drift, Prediction Drift, Quality Monitoring and Alerting.html"
+            },
+            {
+              "title": "Model Registries, Deployment Strategies and Rollback Procedures",
+              "id": "DL-113",
+              "file": "content/deep-learning/DL-113 - Model Registries, Deployment Strategies and Rollback Procedures.html"
+            },
+            {
+              "title": "Privacy Protection, Access Controls and Audit Trails",
+              "id": "DL-114",
+              "file": "content/deep-learning/DL-114 - Privacy Protection, Access Controls and Audit Trails.html"
+            },
+            {
+              "title": "Bias Evaluation, Data Provenance, Model Documentation and Human Oversight",
+              "id": "DL-115",
+              "file": "content/deep-learning/DL-115 - Bias Evaluation, Data Provenance, Model Documentation and Human Oversight.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "End-to-End Deep Learning Projects",
+          "topics": [
+            {
+              "title": "End-to-End Computer Vision Deep Learning Project",
+              "id": "DL-116",
+              "file": "content/deep-learning/DL-116 - End-to-End Computer Vision Deep Learning Project.html"
+            },
+            {
+              "title": "End-to-End Sequence and Generative Deep Learning Project",
+              "id": "DL-117",
+              "file": "content/deep-learning/DL-117 - End-to-End Sequence and Generative Deep Learning Project.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,7 @@
 /* Display-only header normalization. The original learning content remains unchanged. */
 (()=>{
 "use strict";
-const url=new URL("lesson-header-metadata.json?v=7",document.currentScript.src);
+const url=new URL("lesson-header-metadata.json?v=8",document.currentScript.src);
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -45,6 +45,7 @@ function metadataMatcher(record,lesson){
   if(!v)return false;
   if(known.has(v)||pattern.test(v)||sectionLabel(t)||legacyHeaderLabel(t))return true;
   // AWS snapshots may include standalone explicit subject/ID labels in the header.
+  if(record.subject==="Deep Learning"&&/^(?:subject\s*:\s*Deep Learning|(?:topic\s+)?ID\s*:\s*DL-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;
   if(record.subject==="AWS"&&/^(?:subject\s*:\s*AWS|(?:topic\s+)?ID\s*:\s*AWS-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;
   // Metadata rows can contain arbitrary subject categories and version labels.
   const parts=clean(t).split(/\s*[·•|]\s*/);
