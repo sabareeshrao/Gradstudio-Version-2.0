@@ -1,7 +1,7 @@
 /* Display-only header normalization. The original learning content remains unchanged. */
 (()=>{
 "use strict";
-const url=new URL("lesson-header-metadata.json?v=9",document.currentScript.src);
+const url=new URL("lesson-header-metadata.json?v=10",document.currentScript.src);
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -29,7 +29,7 @@ function metadataMatcher(record,lesson){
  const compact=s=>norm(s).replace(/\s/g,"");
  const section=norm(lesson.sectionTitle||record.sectionTitle||"");
  const known=new Set((auditedHeaderLabels[record.id]||auditedHeaderLabels[lesson.id]||[]).map(compact));
- const tokens=[record.id,record.legacyId,record.subject,record.level,lesson.subject,subjectKey(record.subject),subjectKey(lesson.subject),"beginner","intermediate","advanced","expert","foundational","introductory"].map(compact).filter(Boolean);
+ const tokens=[...(record.subject==="Natural Language Processing"?["NLP"]:[]),record.id,record.legacyId,record.subject,record.level,lesson.subject,subjectKey(record.subject),subjectKey(lesson.subject),"beginner","intermediate","advanced","expert","foundational","introductory"].map(compact).filter(Boolean);
  const esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
  const atom=[...new Set(tokens)].sort((a,b)=>b.length-a.length).map(esc).concat(["\\d{1,3}(?:static)?ideacards?"]);
  const pattern=new RegExp("^(?:"+atom.join("|")+")+$","i");
@@ -45,6 +45,7 @@ function metadataMatcher(record,lesson){
   if(!v)return false;
   if(known.has(v)||pattern.test(v)||sectionLabel(t)||legacyHeaderLabel(t))return true;
   // AWS snapshots may include standalone explicit subject/ID labels in the header.
+  if(record.subject==="Natural Language Processing"&&/^(?:subject\s*:\s*(?:Natural Language Processing|NLP)|(?:topic\s+)?ID\s*:\s*NLP-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;
   if(record.subject==="Generative AI"&&/^(?:subject\s*:\s*Generative AI|(?:topic\s+)?ID\s*:\s*GAI-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;
   if(record.subject==="Deep Learning"&&/^(?:subject\s*:\s*Deep Learning|(?:topic\s+)?ID\s*:\s*DL-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;
   if(record.subject==="AWS"&&/^(?:subject\s*:\s*AWS|(?:topic\s+)?ID\s*:\s*AWS-\d+|level\s*:\s*(?:beginner|intermediate|advanced)|\d{1,3}\s+(?:static\s+)?idea\s+cards?)$/i.test(clean(t)))return true;

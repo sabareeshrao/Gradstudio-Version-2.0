@@ -10336,6 +10336,667 @@
           ]
         }
       ]
+    },
+    "natural-language-processing": {
+      "source": "AI Completed/007 - Natural Language Processing ✅.md",
+      "sourceCommit": "eab47c0e176914130a2fadd0e7911a94e367d0b9",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Language and NLP Foundations",
+          "topics": [
+            {
+              "title": "Phonetics and Phonology",
+              "id": "NLP-1",
+              "file": "content/natural-language-processing/NLP-1 - Phonetics and Phonology.html"
+            },
+            {
+              "title": "Morphology and Word Formation",
+              "id": "NLP-2",
+              "file": "content/natural-language-processing/NLP-2 - Morphology and Word Formation.html"
+            },
+            {
+              "title": "Syntax and Compositional Structure",
+              "id": "NLP-3",
+              "file": "content/natural-language-processing/NLP-3 - Syntax and Compositional Structure.html"
+            },
+            {
+              "title": "Semantics, Pragmatics and Discourse",
+              "id": "NLP-4",
+              "file": "content/natural-language-processing/NLP-4 - Semantics, Pragmatics and Discourse.html"
+            },
+            {
+              "title": "Characters, Tokens, Sentences and Documents",
+              "id": "NLP-5",
+              "file": "content/natural-language-processing/NLP-5 - Characters, Tokens, Sentences and Documents.html"
+            },
+            {
+              "title": "Corpus Design, Sampling and Training Corpora",
+              "id": "NLP-6",
+              "file": "content/natural-language-processing/NLP-6 - Corpus Design, Sampling and Training Corpora.html"
+            },
+            {
+              "title": "Annotations, Metadata and Label Schemas",
+              "id": "NLP-7",
+              "file": "content/natural-language-processing/NLP-7 - Annotations, Metadata and Label Schemas.html"
+            },
+            {
+              "title": "Python Foundations for NLP",
+              "id": "NLP-8",
+              "file": "content/natural-language-processing/NLP-8 - Python Foundations for NLP.html"
+            },
+            {
+              "title": "Python Modules, Error Handling and Virtual Environments",
+              "id": "NLP-9",
+              "file": "content/natural-language-processing/NLP-9 - Python Modules, Error Handling and Virtual Environments.html"
+            },
+            {
+              "title": "Text Files, Data Frames, JSON and Dataset Versioning",
+              "id": "NLP-10",
+              "file": "content/natural-language-processing/NLP-10 - Text Files, Data Frames, JSON and Dataset Versioning.html"
+            },
+            {
+              "title": "Dictionaries, Thesauri and Domain Lexicons",
+              "id": "NLP-11",
+              "file": "content/natural-language-processing/NLP-11 - Dictionaries, Thesauri and Domain Lexicons.html"
+            },
+            {
+              "title": "Knowledge Graphs and Linguistic Relations",
+              "id": "NLP-12",
+              "file": "content/natural-language-processing/NLP-12 - Knowledge Graphs and Linguistic Relations.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Text Processing and Tokenization",
+          "topics": [
+            {
+              "title": "Unicode and Text Normalization",
+              "id": "NLP-13",
+              "file": "content/natural-language-processing/NLP-13 - Unicode and Text Normalization.html"
+            },
+            {
+              "title": "Case Folding, Whitespace and Punctuation Handling",
+              "id": "NLP-14",
+              "file": "content/natural-language-processing/NLP-14 - Case Folding, Whitespace and Punctuation Handling.html"
+            },
+            {
+              "title": "Spelling Correction and Contraction Handling",
+              "id": "NLP-15",
+              "file": "content/natural-language-processing/NLP-15 - Spelling Correction and Contraction Handling.html"
+            },
+            {
+              "title": "Language Identification",
+              "id": "NLP-16",
+              "file": "content/natural-language-processing/NLP-16 - Language Identification.html"
+            },
+            {
+              "title": "Sentence Segmentation and Word Tokenization",
+              "id": "NLP-17",
+              "file": "content/natural-language-processing/NLP-17 - Sentence Segmentation and Word Tokenization.html"
+            },
+            {
+              "title": "Subword Tokenization and Tokenizer Training",
+              "id": "NLP-18",
+              "file": "content/natural-language-processing/NLP-18 - Subword Tokenization and Tokenizer Training.html"
+            },
+            {
+              "title": "Byte-Level and Character Tokenization",
+              "id": "NLP-19",
+              "file": "content/natural-language-processing/NLP-19 - Byte-Level and Character Tokenization.html"
+            },
+            {
+              "title": "Tokenization Evaluation and Domain-Specific Tokenizers",
+              "id": "NLP-20",
+              "file": "content/natural-language-processing/NLP-20 - Tokenization Evaluation and Domain-Specific Tokenizers.html"
+            },
+            {
+              "title": "Stemming and Lemmatization",
+              "id": "NLP-21",
+              "file": "content/natural-language-processing/NLP-21 - Stemming and Lemmatization.html"
+            },
+            {
+              "title": "Regular Expressions for Text Processing",
+              "id": "NLP-22",
+              "file": "content/natural-language-processing/NLP-22 - Regular Expressions for Text Processing.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Statistical Language and Classical Representations",
+          "topics": [
+            {
+              "title": "Bag of Words, Term Frequency and Sparse Vectors",
+              "id": "NLP-23",
+              "file": "content/natural-language-processing/NLP-23 - Bag of Words, Term Frequency and Sparse Vectors.html"
+            },
+            {
+              "title": "N-Grams, Character Features and Feature Selection",
+              "id": "NLP-24",
+              "file": "content/natural-language-processing/NLP-24 - N-Grams, Character Features and Feature Selection.html"
+            },
+            {
+              "title": "TF-IDF and Document Discrimination",
+              "id": "NLP-25",
+              "file": "content/natural-language-processing/NLP-25 - TF-IDF and Document Discrimination.html"
+            },
+            {
+              "title": "N-Gram Language Models and Maximum Likelihood",
+              "id": "NLP-26",
+              "file": "content/natural-language-processing/NLP-26 - N-Gram Language Models and Maximum Likelihood.html"
+            },
+            {
+              "title": "Count Smoothing for Unseen Events",
+              "id": "NLP-27",
+              "file": "content/natural-language-processing/NLP-27 - Count Smoothing for Unseen Events.html"
+            },
+            {
+              "title": "Backoff and Interpolated Language Models",
+              "id": "NLP-28",
+              "file": "content/natural-language-processing/NLP-28 - Backoff and Interpolated Language Models.html"
+            },
+            {
+              "title": "Perplexity and Language Model Evaluation",
+              "id": "NLP-29",
+              "file": "content/natural-language-processing/NLP-29 - Perplexity and Language Model Evaluation.html"
+            },
+            {
+              "title": "Naive Bayes for Text Classification",
+              "id": "NLP-30",
+              "file": "content/natural-language-processing/NLP-30 - Naive Bayes for Text Classification.html"
+            },
+            {
+              "title": "Logistic Regression for Text",
+              "id": "NLP-31",
+              "file": "content/natural-language-processing/NLP-31 - Logistic Regression for Text.html"
+            },
+            {
+              "title": "Support Vector Machines for Sparse Text",
+              "id": "NLP-32",
+              "file": "content/natural-language-processing/NLP-32 - Support Vector Machines for Sparse Text.html"
+            },
+            {
+              "title": "Decision Trees and Random Forests for NLP Features",
+              "id": "NLP-33",
+              "file": "content/natural-language-processing/NLP-33 - Decision Trees and Random Forests for NLP Features.html"
+            },
+            {
+              "title": "Calibration of Classifier Confidence",
+              "id": "NLP-34",
+              "file": "content/natural-language-processing/NLP-34 - Calibration of Classifier Confidence.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Neural Language Representations",
+          "topics": [
+            {
+              "title": "Tensors and Learned Token Embeddings",
+              "id": "NLP-35",
+              "file": "content/natural-language-processing/NLP-35 - Tensors and Learned Token Embeddings.html"
+            },
+            {
+              "title": "Feedforward Networks and NLP Loss Functions",
+              "id": "NLP-36",
+              "file": "content/natural-language-processing/NLP-36 - Feedforward Networks and NLP Loss Functions.html"
+            },
+            {
+              "title": "Backpropagation and Neural Optimization",
+              "id": "NLP-37",
+              "file": "content/natural-language-processing/NLP-37 - Backpropagation and Neural Optimization.html"
+            },
+            {
+              "title": "Regularization and Generalization in Neural NLP",
+              "id": "NLP-38",
+              "file": "content/natural-language-processing/NLP-38 - Regularization and Generalization in Neural NLP.html"
+            },
+            {
+              "title": "Recurrent Neural Networks and Bidirectional Context",
+              "id": "NLP-39",
+              "file": "content/natural-language-processing/NLP-39 - Recurrent Neural Networks and Bidirectional Context.html"
+            },
+            {
+              "title": "LSTM and GRU Gated Sequence Models",
+              "id": "NLP-40",
+              "file": "content/natural-language-processing/NLP-40 - LSTM and GRU Gated Sequence Models.html"
+            },
+            {
+              "title": "Attention as Context-Dependent Retrieval",
+              "id": "NLP-41",
+              "file": "content/natural-language-processing/NLP-41 - Attention as Context-Dependent Retrieval.html"
+            },
+            {
+              "title": "Self-Attention and Token-to-Token Context",
+              "id": "NLP-42",
+              "file": "content/natural-language-processing/NLP-42 - Self-Attention and Token-to-Token Context.html"
+            },
+            {
+              "title": "Positional Encoding and Sequence Order",
+              "id": "NLP-43",
+              "file": "content/natural-language-processing/NLP-43 - Positional Encoding and Sequence Order.html"
+            },
+            {
+              "title": "Multi-Head Attention",
+              "id": "NLP-44",
+              "file": "content/natural-language-processing/NLP-44 - Multi-Head Attention.html"
+            },
+            {
+              "title": "Transformer Encoder and Decoder Layers",
+              "id": "NLP-45",
+              "file": "content/natural-language-processing/NLP-45 - Transformer Encoder and Decoder Layers.html"
+            },
+            {
+              "title": "Residual Connections and Normalization Layers",
+              "id": "NLP-46",
+              "file": "content/natural-language-processing/NLP-46 - Residual Connections and Normalization Layers.html"
+            },
+            {
+              "title": "Masked Language Modeling and Denoising Objectives",
+              "id": "NLP-47",
+              "file": "content/natural-language-processing/NLP-47 - Masked Language Modeling and Denoising Objectives.html"
+            },
+            {
+              "title": "Causal Language Modeling and Next-Token Prediction",
+              "id": "NLP-48",
+              "file": "content/natural-language-processing/NLP-48 - Causal Language Modeling and Next-Token Prediction.html"
+            },
+            {
+              "title": "Contrastive Learning for Language Representations",
+              "id": "NLP-49",
+              "file": "content/natural-language-processing/NLP-49 - Contrastive Learning for Language Representations.html"
+            },
+            {
+              "title": "Scaling Laws and Language Model Training Trade-offs",
+              "id": "NLP-50",
+              "file": "content/natural-language-processing/NLP-50 - Scaling Laws and Language Model Training Trade-offs.html"
+            },
+            {
+              "title": "Fine-Tuning and Domain Adaptation",
+              "id": "NLP-51",
+              "file": "content/natural-language-processing/NLP-51 - Fine-Tuning and Domain Adaptation.html"
+            },
+            {
+              "title": "Parameter-Efficient Fine-Tuning and LoRA",
+              "id": "NLP-52",
+              "file": "content/natural-language-processing/NLP-52 - Parameter-Efficient Fine-Tuning and LoRA.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Language Understanding and Structured Prediction",
+          "topics": [
+            {
+              "title": "Part-of-Speech Tagging and Sequence Tagging",
+              "id": "NLP-53",
+              "file": "content/natural-language-processing/NLP-53 - Part-of-Speech Tagging and Sequence Tagging.html"
+            },
+            {
+              "title": "Constituency Parsing and Dependency Analysis",
+              "id": "NLP-54",
+              "file": "content/natural-language-processing/NLP-54 - Constituency Parsing and Dependency Analysis.html"
+            },
+            {
+              "title": "Named Entity Recognition and Entity Span Extraction",
+              "id": "NLP-55",
+              "file": "content/natural-language-processing/NLP-55 - Named Entity Recognition and Entity Span Extraction.html"
+            },
+            {
+              "title": "Coreference Resolution and Mention Linking",
+              "id": "NLP-56",
+              "file": "content/natural-language-processing/NLP-56 - Coreference Resolution and Mention Linking.html"
+            },
+            {
+              "title": "Conditional Random Fields and Structured Prediction",
+              "id": "NLP-57",
+              "file": "content/natural-language-processing/NLP-57 - Conditional Random Fields and Structured Prediction.html"
+            },
+            {
+              "title": "Sentiment, Emotion and Toxicity Detection",
+              "id": "NLP-58",
+              "file": "content/natural-language-processing/NLP-58 - Sentiment, Emotion and Toxicity Detection.html"
+            },
+            {
+              "title": "Topic Classification, Intent Detection and Imbalanced Multi-Label Tasks",
+              "id": "NLP-59",
+              "file": "content/natural-language-processing/NLP-59 - Topic Classification, Intent Detection and Imbalanced Multi-Label Tasks.html"
+            },
+            {
+              "title": "Relation, Attribute and Open Information Extraction",
+              "id": "NLP-60",
+              "file": "content/natural-language-processing/NLP-60 - Relation, Attribute and Open Information Extraction.html"
+            },
+            {
+              "title": "Event Extraction and Slot Filling",
+              "id": "NLP-61",
+              "file": "content/natural-language-processing/NLP-61 - Event Extraction and Slot Filling.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Semantic Matching, Retrieval and Question Answering",
+          "topics": [
+            {
+              "title": "Inverted Indexes and Boolean Retrieval",
+              "id": "NLP-62",
+              "file": "content/natural-language-processing/NLP-62 - Inverted Indexes and Boolean Retrieval.html"
+            },
+            {
+              "title": "Ranking Functions and BM25",
+              "id": "NLP-63",
+              "file": "content/natural-language-processing/NLP-63 - Ranking Functions and BM25.html"
+            },
+            {
+              "title": "Query Expansion and Relevance Feedback",
+              "id": "NLP-64",
+              "file": "content/natural-language-processing/NLP-64 - Query Expansion and Relevance Feedback.html"
+            },
+            {
+              "title": "Search and Retrieval Evaluation",
+              "id": "NLP-65",
+              "file": "content/natural-language-processing/NLP-65 - Search and Retrieval Evaluation.html"
+            },
+            {
+              "title": "Dense Embeddings and Similarity Measures",
+              "id": "NLP-66",
+              "file": "content/natural-language-processing/NLP-66 - Dense Embeddings and Similarity Measures.html"
+            },
+            {
+              "title": "Vector Indexes and Approximate Nearest Neighbors",
+              "id": "NLP-67",
+              "file": "content/natural-language-processing/NLP-67 - Vector Indexes and Approximate Nearest Neighbors.html"
+            },
+            {
+              "title": "Hybrid Search and Reranking",
+              "id": "NLP-68",
+              "file": "content/natural-language-processing/NLP-68 - Hybrid Search and Reranking.html"
+            },
+            {
+              "title": "Document Chunking and Embedding Selection",
+              "id": "NLP-69",
+              "file": "content/natural-language-processing/NLP-69 - Document Chunking and Embedding Selection.html"
+            },
+            {
+              "title": "Retrieval Pipelines and Context Assembly",
+              "id": "NLP-70",
+              "file": "content/natural-language-processing/NLP-70 - Retrieval Pipelines and Context Assembly.html"
+            },
+            {
+              "title": "Grounded Generation, Citations and RAG Evaluation",
+              "id": "NLP-71",
+              "file": "content/natural-language-processing/NLP-71 - Grounded Generation, Citations and RAG Evaluation.html"
+            },
+            {
+              "title": "Question Answering Systems",
+              "id": "NLP-72",
+              "file": "content/natural-language-processing/NLP-72 - Question Answering Systems.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Natural Language Generation and Translation",
+          "topics": [
+            {
+              "title": "Summarization and Text Simplification",
+              "id": "NLP-73",
+              "file": "content/natural-language-processing/NLP-73 - Summarization and Text Simplification.html"
+            },
+            {
+              "title": "Machine Translation and Sequence-to-Sequence Generation",
+              "id": "NLP-74",
+              "file": "content/natural-language-processing/NLP-74 - Machine Translation and Sequence-to-Sequence Generation.html"
+            },
+            {
+              "title": "Dialogue Generation and Conversational Agents",
+              "id": "NLP-75",
+              "file": "content/natural-language-processing/NLP-75 - Dialogue Generation and Conversational Agents.html"
+            },
+            {
+              "title": "Controlled Generation and Grammatical Error Correction",
+              "id": "NLP-76",
+              "file": "content/natural-language-processing/NLP-76 - Controlled Generation and Grammatical Error Correction.html"
+            },
+            {
+              "title": "Teacher Forcing and Autoregressive Decoding",
+              "id": "NLP-77",
+              "file": "content/natural-language-processing/NLP-77 - Teacher Forcing and Autoregressive Decoding.html"
+            },
+            {
+              "title": "Instruction Tuning and Task-Following Behavior",
+              "id": "NLP-78",
+              "file": "content/natural-language-processing/NLP-78 - Instruction Tuning and Task-Following Behavior.html"
+            },
+            {
+              "title": "Zero-Shot, Few-Shot and Structured Prompt Design",
+              "id": "NLP-79",
+              "file": "content/natural-language-processing/NLP-79 - Zero-Shot, Few-Shot and Structured Prompt Design.html"
+            },
+            {
+              "title": "Structured Outputs, Context Management and Prompt Evaluation",
+              "id": "NLP-80",
+              "file": "content/natural-language-processing/NLP-80 - Structured Outputs, Context Management and Prompt Evaluation.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Multilingual and Low-Resource NLP",
+          "topics": [
+            {
+              "title": "Language Coverage and Low-Resource NLP",
+              "id": "NLP-81",
+              "file": "content/natural-language-processing/NLP-81 - Language Coverage and Low-Resource NLP.html"
+            },
+            {
+              "title": "Cross-Lingual Transfer and Multilingual Representations",
+              "id": "NLP-82",
+              "file": "content/natural-language-processing/NLP-82 - Cross-Lingual Transfer and Multilingual Representations.html"
+            },
+            {
+              "title": "Code-Switching and Script Variation",
+              "id": "NLP-83",
+              "file": "content/natural-language-processing/NLP-83 - Code-Switching and Script Variation.html"
+            },
+            {
+              "title": "Translation Quality and Cultural Evaluation",
+              "id": "NLP-84",
+              "file": "content/natural-language-processing/NLP-84 - Translation Quality and Cultural Evaluation.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "NLP Evaluation, Engineering and Responsible Deployment",
+          "topics": [
+            {
+              "title": "Annotation Agreement, Review and Data Quality",
+              "id": "NLP-85",
+              "file": "content/natural-language-processing/NLP-85 - Annotation Agreement, Review and Data Quality.html"
+            },
+            {
+              "title": "Corpus Licensing, Consent and Permitted Reuse",
+              "id": "NLP-86",
+              "file": "content/natural-language-processing/NLP-86 - Corpus Licensing, Consent and Permitted Reuse.html"
+            },
+            {
+              "title": "Train-Test Splits and Cross-Validation",
+              "id": "NLP-87",
+              "file": "content/natural-language-processing/NLP-87 - Train-Test Splits and Cross-Validation.html"
+            },
+            {
+              "title": "Confusion Matrices, Accuracy, Precision, Recall and F1",
+              "id": "NLP-88",
+              "file": "content/natural-language-processing/NLP-88 - Confusion Matrices, Accuracy, Precision, Recall and F1.html"
+            },
+            {
+              "title": "Exact Match and Human Evaluation",
+              "id": "NLP-89",
+              "file": "content/natural-language-processing/NLP-89 - Exact Match and Human Evaluation.html"
+            },
+            {
+              "title": "BLEU and METEOR for Translation Evaluation",
+              "id": "NLP-90",
+              "file": "content/natural-language-processing/NLP-90 - BLEU and METEOR for Translation Evaluation.html"
+            },
+            {
+              "title": "ROUGE and Summary Coverage",
+              "id": "NLP-91",
+              "file": "content/natural-language-processing/NLP-91 - ROUGE and Summary Coverage.html"
+            },
+            {
+              "title": "BERTScore and Semantic Similarity Evaluation",
+              "id": "NLP-92",
+              "file": "content/natural-language-processing/NLP-92 - BERTScore and Semantic Similarity Evaluation.html"
+            },
+            {
+              "title": "Factuality Checks and Evidence Verification",
+              "id": "NLP-93",
+              "file": "content/natural-language-processing/NLP-93 - Factuality Checks and Evidence Verification.html"
+            },
+            {
+              "title": "Evaluation Benchmarks and Benchmark Design",
+              "id": "NLP-94",
+              "file": "content/natural-language-processing/NLP-94 - Evaluation Benchmarks and Benchmark Design.html"
+            },
+            {
+              "title": "Slice-Based Analysis and Failure Taxonomies",
+              "id": "NLP-95",
+              "file": "content/natural-language-processing/NLP-95 - Slice-Based Analysis and Failure Taxonomies.html"
+            },
+            {
+              "title": "Robustness and Regression Testing",
+              "id": "NLP-96",
+              "file": "content/natural-language-processing/NLP-96 - Robustness and Regression Testing.html"
+            },
+            {
+              "title": "Statistical Significance and Uncertainty in NLP Evaluation",
+              "id": "NLP-97",
+              "file": "content/natural-language-processing/NLP-97 - Statistical Significance and Uncertainty in NLP Evaluation.html"
+            },
+            {
+              "title": "Representation Bias, Measurement Bias and Inclusive Datasets",
+              "id": "NLP-98",
+              "file": "content/natural-language-processing/NLP-98 - Representation Bias, Measurement Bias and Inclusive Datasets.html"
+            },
+            {
+              "title": "Fairness Metrics, Subgroup Evaluation and Impact Mitigation",
+              "id": "NLP-99",
+              "file": "content/natural-language-processing/NLP-99 - Fairness Metrics, Subgroup Evaluation and Impact Mitigation.html"
+            },
+            {
+              "title": "Data Minimization, Personal Information Detection and Leakage Prevention",
+              "id": "NLP-100",
+              "file": "content/natural-language-processing/NLP-100 - Data Minimization, Personal Information Detection and Leakage Prevention.html"
+            },
+            {
+              "title": "Toxic Output Risks and NLP Safety Evaluation",
+              "id": "NLP-101",
+              "file": "content/natural-language-processing/NLP-101 - Toxic Output Risks and NLP Safety Evaluation.html"
+            },
+            {
+              "title": "Documentation, Dataset Cards and Research Ethics",
+              "id": "NLP-102",
+              "file": "content/natural-language-processing/NLP-102 - Documentation, Dataset Cards and Research Ethics.html"
+            },
+            {
+              "title": "Inference APIs, Batching and Throughput",
+              "id": "NLP-103",
+              "file": "content/natural-language-processing/NLP-103 - Inference APIs, Batching and Throughput.html"
+            },
+            {
+              "title": "Caching and Key-Value Cache Mechanics",
+              "id": "NLP-104",
+              "file": "content/natural-language-processing/NLP-104 - Caching and Key-Value Cache Mechanics.html"
+            },
+            {
+              "title": "Quantization and Quantized Inference",
+              "id": "NLP-105",
+              "file": "content/natural-language-processing/NLP-105 - Quantization and Quantized Inference.html"
+            },
+            {
+              "title": "Knowledge Distillation for NLP Models",
+              "id": "NLP-106",
+              "file": "content/natural-language-processing/NLP-106 - Knowledge Distillation for NLP Models.html"
+            },
+            {
+              "title": "Latency, Hardware, Memory Optimization and Cost",
+              "id": "NLP-107",
+              "file": "content/natural-language-processing/NLP-107 - Latency, Hardware, Memory Optimization and Cost.html"
+            },
+            {
+              "title": "Data Drift, Model Drift and Quality Monitoring",
+              "id": "NLP-108",
+              "file": "content/natural-language-processing/NLP-108 - Data Drift, Model Drift and Quality Monitoring.html"
+            },
+            {
+              "title": "Version Tracking, Incident Response and Rollbacks",
+              "id": "NLP-109",
+              "file": "content/natural-language-processing/NLP-109 - Version Tracking, Incident Response and Rollbacks.html"
+            },
+            {
+              "title": "Experiment Tracking, Registries and Continuous Evaluation",
+              "id": "NLP-110",
+              "file": "content/natural-language-processing/NLP-110 - Experiment Tracking, Registries and Continuous Evaluation.html"
+            },
+            {
+              "title": "Sparse Attention and FlashAttention",
+              "id": "NLP-111",
+              "file": "content/natural-language-processing/NLP-111 - Sparse Attention and FlashAttention.html"
+            },
+            {
+              "title": "Mixture-of-Experts Language Models",
+              "id": "NLP-112",
+              "file": "content/natural-language-processing/NLP-112 - Mixture-of-Experts Language Models.html"
+            },
+            {
+              "title": "Speculative Decoding",
+              "id": "NLP-113",
+              "file": "content/natural-language-processing/NLP-113 - Speculative Decoding.html"
+            },
+            {
+              "title": "Context Compression and Long-Context Management",
+              "id": "NLP-114",
+              "file": "content/natural-language-processing/NLP-114 - Context Compression and Long-Context Management.html"
+            },
+            {
+              "title": "Literature Review, Reproducibility, Ablations and Technical Communication",
+              "id": "NLP-115",
+              "file": "content/natural-language-processing/NLP-115 - Literature Review, Reproducibility, Ablations and Technical Communication.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "End-to-End NLP Projects",
+          "topics": [
+            {
+              "title": "Speech and Multimodal Language Systems Project",
+              "id": "NLP-116",
+              "file": "content/natural-language-processing/NLP-116 - Speech and Multimodal Language Systems Project.html"
+            },
+            {
+              "title": "Clinical, Legal and Scientific NLP Applications Project",
+              "id": "NLP-117",
+              "file": "content/natural-language-processing/NLP-117 - Clinical, Legal and Scientific NLP Applications Project.html"
+            },
+            {
+              "title": "Code Language Models and Code Understanding Project",
+              "id": "NLP-118",
+              "file": "content/natural-language-processing/NLP-118 - Code Language Models and Code Understanding Project.html"
+            },
+            {
+              "title": "End-to-End NLP Retrieval and Understanding Project",
+              "id": "NLP-119",
+              "file": "content/natural-language-processing/NLP-119 - End-to-End NLP Retrieval and Understanding Project.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

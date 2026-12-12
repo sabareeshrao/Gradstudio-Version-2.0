@@ -15274,6 +15274,958 @@
       "level": "Beginner",
       "sectionTitle": "End-to-End Generative AI Projects",
       "legacyId": "GAI-112"
+    },
+    "NLP-1": {
+      "subject": "Natural Language Processing",
+      "title": "Phonetics and Phonology",
+      "id": "NLP-1",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-1"
+    },
+    "NLP-2": {
+      "subject": "Natural Language Processing",
+      "title": "Morphology and Word Formation",
+      "id": "NLP-2",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-2"
+    },
+    "NLP-3": {
+      "subject": "Natural Language Processing",
+      "title": "Syntax and Compositional Structure",
+      "id": "NLP-3",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-3"
+    },
+    "NLP-4": {
+      "subject": "Natural Language Processing",
+      "title": "Semantics, Pragmatics and Discourse",
+      "id": "NLP-4",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-4"
+    },
+    "NLP-5": {
+      "subject": "Natural Language Processing",
+      "title": "Characters, Tokens, Sentences and Documents",
+      "id": "NLP-5",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-5"
+    },
+    "NLP-6": {
+      "subject": "Natural Language Processing",
+      "title": "Corpus Design, Sampling and Training Corpora",
+      "id": "NLP-6",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-6"
+    },
+    "NLP-7": {
+      "subject": "Natural Language Processing",
+      "title": "Annotations, Metadata and Label Schemas",
+      "id": "NLP-7",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-7"
+    },
+    "NLP-8": {
+      "subject": "Natural Language Processing",
+      "title": "Python Foundations for NLP",
+      "id": "NLP-8",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-8"
+    },
+    "NLP-9": {
+      "subject": "Natural Language Processing",
+      "title": "Python Modules, Error Handling and Virtual Environments",
+      "id": "NLP-9",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-9"
+    },
+    "NLP-10": {
+      "subject": "Natural Language Processing",
+      "title": "Text Files, Data Frames, JSON and Dataset Versioning",
+      "id": "NLP-10",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-10"
+    },
+    "NLP-11": {
+      "subject": "Natural Language Processing",
+      "title": "Dictionaries, Thesauri and Domain Lexicons",
+      "id": "NLP-11",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-11"
+    },
+    "NLP-12": {
+      "subject": "Natural Language Processing",
+      "title": "Knowledge Graphs and Linguistic Relations",
+      "id": "NLP-12",
+      "level": "Beginner",
+      "sectionTitle": "Language and NLP Foundations",
+      "legacyId": "NLP-12"
+    },
+    "NLP-13": {
+      "subject": "Natural Language Processing",
+      "title": "Unicode and Text Normalization",
+      "id": "NLP-13",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-13"
+    },
+    "NLP-14": {
+      "subject": "Natural Language Processing",
+      "title": "Case Folding, Whitespace and Punctuation Handling",
+      "id": "NLP-14",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-14"
+    },
+    "NLP-15": {
+      "subject": "Natural Language Processing",
+      "title": "Spelling Correction and Contraction Handling",
+      "id": "NLP-15",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-15"
+    },
+    "NLP-16": {
+      "subject": "Natural Language Processing",
+      "title": "Language Identification",
+      "id": "NLP-16",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-16"
+    },
+    "NLP-17": {
+      "subject": "Natural Language Processing",
+      "title": "Sentence Segmentation and Word Tokenization",
+      "id": "NLP-17",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-17"
+    },
+    "NLP-18": {
+      "subject": "Natural Language Processing",
+      "title": "Subword Tokenization and Tokenizer Training",
+      "id": "NLP-18",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-18"
+    },
+    "NLP-19": {
+      "subject": "Natural Language Processing",
+      "title": "Byte-Level and Character Tokenization",
+      "id": "NLP-19",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-19"
+    },
+    "NLP-20": {
+      "subject": "Natural Language Processing",
+      "title": "Tokenization Evaluation and Domain-Specific Tokenizers",
+      "id": "NLP-20",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-20"
+    },
+    "NLP-21": {
+      "subject": "Natural Language Processing",
+      "title": "Stemming and Lemmatization",
+      "id": "NLP-21",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-21"
+    },
+    "NLP-22": {
+      "subject": "Natural Language Processing",
+      "title": "Regular Expressions for Text Processing",
+      "id": "NLP-22",
+      "level": "Beginner",
+      "sectionTitle": "Text Processing and Tokenization",
+      "legacyId": "NLP-22"
+    },
+    "NLP-23": {
+      "subject": "Natural Language Processing",
+      "title": "Bag of Words, Term Frequency and Sparse Vectors",
+      "id": "NLP-23",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-23"
+    },
+    "NLP-24": {
+      "subject": "Natural Language Processing",
+      "title": "N-Grams, Character Features and Feature Selection",
+      "id": "NLP-24",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-24"
+    },
+    "NLP-25": {
+      "subject": "Natural Language Processing",
+      "title": "TF-IDF and Document Discrimination",
+      "id": "NLP-25",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-25"
+    },
+    "NLP-26": {
+      "subject": "Natural Language Processing",
+      "title": "N-Gram Language Models and Maximum Likelihood",
+      "id": "NLP-26",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-26"
+    },
+    "NLP-27": {
+      "subject": "Natural Language Processing",
+      "title": "Count Smoothing for Unseen Events",
+      "id": "NLP-27",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-27"
+    },
+    "NLP-28": {
+      "subject": "Natural Language Processing",
+      "title": "Backoff and Interpolated Language Models",
+      "id": "NLP-28",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-28"
+    },
+    "NLP-29": {
+      "subject": "Natural Language Processing",
+      "title": "Perplexity and Language Model Evaluation",
+      "id": "NLP-29",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-29"
+    },
+    "NLP-30": {
+      "subject": "Natural Language Processing",
+      "title": "Naive Bayes for Text Classification",
+      "id": "NLP-30",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-30"
+    },
+    "NLP-31": {
+      "subject": "Natural Language Processing",
+      "title": "Logistic Regression for Text",
+      "id": "NLP-31",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-31"
+    },
+    "NLP-32": {
+      "subject": "Natural Language Processing",
+      "title": "Support Vector Machines for Sparse Text",
+      "id": "NLP-32",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-32"
+    },
+    "NLP-33": {
+      "subject": "Natural Language Processing",
+      "title": "Decision Trees and Random Forests for NLP Features",
+      "id": "NLP-33",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-33"
+    },
+    "NLP-34": {
+      "subject": "Natural Language Processing",
+      "title": "Calibration of Classifier Confidence",
+      "id": "NLP-34",
+      "level": "Beginner",
+      "sectionTitle": "Statistical Language and Classical Representations",
+      "legacyId": "NLP-34"
+    },
+    "NLP-35": {
+      "subject": "Natural Language Processing",
+      "title": "Tensors and Learned Token Embeddings",
+      "id": "NLP-35",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-35"
+    },
+    "NLP-36": {
+      "subject": "Natural Language Processing",
+      "title": "Feedforward Networks and NLP Loss Functions",
+      "id": "NLP-36",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-36"
+    },
+    "NLP-37": {
+      "subject": "Natural Language Processing",
+      "title": "Backpropagation and Neural Optimization",
+      "id": "NLP-37",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-37"
+    },
+    "NLP-38": {
+      "subject": "Natural Language Processing",
+      "title": "Regularization and Generalization in Neural NLP",
+      "id": "NLP-38",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-38"
+    },
+    "NLP-39": {
+      "subject": "Natural Language Processing",
+      "title": "Recurrent Neural Networks and Bidirectional Context",
+      "id": "NLP-39",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-39"
+    },
+    "NLP-40": {
+      "subject": "Natural Language Processing",
+      "title": "LSTM and GRU Gated Sequence Models",
+      "id": "NLP-40",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-40"
+    },
+    "NLP-41": {
+      "subject": "Natural Language Processing",
+      "title": "Attention as Context-Dependent Retrieval",
+      "id": "NLP-41",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-41"
+    },
+    "NLP-42": {
+      "subject": "Natural Language Processing",
+      "title": "Self-Attention and Token-to-Token Context",
+      "id": "NLP-42",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-42"
+    },
+    "NLP-43": {
+      "subject": "Natural Language Processing",
+      "title": "Positional Encoding and Sequence Order",
+      "id": "NLP-43",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-43"
+    },
+    "NLP-44": {
+      "subject": "Natural Language Processing",
+      "title": "Multi-Head Attention",
+      "id": "NLP-44",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-44"
+    },
+    "NLP-45": {
+      "subject": "Natural Language Processing",
+      "title": "Transformer Encoder and Decoder Layers",
+      "id": "NLP-45",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-45"
+    },
+    "NLP-46": {
+      "subject": "Natural Language Processing",
+      "title": "Residual Connections and Normalization Layers",
+      "id": "NLP-46",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-46"
+    },
+    "NLP-47": {
+      "subject": "Natural Language Processing",
+      "title": "Masked Language Modeling and Denoising Objectives",
+      "id": "NLP-47",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-47"
+    },
+    "NLP-48": {
+      "subject": "Natural Language Processing",
+      "title": "Causal Language Modeling and Next-Token Prediction",
+      "id": "NLP-48",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-48"
+    },
+    "NLP-49": {
+      "subject": "Natural Language Processing",
+      "title": "Contrastive Learning for Language Representations",
+      "id": "NLP-49",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-49"
+    },
+    "NLP-50": {
+      "subject": "Natural Language Processing",
+      "title": "Scaling Laws and Language Model Training Trade-offs",
+      "id": "NLP-50",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-50"
+    },
+    "NLP-51": {
+      "subject": "Natural Language Processing",
+      "title": "Fine-Tuning and Domain Adaptation",
+      "id": "NLP-51",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-51"
+    },
+    "NLP-52": {
+      "subject": "Natural Language Processing",
+      "title": "Parameter-Efficient Fine-Tuning and LoRA",
+      "id": "NLP-52",
+      "level": "Beginner",
+      "sectionTitle": "Neural Language Representations",
+      "legacyId": "NLP-52"
+    },
+    "NLP-53": {
+      "subject": "Natural Language Processing",
+      "title": "Part-of-Speech Tagging and Sequence Tagging",
+      "id": "NLP-53",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-53"
+    },
+    "NLP-54": {
+      "subject": "Natural Language Processing",
+      "title": "Constituency Parsing and Dependency Analysis",
+      "id": "NLP-54",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-54"
+    },
+    "NLP-55": {
+      "subject": "Natural Language Processing",
+      "title": "Named Entity Recognition and Entity Span Extraction",
+      "id": "NLP-55",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-55"
+    },
+    "NLP-56": {
+      "subject": "Natural Language Processing",
+      "title": "Coreference Resolution and Mention Linking",
+      "id": "NLP-56",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-56"
+    },
+    "NLP-57": {
+      "subject": "Natural Language Processing",
+      "title": "Conditional Random Fields and Structured Prediction",
+      "id": "NLP-57",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-57"
+    },
+    "NLP-58": {
+      "subject": "Natural Language Processing",
+      "title": "Sentiment, Emotion and Toxicity Detection",
+      "id": "NLP-58",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-58"
+    },
+    "NLP-59": {
+      "subject": "Natural Language Processing",
+      "title": "Topic Classification, Intent Detection and Imbalanced Multi-Label Tasks",
+      "id": "NLP-59",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-59"
+    },
+    "NLP-60": {
+      "subject": "Natural Language Processing",
+      "title": "Relation, Attribute and Open Information Extraction",
+      "id": "NLP-60",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-60"
+    },
+    "NLP-61": {
+      "subject": "Natural Language Processing",
+      "title": "Event Extraction and Slot Filling",
+      "id": "NLP-61",
+      "level": "Beginner",
+      "sectionTitle": "Language Understanding and Structured Prediction",
+      "legacyId": "NLP-61"
+    },
+    "NLP-62": {
+      "subject": "Natural Language Processing",
+      "title": "Inverted Indexes and Boolean Retrieval",
+      "id": "NLP-62",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-62"
+    },
+    "NLP-63": {
+      "subject": "Natural Language Processing",
+      "title": "Ranking Functions and BM25",
+      "id": "NLP-63",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-63"
+    },
+    "NLP-64": {
+      "subject": "Natural Language Processing",
+      "title": "Query Expansion and Relevance Feedback",
+      "id": "NLP-64",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-64"
+    },
+    "NLP-65": {
+      "subject": "Natural Language Processing",
+      "title": "Search and Retrieval Evaluation",
+      "id": "NLP-65",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-65"
+    },
+    "NLP-66": {
+      "subject": "Natural Language Processing",
+      "title": "Dense Embeddings and Similarity Measures",
+      "id": "NLP-66",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-66"
+    },
+    "NLP-67": {
+      "subject": "Natural Language Processing",
+      "title": "Vector Indexes and Approximate Nearest Neighbors",
+      "id": "NLP-67",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-67"
+    },
+    "NLP-68": {
+      "subject": "Natural Language Processing",
+      "title": "Hybrid Search and Reranking",
+      "id": "NLP-68",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-68"
+    },
+    "NLP-69": {
+      "subject": "Natural Language Processing",
+      "title": "Document Chunking and Embedding Selection",
+      "id": "NLP-69",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-69"
+    },
+    "NLP-70": {
+      "subject": "Natural Language Processing",
+      "title": "Retrieval Pipelines and Context Assembly",
+      "id": "NLP-70",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-70"
+    },
+    "NLP-71": {
+      "subject": "Natural Language Processing",
+      "title": "Grounded Generation, Citations and RAG Evaluation",
+      "id": "NLP-71",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-71"
+    },
+    "NLP-72": {
+      "subject": "Natural Language Processing",
+      "title": "Question Answering Systems",
+      "id": "NLP-72",
+      "level": "Beginner",
+      "sectionTitle": "Semantic Matching, Retrieval and Question Answering",
+      "legacyId": "NLP-72"
+    },
+    "NLP-73": {
+      "subject": "Natural Language Processing",
+      "title": "Summarization and Text Simplification",
+      "id": "NLP-73",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-73"
+    },
+    "NLP-74": {
+      "subject": "Natural Language Processing",
+      "title": "Machine Translation and Sequence-to-Sequence Generation",
+      "id": "NLP-74",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-74"
+    },
+    "NLP-75": {
+      "subject": "Natural Language Processing",
+      "title": "Dialogue Generation and Conversational Agents",
+      "id": "NLP-75",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-75"
+    },
+    "NLP-76": {
+      "subject": "Natural Language Processing",
+      "title": "Controlled Generation and Grammatical Error Correction",
+      "id": "NLP-76",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-76"
+    },
+    "NLP-77": {
+      "subject": "Natural Language Processing",
+      "title": "Teacher Forcing and Autoregressive Decoding",
+      "id": "NLP-77",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-77"
+    },
+    "NLP-78": {
+      "subject": "Natural Language Processing",
+      "title": "Instruction Tuning and Task-Following Behavior",
+      "id": "NLP-78",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-78"
+    },
+    "NLP-79": {
+      "subject": "Natural Language Processing",
+      "title": "Zero-Shot, Few-Shot and Structured Prompt Design",
+      "id": "NLP-79",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-79"
+    },
+    "NLP-80": {
+      "subject": "Natural Language Processing",
+      "title": "Structured Outputs, Context Management and Prompt Evaluation",
+      "id": "NLP-80",
+      "level": "Beginner",
+      "sectionTitle": "Natural Language Generation and Translation",
+      "legacyId": "NLP-80"
+    },
+    "NLP-81": {
+      "subject": "Natural Language Processing",
+      "title": "Language Coverage and Low-Resource NLP",
+      "id": "NLP-81",
+      "level": "Beginner",
+      "sectionTitle": "Multilingual and Low-Resource NLP",
+      "legacyId": "NLP-81"
+    },
+    "NLP-82": {
+      "subject": "Natural Language Processing",
+      "title": "Cross-Lingual Transfer and Multilingual Representations",
+      "id": "NLP-82",
+      "level": "Beginner",
+      "sectionTitle": "Multilingual and Low-Resource NLP",
+      "legacyId": "NLP-82"
+    },
+    "NLP-83": {
+      "subject": "Natural Language Processing",
+      "title": "Code-Switching and Script Variation",
+      "id": "NLP-83",
+      "level": "Beginner",
+      "sectionTitle": "Multilingual and Low-Resource NLP",
+      "legacyId": "NLP-83"
+    },
+    "NLP-84": {
+      "subject": "Natural Language Processing",
+      "title": "Translation Quality and Cultural Evaluation",
+      "id": "NLP-84",
+      "level": "Beginner",
+      "sectionTitle": "Multilingual and Low-Resource NLP",
+      "legacyId": "NLP-84"
+    },
+    "NLP-85": {
+      "subject": "Natural Language Processing",
+      "title": "Annotation Agreement, Review and Data Quality",
+      "id": "NLP-85",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-85"
+    },
+    "NLP-86": {
+      "subject": "Natural Language Processing",
+      "title": "Corpus Licensing, Consent and Permitted Reuse",
+      "id": "NLP-86",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-86"
+    },
+    "NLP-87": {
+      "subject": "Natural Language Processing",
+      "title": "Train-Test Splits and Cross-Validation",
+      "id": "NLP-87",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-87"
+    },
+    "NLP-88": {
+      "subject": "Natural Language Processing",
+      "title": "Confusion Matrices, Accuracy, Precision, Recall and F1",
+      "id": "NLP-88",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-88"
+    },
+    "NLP-89": {
+      "subject": "Natural Language Processing",
+      "title": "Exact Match and Human Evaluation",
+      "id": "NLP-89",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-89"
+    },
+    "NLP-90": {
+      "subject": "Natural Language Processing",
+      "title": "BLEU and METEOR for Translation Evaluation",
+      "id": "NLP-90",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-90"
+    },
+    "NLP-91": {
+      "subject": "Natural Language Processing",
+      "title": "ROUGE and Summary Coverage",
+      "id": "NLP-91",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-91"
+    },
+    "NLP-92": {
+      "subject": "Natural Language Processing",
+      "title": "BERTScore and Semantic Similarity Evaluation",
+      "id": "NLP-92",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-92"
+    },
+    "NLP-93": {
+      "subject": "Natural Language Processing",
+      "title": "Factuality Checks and Evidence Verification",
+      "id": "NLP-93",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-93"
+    },
+    "NLP-94": {
+      "subject": "Natural Language Processing",
+      "title": "Evaluation Benchmarks and Benchmark Design",
+      "id": "NLP-94",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-94"
+    },
+    "NLP-95": {
+      "subject": "Natural Language Processing",
+      "title": "Slice-Based Analysis and Failure Taxonomies",
+      "id": "NLP-95",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-95"
+    },
+    "NLP-96": {
+      "subject": "Natural Language Processing",
+      "title": "Robustness and Regression Testing",
+      "id": "NLP-96",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-96"
+    },
+    "NLP-97": {
+      "subject": "Natural Language Processing",
+      "title": "Statistical Significance and Uncertainty in NLP Evaluation",
+      "id": "NLP-97",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-97"
+    },
+    "NLP-98": {
+      "subject": "Natural Language Processing",
+      "title": "Representation Bias, Measurement Bias and Inclusive Datasets",
+      "id": "NLP-98",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-98"
+    },
+    "NLP-99": {
+      "subject": "Natural Language Processing",
+      "title": "Fairness Metrics, Subgroup Evaluation and Impact Mitigation",
+      "id": "NLP-99",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-99"
+    },
+    "NLP-100": {
+      "subject": "Natural Language Processing",
+      "title": "Data Minimization, Personal Information Detection and Leakage Prevention",
+      "id": "NLP-100",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-100"
+    },
+    "NLP-101": {
+      "subject": "Natural Language Processing",
+      "title": "Toxic Output Risks and NLP Safety Evaluation",
+      "id": "NLP-101",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-101"
+    },
+    "NLP-102": {
+      "subject": "Natural Language Processing",
+      "title": "Documentation, Dataset Cards and Research Ethics",
+      "id": "NLP-102",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-102"
+    },
+    "NLP-103": {
+      "subject": "Natural Language Processing",
+      "title": "Inference APIs, Batching and Throughput",
+      "id": "NLP-103",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-103"
+    },
+    "NLP-104": {
+      "subject": "Natural Language Processing",
+      "title": "Caching and Key-Value Cache Mechanics",
+      "id": "NLP-104",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-104"
+    },
+    "NLP-105": {
+      "subject": "Natural Language Processing",
+      "title": "Quantization and Quantized Inference",
+      "id": "NLP-105",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-105"
+    },
+    "NLP-106": {
+      "subject": "Natural Language Processing",
+      "title": "Knowledge Distillation for NLP Models",
+      "id": "NLP-106",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-106"
+    },
+    "NLP-107": {
+      "subject": "Natural Language Processing",
+      "title": "Latency, Hardware, Memory Optimization and Cost",
+      "id": "NLP-107",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-107"
+    },
+    "NLP-108": {
+      "subject": "Natural Language Processing",
+      "title": "Data Drift, Model Drift and Quality Monitoring",
+      "id": "NLP-108",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-108"
+    },
+    "NLP-109": {
+      "subject": "Natural Language Processing",
+      "title": "Version Tracking, Incident Response and Rollbacks",
+      "id": "NLP-109",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-109"
+    },
+    "NLP-110": {
+      "subject": "Natural Language Processing",
+      "title": "Experiment Tracking, Registries and Continuous Evaluation",
+      "id": "NLP-110",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-110"
+    },
+    "NLP-111": {
+      "subject": "Natural Language Processing",
+      "title": "Sparse Attention and FlashAttention",
+      "id": "NLP-111",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-111"
+    },
+    "NLP-112": {
+      "subject": "Natural Language Processing",
+      "title": "Mixture-of-Experts Language Models",
+      "id": "NLP-112",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-112"
+    },
+    "NLP-113": {
+      "subject": "Natural Language Processing",
+      "title": "Speculative Decoding",
+      "id": "NLP-113",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-113"
+    },
+    "NLP-114": {
+      "subject": "Natural Language Processing",
+      "title": "Context Compression and Long-Context Management",
+      "id": "NLP-114",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-114"
+    },
+    "NLP-115": {
+      "subject": "Natural Language Processing",
+      "title": "Literature Review, Reproducibility, Ablations and Technical Communication",
+      "id": "NLP-115",
+      "level": "Beginner",
+      "sectionTitle": "NLP Evaluation, Engineering and Responsible Deployment",
+      "legacyId": "NLP-115"
+    },
+    "NLP-116": {
+      "subject": "Natural Language Processing",
+      "title": "Speech and Multimodal Language Systems Project",
+      "id": "NLP-116",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End NLP Projects",
+      "legacyId": "NLP-116"
+    },
+    "NLP-117": {
+      "subject": "Natural Language Processing",
+      "title": "Clinical, Legal and Scientific NLP Applications Project",
+      "id": "NLP-117",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End NLP Projects",
+      "legacyId": "NLP-117"
+    },
+    "NLP-118": {
+      "subject": "Natural Language Processing",
+      "title": "Code Language Models and Code Understanding Project",
+      "id": "NLP-118",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End NLP Projects",
+      "legacyId": "NLP-118"
+    },
+    "NLP-119": {
+      "subject": "Natural Language Processing",
+      "title": "End-to-End NLP Retrieval and Understanding Project",
+      "id": "NLP-119",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End NLP Projects",
+      "legacyId": "NLP-119"
     }
   }
 }
