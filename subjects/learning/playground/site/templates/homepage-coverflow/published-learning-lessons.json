@@ -8329,6 +8329,682 @@
           ]
         }
       ]
+    },
+    "aws": {
+      "source": "Non AI Completed/014 - AWS ✅.md",
+      "sourceCommit": "5df91fcce3617e1dff07b208c2e05f462732c8d1",
+      "sections": [
+        {
+          "number": 1,
+          "title": "AWS Cloud Foundations and Shared Responsibility",
+          "topics": [
+            {
+              "title": "Cloud Computing and Elastic Resource Consumption",
+              "id": "AWS-1",
+              "file": "content/aws/001 - AWS-1 - Cloud Computing and Elastic Resource Consumption.html"
+            },
+            {
+              "title": "IaaS, PaaS and SaaS Service Models",
+              "id": "AWS-2",
+              "file": "content/aws/002 - AWS-2 - IaaS, PaaS and SaaS Service Models.html"
+            },
+            {
+              "title": "Public, Private and Hybrid Cloud Models",
+              "id": "AWS-3",
+              "file": "content/aws/003 - AWS-3 - Public, Private and Hybrid Cloud Models.html"
+            },
+            {
+              "title": "AWS Account Setup, Console, CLI and Shared Responsibility",
+              "id": "AWS-4",
+              "file": "content/aws/004 - AWS-4 - AWS Account Setup, Console, CLI and Shared Responsibility.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Global Infrastructure, Regions, Availability Zones and Edge Locations",
+          "topics": [
+            {
+              "title": "AWS Regions and Regional Resource Boundaries",
+              "id": "AWS-5",
+              "file": "content/aws/005 - AWS-5 - AWS Regions and Regional Resource Boundaries.html"
+            },
+            {
+              "title": "Availability Zones, Fault Domains and Multi-AZ Design",
+              "id": "AWS-6",
+              "file": "content/aws/006 - AWS-6 - Availability Zones, Fault Domains and Multi-AZ Design.html"
+            },
+            {
+              "title": "Edge Locations, Local Zones and Distributed Delivery",
+              "id": "AWS-7",
+              "file": "content/aws/007 - AWS-7 - Edge Locations, Local Zones and Distributed Delivery.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Identity and Access Management, Organizations and Governance",
+          "topics": [
+            {
+              "title": "IAM Principles, Users and User Groups",
+              "id": "AWS-8",
+              "file": "content/aws/008 - AWS-8 - IAM Principles, Users and User Groups.html"
+            },
+            {
+              "title": "IAM Policies and Permission Evaluation",
+              "id": "AWS-9",
+              "file": "content/aws/009 - AWS-9 - IAM Policies and Permission Evaluation.html"
+            },
+            {
+              "title": "Identity-Based and Resource-Based Policies",
+              "id": "AWS-10",
+              "file": "content/aws/010 - AWS-10 - Identity-Based and Resource-Based Policies.html"
+            },
+            {
+              "title": "IAM Roles, STS and Role Assumption",
+              "id": "AWS-11",
+              "file": "content/aws/011 - AWS-11 - IAM Roles, STS and Role Assumption.html"
+            },
+            {
+              "title": "EC2 Instance Profiles and Workload Credentials",
+              "id": "AWS-12",
+              "file": "content/aws/012 - AWS-12 - EC2 Instance Profiles and Workload Credentials.html"
+            },
+            {
+              "title": "AWS Organizations, SCPs and Control Tower",
+              "id": "AWS-13",
+              "file": "content/aws/013 - AWS-13 - AWS Organizations, SCPs and Control Tower.html"
+            },
+            {
+              "title": "IAM Identity Center, Federation and Access Review",
+              "id": "AWS-14",
+              "file": "content/aws/014 - AWS-14 - IAM Identity Center, Federation and Access Review.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Virtual Private Cloud, Subnets, Routing and Network Security",
+          "topics": [
+            {
+              "title": "VPC and CIDR Address Planning",
+              "id": "AWS-15",
+              "file": "content/aws/015 - AWS-15 - VPC and CIDR Address Planning.html"
+            },
+            {
+              "title": "Subnets and Public versus Private Network Design",
+              "id": "AWS-16",
+              "file": "content/aws/016 - AWS-16 - Subnets and Public versus Private Network Design.html"
+            },
+            {
+              "title": "Route Tables and Packet Forwarding",
+              "id": "AWS-17",
+              "file": "content/aws/017 - AWS-17 - Route Tables and Packet Forwarding.html"
+            },
+            {
+              "title": "Security Groups and Network ACLs",
+              "id": "AWS-18",
+              "file": "content/aws/018 - AWS-18 - Security Groups and Network ACLs.html"
+            },
+            {
+              "title": "Internet Gateways and Public Connectivity",
+              "id": "AWS-19",
+              "file": "content/aws/019 - AWS-19 - Internet Gateways and Public Connectivity.html"
+            },
+            {
+              "title": "NAT Gateways and Private Subnet Egress",
+              "id": "AWS-20",
+              "file": "content/aws/020 - AWS-20 - NAT Gateways and Private Subnet Egress.html"
+            },
+            {
+              "title": "VPC Endpoints, PrivateLink and Private Service Access",
+              "id": "AWS-21",
+              "file": "content/aws/021 - AWS-21 - VPC Endpoints, PrivateLink and Private Service Access.html"
+            },
+            {
+              "title": "VPC Peering, Flow Logs and Network Troubleshooting",
+              "id": "AWS-22",
+              "file": "content/aws/022 - AWS-22 - VPC Peering, Flow Logs and Network Troubleshooting.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "EC2, AMIs, Instance Types and Elastic Block Store",
+          "topics": [
+            {
+              "title": "EC2 Virtual Machines and Instance Lifecycle",
+              "id": "AWS-23",
+              "file": "content/aws/023 - AWS-23 - EC2 Virtual Machines and Instance Lifecycle.html"
+            },
+            {
+              "title": "EC2 Instance Families, Sizes and Processor Architectures",
+              "id": "AWS-24",
+              "file": "content/aws/024 - AWS-24 - EC2 Instance Families, Sizes and Processor Architectures.html"
+            },
+            {
+              "title": "Burstable Instances and CPU Credits",
+              "id": "AWS-25",
+              "file": "content/aws/025 - AWS-25 - Burstable Instances and CPU Credits.html"
+            },
+            {
+              "title": "EBS Volumes, Instance Store and Block Storage",
+              "id": "AWS-26",
+              "file": "content/aws/026 - AWS-26 - EBS Volumes, Instance Store and Block Storage.html"
+            },
+            {
+              "title": "EC2 Key Pairs, Session Manager and Secure Access",
+              "id": "AWS-27",
+              "file": "content/aws/027 - AWS-27 - EC2 Key Pairs, Session Manager and Secure Access.html"
+            },
+            {
+              "title": "Elastic IP Addresses and Network Interfaces",
+              "id": "AWS-28",
+              "file": "content/aws/028 - AWS-28 - Elastic IP Addresses and Network Interfaces.html"
+            },
+            {
+              "title": "User Data, Bootstrap Scripts and AMI Preparation",
+              "id": "AWS-29",
+              "file": "content/aws/029 - AWS-29 - User Data, Bootstrap Scripts and AMI Preparation.html"
+            },
+            {
+              "title": "EC2 Purchasing Options and Capacity Trade-offs",
+              "id": "AWS-30",
+              "file": "content/aws/030 - AWS-30 - EC2 Purchasing Options and Capacity Trade-offs.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Load Balancing, Auto Scaling and High Availability",
+          "topics": [
+            {
+              "title": "Elastic Load Balancing and Target Health",
+              "id": "AWS-31",
+              "file": "content/aws/031 - AWS-31 - Elastic Load Balancing and Target Health.html"
+            },
+            {
+              "title": "Launch Templates and Legacy Launch Configurations",
+              "id": "AWS-32",
+              "file": "content/aws/032 - AWS-32 - Launch Templates and Legacy Launch Configurations.html"
+            },
+            {
+              "title": "Auto Scaling Groups, Capacity and Scaling Policies",
+              "id": "AWS-33",
+              "file": "content/aws/033 - AWS-33 - Auto Scaling Groups, Capacity and Scaling Policies.html"
+            },
+            {
+              "title": "Multi-AZ Availability, Instance Refresh and Safe Rollouts",
+              "id": "AWS-34",
+              "file": "content/aws/034 - AWS-34 - Multi-AZ Availability, Instance Refresh and Safe Rollouts.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "S3, Object Storage, Lifecycle and Data Protection",
+          "topics": [
+            {
+              "title": "Amazon S3 Buckets, Objects and Object Operations",
+              "id": "AWS-35",
+              "file": "content/aws/035 - AWS-35 - Amazon S3 Buckets, Objects and Object Operations.html"
+            },
+            {
+              "title": "S3 Storage Classes and Access-Cost Trade-offs",
+              "id": "AWS-36",
+              "file": "content/aws/036 - AWS-36 - S3 Storage Classes and Access-Cost Trade-offs.html"
+            },
+            {
+              "title": "S3 Lifecycle Rules and Object Retention",
+              "id": "AWS-37",
+              "file": "content/aws/037 - AWS-37 - S3 Lifecycle Rules and Object Retention.html"
+            },
+            {
+              "title": "S3 Access Control, Encryption and Presigned URLs",
+              "id": "AWS-38",
+              "file": "content/aws/038 - AWS-38 - S3 Access Control, Encryption and Presigned URLs.html"
+            },
+            {
+              "title": "S3 Versioning, Replication and Object Lock",
+              "id": "AWS-39",
+              "file": "content/aws/039 - AWS-39 - S3 Versioning, Replication and Object Lock.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "EFS, FSx and Shared File Storage",
+          "topics": [
+            {
+              "title": "Amazon EFS and Shared Linux File Systems",
+              "id": "AWS-40",
+              "file": "content/aws/040 - AWS-40 - Amazon EFS and Shared Linux File Systems.html"
+            },
+            {
+              "title": "Amazon FSx and Specialized Managed File Systems",
+              "id": "AWS-41",
+              "file": "content/aws/041 - AWS-41 - Amazon FSx and Specialized Managed File Systems.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "RDS, Aurora and Managed Relational Databases",
+          "topics": [
+            {
+              "title": "Amazon RDS DB Instances and Managed Database Operations",
+              "id": "AWS-42",
+              "file": "content/aws/042 - AWS-42 - Amazon RDS DB Instances and Managed Database Operations.html"
+            },
+            {
+              "title": "RDS Storage, General Purpose SSD, Provisioned IOPS and Legacy Magnetic",
+              "id": "AWS-43",
+              "file": "content/aws/043 - AWS-43 - RDS Storage, General Purpose SSD, Provisioned IOPS and Legacy Magnetic.html"
+            },
+            {
+              "title": "RDS Backups, Snapshots and Point-in-Time Recovery",
+              "id": "AWS-44",
+              "file": "content/aws/044 - AWS-44 - RDS Backups, Snapshots and Point-in-Time Recovery.html"
+            },
+            {
+              "title": "RDS Multi-AZ Deployments, Read Replicas and Failover",
+              "id": "AWS-45",
+              "file": "content/aws/045 - AWS-45 - RDS Multi-AZ Deployments, Read Replicas and Failover.html"
+            },
+            {
+              "title": "Amazon Aurora Clusters and Serverless Capacity",
+              "id": "AWS-46",
+              "file": "content/aws/046 - AWS-46 - Amazon Aurora Clusters and Serverless Capacity.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "DynamoDB, ElastiCache and Specialized Data Stores",
+          "topics": [
+            {
+              "title": "DynamoDB Tables, Items and Attributes",
+              "id": "AWS-47",
+              "file": "content/aws/047 - AWS-47 - DynamoDB Tables, Items and Attributes.html"
+            },
+            {
+              "title": "DynamoDB Partition Keys, Sort Keys and Secondary Indexes",
+              "id": "AWS-48",
+              "file": "content/aws/048 - AWS-48 - DynamoDB Partition Keys, Sort Keys and Secondary Indexes.html"
+            },
+            {
+              "title": "DynamoDB Access-Pattern Data Modeling",
+              "id": "AWS-49",
+              "file": "content/aws/049 - AWS-49 - DynamoDB Access-Pattern Data Modeling.html"
+            },
+            {
+              "title": "DynamoDB Capacity Modes, Throttling and Service Limits",
+              "id": "AWS-50",
+              "file": "content/aws/050 - AWS-50 - DynamoDB Capacity Modes, Throttling and Service Limits.html"
+            },
+            {
+              "title": "DynamoDB Streams and Change Processing",
+              "id": "AWS-51",
+              "file": "content/aws/051 - AWS-51 - DynamoDB Streams and Change Processing.html"
+            },
+            {
+              "title": "DynamoDB Backup, Restore and DynamoDB Local",
+              "id": "AWS-52",
+              "file": "content/aws/052 - AWS-52 - DynamoDB Backup, Restore and DynamoDB Local.html"
+            },
+            {
+              "title": "Amazon ElastiCache, Redis-Compatible Engines, Memcached and Quotas",
+              "id": "AWS-53",
+              "file": "content/aws/053 - AWS-53 - Amazon ElastiCache, Redis-Compatible Engines, Memcached and Quotas.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Lambda, API Gateway and Serverless Applications",
+          "topics": [
+            {
+              "title": "AWS Lambda Functions, Invocation and Execution Roles",
+              "id": "AWS-54",
+              "file": "content/aws/054 - AWS-54 - AWS Lambda Functions, Invocation and Execution Roles.html"
+            },
+            {
+              "title": "Lambda Layers and Dependency Packaging",
+              "id": "AWS-55",
+              "file": "content/aws/055 - AWS-55 - Lambda Layers and Dependency Packaging.html"
+            },
+            {
+              "title": "Lambda Custom Runtimes and Runtime Interface Contracts",
+              "id": "AWS-56",
+              "file": "content/aws/056 - AWS-56 - Lambda Custom Runtimes and Runtime Interface Contracts.html"
+            },
+            {
+              "title": "Lambda Versions, Aliases and Deployment Traffic",
+              "id": "AWS-57",
+              "file": "content/aws/057 - AWS-57 - Lambda Versions, Aliases and Deployment Traffic.html"
+            },
+            {
+              "title": "Lambda Cold Starts, Concurrency and Execution Limits",
+              "id": "AWS-58",
+              "file": "content/aws/058 - AWS-58 - Lambda Cold Starts, Concurrency and Execution Limits.html"
+            },
+            {
+              "title": "Amazon API Gateway and Serverless HTTP Interfaces",
+              "id": "AWS-59",
+              "file": "content/aws/059 - AWS-59 - Amazon API Gateway and Serverless HTTP Interfaces.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "ECS, ECR, Fargate and Container Services",
+          "topics": [
+            {
+              "title": "Amazon ECR and Container Image Lifecycle",
+              "id": "AWS-60",
+              "file": "content/aws/060 - AWS-60 - Amazon ECR and Container Image Lifecycle.html"
+            },
+            {
+              "title": "ECS Clusters, Container Instances and ECS Agents",
+              "id": "AWS-61",
+              "file": "content/aws/061 - AWS-61 - ECS Clusters, Container Instances and ECS Agents.html"
+            },
+            {
+              "title": "ECS Task Definitions, Tasks and Task Roles",
+              "id": "AWS-62",
+              "file": "content/aws/062 - AWS-62 - ECS Task Definitions, Tasks and Task Roles.html"
+            },
+            {
+              "title": "ECS Services, Deployment and Service Auto Scaling",
+              "id": "AWS-63",
+              "file": "content/aws/063 - AWS-63 - ECS Services, Deployment and Service Auto Scaling.html"
+            },
+            {
+              "title": "AWS Fargate and Managed Container Compute",
+              "id": "AWS-64",
+              "file": "content/aws/064 - AWS-64 - AWS Fargate and Managed Container Compute.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "EKS and Managed Kubernetes",
+          "topics": [
+            {
+              "title": "Amazon EKS Control Plane, Nodes and Workload Identity",
+              "id": "AWS-65",
+              "file": "content/aws/065 - AWS-65 - Amazon EKS Control Plane, Nodes and Workload Identity.html"
+            },
+            {
+              "title": "EKS Networking, Ingress, Storage and Cluster Operations",
+              "id": "AWS-66",
+              "file": "content/aws/066 - AWS-66 - EKS Networking, Ingress, Storage and Cluster Operations.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Route 53, CloudFront and Global Application Delivery",
+          "topics": [
+            {
+              "title": "Route 53 Hosted Zones, Records and DNS Delegation",
+              "id": "AWS-67",
+              "file": "content/aws/067 - AWS-67 - Route 53 Hosted Zones, Records and DNS Delegation.html"
+            },
+            {
+              "title": "Route 53 Routing Policies and Traffic Distribution",
+              "id": "AWS-68",
+              "file": "content/aws/068 - AWS-68 - Route 53 Routing Policies and Traffic Distribution.html"
+            },
+            {
+              "title": "Route 53 Health Checks and DNS Failover",
+              "id": "AWS-69",
+              "file": "content/aws/069 - AWS-69 - Route 53 Health Checks and DNS Failover.html"
+            },
+            {
+              "title": "CloudFront Distributions, Origins and Edge Computing",
+              "id": "AWS-70",
+              "file": "content/aws/070 - AWS-70 - CloudFront Distributions, Origins and Edge Computing.html"
+            },
+            {
+              "title": "CloudFront Policies, Cache Keys and Invalidations",
+              "id": "AWS-71",
+              "file": "content/aws/071 - AWS-71 - CloudFront Policies, Cache Keys and Invalidations.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "SQS, SNS, EventBridge and Step Functions",
+          "topics": [
+            {
+              "title": "Amazon SQS and Reliable Queue Processing",
+              "id": "AWS-72",
+              "file": "content/aws/072 - AWS-72 - Amazon SQS and Reliable Queue Processing.html"
+            },
+            {
+              "title": "Amazon SNS and Publish-Subscribe Fanout",
+              "id": "AWS-73",
+              "file": "content/aws/073 - AWS-73 - Amazon SNS and Publish-Subscribe Fanout.html"
+            },
+            {
+              "title": "Amazon EventBridge, Event Buses and Scheduled Execution",
+              "id": "AWS-74",
+              "file": "content/aws/074 - AWS-74 - Amazon EventBridge, Event Buses and Scheduled Execution.html"
+            },
+            {
+              "title": "AWS Step Functions and Workflow Orchestration",
+              "id": "AWS-75",
+              "file": "content/aws/075 - AWS-75 - AWS Step Functions and Workflow Orchestration.html"
+            },
+            {
+              "title": "Amazon SES Sending, Sandbox Limits and Verified Identities",
+              "id": "AWS-76",
+              "file": "content/aws/076 - AWS-76 - Amazon SES Sending, Sandbox Limits and Verified Identities.html"
+            },
+            {
+              "title": "SES Configuration Sets, Feedback, Reputation and Dedicated IPs",
+              "id": "AWS-77",
+              "file": "content/aws/077 - AWS-77 - SES Configuration Sets, Feedback, Reputation and Dedicated IPs.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "CloudFormation, CDK and Infrastructure as Code",
+          "topics": [
+            {
+              "title": "AWS CloudFormation Templates, Stacks and Change Sets",
+              "id": "AWS-78",
+              "file": "content/aws/078 - AWS-78 - AWS CloudFormation Templates, Stacks and Change Sets.html"
+            },
+            {
+              "title": "AWS CDK, Infrastructure Testing and Deployment Automation",
+              "id": "AWS-79",
+              "file": "content/aws/079 - AWS-79 - AWS CDK, Infrastructure Testing and Deployment Automation.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "CloudWatch, CloudTrail and Operational Observability",
+          "topics": [
+            {
+              "title": "CloudWatch Metrics, Dashboards and Alarms",
+              "id": "AWS-80",
+              "file": "content/aws/080 - AWS-80 - CloudWatch Metrics, Dashboards and Alarms.html"
+            },
+            {
+              "title": "CloudWatch Logs, Logs Insights and Diagnostic Queries",
+              "id": "AWS-81",
+              "file": "content/aws/081 - AWS-81 - CloudWatch Logs, Logs Insights and Diagnostic Queries.html"
+            },
+            {
+              "title": "AWS CloudTrail, API Auditing and Event History",
+              "id": "AWS-82",
+              "file": "content/aws/082 - AWS-82 - AWS CloudTrail, API Auditing and Event History.html"
+            },
+            {
+              "title": "Distributed Observability, X-Ray and OpenTelemetry",
+              "id": "AWS-83",
+              "file": "content/aws/083 - AWS-83 - Distributed Observability, X-Ray and OpenTelemetry.html"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Systems Manager, Automation and Configuration Management",
+          "topics": [
+            {
+              "title": "AWS Systems Manager, Managed Nodes and Session Manager",
+              "id": "AWS-84",
+              "file": "content/aws/084 - AWS-84 - AWS Systems Manager, Managed Nodes and Session Manager.html"
+            },
+            {
+              "title": "Systems Manager Automation, Patch Manager and Parameter Store",
+              "id": "AWS-85",
+              "file": "content/aws/085 - AWS-85 - Systems Manager Automation, Patch Manager and Parameter Store.html"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "KMS, Secrets Manager, WAF and Cloud Security",
+          "topics": [
+            {
+              "title": "AWS KMS, Envelope Encryption and Key Policies",
+              "id": "AWS-86",
+              "file": "content/aws/086 - AWS-86 - AWS KMS, Envelope Encryption and Key Policies.html"
+            },
+            {
+              "title": "AWS Secrets Manager and Credential Rotation",
+              "id": "AWS-87",
+              "file": "content/aws/087 - AWS-87 - AWS Secrets Manager and Credential Rotation.html"
+            },
+            {
+              "title": "AWS WAF, Shield and Application Edge Protection",
+              "id": "AWS-88",
+              "file": "content/aws/088 - AWS-88 - AWS WAF, Shield and Application Edge Protection.html"
+            },
+            {
+              "title": "GuardDuty, Security Hub, AWS Config and Cloud Security Posture",
+              "id": "AWS-89",
+              "file": "content/aws/089 - AWS-89 - GuardDuty, Security Hub, AWS Config and Cloud Security Posture.html"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Data Analytics, Streaming and Data Integration Services",
+          "topics": [
+            {
+              "title": "Amazon Athena, AWS Glue and S3 Data Lakes",
+              "id": "AWS-90",
+              "file": "content/aws/090 - AWS-90 - Amazon Athena, AWS Glue and S3 Data Lakes.html"
+            },
+            {
+              "title": "Amazon Redshift and Managed Data Warehousing",
+              "id": "AWS-91",
+              "file": "content/aws/091 - AWS-91 - Amazon Redshift and Managed Data Warehousing.html"
+            },
+            {
+              "title": "Kinesis Data Streams, Amazon Data Firehose and Streaming Pipelines",
+              "id": "AWS-92",
+              "file": "content/aws/092 - AWS-92 - Kinesis Data Streams, Amazon Data Firehose and Streaming Pipelines.html"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "title": "AI and Machine Learning Services on AWS",
+          "topics": [
+            {
+              "title": "Amazon SageMaker AI and Managed Machine Learning Workflows",
+              "id": "AWS-93",
+              "file": "content/aws/093 - AWS-93 - Amazon SageMaker AI and Managed Machine Learning Workflows.html"
+            },
+            {
+              "title": "Amazon Bedrock and Managed Generative AI Applications",
+              "id": "AWS-94",
+              "file": "content/aws/094 - AWS-94 - Amazon Bedrock and Managed Generative AI Applications.html"
+            },
+            {
+              "title": "AWS Managed AI APIs and Responsible Service Selection",
+              "id": "AWS-95",
+              "file": "content/aws/095 - AWS-95 - AWS Managed AI APIs and Responsible Service Selection.html"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "title": "Hybrid Networking, Migration and Disaster Recovery",
+          "topics": [
+            {
+              "title": "Site-to-Site VPN, Direct Connect and Transit Gateway",
+              "id": "AWS-96",
+              "file": "content/aws/096 - AWS-96 - Site-to-Site VPN, Direct Connect and Transit Gateway.html"
+            },
+            {
+              "title": "AWS Transform, DMS and Server Migration",
+              "id": "AWS-97",
+              "file": "content/aws/097 - AWS-97 - AWS Transform, DMS and Server Migration.html"
+            },
+            {
+              "title": "AWS Backup, Recovery Objectives and Disaster Recovery Patterns",
+              "id": "AWS-98",
+              "file": "content/aws/098 - AWS-98 - AWS Backup, Recovery Objectives and Disaster Recovery Patterns.html"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Cost Management, Pricing Models and Resource Optimization",
+          "topics": [
+            {
+              "title": "AWS Pricing, Cost Explorer, Budgets and Usage Attribution",
+              "id": "AWS-99",
+              "file": "content/aws/099 - AWS-99 - AWS Pricing, Cost Explorer, Budgets and Usage Attribution.html"
+            },
+            {
+              "title": "FinOps, Compute Optimizer and Resource Rightsizing",
+              "id": "AWS-100",
+              "file": "content/aws/100 - AWS-100 - FinOps, Compute Optimizer and Resource Rightsizing.html"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Well-Architected Framework and Production Architecture",
+          "topics": [
+            {
+              "title": "AWS Well-Architected Framework and Six-Pillar Review",
+              "id": "AWS-101",
+              "file": "content/aws/101 - AWS-101 - AWS Well-Architected Framework and Six-Pillar Review.html"
+            },
+            {
+              "title": "Production Architecture, Resilience and Service Quota Planning",
+              "id": "AWS-102",
+              "file": "content/aws/102 - AWS-102 - Production Architecture, Resilience and Service Quota Planning.html"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "title": "End-to-End AWS Cloud Projects",
+          "topics": [
+            {
+              "title": "Project: Secure Multi-AZ Web Application on AWS",
+              "id": "AWS-103",
+              "file": "content/aws/103 - AWS-103 - Project - Secure Multi-AZ Web Application on AWS.html"
+            },
+            {
+              "title": "Project: Event-Driven Serverless Application and Data Pipeline",
+              "id": "AWS-104",
+              "file": "content/aws/104 - AWS-104 - Project - Event-Driven Serverless Application and Data Pipeline.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

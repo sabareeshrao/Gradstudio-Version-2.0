@@ -12610,6 +12610,838 @@
       "level": "Beginner",
       "sectionTitle": "End-to-End Large Language Model Projects",
       "legacyId": "LLM-109"
+    },
+    "AWS-1": {
+      "subject": "AWS",
+      "title": "Cloud Computing and Elastic Resource Consumption",
+      "id": "AWS-1",
+      "level": "Beginner",
+      "sectionTitle": "AWS Cloud Foundations and Shared Responsibility",
+      "legacyId": "AWS-1"
+    },
+    "AWS-2": {
+      "subject": "AWS",
+      "title": "IaaS, PaaS and SaaS Service Models",
+      "id": "AWS-2",
+      "level": "Beginner",
+      "sectionTitle": "AWS Cloud Foundations and Shared Responsibility",
+      "legacyId": "AWS-2"
+    },
+    "AWS-3": {
+      "subject": "AWS",
+      "title": "Public, Private and Hybrid Cloud Models",
+      "id": "AWS-3",
+      "level": "Beginner",
+      "sectionTitle": "AWS Cloud Foundations and Shared Responsibility",
+      "legacyId": "AWS-3"
+    },
+    "AWS-4": {
+      "subject": "AWS",
+      "title": "AWS Account Setup, Console, CLI and Shared Responsibility",
+      "id": "AWS-4",
+      "level": "Beginner",
+      "sectionTitle": "AWS Cloud Foundations and Shared Responsibility",
+      "legacyId": "AWS-4"
+    },
+    "AWS-5": {
+      "subject": "AWS",
+      "title": "AWS Regions and Regional Resource Boundaries",
+      "id": "AWS-5",
+      "level": "Beginner",
+      "sectionTitle": "Global Infrastructure, Regions, Availability Zones and Edge Locations",
+      "legacyId": "AWS-5"
+    },
+    "AWS-6": {
+      "subject": "AWS",
+      "title": "Availability Zones, Fault Domains and Multi-AZ Design",
+      "id": "AWS-6",
+      "level": "Beginner",
+      "sectionTitle": "Global Infrastructure, Regions, Availability Zones and Edge Locations",
+      "legacyId": "AWS-6"
+    },
+    "AWS-7": {
+      "subject": "AWS",
+      "title": "Edge Locations, Local Zones and Distributed Delivery",
+      "id": "AWS-7",
+      "level": "Beginner",
+      "sectionTitle": "Global Infrastructure, Regions, Availability Zones and Edge Locations",
+      "legacyId": "AWS-7"
+    },
+    "AWS-8": {
+      "subject": "AWS",
+      "title": "IAM Principles, Users and User Groups",
+      "id": "AWS-8",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-8"
+    },
+    "AWS-9": {
+      "subject": "AWS",
+      "title": "IAM Policies and Permission Evaluation",
+      "id": "AWS-9",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-9"
+    },
+    "AWS-10": {
+      "subject": "AWS",
+      "title": "Identity-Based and Resource-Based Policies",
+      "id": "AWS-10",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-10"
+    },
+    "AWS-11": {
+      "subject": "AWS",
+      "title": "IAM Roles, STS and Role Assumption",
+      "id": "AWS-11",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-11"
+    },
+    "AWS-12": {
+      "subject": "AWS",
+      "title": "EC2 Instance Profiles and Workload Credentials",
+      "id": "AWS-12",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-12"
+    },
+    "AWS-13": {
+      "subject": "AWS",
+      "title": "AWS Organizations, SCPs and Control Tower",
+      "id": "AWS-13",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-13"
+    },
+    "AWS-14": {
+      "subject": "AWS",
+      "title": "IAM Identity Center, Federation and Access Review",
+      "id": "AWS-14",
+      "level": "Beginner",
+      "sectionTitle": "Identity and Access Management, Organizations and Governance",
+      "legacyId": "AWS-14"
+    },
+    "AWS-15": {
+      "subject": "AWS",
+      "title": "VPC and CIDR Address Planning",
+      "id": "AWS-15",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-15"
+    },
+    "AWS-16": {
+      "subject": "AWS",
+      "title": "Subnets and Public versus Private Network Design",
+      "id": "AWS-16",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-16"
+    },
+    "AWS-17": {
+      "subject": "AWS",
+      "title": "Route Tables and Packet Forwarding",
+      "id": "AWS-17",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-17"
+    },
+    "AWS-18": {
+      "subject": "AWS",
+      "title": "Security Groups and Network ACLs",
+      "id": "AWS-18",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-18"
+    },
+    "AWS-19": {
+      "subject": "AWS",
+      "title": "Internet Gateways and Public Connectivity",
+      "id": "AWS-19",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-19"
+    },
+    "AWS-20": {
+      "subject": "AWS",
+      "title": "NAT Gateways and Private Subnet Egress",
+      "id": "AWS-20",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-20"
+    },
+    "AWS-21": {
+      "subject": "AWS",
+      "title": "VPC Endpoints, PrivateLink and Private Service Access",
+      "id": "AWS-21",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-21"
+    },
+    "AWS-22": {
+      "subject": "AWS",
+      "title": "VPC Peering, Flow Logs and Network Troubleshooting",
+      "id": "AWS-22",
+      "level": "Beginner",
+      "sectionTitle": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "legacyId": "AWS-22"
+    },
+    "AWS-23": {
+      "subject": "AWS",
+      "title": "EC2 Virtual Machines and Instance Lifecycle",
+      "id": "AWS-23",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-23"
+    },
+    "AWS-24": {
+      "subject": "AWS",
+      "title": "EC2 Instance Families, Sizes and Processor Architectures",
+      "id": "AWS-24",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-24"
+    },
+    "AWS-25": {
+      "subject": "AWS",
+      "title": "Burstable Instances and CPU Credits",
+      "id": "AWS-25",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-25"
+    },
+    "AWS-26": {
+      "subject": "AWS",
+      "title": "EBS Volumes, Instance Store and Block Storage",
+      "id": "AWS-26",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-26"
+    },
+    "AWS-27": {
+      "subject": "AWS",
+      "title": "EC2 Key Pairs, Session Manager and Secure Access",
+      "id": "AWS-27",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-27"
+    },
+    "AWS-28": {
+      "subject": "AWS",
+      "title": "Elastic IP Addresses and Network Interfaces",
+      "id": "AWS-28",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-28"
+    },
+    "AWS-29": {
+      "subject": "AWS",
+      "title": "User Data, Bootstrap Scripts and AMI Preparation",
+      "id": "AWS-29",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-29"
+    },
+    "AWS-30": {
+      "subject": "AWS",
+      "title": "EC2 Purchasing Options and Capacity Trade-offs",
+      "id": "AWS-30",
+      "level": "Beginner",
+      "sectionTitle": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "legacyId": "AWS-30"
+    },
+    "AWS-31": {
+      "subject": "AWS",
+      "title": "Elastic Load Balancing and Target Health",
+      "id": "AWS-31",
+      "level": "Beginner",
+      "sectionTitle": "Load Balancing, Auto Scaling and High Availability",
+      "legacyId": "AWS-31"
+    },
+    "AWS-32": {
+      "subject": "AWS",
+      "title": "Launch Templates and Legacy Launch Configurations",
+      "id": "AWS-32",
+      "level": "Beginner",
+      "sectionTitle": "Load Balancing, Auto Scaling and High Availability",
+      "legacyId": "AWS-32"
+    },
+    "AWS-33": {
+      "subject": "AWS",
+      "title": "Auto Scaling Groups, Capacity and Scaling Policies",
+      "id": "AWS-33",
+      "level": "Beginner",
+      "sectionTitle": "Load Balancing, Auto Scaling and High Availability",
+      "legacyId": "AWS-33"
+    },
+    "AWS-34": {
+      "subject": "AWS",
+      "title": "Multi-AZ Availability, Instance Refresh and Safe Rollouts",
+      "id": "AWS-34",
+      "level": "Beginner",
+      "sectionTitle": "Load Balancing, Auto Scaling and High Availability",
+      "legacyId": "AWS-34"
+    },
+    "AWS-35": {
+      "subject": "AWS",
+      "title": "Amazon S3 Buckets, Objects and Object Operations",
+      "id": "AWS-35",
+      "level": "Beginner",
+      "sectionTitle": "S3, Object Storage, Lifecycle and Data Protection",
+      "legacyId": "AWS-35"
+    },
+    "AWS-36": {
+      "subject": "AWS",
+      "title": "S3 Storage Classes and Access-Cost Trade-offs",
+      "id": "AWS-36",
+      "level": "Beginner",
+      "sectionTitle": "S3, Object Storage, Lifecycle and Data Protection",
+      "legacyId": "AWS-36"
+    },
+    "AWS-37": {
+      "subject": "AWS",
+      "title": "S3 Lifecycle Rules and Object Retention",
+      "id": "AWS-37",
+      "level": "Beginner",
+      "sectionTitle": "S3, Object Storage, Lifecycle and Data Protection",
+      "legacyId": "AWS-37"
+    },
+    "AWS-38": {
+      "subject": "AWS",
+      "title": "S3 Access Control, Encryption and Presigned URLs",
+      "id": "AWS-38",
+      "level": "Beginner",
+      "sectionTitle": "S3, Object Storage, Lifecycle and Data Protection",
+      "legacyId": "AWS-38"
+    },
+    "AWS-39": {
+      "subject": "AWS",
+      "title": "S3 Versioning, Replication and Object Lock",
+      "id": "AWS-39",
+      "level": "Beginner",
+      "sectionTitle": "S3, Object Storage, Lifecycle and Data Protection",
+      "legacyId": "AWS-39"
+    },
+    "AWS-40": {
+      "subject": "AWS",
+      "title": "Amazon EFS and Shared Linux File Systems",
+      "id": "AWS-40",
+      "level": "Beginner",
+      "sectionTitle": "EFS, FSx and Shared File Storage",
+      "legacyId": "AWS-40"
+    },
+    "AWS-41": {
+      "subject": "AWS",
+      "title": "Amazon FSx and Specialized Managed File Systems",
+      "id": "AWS-41",
+      "level": "Beginner",
+      "sectionTitle": "EFS, FSx and Shared File Storage",
+      "legacyId": "AWS-41"
+    },
+    "AWS-42": {
+      "subject": "AWS",
+      "title": "Amazon RDS DB Instances and Managed Database Operations",
+      "id": "AWS-42",
+      "level": "Beginner",
+      "sectionTitle": "RDS, Aurora and Managed Relational Databases",
+      "legacyId": "AWS-42"
+    },
+    "AWS-43": {
+      "subject": "AWS",
+      "title": "RDS Storage, General Purpose SSD, Provisioned IOPS and Legacy Magnetic",
+      "id": "AWS-43",
+      "level": "Beginner",
+      "sectionTitle": "RDS, Aurora and Managed Relational Databases",
+      "legacyId": "AWS-43"
+    },
+    "AWS-44": {
+      "subject": "AWS",
+      "title": "RDS Backups, Snapshots and Point-in-Time Recovery",
+      "id": "AWS-44",
+      "level": "Beginner",
+      "sectionTitle": "RDS, Aurora and Managed Relational Databases",
+      "legacyId": "AWS-44"
+    },
+    "AWS-45": {
+      "subject": "AWS",
+      "title": "RDS Multi-AZ Deployments, Read Replicas and Failover",
+      "id": "AWS-45",
+      "level": "Beginner",
+      "sectionTitle": "RDS, Aurora and Managed Relational Databases",
+      "legacyId": "AWS-45"
+    },
+    "AWS-46": {
+      "subject": "AWS",
+      "title": "Amazon Aurora Clusters and Serverless Capacity",
+      "id": "AWS-46",
+      "level": "Beginner",
+      "sectionTitle": "RDS, Aurora and Managed Relational Databases",
+      "legacyId": "AWS-46"
+    },
+    "AWS-47": {
+      "subject": "AWS",
+      "title": "DynamoDB Tables, Items and Attributes",
+      "id": "AWS-47",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-47"
+    },
+    "AWS-48": {
+      "subject": "AWS",
+      "title": "DynamoDB Partition Keys, Sort Keys and Secondary Indexes",
+      "id": "AWS-48",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-48"
+    },
+    "AWS-49": {
+      "subject": "AWS",
+      "title": "DynamoDB Access-Pattern Data Modeling",
+      "id": "AWS-49",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-49"
+    },
+    "AWS-50": {
+      "subject": "AWS",
+      "title": "DynamoDB Capacity Modes, Throttling and Service Limits",
+      "id": "AWS-50",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-50"
+    },
+    "AWS-51": {
+      "subject": "AWS",
+      "title": "DynamoDB Streams and Change Processing",
+      "id": "AWS-51",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-51"
+    },
+    "AWS-52": {
+      "subject": "AWS",
+      "title": "DynamoDB Backup, Restore and DynamoDB Local",
+      "id": "AWS-52",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-52"
+    },
+    "AWS-53": {
+      "subject": "AWS",
+      "title": "Amazon ElastiCache, Redis-Compatible Engines, Memcached and Quotas",
+      "id": "AWS-53",
+      "level": "Beginner",
+      "sectionTitle": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "legacyId": "AWS-53"
+    },
+    "AWS-54": {
+      "subject": "AWS",
+      "title": "AWS Lambda Functions, Invocation and Execution Roles",
+      "id": "AWS-54",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-54"
+    },
+    "AWS-55": {
+      "subject": "AWS",
+      "title": "Lambda Layers and Dependency Packaging",
+      "id": "AWS-55",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-55"
+    },
+    "AWS-56": {
+      "subject": "AWS",
+      "title": "Lambda Custom Runtimes and Runtime Interface Contracts",
+      "id": "AWS-56",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-56"
+    },
+    "AWS-57": {
+      "subject": "AWS",
+      "title": "Lambda Versions, Aliases and Deployment Traffic",
+      "id": "AWS-57",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-57"
+    },
+    "AWS-58": {
+      "subject": "AWS",
+      "title": "Lambda Cold Starts, Concurrency and Execution Limits",
+      "id": "AWS-58",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-58"
+    },
+    "AWS-59": {
+      "subject": "AWS",
+      "title": "Amazon API Gateway and Serverless HTTP Interfaces",
+      "id": "AWS-59",
+      "level": "Beginner",
+      "sectionTitle": "Lambda, API Gateway and Serverless Applications",
+      "legacyId": "AWS-59"
+    },
+    "AWS-60": {
+      "subject": "AWS",
+      "title": "Amazon ECR and Container Image Lifecycle",
+      "id": "AWS-60",
+      "level": "Beginner",
+      "sectionTitle": "ECS, ECR, Fargate and Container Services",
+      "legacyId": "AWS-60"
+    },
+    "AWS-61": {
+      "subject": "AWS",
+      "title": "ECS Clusters, Container Instances and ECS Agents",
+      "id": "AWS-61",
+      "level": "Beginner",
+      "sectionTitle": "ECS, ECR, Fargate and Container Services",
+      "legacyId": "AWS-61"
+    },
+    "AWS-62": {
+      "subject": "AWS",
+      "title": "ECS Task Definitions, Tasks and Task Roles",
+      "id": "AWS-62",
+      "level": "Beginner",
+      "sectionTitle": "ECS, ECR, Fargate and Container Services",
+      "legacyId": "AWS-62"
+    },
+    "AWS-63": {
+      "subject": "AWS",
+      "title": "ECS Services, Deployment and Service Auto Scaling",
+      "id": "AWS-63",
+      "level": "Beginner",
+      "sectionTitle": "ECS, ECR, Fargate and Container Services",
+      "legacyId": "AWS-63"
+    },
+    "AWS-64": {
+      "subject": "AWS",
+      "title": "AWS Fargate and Managed Container Compute",
+      "id": "AWS-64",
+      "level": "Beginner",
+      "sectionTitle": "ECS, ECR, Fargate and Container Services",
+      "legacyId": "AWS-64"
+    },
+    "AWS-65": {
+      "subject": "AWS",
+      "title": "Amazon EKS Control Plane, Nodes and Workload Identity",
+      "id": "AWS-65",
+      "level": "Beginner",
+      "sectionTitle": "EKS and Managed Kubernetes",
+      "legacyId": "AWS-65"
+    },
+    "AWS-66": {
+      "subject": "AWS",
+      "title": "EKS Networking, Ingress, Storage and Cluster Operations",
+      "id": "AWS-66",
+      "level": "Beginner",
+      "sectionTitle": "EKS and Managed Kubernetes",
+      "legacyId": "AWS-66"
+    },
+    "AWS-67": {
+      "subject": "AWS",
+      "title": "Route 53 Hosted Zones, Records and DNS Delegation",
+      "id": "AWS-67",
+      "level": "Beginner",
+      "sectionTitle": "Route 53, CloudFront and Global Application Delivery",
+      "legacyId": "AWS-67"
+    },
+    "AWS-68": {
+      "subject": "AWS",
+      "title": "Route 53 Routing Policies and Traffic Distribution",
+      "id": "AWS-68",
+      "level": "Beginner",
+      "sectionTitle": "Route 53, CloudFront and Global Application Delivery",
+      "legacyId": "AWS-68"
+    },
+    "AWS-69": {
+      "subject": "AWS",
+      "title": "Route 53 Health Checks and DNS Failover",
+      "id": "AWS-69",
+      "level": "Beginner",
+      "sectionTitle": "Route 53, CloudFront and Global Application Delivery",
+      "legacyId": "AWS-69"
+    },
+    "AWS-70": {
+      "subject": "AWS",
+      "title": "CloudFront Distributions, Origins and Edge Computing",
+      "id": "AWS-70",
+      "level": "Beginner",
+      "sectionTitle": "Route 53, CloudFront and Global Application Delivery",
+      "legacyId": "AWS-70"
+    },
+    "AWS-71": {
+      "subject": "AWS",
+      "title": "CloudFront Policies, Cache Keys and Invalidations",
+      "id": "AWS-71",
+      "level": "Beginner",
+      "sectionTitle": "Route 53, CloudFront and Global Application Delivery",
+      "legacyId": "AWS-71"
+    },
+    "AWS-72": {
+      "subject": "AWS",
+      "title": "Amazon SQS and Reliable Queue Processing",
+      "id": "AWS-72",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-72"
+    },
+    "AWS-73": {
+      "subject": "AWS",
+      "title": "Amazon SNS and Publish-Subscribe Fanout",
+      "id": "AWS-73",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-73"
+    },
+    "AWS-74": {
+      "subject": "AWS",
+      "title": "Amazon EventBridge, Event Buses and Scheduled Execution",
+      "id": "AWS-74",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-74"
+    },
+    "AWS-75": {
+      "subject": "AWS",
+      "title": "AWS Step Functions and Workflow Orchestration",
+      "id": "AWS-75",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-75"
+    },
+    "AWS-76": {
+      "subject": "AWS",
+      "title": "Amazon SES Sending, Sandbox Limits and Verified Identities",
+      "id": "AWS-76",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-76"
+    },
+    "AWS-77": {
+      "subject": "AWS",
+      "title": "SES Configuration Sets, Feedback, Reputation and Dedicated IPs",
+      "id": "AWS-77",
+      "level": "Beginner",
+      "sectionTitle": "SQS, SNS, EventBridge and Step Functions",
+      "legacyId": "AWS-77"
+    },
+    "AWS-78": {
+      "subject": "AWS",
+      "title": "AWS CloudFormation Templates, Stacks and Change Sets",
+      "id": "AWS-78",
+      "level": "Beginner",
+      "sectionTitle": "CloudFormation, CDK and Infrastructure as Code",
+      "legacyId": "AWS-78"
+    },
+    "AWS-79": {
+      "subject": "AWS",
+      "title": "AWS CDK, Infrastructure Testing and Deployment Automation",
+      "id": "AWS-79",
+      "level": "Beginner",
+      "sectionTitle": "CloudFormation, CDK and Infrastructure as Code",
+      "legacyId": "AWS-79"
+    },
+    "AWS-80": {
+      "subject": "AWS",
+      "title": "CloudWatch Metrics, Dashboards and Alarms",
+      "id": "AWS-80",
+      "level": "Beginner",
+      "sectionTitle": "CloudWatch, CloudTrail and Operational Observability",
+      "legacyId": "AWS-80"
+    },
+    "AWS-81": {
+      "subject": "AWS",
+      "title": "CloudWatch Logs, Logs Insights and Diagnostic Queries",
+      "id": "AWS-81",
+      "level": "Beginner",
+      "sectionTitle": "CloudWatch, CloudTrail and Operational Observability",
+      "legacyId": "AWS-81"
+    },
+    "AWS-82": {
+      "subject": "AWS",
+      "title": "AWS CloudTrail, API Auditing and Event History",
+      "id": "AWS-82",
+      "level": "Beginner",
+      "sectionTitle": "CloudWatch, CloudTrail and Operational Observability",
+      "legacyId": "AWS-82"
+    },
+    "AWS-83": {
+      "subject": "AWS",
+      "title": "Distributed Observability, X-Ray and OpenTelemetry",
+      "id": "AWS-83",
+      "level": "Beginner",
+      "sectionTitle": "CloudWatch, CloudTrail and Operational Observability",
+      "legacyId": "AWS-83"
+    },
+    "AWS-84": {
+      "subject": "AWS",
+      "title": "AWS Systems Manager, Managed Nodes and Session Manager",
+      "id": "AWS-84",
+      "level": "Beginner",
+      "sectionTitle": "Systems Manager, Automation and Configuration Management",
+      "legacyId": "AWS-84"
+    },
+    "AWS-85": {
+      "subject": "AWS",
+      "title": "Systems Manager Automation, Patch Manager and Parameter Store",
+      "id": "AWS-85",
+      "level": "Beginner",
+      "sectionTitle": "Systems Manager, Automation and Configuration Management",
+      "legacyId": "AWS-85"
+    },
+    "AWS-86": {
+      "subject": "AWS",
+      "title": "AWS KMS, Envelope Encryption and Key Policies",
+      "id": "AWS-86",
+      "level": "Beginner",
+      "sectionTitle": "KMS, Secrets Manager, WAF and Cloud Security",
+      "legacyId": "AWS-86"
+    },
+    "AWS-87": {
+      "subject": "AWS",
+      "title": "AWS Secrets Manager and Credential Rotation",
+      "id": "AWS-87",
+      "level": "Beginner",
+      "sectionTitle": "KMS, Secrets Manager, WAF and Cloud Security",
+      "legacyId": "AWS-87"
+    },
+    "AWS-88": {
+      "subject": "AWS",
+      "title": "AWS WAF, Shield and Application Edge Protection",
+      "id": "AWS-88",
+      "level": "Beginner",
+      "sectionTitle": "KMS, Secrets Manager, WAF and Cloud Security",
+      "legacyId": "AWS-88"
+    },
+    "AWS-89": {
+      "subject": "AWS",
+      "title": "GuardDuty, Security Hub, AWS Config and Cloud Security Posture",
+      "id": "AWS-89",
+      "level": "Beginner",
+      "sectionTitle": "KMS, Secrets Manager, WAF and Cloud Security",
+      "legacyId": "AWS-89"
+    },
+    "AWS-90": {
+      "subject": "AWS",
+      "title": "Amazon Athena, AWS Glue and S3 Data Lakes",
+      "id": "AWS-90",
+      "level": "Beginner",
+      "sectionTitle": "Data Analytics, Streaming and Data Integration Services",
+      "legacyId": "AWS-90"
+    },
+    "AWS-91": {
+      "subject": "AWS",
+      "title": "Amazon Redshift and Managed Data Warehousing",
+      "id": "AWS-91",
+      "level": "Beginner",
+      "sectionTitle": "Data Analytics, Streaming and Data Integration Services",
+      "legacyId": "AWS-91"
+    },
+    "AWS-92": {
+      "subject": "AWS",
+      "title": "Kinesis Data Streams, Amazon Data Firehose and Streaming Pipelines",
+      "id": "AWS-92",
+      "level": "Beginner",
+      "sectionTitle": "Data Analytics, Streaming and Data Integration Services",
+      "legacyId": "AWS-92"
+    },
+    "AWS-93": {
+      "subject": "AWS",
+      "title": "Amazon SageMaker AI and Managed Machine Learning Workflows",
+      "id": "AWS-93",
+      "level": "Beginner",
+      "sectionTitle": "AI and Machine Learning Services on AWS",
+      "legacyId": "AWS-93"
+    },
+    "AWS-94": {
+      "subject": "AWS",
+      "title": "Amazon Bedrock and Managed Generative AI Applications",
+      "id": "AWS-94",
+      "level": "Beginner",
+      "sectionTitle": "AI and Machine Learning Services on AWS",
+      "legacyId": "AWS-94"
+    },
+    "AWS-95": {
+      "subject": "AWS",
+      "title": "AWS Managed AI APIs and Responsible Service Selection",
+      "id": "AWS-95",
+      "level": "Beginner",
+      "sectionTitle": "AI and Machine Learning Services on AWS",
+      "legacyId": "AWS-95"
+    },
+    "AWS-96": {
+      "subject": "AWS",
+      "title": "Site-to-Site VPN, Direct Connect and Transit Gateway",
+      "id": "AWS-96",
+      "level": "Beginner",
+      "sectionTitle": "Hybrid Networking, Migration and Disaster Recovery",
+      "legacyId": "AWS-96"
+    },
+    "AWS-97": {
+      "subject": "AWS",
+      "title": "AWS Transform, DMS and Server Migration",
+      "id": "AWS-97",
+      "level": "Beginner",
+      "sectionTitle": "Hybrid Networking, Migration and Disaster Recovery",
+      "legacyId": "AWS-97"
+    },
+    "AWS-98": {
+      "subject": "AWS",
+      "title": "AWS Backup, Recovery Objectives and Disaster Recovery Patterns",
+      "id": "AWS-98",
+      "level": "Beginner",
+      "sectionTitle": "Hybrid Networking, Migration and Disaster Recovery",
+      "legacyId": "AWS-98"
+    },
+    "AWS-99": {
+      "subject": "AWS",
+      "title": "AWS Pricing, Cost Explorer, Budgets and Usage Attribution",
+      "id": "AWS-99",
+      "level": "Beginner",
+      "sectionTitle": "Cost Management, Pricing Models and Resource Optimization",
+      "legacyId": "AWS-99"
+    },
+    "AWS-100": {
+      "subject": "AWS",
+      "title": "FinOps, Compute Optimizer and Resource Rightsizing",
+      "id": "AWS-100",
+      "level": "Beginner",
+      "sectionTitle": "Cost Management, Pricing Models and Resource Optimization",
+      "legacyId": "AWS-100"
+    },
+    "AWS-101": {
+      "subject": "AWS",
+      "title": "AWS Well-Architected Framework and Six-Pillar Review",
+      "id": "AWS-101",
+      "level": "Beginner",
+      "sectionTitle": "Well-Architected Framework and Production Architecture",
+      "legacyId": "AWS-101"
+    },
+    "AWS-102": {
+      "subject": "AWS",
+      "title": "Production Architecture, Resilience and Service Quota Planning",
+      "id": "AWS-102",
+      "level": "Beginner",
+      "sectionTitle": "Well-Architected Framework and Production Architecture",
+      "legacyId": "AWS-102"
+    },
+    "AWS-103": {
+      "subject": "AWS",
+      "title": "Project: Secure Multi-AZ Web Application on AWS",
+      "id": "AWS-103",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End AWS Cloud Projects",
+      "legacyId": "AWS-103"
+    },
+    "AWS-104": {
+      "subject": "AWS",
+      "title": "Project: Event-Driven Serverless Application and Data Pipeline",
+      "id": "AWS-104",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End AWS Cloud Projects",
+      "legacyId": "AWS-104"
     }
   }
 }
