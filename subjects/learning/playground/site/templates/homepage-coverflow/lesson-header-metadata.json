@@ -14378,6 +14378,902 @@
       "level": "Beginner",
       "sectionTitle": "End-to-End Deep Learning Projects",
       "legacyId": "DL-117"
+    },
+    "GAI-1": {
+      "subject": "Generative AI",
+      "title": "Artificial Intelligence, Machine Learning and Generative Problem Formulation",
+      "id": "GAI-1",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-1"
+    },
+    "GAI-2": {
+      "subject": "Generative AI",
+      "title": "Neurons, Parameters, Forward Propagation and Inference",
+      "id": "GAI-2",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-2"
+    },
+    "GAI-3": {
+      "subject": "Generative AI",
+      "title": "Linear Algebra, Tensors and Numerical Computing",
+      "id": "GAI-3",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-3"
+    },
+    "GAI-4": {
+      "subject": "Generative AI",
+      "title": "Probability Theory and Statistical Reasoning",
+      "id": "GAI-4",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-4"
+    },
+    "GAI-5": {
+      "subject": "Generative AI",
+      "title": "Calculus, Gradients, Losses and Backpropagation",
+      "id": "GAI-5",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-5"
+    },
+    "GAI-6": {
+      "subject": "Generative AI",
+      "title": "Initialization, Normalization and Regularization",
+      "id": "GAI-6",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-6"
+    },
+    "GAI-7": {
+      "subject": "Generative AI",
+      "title": "Python Syntax, Data Structures and Modular Functions",
+      "id": "GAI-7",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-7"
+    },
+    "GAI-8": {
+      "subject": "Generative AI",
+      "title": "Python Objects, Environments, Types and Testing",
+      "id": "GAI-8",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-8"
+    },
+    "GAI-9": {
+      "subject": "Generative AI",
+      "title": "Mini-Batches, Optimizers and Learning-Rate Control",
+      "id": "GAI-9",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-9"
+    },
+    "GAI-10": {
+      "subject": "Generative AI",
+      "title": "Model Modules, Data Loaders and Framework Execution",
+      "id": "GAI-10",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Foundations and Problem Formulation",
+      "legacyId": "GAI-10"
+    },
+    "GAI-11": {
+      "subject": "Generative AI",
+      "title": "Data Distributions and Generative Sampling",
+      "id": "GAI-11",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-11"
+    },
+    "GAI-12": {
+      "subject": "Generative AI",
+      "title": "Likelihood Estimation and Maximum Likelihood",
+      "id": "GAI-12",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-12"
+    },
+    "GAI-13": {
+      "subject": "Generative AI",
+      "title": "Information Theory, Entropy and Distribution Divergence",
+      "id": "GAI-13",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-13"
+    },
+    "GAI-14": {
+      "subject": "Generative AI",
+      "title": "Energy-Based Generative Models",
+      "id": "GAI-14",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-14"
+    },
+    "GAI-15": {
+      "subject": "Generative AI",
+      "title": "Generative Model Families and Objective Trade-offs",
+      "id": "GAI-15",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-15"
+    },
+    "GAI-16": {
+      "subject": "Generative AI",
+      "title": "Generalization, Baselines and Reproducible Experiments",
+      "id": "GAI-16",
+      "level": "Beginner",
+      "sectionTitle": "Generative Modeling Objectives and Data Distributions",
+      "legacyId": "GAI-16"
+    },
+    "GAI-17": {
+      "subject": "Generative AI",
+      "title": "Latent Variables, Encoders and Representation Geometry",
+      "id": "GAI-17",
+      "level": "Beginner",
+      "sectionTitle": "Latent Representations and Generative Autoencoders",
+      "legacyId": "GAI-17"
+    },
+    "GAI-18": {
+      "subject": "Generative AI",
+      "title": "Priors, Posterior Inference and Approximate Inference",
+      "id": "GAI-18",
+      "level": "Beginner",
+      "sectionTitle": "Latent Representations and Generative Autoencoders",
+      "legacyId": "GAI-18"
+    },
+    "GAI-19": {
+      "subject": "Generative AI",
+      "title": "Variational Autoencoders and the ELBO",
+      "id": "GAI-19",
+      "level": "Beginner",
+      "sectionTitle": "Latent Representations and Generative Autoencoders",
+      "legacyId": "GAI-19"
+    },
+    "GAI-20": {
+      "subject": "Generative AI",
+      "title": "Discrete Latents and Vector-Quantized Autoencoders",
+      "id": "GAI-20",
+      "level": "Beginner",
+      "sectionTitle": "Latent Representations and Generative Autoencoders",
+      "legacyId": "GAI-20"
+    },
+    "GAI-21": {
+      "subject": "Generative AI",
+      "title": "Generative Adversarial Networks and the Minimax Game",
+      "id": "GAI-21",
+      "level": "Beginner",
+      "sectionTitle": "Adversarial Generative Models",
+      "legacyId": "GAI-21"
+    },
+    "GAI-22": {
+      "subject": "Generative AI",
+      "title": "GAN Stability, Mode Collapse and Wasserstein Objectives",
+      "id": "GAI-22",
+      "level": "Beginner",
+      "sectionTitle": "Adversarial Generative Models",
+      "legacyId": "GAI-22"
+    },
+    "GAI-23": {
+      "subject": "Generative AI",
+      "title": "Conditional and Paired Adversarial Generation",
+      "id": "GAI-23",
+      "level": "Beginner",
+      "sectionTitle": "Adversarial Generative Models",
+      "legacyId": "GAI-23"
+    },
+    "GAI-24": {
+      "subject": "Generative AI",
+      "title": "Autoregressive Factorization and Next-Token Prediction",
+      "id": "GAI-24",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-24"
+    },
+    "GAI-25": {
+      "subject": "Generative AI",
+      "title": "Subword Tokenization: BPE, WordPiece and SentencePiece",
+      "id": "GAI-25",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-25"
+    },
+    "GAI-26": {
+      "subject": "Generative AI",
+      "title": "Token Vocabulary, Embeddings and Tokenization Costs",
+      "id": "GAI-26",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-26"
+    },
+    "GAI-27": {
+      "subject": "Generative AI",
+      "title": "Self-Attention, QKV Projections and Multi-Head Attention",
+      "id": "GAI-27",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-27"
+    },
+    "GAI-28": {
+      "subject": "Generative AI",
+      "title": "Causal Attention, Cross-Attention and Masking",
+      "id": "GAI-28",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-28"
+    },
+    "GAI-29": {
+      "subject": "Generative AI",
+      "title": "Positional Information, Rotary Embeddings and Efficient Attention",
+      "id": "GAI-29",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-29"
+    },
+    "GAI-30": {
+      "subject": "Generative AI",
+      "title": "Transformer Blocks, Feed-Forward Layers and Residual Paths",
+      "id": "GAI-30",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-30"
+    },
+    "GAI-31": {
+      "subject": "Generative AI",
+      "title": "State Space Models and Long-Context Alternatives",
+      "id": "GAI-31",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Generation Across Modalities",
+      "legacyId": "GAI-31"
+    },
+    "GAI-32": {
+      "subject": "Generative AI",
+      "title": "Forward Diffusion and Noise Schedules",
+      "id": "GAI-32",
+      "level": "Beginner",
+      "sectionTitle": "Diffusion and Score-Based Generative Models",
+      "legacyId": "GAI-32"
+    },
+    "GAI-33": {
+      "subject": "Generative AI",
+      "title": "Reverse Diffusion, Noise Prediction and Denoising Training",
+      "id": "GAI-33",
+      "level": "Beginner",
+      "sectionTitle": "Diffusion and Score-Based Generative Models",
+      "legacyId": "GAI-33"
+    },
+    "GAI-34": {
+      "subject": "Generative AI",
+      "title": "Score Matching and Continuous-Time Diffusion",
+      "id": "GAI-34",
+      "level": "Beginner",
+      "sectionTitle": "Diffusion and Score-Based Generative Models",
+      "legacyId": "GAI-34"
+    },
+    "GAI-35": {
+      "subject": "Generative AI",
+      "title": "Diffusion Sampling, Schedulers and Acceleration",
+      "id": "GAI-35",
+      "level": "Beginner",
+      "sectionTitle": "Diffusion and Score-Based Generative Models",
+      "legacyId": "GAI-35"
+    },
+    "GAI-36": {
+      "subject": "Generative AI",
+      "title": "Latent Diffusion and Compressed Denoising",
+      "id": "GAI-36",
+      "level": "Beginner",
+      "sectionTitle": "Diffusion and Score-Based Generative Models",
+      "legacyId": "GAI-36"
+    },
+    "GAI-37": {
+      "subject": "Generative AI",
+      "title": "Normalizing Flows and Change of Variables",
+      "id": "GAI-37",
+      "level": "Beginner",
+      "sectionTitle": "Flow-Based Generation and Flow Matching",
+      "legacyId": "GAI-37"
+    },
+    "GAI-38": {
+      "subject": "Generative AI",
+      "title": "Continuous Normalizing Flows and Neural ODEs",
+      "id": "GAI-38",
+      "level": "Beginner",
+      "sectionTitle": "Flow-Based Generation and Flow Matching",
+      "legacyId": "GAI-38"
+    },
+    "GAI-39": {
+      "subject": "Generative AI",
+      "title": "Flow Matching and Transport-Based Generative Training",
+      "id": "GAI-39",
+      "level": "Beginner",
+      "sectionTitle": "Flow-Based Generation and Flow Matching",
+      "legacyId": "GAI-39"
+    },
+    "GAI-40": {
+      "subject": "Generative AI",
+      "title": "Conditional Distributions, Control Signals and Conditioning Architectures",
+      "id": "GAI-40",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-40"
+    },
+    "GAI-41": {
+      "subject": "Generative AI",
+      "title": "Text-Image Conditioning and Cross-Modal Representations",
+      "id": "GAI-41",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-41"
+    },
+    "GAI-42": {
+      "subject": "Generative AI",
+      "title": "Classifier Guidance and Classifier-Free Guidance",
+      "id": "GAI-42",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-42"
+    },
+    "GAI-43": {
+      "subject": "Generative AI",
+      "title": "Retrieval-Augmented Generation: Document Ingestion and Chunking",
+      "id": "GAI-43",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-43"
+    },
+    "GAI-44": {
+      "subject": "Generative AI",
+      "title": "Embedding Retrieval, Vector Indexes and Hybrid Search",
+      "id": "GAI-44",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-44"
+    },
+    "GAI-45": {
+      "subject": "Generative AI",
+      "title": "Retrieval Grounding, Citation Integrity and Evidence Assembly",
+      "id": "GAI-45",
+      "level": "Beginner",
+      "sectionTitle": "Conditional Generation and Controllability",
+      "legacyId": "GAI-45"
+    },
+    "GAI-46": {
+      "subject": "Generative AI",
+      "title": "Language Model Capabilities and Multilingual Generation",
+      "id": "GAI-46",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-46"
+    },
+    "GAI-47": {
+      "subject": "Generative AI",
+      "title": "In-Context Learning, Instruction Following and Prompt Design",
+      "id": "GAI-47",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-47"
+    },
+    "GAI-48": {
+      "subject": "Generative AI",
+      "title": "Sampling Strategies, Temperature, Top-k, Top-p and Stop Sequences",
+      "id": "GAI-48",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-48"
+    },
+    "GAI-49": {
+      "subject": "Generative AI",
+      "title": "Structured Outputs, Schemas and Output Validation",
+      "id": "GAI-49",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-49"
+    },
+    "GAI-50": {
+      "subject": "Generative AI",
+      "title": "Reasoning Behavior, Task Decomposition and Critique",
+      "id": "GAI-50",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-50"
+    },
+    "GAI-51": {
+      "subject": "Generative AI",
+      "title": "Self-Consistency, Test-Time Computation and Reasoning Evaluation",
+      "id": "GAI-51",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-51"
+    },
+    "GAI-52": {
+      "subject": "Generative AI",
+      "title": "Context Windows, Context Limitations and Long-Prompt Budgeting",
+      "id": "GAI-52",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-52"
+    },
+    "GAI-53": {
+      "subject": "Generative AI",
+      "title": "Tool-Use Prompts, Tool Definitions and Function Calling",
+      "id": "GAI-53",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-53"
+    },
+    "GAI-54": {
+      "subject": "Generative AI",
+      "title": "Prompt Testing, Adversarial Inputs and Regression Suites",
+      "id": "GAI-54",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-54"
+    },
+    "GAI-55": {
+      "subject": "Generative AI",
+      "title": "Prompt Versioning, Comparisons and Continuous Evaluation",
+      "id": "GAI-55",
+      "level": "Beginner",
+      "sectionTitle": "Text Generation and Structured Outputs",
+      "legacyId": "GAI-55"
+    },
+    "GAI-56": {
+      "subject": "Generative AI",
+      "title": "Image Generation Pipeline and Visual Composition",
+      "id": "GAI-56",
+      "level": "Beginner",
+      "sectionTitle": "Image Generation and Editing",
+      "legacyId": "GAI-56"
+    },
+    "GAI-57": {
+      "subject": "Generative AI",
+      "title": "Inpainting, Outpainting and Masked Generation",
+      "id": "GAI-57",
+      "level": "Beginner",
+      "sectionTitle": "Image Generation and Editing",
+      "legacyId": "GAI-57"
+    },
+    "GAI-58": {
+      "subject": "Generative AI",
+      "title": "Image Editing, Spatial Controls and Identity Preservation",
+      "id": "GAI-58",
+      "level": "Beginner",
+      "sectionTitle": "Image Generation and Editing",
+      "legacyId": "GAI-58"
+    },
+    "GAI-59": {
+      "subject": "Generative AI",
+      "title": "Image Evaluation and Visual Quality Assessment",
+      "id": "GAI-59",
+      "level": "Beginner",
+      "sectionTitle": "Image Generation and Editing",
+      "legacyId": "GAI-59"
+    },
+    "GAI-60": {
+      "subject": "Generative AI",
+      "title": "Audio Representations, Spectrograms and Audio Tokenization",
+      "id": "GAI-60",
+      "level": "Beginner",
+      "sectionTitle": "Audio, Speech and Music Generation",
+      "legacyId": "GAI-60"
+    },
+    "GAI-61": {
+      "subject": "Generative AI",
+      "title": "Speech Synthesis, Voice Conditioning and Speech Evaluation",
+      "id": "GAI-61",
+      "level": "Beginner",
+      "sectionTitle": "Audio, Speech and Music Generation",
+      "legacyId": "GAI-61"
+    },
+    "GAI-62": {
+      "subject": "Generative AI",
+      "title": "Text-to-Audio, Music and Acoustic Conditioning",
+      "id": "GAI-62",
+      "level": "Beginner",
+      "sectionTitle": "Audio, Speech and Music Generation",
+      "legacyId": "GAI-62"
+    },
+    "GAI-63": {
+      "subject": "Generative AI",
+      "title": "Streaming Audio Generation and Low-Latency Delivery",
+      "id": "GAI-63",
+      "level": "Beginner",
+      "sectionTitle": "Audio, Speech and Music Generation",
+      "legacyId": "GAI-63"
+    },
+    "GAI-64": {
+      "subject": "Generative AI",
+      "title": "Video Generation and Spatiotemporal Representations",
+      "id": "GAI-64",
+      "level": "Beginner",
+      "sectionTitle": "Video, Animation and 3D Generation",
+      "legacyId": "GAI-64"
+    },
+    "GAI-65": {
+      "subject": "Generative AI",
+      "title": "Frame Conditioning, Motion Representation and Animation Control",
+      "id": "GAI-65",
+      "level": "Beginner",
+      "sectionTitle": "Video, Animation and 3D Generation",
+      "legacyId": "GAI-65"
+    },
+    "GAI-66": {
+      "subject": "Generative AI",
+      "title": "Three-Dimensional Generation and Spatial Representations",
+      "id": "GAI-66",
+      "level": "Beginner",
+      "sectionTitle": "Video, Animation and 3D Generation",
+      "legacyId": "GAI-66"
+    },
+    "GAI-67": {
+      "subject": "Generative AI",
+      "title": "Multimodal Alignment and Video/Spatial Evaluation",
+      "id": "GAI-67",
+      "level": "Beginner",
+      "sectionTitle": "Video, Animation and 3D Generation",
+      "legacyId": "GAI-67"
+    },
+    "GAI-68": {
+      "subject": "Generative AI",
+      "title": "Data Collection, Formats, Cleaning and Feature Engineering",
+      "id": "GAI-68",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-68"
+    },
+    "GAI-69": {
+      "subject": "Generative AI",
+      "title": "Data Splits, Leakage, Cross-Validation and Hyperparameter Tuning",
+      "id": "GAI-69",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-69"
+    },
+    "GAI-70": {
+      "subject": "Generative AI",
+      "title": "Data Sourcing, Data Licenses and Dataset Documentation",
+      "id": "GAI-70",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-70"
+    },
+    "GAI-71": {
+      "subject": "Generative AI",
+      "title": "Deduplication, Quality Filtering, Contamination and Privacy",
+      "id": "GAI-71",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-71"
+    },
+    "GAI-72": {
+      "subject": "Generative AI",
+      "title": "Synthetic Data Generation, Labeling and Diversity",
+      "id": "GAI-72",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-72"
+    },
+    "GAI-73": {
+      "subject": "Generative AI",
+      "title": "Model Distillation, Distillation Datasets and Human Review",
+      "id": "GAI-73",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-73"
+    },
+    "GAI-74": {
+      "subject": "Generative AI",
+      "title": "Continued Pretraining, Sequence Batching and Warmup",
+      "id": "GAI-74",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-74"
+    },
+    "GAI-75": {
+      "subject": "Generative AI",
+      "title": "Supervised Fine-Tuning, Instruction Tuning and Dataset Formatting",
+      "id": "GAI-75",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-75"
+    },
+    "GAI-76": {
+      "subject": "Generative AI",
+      "title": "Parameter-Efficient Fine-Tuning, LoRA and Quantized Adaptation",
+      "id": "GAI-76",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-76"
+    },
+    "GAI-77": {
+      "subject": "Generative AI",
+      "title": "Human Preference Data, Reward Modeling and Feedback Quality",
+      "id": "GAI-77",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-77"
+    },
+    "GAI-78": {
+      "subject": "Generative AI",
+      "title": "Reinforcement Learning from Feedback, Reward Hacking and Alignment Evaluation",
+      "id": "GAI-78",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-78"
+    },
+    "GAI-79": {
+      "subject": "Generative AI",
+      "title": "Direct Preference Optimization and Pairwise Policy Objectives",
+      "id": "GAI-79",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-79"
+    },
+    "GAI-80": {
+      "subject": "Generative AI",
+      "title": "Training Configuration, GPU Execution, Mixed Precision and Distributed Training",
+      "id": "GAI-80",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-80"
+    },
+    "GAI-81": {
+      "subject": "Generative AI",
+      "title": "Checkpointing, Training Diagnostics and Overfitting Detection",
+      "id": "GAI-81",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-81"
+    },
+    "GAI-82": {
+      "subject": "Generative AI",
+      "title": "Model Merging, Serialization and Deployment Readiness",
+      "id": "GAI-82",
+      "level": "Beginner",
+      "sectionTitle": "Training Data, Synthetic Data and Model Adaptation",
+      "legacyId": "GAI-82"
+    },
+    "GAI-83": {
+      "subject": "Generative AI",
+      "title": "Classification, Regression and Ranking Metrics",
+      "id": "GAI-83",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-83"
+    },
+    "GAI-84": {
+      "subject": "Generative AI",
+      "title": "Calibration and Uncertainty Estimation",
+      "id": "GAI-84",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-84"
+    },
+    "GAI-85": {
+      "subject": "Generative AI",
+      "title": "Baseline Comparison and Error Analysis",
+      "id": "GAI-85",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-85"
+    },
+    "GAI-86": {
+      "subject": "Generative AI",
+      "title": "Perplexity, Likelihood Metrics and Their Limitations",
+      "id": "GAI-86",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-86"
+    },
+    "GAI-87": {
+      "subject": "Generative AI",
+      "title": "Sample Quality, Diversity and Distribution Coverage",
+      "id": "GAI-87",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-87"
+    },
+    "GAI-88": {
+      "subject": "Generative AI",
+      "title": "Human Evaluation, Preference Studies and Pairwise Comparisons",
+      "id": "GAI-88",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-88"
+    },
+    "GAI-89": {
+      "subject": "Generative AI",
+      "title": "Benchmarks, Evaluation Datasets and Contamination",
+      "id": "GAI-89",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-89"
+    },
+    "GAI-90": {
+      "subject": "Generative AI",
+      "title": "Statistical Significance, Evaluation Science and Reporting",
+      "id": "GAI-90",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-90"
+    },
+    "GAI-91": {
+      "subject": "Generative AI",
+      "title": "Hallucination, Groundedness, Factuality and Robustness Monitoring",
+      "id": "GAI-91",
+      "level": "Beginner",
+      "sectionTitle": "Generation Evaluation, Fidelity and Diversity",
+      "legacyId": "GAI-91"
+    },
+    "GAI-92": {
+      "subject": "Generative AI",
+      "title": "Prompt Injection, Jailbreak Resistance and Data Leakage Testing",
+      "id": "GAI-92",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-92"
+    },
+    "GAI-93": {
+      "subject": "Generative AI",
+      "title": "Abuse-Case Analysis, Safety Policy Testing and Mitigation Validation",
+      "id": "GAI-93",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-93"
+    },
+    "GAI-94": {
+      "subject": "Generative AI",
+      "title": "Risk Assessment, Model Documentation and Governance",
+      "id": "GAI-94",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-94"
+    },
+    "GAI-95": {
+      "subject": "Generative AI",
+      "title": "Data Provenance, Privacy Safeguards and Data Protection",
+      "id": "GAI-95",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-95"
+    },
+    "GAI-96": {
+      "subject": "Generative AI",
+      "title": "Bias Measurement, Representation and Group Performance",
+      "id": "GAI-96",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-96"
+    },
+    "GAI-97": {
+      "subject": "Generative AI",
+      "title": "Accessibility, Language Coverage and Inclusive Evaluation",
+      "id": "GAI-97",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-97"
+    },
+    "GAI-98": {
+      "subject": "Generative AI",
+      "title": "Copyright, Consent, Licensing, Content Provenance and Responsible Release",
+      "id": "GAI-98",
+      "level": "Beginner",
+      "sectionTitle": "Provenance, Copyright, Safety and Responsible Generation",
+      "legacyId": "GAI-98"
+    },
+    "GAI-99": {
+      "subject": "Generative AI",
+      "title": "Model Selection, Open Weights, Hosted APIs and Cost Estimation",
+      "id": "GAI-99",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-99"
+    },
+    "GAI-100": {
+      "subject": "Generative AI",
+      "title": "Inference APIs, Application Integration, Batching and Streaming",
+      "id": "GAI-100",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-100"
+    },
+    "GAI-101": {
+      "subject": "Generative AI",
+      "title": "Quantization, Caching and Inference Acceleration",
+      "id": "GAI-101",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-101"
+    },
+    "GAI-102": {
+      "subject": "Generative AI",
+      "title": "Autoscaling, GPU Scheduling and Serving Capacity",
+      "id": "GAI-102",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-102"
+    },
+    "GAI-103": {
+      "subject": "Generative AI",
+      "title": "Rate Limiting, Authentication and Secret Management",
+      "id": "GAI-103",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-103"
+    },
+    "GAI-104": {
+      "subject": "Generative AI",
+      "title": "Experiment Tracking, Observability, Cost Controls and Incident Response",
+      "id": "GAI-104",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-104"
+    },
+    "GAI-105": {
+      "subject": "Generative AI",
+      "title": "Model Versioning, Deployment, Drift, Rollback and Retirement",
+      "id": "GAI-105",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-105"
+    },
+    "GAI-106": {
+      "subject": "Generative AI",
+      "title": "Agentic Workflows, Planning Loops, State, Memory and Human Approval",
+      "id": "GAI-106",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-106"
+    },
+    "GAI-107": {
+      "subject": "Generative AI",
+      "title": "Agent Evaluation, Simulation, Recovery and Permission Boundaries",
+      "id": "GAI-107",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-107"
+    },
+    "GAI-108": {
+      "subject": "Generative AI",
+      "title": "Scaling Laws, Compute Allocation and Data Efficiency",
+      "id": "GAI-108",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-108"
+    },
+    "GAI-109": {
+      "subject": "Generative AI",
+      "title": "Sparse Models and Mixture-of-Experts Architectures",
+      "id": "GAI-109",
+      "level": "Beginner",
+      "sectionTitle": "Generative AI Engineering and Production Workflows",
+      "legacyId": "GAI-109"
+    },
+    "GAI-110": {
+      "subject": "Generative AI",
+      "title": "Project: Grounded Language Application with Tools and Synthetic Environments",
+      "id": "GAI-110",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Generative AI Projects",
+      "legacyId": "GAI-110"
+    },
+    "GAI-111": {
+      "subject": "Generative AI",
+      "title": "Project: Multimodal Generator, World Models and Continual Learning",
+      "id": "GAI-111",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Generative AI Projects",
+      "legacyId": "GAI-111"
+    },
+    "GAI-112": {
+      "subject": "Generative AI",
+      "title": "Project: Research Reproduction, Ablation and Mechanistic Interpretability",
+      "id": "GAI-112",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Generative AI Projects",
+      "legacyId": "GAI-112"
     }
   }
 }

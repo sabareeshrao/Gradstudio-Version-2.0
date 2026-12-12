@@ -12879,6 +12879,674 @@
           ]
         }
       ]
+    },
+    "generative-ai": {
+      "source": "AI Completed/006 - Generative AI ✅.md",
+      "sourceCommit": "41c0d91a45e4aad79be16aaec0c092316033ca3a",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Generative AI Foundations and Problem Formulation",
+          "topics": [
+            {
+              "title": "Artificial Intelligence, Machine Learning and Generative Problem Formulation",
+              "id": "GAI-1",
+              "file": "content/generative-ai/GAI-1 - Artificial Intelligence, Machine Learning and Generative Problem Formulation.html"
+            },
+            {
+              "title": "Neurons, Parameters, Forward Propagation and Inference",
+              "id": "GAI-2",
+              "file": "content/generative-ai/GAI-2 - Neurons, Parameters, Forward Propagation and Inference.html"
+            },
+            {
+              "title": "Linear Algebra, Tensors and Numerical Computing",
+              "id": "GAI-3",
+              "file": "content/generative-ai/GAI-3 - Linear Algebra, Tensors and Numerical Computing.html"
+            },
+            {
+              "title": "Probability Theory and Statistical Reasoning",
+              "id": "GAI-4",
+              "file": "content/generative-ai/GAI-4 - Probability Theory and Statistical Reasoning.html"
+            },
+            {
+              "title": "Calculus, Gradients, Losses and Backpropagation",
+              "id": "GAI-5",
+              "file": "content/generative-ai/GAI-5 - Calculus, Gradients, Losses and Backpropagation.html"
+            },
+            {
+              "title": "Initialization, Normalization and Regularization",
+              "id": "GAI-6",
+              "file": "content/generative-ai/GAI-6 - Initialization, Normalization and Regularization.html"
+            },
+            {
+              "title": "Python Syntax, Data Structures and Modular Functions",
+              "id": "GAI-7",
+              "file": "content/generative-ai/GAI-7 - Python Syntax, Data Structures and Modular Functions.html"
+            },
+            {
+              "title": "Python Objects, Environments, Types and Testing",
+              "id": "GAI-8",
+              "file": "content/generative-ai/GAI-8 - Python Objects, Environments, Types and Testing.html"
+            },
+            {
+              "title": "Mini-Batches, Optimizers and Learning-Rate Control",
+              "id": "GAI-9",
+              "file": "content/generative-ai/GAI-9 - Mini-Batches, Optimizers and Learning-Rate Control.html"
+            },
+            {
+              "title": "Model Modules, Data Loaders and Framework Execution",
+              "id": "GAI-10",
+              "file": "content/generative-ai/GAI-10 - Model Modules, Data Loaders and Framework Execution.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Generative Modeling Objectives and Data Distributions",
+          "topics": [
+            {
+              "title": "Data Distributions and Generative Sampling",
+              "id": "GAI-11",
+              "file": "content/generative-ai/GAI-11 - Data Distributions and Generative Sampling.html"
+            },
+            {
+              "title": "Likelihood Estimation and Maximum Likelihood",
+              "id": "GAI-12",
+              "file": "content/generative-ai/GAI-12 - Likelihood Estimation and Maximum Likelihood.html"
+            },
+            {
+              "title": "Information Theory, Entropy and Distribution Divergence",
+              "id": "GAI-13",
+              "file": "content/generative-ai/GAI-13 - Information Theory, Entropy and Distribution Divergence.html"
+            },
+            {
+              "title": "Energy-Based Generative Models",
+              "id": "GAI-14",
+              "file": "content/generative-ai/GAI-14 - Energy-Based Generative Models.html"
+            },
+            {
+              "title": "Generative Model Families and Objective Trade-offs",
+              "id": "GAI-15",
+              "file": "content/generative-ai/GAI-15 - Generative Model Families and Objective Trade-offs.html"
+            },
+            {
+              "title": "Generalization, Baselines and Reproducible Experiments",
+              "id": "GAI-16",
+              "file": "content/generative-ai/GAI-16 - Generalization, Baselines and Reproducible Experiments.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Latent Representations and Generative Autoencoders",
+          "topics": [
+            {
+              "title": "Latent Variables, Encoders and Representation Geometry",
+              "id": "GAI-17",
+              "file": "content/generative-ai/GAI-17 - Latent Variables, Encoders and Representation Geometry.html"
+            },
+            {
+              "title": "Priors, Posterior Inference and Approximate Inference",
+              "id": "GAI-18",
+              "file": "content/generative-ai/GAI-18 - Priors, Posterior Inference and Approximate Inference.html"
+            },
+            {
+              "title": "Variational Autoencoders and the ELBO",
+              "id": "GAI-19",
+              "file": "content/generative-ai/GAI-19 - Variational Autoencoders and the ELBO.html"
+            },
+            {
+              "title": "Discrete Latents and Vector-Quantized Autoencoders",
+              "id": "GAI-20",
+              "file": "content/generative-ai/GAI-20 - Discrete Latents and Vector-Quantized Autoencoders.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Adversarial Generative Models",
+          "topics": [
+            {
+              "title": "Generative Adversarial Networks and the Minimax Game",
+              "id": "GAI-21",
+              "file": "content/generative-ai/GAI-21 - Generative Adversarial Networks and the Minimax Game.html"
+            },
+            {
+              "title": "GAN Stability, Mode Collapse and Wasserstein Objectives",
+              "id": "GAI-22",
+              "file": "content/generative-ai/GAI-22 - GAN Stability, Mode Collapse and Wasserstein Objectives.html"
+            },
+            {
+              "title": "Conditional and Paired Adversarial Generation",
+              "id": "GAI-23",
+              "file": "content/generative-ai/GAI-23 - Conditional and Paired Adversarial Generation.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Autoregressive Generation Across Modalities",
+          "topics": [
+            {
+              "title": "Autoregressive Factorization and Next-Token Prediction",
+              "id": "GAI-24",
+              "file": "content/generative-ai/GAI-24 - Autoregressive Factorization and Next-Token Prediction.html"
+            },
+            {
+              "title": "Subword Tokenization: BPE, WordPiece and SentencePiece",
+              "id": "GAI-25",
+              "file": "content/generative-ai/GAI-25 - Subword Tokenization - BPE, WordPiece and SentencePiece.html"
+            },
+            {
+              "title": "Token Vocabulary, Embeddings and Tokenization Costs",
+              "id": "GAI-26",
+              "file": "content/generative-ai/GAI-26 - Token Vocabulary, Embeddings and Tokenization Costs.html"
+            },
+            {
+              "title": "Self-Attention, QKV Projections and Multi-Head Attention",
+              "id": "GAI-27",
+              "file": "content/generative-ai/GAI-27 - Self-Attention, QKV Projections and Multi-Head Attention.html"
+            },
+            {
+              "title": "Causal Attention, Cross-Attention and Masking",
+              "id": "GAI-28",
+              "file": "content/generative-ai/GAI-28 - Causal Attention, Cross-Attention and Masking.html"
+            },
+            {
+              "title": "Positional Information, Rotary Embeddings and Efficient Attention",
+              "id": "GAI-29",
+              "file": "content/generative-ai/GAI-29 - Positional Information, Rotary Embeddings and Efficient Attention.html"
+            },
+            {
+              "title": "Transformer Blocks, Feed-Forward Layers and Residual Paths",
+              "id": "GAI-30",
+              "file": "content/generative-ai/GAI-30 - Transformer Blocks, Feed-Forward Layers and Residual Paths.html"
+            },
+            {
+              "title": "State Space Models and Long-Context Alternatives",
+              "id": "GAI-31",
+              "file": "content/generative-ai/GAI-31 - State Space Models and Long-Context Alternatives.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Diffusion and Score-Based Generative Models",
+          "topics": [
+            {
+              "title": "Forward Diffusion and Noise Schedules",
+              "id": "GAI-32",
+              "file": "content/generative-ai/GAI-32 - Forward Diffusion and Noise Schedules.html"
+            },
+            {
+              "title": "Reverse Diffusion, Noise Prediction and Denoising Training",
+              "id": "GAI-33",
+              "file": "content/generative-ai/GAI-33 - Reverse Diffusion, Noise Prediction and Denoising Training.html"
+            },
+            {
+              "title": "Score Matching and Continuous-Time Diffusion",
+              "id": "GAI-34",
+              "file": "content/generative-ai/GAI-34 - Score Matching and Continuous-Time Diffusion.html"
+            },
+            {
+              "title": "Diffusion Sampling, Schedulers and Acceleration",
+              "id": "GAI-35",
+              "file": "content/generative-ai/GAI-35 - Diffusion Sampling, Schedulers and Acceleration.html"
+            },
+            {
+              "title": "Latent Diffusion and Compressed Denoising",
+              "id": "GAI-36",
+              "file": "content/generative-ai/GAI-36 - Latent Diffusion and Compressed Denoising.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Flow-Based Generation and Flow Matching",
+          "topics": [
+            {
+              "title": "Normalizing Flows and Change of Variables",
+              "id": "GAI-37",
+              "file": "content/generative-ai/GAI-37 - Normalizing Flows and Change of Variables.html"
+            },
+            {
+              "title": "Continuous Normalizing Flows and Neural ODEs",
+              "id": "GAI-38",
+              "file": "content/generative-ai/GAI-38 - Continuous Normalizing Flows and Neural ODEs.html"
+            },
+            {
+              "title": "Flow Matching and Transport-Based Generative Training",
+              "id": "GAI-39",
+              "file": "content/generative-ai/GAI-39 - Flow Matching and Transport-Based Generative Training.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Conditional Generation and Controllability",
+          "topics": [
+            {
+              "title": "Conditional Distributions, Control Signals and Conditioning Architectures",
+              "id": "GAI-40",
+              "file": "content/generative-ai/GAI-40 - Conditional Distributions, Control Signals and Conditioning Architectures.html"
+            },
+            {
+              "title": "Text-Image Conditioning and Cross-Modal Representations",
+              "id": "GAI-41",
+              "file": "content/generative-ai/GAI-41 - Text-Image Conditioning and Cross-Modal Representations.html"
+            },
+            {
+              "title": "Classifier Guidance and Classifier-Free Guidance",
+              "id": "GAI-42",
+              "file": "content/generative-ai/GAI-42 - Classifier Guidance and Classifier-Free Guidance.html"
+            },
+            {
+              "title": "Retrieval-Augmented Generation: Document Ingestion and Chunking",
+              "id": "GAI-43",
+              "file": "content/generative-ai/GAI-43 - Retrieval-Augmented Generation - Document Ingestion and Chunking.html"
+            },
+            {
+              "title": "Embedding Retrieval, Vector Indexes and Hybrid Search",
+              "id": "GAI-44",
+              "file": "content/generative-ai/GAI-44 - Embedding Retrieval, Vector Indexes and Hybrid Search.html"
+            },
+            {
+              "title": "Retrieval Grounding, Citation Integrity and Evidence Assembly",
+              "id": "GAI-45",
+              "file": "content/generative-ai/GAI-45 - Retrieval Grounding, Citation Integrity and Evidence Assembly.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Text Generation and Structured Outputs",
+          "topics": [
+            {
+              "title": "Language Model Capabilities and Multilingual Generation",
+              "id": "GAI-46",
+              "file": "content/generative-ai/GAI-46 - Language Model Capabilities and Multilingual Generation.html"
+            },
+            {
+              "title": "In-Context Learning, Instruction Following and Prompt Design",
+              "id": "GAI-47",
+              "file": "content/generative-ai/GAI-47 - In-Context Learning, Instruction Following and Prompt Design.html"
+            },
+            {
+              "title": "Sampling Strategies, Temperature, Top-k, Top-p and Stop Sequences",
+              "id": "GAI-48",
+              "file": "content/generative-ai/GAI-48 - Sampling Strategies, Temperature, Top-k, Top-p and Stop Sequences.html"
+            },
+            {
+              "title": "Structured Outputs, Schemas and Output Validation",
+              "id": "GAI-49",
+              "file": "content/generative-ai/GAI-49 - Structured Outputs, Schemas and Output Validation.html"
+            },
+            {
+              "title": "Reasoning Behavior, Task Decomposition and Critique",
+              "id": "GAI-50",
+              "file": "content/generative-ai/GAI-50 - Reasoning Behavior, Task Decomposition and Critique.html"
+            },
+            {
+              "title": "Self-Consistency, Test-Time Computation and Reasoning Evaluation",
+              "id": "GAI-51",
+              "file": "content/generative-ai/GAI-51 - Self-Consistency, Test-Time Computation and Reasoning Evaluation.html"
+            },
+            {
+              "title": "Context Windows, Context Limitations and Long-Prompt Budgeting",
+              "id": "GAI-52",
+              "file": "content/generative-ai/GAI-52 - Context Windows, Context Limitations and Long-Prompt Budgeting.html"
+            },
+            {
+              "title": "Tool-Use Prompts, Tool Definitions and Function Calling",
+              "id": "GAI-53",
+              "file": "content/generative-ai/GAI-53 - Tool-Use Prompts, Tool Definitions and Function Calling.html"
+            },
+            {
+              "title": "Prompt Testing, Adversarial Inputs and Regression Suites",
+              "id": "GAI-54",
+              "file": "content/generative-ai/GAI-54 - Prompt Testing, Adversarial Inputs and Regression Suites.html"
+            },
+            {
+              "title": "Prompt Versioning, Comparisons and Continuous Evaluation",
+              "id": "GAI-55",
+              "file": "content/generative-ai/GAI-55 - Prompt Versioning, Comparisons and Continuous Evaluation.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Image Generation and Editing",
+          "topics": [
+            {
+              "title": "Image Generation Pipeline and Visual Composition",
+              "id": "GAI-56",
+              "file": "content/generative-ai/GAI-56 - Image Generation Pipeline and Visual Composition.html"
+            },
+            {
+              "title": "Inpainting, Outpainting and Masked Generation",
+              "id": "GAI-57",
+              "file": "content/generative-ai/GAI-57 - Inpainting, Outpainting and Masked Generation.html"
+            },
+            {
+              "title": "Image Editing, Spatial Controls and Identity Preservation",
+              "id": "GAI-58",
+              "file": "content/generative-ai/GAI-58 - Image Editing, Spatial Controls and Identity Preservation.html"
+            },
+            {
+              "title": "Image Evaluation and Visual Quality Assessment",
+              "id": "GAI-59",
+              "file": "content/generative-ai/GAI-59 - Image Evaluation and Visual Quality Assessment.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Audio, Speech and Music Generation",
+          "topics": [
+            {
+              "title": "Audio Representations, Spectrograms and Audio Tokenization",
+              "id": "GAI-60",
+              "file": "content/generative-ai/GAI-60 - Audio Representations, Spectrograms and Audio Tokenization.html"
+            },
+            {
+              "title": "Speech Synthesis, Voice Conditioning and Speech Evaluation",
+              "id": "GAI-61",
+              "file": "content/generative-ai/GAI-61 - Speech Synthesis, Voice Conditioning and Speech Evaluation.html"
+            },
+            {
+              "title": "Text-to-Audio, Music and Acoustic Conditioning",
+              "id": "GAI-62",
+              "file": "content/generative-ai/GAI-62 - Text-to-Audio, Music and Acoustic Conditioning.html"
+            },
+            {
+              "title": "Streaming Audio Generation and Low-Latency Delivery",
+              "id": "GAI-63",
+              "file": "content/generative-ai/GAI-63 - Streaming Audio Generation and Low-Latency Delivery.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Video, Animation and 3D Generation",
+          "topics": [
+            {
+              "title": "Video Generation and Spatiotemporal Representations",
+              "id": "GAI-64",
+              "file": "content/generative-ai/GAI-64 - Video Generation and Spatiotemporal Representations.html"
+            },
+            {
+              "title": "Frame Conditioning, Motion Representation and Animation Control",
+              "id": "GAI-65",
+              "file": "content/generative-ai/GAI-65 - Frame Conditioning, Motion Representation and Animation Control.html"
+            },
+            {
+              "title": "Three-Dimensional Generation and Spatial Representations",
+              "id": "GAI-66",
+              "file": "content/generative-ai/GAI-66 - Three-Dimensional Generation and Spatial Representations.html"
+            },
+            {
+              "title": "Multimodal Alignment and Video/Spatial Evaluation",
+              "id": "GAI-67",
+              "file": "content/generative-ai/GAI-67 - Multimodal Alignment and Video-Spatial Evaluation.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Training Data, Synthetic Data and Model Adaptation",
+          "topics": [
+            {
+              "title": "Data Collection, Formats, Cleaning and Feature Engineering",
+              "id": "GAI-68",
+              "file": "content/generative-ai/GAI-68 - Data Collection, Formats, Cleaning and Feature Engineering.html"
+            },
+            {
+              "title": "Data Splits, Leakage, Cross-Validation and Hyperparameter Tuning",
+              "id": "GAI-69",
+              "file": "content/generative-ai/GAI-69 - Data Splits, Leakage, Cross-Validation and Hyperparameter Tuning.html"
+            },
+            {
+              "title": "Data Sourcing, Data Licenses and Dataset Documentation",
+              "id": "GAI-70",
+              "file": "content/generative-ai/GAI-70 - Data Sourcing, Data Licenses and Dataset Documentation.html"
+            },
+            {
+              "title": "Deduplication, Quality Filtering, Contamination and Privacy",
+              "id": "GAI-71",
+              "file": "content/generative-ai/GAI-71 - Deduplication, Quality Filtering, Contamination and Privacy.html"
+            },
+            {
+              "title": "Synthetic Data Generation, Labeling and Diversity",
+              "id": "GAI-72",
+              "file": "content/generative-ai/GAI-72 - Synthetic Data Generation, Labeling and Diversity.html"
+            },
+            {
+              "title": "Model Distillation, Distillation Datasets and Human Review",
+              "id": "GAI-73",
+              "file": "content/generative-ai/GAI-73 - Model Distillation, Distillation Datasets and Human Review.html"
+            },
+            {
+              "title": "Continued Pretraining, Sequence Batching and Warmup",
+              "id": "GAI-74",
+              "file": "content/generative-ai/GAI-74 - Continued Pretraining, Sequence Batching and Warmup.html"
+            },
+            {
+              "title": "Supervised Fine-Tuning, Instruction Tuning and Dataset Formatting",
+              "id": "GAI-75",
+              "file": "content/generative-ai/GAI-75 - Supervised Fine-Tuning, Instruction Tuning and Dataset Formatting.html"
+            },
+            {
+              "title": "Parameter-Efficient Fine-Tuning, LoRA and Quantized Adaptation",
+              "id": "GAI-76",
+              "file": "content/generative-ai/GAI-76 - Parameter-Efficient Fine-Tuning, LoRA and Quantized Adaptation.html"
+            },
+            {
+              "title": "Human Preference Data, Reward Modeling and Feedback Quality",
+              "id": "GAI-77",
+              "file": "content/generative-ai/GAI-77 - Human Preference Data, Reward Modeling and Feedback Quality.html"
+            },
+            {
+              "title": "Reinforcement Learning from Feedback, Reward Hacking and Alignment Evaluation",
+              "id": "GAI-78",
+              "file": "content/generative-ai/GAI-78 - Reinforcement Learning from Feedback, Reward Hacking and Alignment Evaluation.html"
+            },
+            {
+              "title": "Direct Preference Optimization and Pairwise Policy Objectives",
+              "id": "GAI-79",
+              "file": "content/generative-ai/GAI-79 - Direct Preference Optimization and Pairwise Policy Objectives.html"
+            },
+            {
+              "title": "Training Configuration, GPU Execution, Mixed Precision and Distributed Training",
+              "id": "GAI-80",
+              "file": "content/generative-ai/GAI-80 - Training Configuration, GPU Execution, Mixed Precision and Distributed Training.html"
+            },
+            {
+              "title": "Checkpointing, Training Diagnostics and Overfitting Detection",
+              "id": "GAI-81",
+              "file": "content/generative-ai/GAI-81 - Checkpointing, Training Diagnostics and Overfitting Detection.html"
+            },
+            {
+              "title": "Model Merging, Serialization and Deployment Readiness",
+              "id": "GAI-82",
+              "file": "content/generative-ai/GAI-82 - Model Merging, Serialization and Deployment Readiness.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Generation Evaluation, Fidelity and Diversity",
+          "topics": [
+            {
+              "title": "Classification, Regression and Ranking Metrics",
+              "id": "GAI-83",
+              "file": "content/generative-ai/GAI-83 - Classification, Regression and Ranking Metrics.html"
+            },
+            {
+              "title": "Calibration and Uncertainty Estimation",
+              "id": "GAI-84",
+              "file": "content/generative-ai/GAI-84 - Calibration and Uncertainty Estimation.html"
+            },
+            {
+              "title": "Baseline Comparison and Error Analysis",
+              "id": "GAI-85",
+              "file": "content/generative-ai/GAI-85 - Baseline Comparison and Error Analysis.html"
+            },
+            {
+              "title": "Perplexity, Likelihood Metrics and Their Limitations",
+              "id": "GAI-86",
+              "file": "content/generative-ai/GAI-86 - Perplexity, Likelihood Metrics and Their Limitations.html"
+            },
+            {
+              "title": "Sample Quality, Diversity and Distribution Coverage",
+              "id": "GAI-87",
+              "file": "content/generative-ai/GAI-87 - Sample Quality, Diversity and Distribution Coverage.html"
+            },
+            {
+              "title": "Human Evaluation, Preference Studies and Pairwise Comparisons",
+              "id": "GAI-88",
+              "file": "content/generative-ai/GAI-88 - Human Evaluation, Preference Studies and Pairwise Comparisons.html"
+            },
+            {
+              "title": "Benchmarks, Evaluation Datasets and Contamination",
+              "id": "GAI-89",
+              "file": "content/generative-ai/GAI-89 - Benchmarks, Evaluation Datasets and Contamination.html"
+            },
+            {
+              "title": "Statistical Significance, Evaluation Science and Reporting",
+              "id": "GAI-90",
+              "file": "content/generative-ai/GAI-90 - Statistical Significance, Evaluation Science and Reporting.html"
+            },
+            {
+              "title": "Hallucination, Groundedness, Factuality and Robustness Monitoring",
+              "id": "GAI-91",
+              "file": "content/generative-ai/GAI-91 - Hallucination, Groundedness, Factuality and Robustness Monitoring.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Provenance, Copyright, Safety and Responsible Generation",
+          "topics": [
+            {
+              "title": "Prompt Injection, Jailbreak Resistance and Data Leakage Testing",
+              "id": "GAI-92",
+              "file": "content/generative-ai/GAI-92 - Prompt Injection, Jailbreak Resistance and Data Leakage Testing.html"
+            },
+            {
+              "title": "Abuse-Case Analysis, Safety Policy Testing and Mitigation Validation",
+              "id": "GAI-93",
+              "file": "content/generative-ai/GAI-93 - Abuse-Case Analysis, Safety Policy Testing and Mitigation Validation.html"
+            },
+            {
+              "title": "Risk Assessment, Model Documentation and Governance",
+              "id": "GAI-94",
+              "file": "content/generative-ai/GAI-94 - Risk Assessment, Model Documentation and Governance.html"
+            },
+            {
+              "title": "Data Provenance, Privacy Safeguards and Data Protection",
+              "id": "GAI-95",
+              "file": "content/generative-ai/GAI-95 - Data Provenance, Privacy Safeguards and Data Protection.html"
+            },
+            {
+              "title": "Bias Measurement, Representation and Group Performance",
+              "id": "GAI-96",
+              "file": "content/generative-ai/GAI-96 - Bias Measurement, Representation and Group Performance.html"
+            },
+            {
+              "title": "Accessibility, Language Coverage and Inclusive Evaluation",
+              "id": "GAI-97",
+              "file": "content/generative-ai/GAI-97 - Accessibility, Language Coverage and Inclusive Evaluation.html"
+            },
+            {
+              "title": "Copyright, Consent, Licensing, Content Provenance and Responsible Release",
+              "id": "GAI-98",
+              "file": "content/generative-ai/GAI-98 - Copyright, Consent, Licensing, Content Provenance and Responsible Release.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Generative AI Engineering and Production Workflows",
+          "topics": [
+            {
+              "title": "Model Selection, Open Weights, Hosted APIs and Cost Estimation",
+              "id": "GAI-99",
+              "file": "content/generative-ai/GAI-99 - Model Selection, Open Weights, Hosted APIs and Cost Estimation.html"
+            },
+            {
+              "title": "Inference APIs, Application Integration, Batching and Streaming",
+              "id": "GAI-100",
+              "file": "content/generative-ai/GAI-100 - Inference APIs, Application Integration, Batching and Streaming.html"
+            },
+            {
+              "title": "Quantization, Caching and Inference Acceleration",
+              "id": "GAI-101",
+              "file": "content/generative-ai/GAI-101 - Quantization, Caching and Inference Acceleration.html"
+            },
+            {
+              "title": "Autoscaling, GPU Scheduling and Serving Capacity",
+              "id": "GAI-102",
+              "file": "content/generative-ai/GAI-102 - Autoscaling, GPU Scheduling and Serving Capacity.html"
+            },
+            {
+              "title": "Rate Limiting, Authentication and Secret Management",
+              "id": "GAI-103",
+              "file": "content/generative-ai/GAI-103 - Rate Limiting, Authentication and Secret Management.html"
+            },
+            {
+              "title": "Experiment Tracking, Observability, Cost Controls and Incident Response",
+              "id": "GAI-104",
+              "file": "content/generative-ai/GAI-104 - Experiment Tracking, Observability, Cost Controls and Incident Response.html"
+            },
+            {
+              "title": "Model Versioning, Deployment, Drift, Rollback and Retirement",
+              "id": "GAI-105",
+              "file": "content/generative-ai/GAI-105 - Model Versioning, Deployment, Drift, Rollback and Retirement.html"
+            },
+            {
+              "title": "Agentic Workflows, Planning Loops, State, Memory and Human Approval",
+              "id": "GAI-106",
+              "file": "content/generative-ai/GAI-106 - Agentic Workflows, Planning Loops, State, Memory and Human Approval.html"
+            },
+            {
+              "title": "Agent Evaluation, Simulation, Recovery and Permission Boundaries",
+              "id": "GAI-107",
+              "file": "content/generative-ai/GAI-107 - Agent Evaluation, Simulation, Recovery and Permission Boundaries.html"
+            },
+            {
+              "title": "Scaling Laws, Compute Allocation and Data Efficiency",
+              "id": "GAI-108",
+              "file": "content/generative-ai/GAI-108 - Scaling Laws, Compute Allocation and Data Efficiency.html"
+            },
+            {
+              "title": "Sparse Models and Mixture-of-Experts Architectures",
+              "id": "GAI-109",
+              "file": "content/generative-ai/GAI-109 - Sparse Models and Mixture-of-Experts Architectures.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "End-to-End Generative AI Projects",
+          "topics": [
+            {
+              "title": "Project: Grounded Language Application with Tools and Synthetic Environments",
+              "id": "GAI-110",
+              "file": "content/generative-ai/GAI-110 - Project - Grounded Language Application with Tools and Synthetic Environments.html"
+            },
+            {
+              "title": "Project: Multimodal Generator, World Models and Continual Learning",
+              "id": "GAI-111",
+              "file": "content/generative-ai/GAI-111 - Project - Multimodal Generator, World Models and Continual Learning.html"
+            },
+            {
+              "title": "Project: Research Reproduction, Ablation and Mechanistic Interpretability",
+              "id": "GAI-112",
+              "file": "content/generative-ai/GAI-112 - Project - Research Reproduction, Ablation and Mechanistic Interpretability.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }
