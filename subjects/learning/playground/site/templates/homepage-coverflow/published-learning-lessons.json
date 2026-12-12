@@ -7658,6 +7658,677 @@
           ]
         }
       ]
+    },
+    "large-language-models": {
+      "source": "AI Completed/010 - Large Language Models ✅.md",
+      "sourceCommit": "d9ffeba8b372fed4e0345cf8de8e00c0a0ad9283",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Large Language Model Foundations",
+          "topics": [
+            {
+              "title": "Artificial Intelligence, Machine Learning and Deep Learning",
+              "id": "LLM-1",
+              "file": "content/large-language-models/LLM-1 - Artificial Intelligence, Machine Learning and Deep Learning.html"
+            },
+            {
+              "title": "Natural Language Processing, Generative Modeling and Language Modeling",
+              "id": "LLM-2",
+              "file": "content/large-language-models/LLM-2 - Natural Language Processing, Generative Modeling and Language Modeling.html"
+            },
+            {
+              "title": "Linear Algebra for Language Models",
+              "id": "LLM-3",
+              "file": "content/large-language-models/LLM-3 - Linear Algebra for Language Models.html"
+            },
+            {
+              "title": "Probability, Statistics and Information Theory",
+              "id": "LLM-4",
+              "file": "content/large-language-models/LLM-4 - Probability, Statistics and Information Theory.html"
+            },
+            {
+              "title": "Calculus, Optimization and Gradient Descent",
+              "id": "LLM-5",
+              "file": "content/large-language-models/LLM-5 - Calculus, Optimization and Gradient Descent.html"
+            },
+            {
+              "title": "Python, NumPy and Language Data Handling",
+              "id": "LLM-6",
+              "file": "content/large-language-models/LLM-6 - Python, NumPy and Language Data Handling.html"
+            },
+            {
+              "title": "Neurons, Layers, Activations and Forward Propagation",
+              "id": "LLM-7",
+              "file": "content/large-language-models/LLM-7 - Neurons, Layers, Activations and Forward Propagation.html"
+            },
+            {
+              "title": "Backpropagation and Neural Loss Functions",
+              "id": "LLM-8",
+              "file": "content/large-language-models/LLM-8 - Backpropagation and Neural Loss Functions.html"
+            },
+            {
+              "title": "PyTorch and GPU Computing",
+              "id": "LLM-9",
+              "file": "content/large-language-models/LLM-9 - PyTorch and GPU Computing.html"
+            },
+            {
+              "title": "Experiment Tracking and Training Checkpoints",
+              "id": "LLM-10",
+              "file": "content/large-language-models/LLM-10 - Experiment Tracking and Training Checkpoints.html"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Text Data, Corpus Preparation and Tokenization",
+          "topics": [
+            {
+              "title": "Text Normalization and Unicode Representation",
+              "id": "LLM-11",
+              "file": "content/large-language-models/LLM-11 - Text Normalization and Unicode Representation.html"
+            },
+            {
+              "title": "Tokenization and Vocabulary Design",
+              "id": "LLM-12",
+              "file": "content/large-language-models/LLM-12 - Tokenization and Vocabulary Design.html"
+            },
+            {
+              "title": "Subword Encoding and Tokenizer Training",
+              "id": "LLM-13",
+              "file": "content/large-language-models/LLM-13 - Subword Encoding and Tokenizer Training.html"
+            },
+            {
+              "title": "Byte-Level Encoding",
+              "id": "LLM-14",
+              "file": "content/large-language-models/LLM-14 - Byte-Level Encoding.html"
+            },
+            {
+              "title": "Token Embeddings and Learned Representations",
+              "id": "LLM-15",
+              "file": "content/large-language-models/LLM-15 - Token Embeddings and Learned Representations.html"
+            },
+            {
+              "title": "Corpus Sourcing, Licensing and Data Provenance",
+              "id": "LLM-16",
+              "file": "content/large-language-models/LLM-16 - Corpus Sourcing, Licensing and Data Provenance.html"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Transformer Architecture for Language Modeling",
+          "topics": [
+            {
+              "title": "Recurrent and Convolutional Language Models",
+              "id": "LLM-17",
+              "file": "content/large-language-models/LLM-17 - Recurrent and Convolutional Language Models.html"
+            },
+            {
+              "title": "Encoder, Decoder and Encoder-Decoder Architectures",
+              "id": "LLM-18",
+              "file": "content/large-language-models/LLM-18 - Encoder, Decoder and Encoder-Decoder Architectures.html"
+            },
+            {
+              "title": "Transformer Blocks and Feed-Forward Networks",
+              "id": "LLM-19",
+              "file": "content/large-language-models/LLM-19 - Transformer Blocks and Feed-Forward Networks.html"
+            },
+            {
+              "title": "Residual Connections and Layer Normalization",
+              "id": "LLM-20",
+              "file": "content/large-language-models/LLM-20 - Residual Connections and Layer Normalization.html"
+            },
+            {
+              "title": "Mixture-of-Experts Language Models",
+              "id": "LLM-21",
+              "file": "content/large-language-models/LLM-21 - Mixture-of-Experts Language Models.html"
+            },
+            {
+              "title": "Modality Encoders, Projection Layers and Cross-Modal Understanding",
+              "id": "LLM-22",
+              "file": "content/large-language-models/LLM-22 - Modality Encoders, Projection Layers and Cross-Modal Understanding.html"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Attention Mechanisms, Positional Encoding and Context",
+          "topics": [
+            {
+              "title": "Scaled Dot-Product Attention",
+              "id": "LLM-23",
+              "file": "content/large-language-models/LLM-23 - Scaled Dot-Product Attention.html"
+            },
+            {
+              "title": "Self-Attention and Cross-Attention",
+              "id": "LLM-24",
+              "file": "content/large-language-models/LLM-24 - Self-Attention and Cross-Attention.html"
+            },
+            {
+              "title": "Multi-Head Attention",
+              "id": "LLM-25",
+              "file": "content/large-language-models/LLM-25 - Multi-Head Attention.html"
+            },
+            {
+              "title": "Causal Masking and Attention Masks",
+              "id": "LLM-26",
+              "file": "content/large-language-models/LLM-26 - Causal Masking and Attention Masks.html"
+            },
+            {
+              "title": "Grouped-Query Attention",
+              "id": "LLM-27",
+              "file": "content/large-language-models/LLM-27 - Grouped-Query Attention.html"
+            },
+            {
+              "title": "Positional Information, Position Encodings and Rotary Embeddings",
+              "id": "LLM-28",
+              "file": "content/large-language-models/LLM-28 - Positional Information, Position Encodings and Rotary Embeddings.html"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Pretraining Objectives and Scaling Laws",
+          "topics": [
+            {
+              "title": "Causal Next-Token Prediction",
+              "id": "LLM-29",
+              "file": "content/large-language-models/LLM-29 - Causal Next-Token Prediction.html"
+            },
+            {
+              "title": "Masked Language Modeling and Denoising Objectives",
+              "id": "LLM-30",
+              "file": "content/large-language-models/LLM-30 - Masked Language Modeling and Denoising Objectives.html"
+            },
+            {
+              "title": "Prefix Language Modeling",
+              "id": "LLM-31",
+              "file": "content/large-language-models/LLM-31 - Prefix Language Modeling.html"
+            },
+            {
+              "title": "Contrastive Learning and Multimodal Alignment",
+              "id": "LLM-32",
+              "file": "content/large-language-models/LLM-32 - Contrastive Learning and Multimodal Alignment.html"
+            },
+            {
+              "title": "Instruction Pretraining",
+              "id": "LLM-33",
+              "file": "content/large-language-models/LLM-33 - Instruction Pretraining.html"
+            },
+            {
+              "title": "Model Sizing and Empirical Scaling Laws",
+              "id": "LLM-34",
+              "file": "content/large-language-models/LLM-34 - Model Sizing and Empirical Scaling Laws.html"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Data Mixtures, Curriculum and Training Quality",
+          "topics": [
+            {
+              "title": "Deduplication and Quality Filtering",
+              "id": "LLM-35",
+              "file": "content/large-language-models/LLM-35 - Deduplication and Quality Filtering.html"
+            },
+            {
+              "title": "Evaluation Contamination and Leakage Checks",
+              "id": "LLM-36",
+              "file": "content/large-language-models/LLM-36 - Evaluation Contamination and Leakage Checks.html"
+            },
+            {
+              "title": "Data Mixtures, Curriculum and Data Efficiency",
+              "id": "LLM-37",
+              "file": "content/large-language-models/LLM-37 - Data Mixtures, Curriculum and Data Efficiency.html"
+            },
+            {
+              "title": "Dataset Versioning and Paired Multimodal Data Alignment",
+              "id": "LLM-38",
+              "file": "content/large-language-models/LLM-38 - Dataset Versioning and Paired Multimodal Data Alignment.html"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Distributed LLM Training and Compute Infrastructure",
+          "topics": [
+            {
+              "title": "Batch Training and Gradient Accumulation",
+              "id": "LLM-39",
+              "file": "content/large-language-models/LLM-39 - Batch Training and Gradient Accumulation.html"
+            },
+            {
+              "title": "Distributed Training, Parallelism and Compute Budgeting",
+              "id": "LLM-40",
+              "file": "content/large-language-models/LLM-40 - Distributed Training, Parallelism and Compute Budgeting.html"
+            },
+            {
+              "title": "Mixed-Precision Training",
+              "id": "LLM-41",
+              "file": "content/large-language-models/LLM-41 - Mixed-Precision Training.html"
+            },
+            {
+              "title": "Initialization, Gradient Clipping and Training Stability",
+              "id": "LLM-42",
+              "file": "content/large-language-models/LLM-42 - Initialization, Gradient Clipping and Training Stability.html"
+            },
+            {
+              "title": "Learning Rate Schedules and Loss Monitoring",
+              "id": "LLM-43",
+              "file": "content/large-language-models/LLM-43 - Learning Rate Schedules and Loss Monitoring.html"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Supervised Fine-Tuning and Instruction Tuning",
+          "topics": [
+            {
+              "title": "Instruction Datasets and Example Quality",
+              "id": "LLM-44",
+              "file": "content/large-language-models/LLM-44 - Instruction Datasets and Example Quality.html"
+            },
+            {
+              "title": "Prompt Formatting and Supervised Target Masking",
+              "id": "LLM-45",
+              "file": "content/large-language-models/LLM-45 - Prompt Formatting and Supervised Target Masking.html"
+            },
+            {
+              "title": "Supervised Fine-Tuning Objectives and Data Mixtures",
+              "id": "LLM-46",
+              "file": "content/large-language-models/LLM-46 - Supervised Fine-Tuning Objectives and Data Mixtures.html"
+            },
+            {
+              "title": "Evaluation Splits, Regularization and Fine-Tuning Overfitting",
+              "id": "LLM-47",
+              "file": "content/large-language-models/LLM-47 - Evaluation Splits, Regularization and Fine-Tuning Overfitting.html"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Parameter-Efficient Adaptation and LoRA",
+          "topics": [
+            {
+              "title": "Low-Rank Adaptation (LoRA)",
+              "id": "LLM-48",
+              "file": "content/large-language-models/LLM-48 - Low-Rank Adaptation (LoRA).html"
+            },
+            {
+              "title": "Quantized Low-Rank Adaptation (QLoRA)",
+              "id": "LLM-49",
+              "file": "content/large-language-models/LLM-49 - Quantized Low-Rank Adaptation (QLoRA).html"
+            },
+            {
+              "title": "Adapter Layers",
+              "id": "LLM-50",
+              "file": "content/large-language-models/LLM-50 - Adapter Layers.html"
+            },
+            {
+              "title": "Prefix Tuning",
+              "id": "LLM-51",
+              "file": "content/large-language-models/LLM-51 - Prefix Tuning.html"
+            },
+            {
+              "title": "Prompt Tuning",
+              "id": "LLM-52",
+              "file": "content/large-language-models/LLM-52 - Prompt Tuning.html"
+            },
+            {
+              "title": "Trainable Parameter Selection and Adapter Merging",
+              "id": "LLM-53",
+              "file": "content/large-language-models/LLM-53 - Trainable Parameter Selection and Adapter Merging.html"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Preference Learning, RLHF and Alignment",
+          "topics": [
+            {
+              "title": "Human and Synthetic Preference Data",
+              "id": "LLM-54",
+              "file": "content/large-language-models/LLM-54 - Human and Synthetic Preference Data.html"
+            },
+            {
+              "title": "Reward Modeling and Ranking Objectives",
+              "id": "LLM-55",
+              "file": "content/large-language-models/LLM-55 - Reward Modeling and Ranking Objectives.html"
+            },
+            {
+              "title": "Proximal Policy Optimization for RLHF",
+              "id": "LLM-56",
+              "file": "content/large-language-models/LLM-56 - Proximal Policy Optimization for RLHF.html"
+            },
+            {
+              "title": "Direct Preference Optimization (DPO)",
+              "id": "LLM-57",
+              "file": "content/large-language-models/LLM-57 - Direct Preference Optimization (DPO).html"
+            },
+            {
+              "title": "Alignment Evaluation and Preference Trade-offs",
+              "id": "LLM-58",
+              "file": "content/large-language-models/LLM-58 - Alignment Evaluation and Preference Trade-offs.html"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Autoregressive Inference and Decoding Strategies",
+          "topics": [
+            {
+              "title": "Greedy Decoding and Beam Search",
+              "id": "LLM-59",
+              "file": "content/large-language-models/LLM-59 - Greedy Decoding and Beam Search.html"
+            },
+            {
+              "title": "Temperature and Probability Sampling",
+              "id": "LLM-60",
+              "file": "content/large-language-models/LLM-60 - Temperature and Probability Sampling.html"
+            },
+            {
+              "title": "Top-K and Nucleus Sampling",
+              "id": "LLM-61",
+              "file": "content/large-language-models/LLM-61 - Top-K and Nucleus Sampling.html"
+            },
+            {
+              "title": "Repetition Controls and Stop Sequences",
+              "id": "LLM-62",
+              "file": "content/large-language-models/LLM-62 - Repetition Controls and Stop Sequences.html"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "KV Caching, Efficient Attention and Long Context",
+          "topics": [
+            {
+              "title": "Key-Value Caching and Autoregressive Decoding",
+              "id": "LLM-63",
+              "file": "content/large-language-models/LLM-63 - Key-Value Caching and Autoregressive Decoding.html"
+            },
+            {
+              "title": "Prefix Caching and Reusable Prompt Computation",
+              "id": "LLM-64",
+              "file": "content/large-language-models/LLM-64 - Prefix Caching and Reusable Prompt Computation.html"
+            },
+            {
+              "title": "FlashAttention and Memory-Efficient Exact Attention",
+              "id": "LLM-65",
+              "file": "content/large-language-models/LLM-65 - FlashAttention and Memory-Efficient Exact Attention.html"
+            },
+            {
+              "title": "Sparse Attention Patterns",
+              "id": "LLM-66",
+              "file": "content/large-language-models/LLM-66 - Sparse Attention Patterns.html"
+            },
+            {
+              "title": "Long-Context Modeling and Context Compression",
+              "id": "LLM-67",
+              "file": "content/large-language-models/LLM-67 - Long-Context Modeling and Context Compression.html"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Quantization, Compression and Model Optimization",
+          "topics": [
+            {
+              "title": "Quantization and Model Compression",
+              "id": "LLM-68",
+              "file": "content/large-language-models/LLM-68 - Quantization and Model Compression.html"
+            },
+            {
+              "title": "Speculative Decoding",
+              "id": "LLM-69",
+              "file": "content/large-language-models/LLM-69 - Speculative Decoding.html"
+            },
+            {
+              "title": "Model Compilation and Execution Optimization",
+              "id": "LLM-70",
+              "file": "content/large-language-models/LLM-70 - Model Compilation and Execution Optimization.html"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Prompting, In-Context Learning and Structured Generation",
+          "topics": [
+            {
+              "title": "Instruction Clarity, Context Organization and Role Messages",
+              "id": "LLM-71",
+              "file": "content/large-language-models/LLM-71 - Instruction Clarity, Context Organization and Role Messages.html"
+            },
+            {
+              "title": "Few-Shot Examples and In-Context Learning",
+              "id": "LLM-72",
+              "file": "content/large-language-models/LLM-72 - Few-Shot Examples and In-Context Learning.html"
+            },
+            {
+              "title": "Structured Prompting and Output Constraints",
+              "id": "LLM-73",
+              "file": "content/large-language-models/LLM-73 - Structured Prompting and Output Constraints.html"
+            },
+            {
+              "title": "Prompt Templates, Versioning and Reproducible Tests",
+              "id": "LLM-74",
+              "file": "content/large-language-models/LLM-74 - Prompt Templates, Versioning and Reproducible Tests.html"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Reasoning, Test-Time Compute and Verification",
+          "topics": [
+            {
+              "title": "Task Decomposition and Test-Time Reasoning",
+              "id": "LLM-75",
+              "file": "content/large-language-models/LLM-75 - Task Decomposition and Test-Time Reasoning.html"
+            },
+            {
+              "title": "Self-Consistency and Sampling Multiple Candidate Answers",
+              "id": "LLM-76",
+              "file": "content/large-language-models/LLM-76 - Self-Consistency and Sampling Multiple Candidate Answers.html"
+            },
+            {
+              "title": "Repeated Refinement and Verification Loops",
+              "id": "LLM-77",
+              "file": "content/large-language-models/LLM-77 - Repeated Refinement and Verification Loops.html"
+            },
+            {
+              "title": "Hallucination Reduction and Confidence-Aware Verification",
+              "id": "LLM-78",
+              "file": "content/large-language-models/LLM-78 - Hallucination Reduction and Confidence-Aware Verification.html"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Tool Use, Retrieval and External Knowledge Integration",
+          "topics": [
+            {
+              "title": "Document Ingestion and Chunking Strategies",
+              "id": "LLM-79",
+              "file": "content/large-language-models/LLM-79 - Document Ingestion and Chunking Strategies.html"
+            },
+            {
+              "title": "Embedding Models and Vector Indexes",
+              "id": "LLM-80",
+              "file": "content/large-language-models/LLM-80 - Embedding Models and Vector Indexes.html"
+            },
+            {
+              "title": "Hybrid Retrieval and Reranking",
+              "id": "LLM-81",
+              "file": "content/large-language-models/LLM-81 - Hybrid Retrieval and Reranking.html"
+            },
+            {
+              "title": "Context Assembly for Retrieval-Augmented Generation",
+              "id": "LLM-82",
+              "file": "content/large-language-models/LLM-82 - Context Assembly for Retrieval-Augmented Generation.html"
+            },
+            {
+              "title": "Function Schemas and Argument Validation",
+              "id": "LLM-83",
+              "file": "content/large-language-models/LLM-83 - Function Schemas and Argument Validation.html"
+            },
+            {
+              "title": "Tool-Use Prompting and Tool Selection",
+              "id": "LLM-84",
+              "file": "content/large-language-models/LLM-84 - Tool-Use Prompting and Tool Selection.html"
+            },
+            {
+              "title": "Execution Control and Human Approval",
+              "id": "LLM-85",
+              "file": "content/large-language-models/LLM-85 - Execution Control and Human Approval.html"
+            },
+            {
+              "title": "Result Interpretation, Error Handling and Agent Reliability",
+              "id": "LLM-86",
+              "file": "content/large-language-models/LLM-86 - Result Interpretation, Error Handling and Agent Reliability.html"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "LLM Evaluation, Benchmarks and Failure Analysis",
+          "topics": [
+            {
+              "title": "Perplexity and Held-Out Language Modeling Loss",
+              "id": "LLM-87",
+              "file": "content/large-language-models/LLM-87 - Perplexity and Held-Out Language Modeling Loss.html"
+            },
+            {
+              "title": "Exact Match and Semantic Similarity",
+              "id": "LLM-88",
+              "file": "content/large-language-models/LLM-88 - Exact Match and Semantic Similarity.html"
+            },
+            {
+              "title": "Task Benchmarks and Statistical Significance",
+              "id": "LLM-89",
+              "file": "content/large-language-models/LLM-89 - Task Benchmarks and Statistical Significance.html"
+            },
+            {
+              "title": "Human Evaluation and Pairwise Comparisons",
+              "id": "LLM-90",
+              "file": "content/large-language-models/LLM-90 - Human Evaluation and Pairwise Comparisons.html"
+            },
+            {
+              "title": "Groundedness and Retrieval Quality",
+              "id": "LLM-91",
+              "file": "content/large-language-models/LLM-91 - Groundedness and Retrieval Quality.html"
+            },
+            {
+              "title": "Tool Accuracy, Robustness and Regression Testing",
+              "id": "LLM-92",
+              "file": "content/large-language-models/LLM-92 - Tool Accuracy, Robustness and Regression Testing.html"
+            },
+            {
+              "title": "Activation Analysis, Probing and Representation Analysis",
+              "id": "LLM-93",
+              "file": "content/large-language-models/LLM-93 - Activation Analysis, Probing and Representation Analysis.html"
+            },
+            {
+              "title": "Feature Circuits, Mechanistic Interpretability and Attribution",
+              "id": "LLM-94",
+              "file": "content/large-language-models/LLM-94 - Feature Circuits, Mechanistic Interpretability and Attribution.html"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Safety, Security, Privacy and Responsible LLM Development",
+          "topics": [
+            {
+              "title": "Safety Specifications and Refusal Behavior",
+              "id": "LLM-95",
+              "file": "content/large-language-models/LLM-95 - Safety Specifications and Refusal Behavior.html"
+            },
+            {
+              "title": "Policy Datasets and Adversarial Training",
+              "id": "LLM-96",
+              "file": "content/large-language-models/LLM-96 - Policy Datasets and Adversarial Training.html"
+            },
+            {
+              "title": "Harmlessness Evaluation, Bias Assessment and Safety Trade-offs",
+              "id": "LLM-97",
+              "file": "content/large-language-models/LLM-97 - Harmlessness Evaluation, Bias Assessment and Safety Trade-offs.html"
+            },
+            {
+              "title": "Prompt Injection Awareness and Trust Boundaries",
+              "id": "LLM-98",
+              "file": "content/large-language-models/LLM-98 - Prompt Injection Awareness and Trust Boundaries.html"
+            },
+            {
+              "title": "Privacy, Data Retention and Sensitive Information Handling",
+              "id": "LLM-99",
+              "file": "content/large-language-models/LLM-99 - Privacy, Data Retention and Sensitive Information Handling.html"
+            },
+            {
+              "title": "Governance and Responsible LLM Development",
+              "id": "LLM-100",
+              "file": "content/large-language-models/LLM-100 - Governance and Responsible LLM Development.html"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "LLM Serving, Monitoring and Cost Optimization",
+          "topics": [
+            {
+              "title": "Model Serving, API Design and Input-Output Validation",
+              "id": "LLM-101",
+              "file": "content/large-language-models/LLM-101 - Model Serving, API Design and Input-Output Validation.html"
+            },
+            {
+              "title": "Containerization, Version Management and Continual Learning",
+              "id": "LLM-102",
+              "file": "content/large-language-models/LLM-102 - Containerization, Version Management and Continual Learning.html"
+            },
+            {
+              "title": "Autoscaling and Rate Limiting",
+              "id": "LLM-103",
+              "file": "content/large-language-models/LLM-103 - Autoscaling and Rate Limiting.html"
+            },
+            {
+              "title": "Continuous Batching, Serving Throughput and Latency",
+              "id": "LLM-104",
+              "file": "content/large-language-models/LLM-104 - Continuous Batching, Serving Throughput and Latency.html"
+            },
+            {
+              "title": "Inference Cost and Resource Optimization",
+              "id": "LLM-105",
+              "file": "content/large-language-models/LLM-105 - Inference Cost and Resource Optimization.html"
+            },
+            {
+              "title": "Observability, Fallbacks, Timeouts and Incident Response",
+              "id": "LLM-106",
+              "file": "content/large-language-models/LLM-106 - Observability, Fallbacks, Timeouts and Incident Response.html"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "End-to-End Large Language Model Projects",
+          "topics": [
+            {
+              "title": "End-to-End Tiny Language Model Training Project",
+              "id": "LLM-107",
+              "file": "content/large-language-models/LLM-107 - End-to-End Tiny Language Model Training Project.html"
+            },
+            {
+              "title": "End-to-End Adaptation, RAG and Tool-Calling Project",
+              "id": "LLM-108",
+              "file": "content/large-language-models/LLM-108 - End-to-End Adaptation, RAG and Tool-Calling Project.html"
+            },
+            {
+              "title": "Multimodal Understanding and Generation Project",
+              "id": "LLM-109",
+              "file": "content/large-language-models/LLM-109 - Multimodal Understanding and Generation Project.html"
+            }
+          ]
+        }
+      ]
     }
   }
 }

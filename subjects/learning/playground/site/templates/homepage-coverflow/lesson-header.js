@@ -1,7 +1,7 @@
 /* Display-only header normalization. The original learning content remains unchanged. */
 (()=>{
 "use strict";
-const url=new URL("lesson-header-metadata.json?v=5",document.currentScript.src);
+const url=new URL("lesson-header-metadata.json?v=6",document.currentScript.src);
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();

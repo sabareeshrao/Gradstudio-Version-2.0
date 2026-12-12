@@ -11738,6 +11738,878 @@
       "level": "Beginner",
       "sectionTitle": "End-to-End Machine Learning Projects",
       "legacyId": "ML-118"
+    },
+    "LLM-1": {
+      "subject": "Large Language Models",
+      "title": "Artificial Intelligence, Machine Learning and Deep Learning",
+      "id": "LLM-1",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-1"
+    },
+    "LLM-2": {
+      "subject": "Large Language Models",
+      "title": "Natural Language Processing, Generative Modeling and Language Modeling",
+      "id": "LLM-2",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-2"
+    },
+    "LLM-3": {
+      "subject": "Large Language Models",
+      "title": "Linear Algebra for Language Models",
+      "id": "LLM-3",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-3"
+    },
+    "LLM-4": {
+      "subject": "Large Language Models",
+      "title": "Probability, Statistics and Information Theory",
+      "id": "LLM-4",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-4"
+    },
+    "LLM-5": {
+      "subject": "Large Language Models",
+      "title": "Calculus, Optimization and Gradient Descent",
+      "id": "LLM-5",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-5"
+    },
+    "LLM-6": {
+      "subject": "Large Language Models",
+      "title": "Python, NumPy and Language Data Handling",
+      "id": "LLM-6",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-6"
+    },
+    "LLM-7": {
+      "subject": "Large Language Models",
+      "title": "Neurons, Layers, Activations and Forward Propagation",
+      "id": "LLM-7",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-7"
+    },
+    "LLM-8": {
+      "subject": "Large Language Models",
+      "title": "Backpropagation and Neural Loss Functions",
+      "id": "LLM-8",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-8"
+    },
+    "LLM-9": {
+      "subject": "Large Language Models",
+      "title": "PyTorch and GPU Computing",
+      "id": "LLM-9",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-9"
+    },
+    "LLM-10": {
+      "subject": "Large Language Models",
+      "title": "Experiment Tracking and Training Checkpoints",
+      "id": "LLM-10",
+      "level": "Beginner",
+      "sectionTitle": "Large Language Model Foundations",
+      "legacyId": "LLM-10"
+    },
+    "LLM-11": {
+      "subject": "Large Language Models",
+      "title": "Text Normalization and Unicode Representation",
+      "id": "LLM-11",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-11"
+    },
+    "LLM-12": {
+      "subject": "Large Language Models",
+      "title": "Tokenization and Vocabulary Design",
+      "id": "LLM-12",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-12"
+    },
+    "LLM-13": {
+      "subject": "Large Language Models",
+      "title": "Subword Encoding and Tokenizer Training",
+      "id": "LLM-13",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-13"
+    },
+    "LLM-14": {
+      "subject": "Large Language Models",
+      "title": "Byte-Level Encoding",
+      "id": "LLM-14",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-14"
+    },
+    "LLM-15": {
+      "subject": "Large Language Models",
+      "title": "Token Embeddings and Learned Representations",
+      "id": "LLM-15",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-15"
+    },
+    "LLM-16": {
+      "subject": "Large Language Models",
+      "title": "Corpus Sourcing, Licensing and Data Provenance",
+      "id": "LLM-16",
+      "level": "Beginner",
+      "sectionTitle": "Text Data, Corpus Preparation and Tokenization",
+      "legacyId": "LLM-16"
+    },
+    "LLM-17": {
+      "subject": "Large Language Models",
+      "title": "Recurrent and Convolutional Language Models",
+      "id": "LLM-17",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-17"
+    },
+    "LLM-18": {
+      "subject": "Large Language Models",
+      "title": "Encoder, Decoder and Encoder-Decoder Architectures",
+      "id": "LLM-18",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-18"
+    },
+    "LLM-19": {
+      "subject": "Large Language Models",
+      "title": "Transformer Blocks and Feed-Forward Networks",
+      "id": "LLM-19",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-19"
+    },
+    "LLM-20": {
+      "subject": "Large Language Models",
+      "title": "Residual Connections and Layer Normalization",
+      "id": "LLM-20",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-20"
+    },
+    "LLM-21": {
+      "subject": "Large Language Models",
+      "title": "Mixture-of-Experts Language Models",
+      "id": "LLM-21",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-21"
+    },
+    "LLM-22": {
+      "subject": "Large Language Models",
+      "title": "Modality Encoders, Projection Layers and Cross-Modal Understanding",
+      "id": "LLM-22",
+      "level": "Beginner",
+      "sectionTitle": "Transformer Architecture for Language Modeling",
+      "legacyId": "LLM-22"
+    },
+    "LLM-23": {
+      "subject": "Large Language Models",
+      "title": "Scaled Dot-Product Attention",
+      "id": "LLM-23",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-23"
+    },
+    "LLM-24": {
+      "subject": "Large Language Models",
+      "title": "Self-Attention and Cross-Attention",
+      "id": "LLM-24",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-24"
+    },
+    "LLM-25": {
+      "subject": "Large Language Models",
+      "title": "Multi-Head Attention",
+      "id": "LLM-25",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-25"
+    },
+    "LLM-26": {
+      "subject": "Large Language Models",
+      "title": "Causal Masking and Attention Masks",
+      "id": "LLM-26",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-26"
+    },
+    "LLM-27": {
+      "subject": "Large Language Models",
+      "title": "Grouped-Query Attention",
+      "id": "LLM-27",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-27"
+    },
+    "LLM-28": {
+      "subject": "Large Language Models",
+      "title": "Positional Information, Position Encodings and Rotary Embeddings",
+      "id": "LLM-28",
+      "level": "Beginner",
+      "sectionTitle": "Attention Mechanisms, Positional Encoding and Context",
+      "legacyId": "LLM-28"
+    },
+    "LLM-29": {
+      "subject": "Large Language Models",
+      "title": "Causal Next-Token Prediction",
+      "id": "LLM-29",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-29"
+    },
+    "LLM-30": {
+      "subject": "Large Language Models",
+      "title": "Masked Language Modeling and Denoising Objectives",
+      "id": "LLM-30",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-30"
+    },
+    "LLM-31": {
+      "subject": "Large Language Models",
+      "title": "Prefix Language Modeling",
+      "id": "LLM-31",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-31"
+    },
+    "LLM-32": {
+      "subject": "Large Language Models",
+      "title": "Contrastive Learning and Multimodal Alignment",
+      "id": "LLM-32",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-32"
+    },
+    "LLM-33": {
+      "subject": "Large Language Models",
+      "title": "Instruction Pretraining",
+      "id": "LLM-33",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-33"
+    },
+    "LLM-34": {
+      "subject": "Large Language Models",
+      "title": "Model Sizing and Empirical Scaling Laws",
+      "id": "LLM-34",
+      "level": "Beginner",
+      "sectionTitle": "Pretraining Objectives and Scaling Laws",
+      "legacyId": "LLM-34"
+    },
+    "LLM-35": {
+      "subject": "Large Language Models",
+      "title": "Deduplication and Quality Filtering",
+      "id": "LLM-35",
+      "level": "Beginner",
+      "sectionTitle": "Data Mixtures, Curriculum and Training Quality",
+      "legacyId": "LLM-35"
+    },
+    "LLM-36": {
+      "subject": "Large Language Models",
+      "title": "Evaluation Contamination and Leakage Checks",
+      "id": "LLM-36",
+      "level": "Beginner",
+      "sectionTitle": "Data Mixtures, Curriculum and Training Quality",
+      "legacyId": "LLM-36"
+    },
+    "LLM-37": {
+      "subject": "Large Language Models",
+      "title": "Data Mixtures, Curriculum and Data Efficiency",
+      "id": "LLM-37",
+      "level": "Beginner",
+      "sectionTitle": "Data Mixtures, Curriculum and Training Quality",
+      "legacyId": "LLM-37"
+    },
+    "LLM-38": {
+      "subject": "Large Language Models",
+      "title": "Dataset Versioning and Paired Multimodal Data Alignment",
+      "id": "LLM-38",
+      "level": "Beginner",
+      "sectionTitle": "Data Mixtures, Curriculum and Training Quality",
+      "legacyId": "LLM-38"
+    },
+    "LLM-39": {
+      "subject": "Large Language Models",
+      "title": "Batch Training and Gradient Accumulation",
+      "id": "LLM-39",
+      "level": "Beginner",
+      "sectionTitle": "Distributed LLM Training and Compute Infrastructure",
+      "legacyId": "LLM-39"
+    },
+    "LLM-40": {
+      "subject": "Large Language Models",
+      "title": "Distributed Training, Parallelism and Compute Budgeting",
+      "id": "LLM-40",
+      "level": "Beginner",
+      "sectionTitle": "Distributed LLM Training and Compute Infrastructure",
+      "legacyId": "LLM-40"
+    },
+    "LLM-41": {
+      "subject": "Large Language Models",
+      "title": "Mixed-Precision Training",
+      "id": "LLM-41",
+      "level": "Beginner",
+      "sectionTitle": "Distributed LLM Training and Compute Infrastructure",
+      "legacyId": "LLM-41"
+    },
+    "LLM-42": {
+      "subject": "Large Language Models",
+      "title": "Initialization, Gradient Clipping and Training Stability",
+      "id": "LLM-42",
+      "level": "Beginner",
+      "sectionTitle": "Distributed LLM Training and Compute Infrastructure",
+      "legacyId": "LLM-42"
+    },
+    "LLM-43": {
+      "subject": "Large Language Models",
+      "title": "Learning Rate Schedules and Loss Monitoring",
+      "id": "LLM-43",
+      "level": "Beginner",
+      "sectionTitle": "Distributed LLM Training and Compute Infrastructure",
+      "legacyId": "LLM-43"
+    },
+    "LLM-44": {
+      "subject": "Large Language Models",
+      "title": "Instruction Datasets and Example Quality",
+      "id": "LLM-44",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Fine-Tuning and Instruction Tuning",
+      "legacyId": "LLM-44"
+    },
+    "LLM-45": {
+      "subject": "Large Language Models",
+      "title": "Prompt Formatting and Supervised Target Masking",
+      "id": "LLM-45",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Fine-Tuning and Instruction Tuning",
+      "legacyId": "LLM-45"
+    },
+    "LLM-46": {
+      "subject": "Large Language Models",
+      "title": "Supervised Fine-Tuning Objectives and Data Mixtures",
+      "id": "LLM-46",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Fine-Tuning and Instruction Tuning",
+      "legacyId": "LLM-46"
+    },
+    "LLM-47": {
+      "subject": "Large Language Models",
+      "title": "Evaluation Splits, Regularization and Fine-Tuning Overfitting",
+      "id": "LLM-47",
+      "level": "Beginner",
+      "sectionTitle": "Supervised Fine-Tuning and Instruction Tuning",
+      "legacyId": "LLM-47"
+    },
+    "LLM-48": {
+      "subject": "Large Language Models",
+      "title": "Low-Rank Adaptation (LoRA)",
+      "id": "LLM-48",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-48"
+    },
+    "LLM-49": {
+      "subject": "Large Language Models",
+      "title": "Quantized Low-Rank Adaptation (QLoRA)",
+      "id": "LLM-49",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-49"
+    },
+    "LLM-50": {
+      "subject": "Large Language Models",
+      "title": "Adapter Layers",
+      "id": "LLM-50",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-50"
+    },
+    "LLM-51": {
+      "subject": "Large Language Models",
+      "title": "Prefix Tuning",
+      "id": "LLM-51",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-51"
+    },
+    "LLM-52": {
+      "subject": "Large Language Models",
+      "title": "Prompt Tuning",
+      "id": "LLM-52",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-52"
+    },
+    "LLM-53": {
+      "subject": "Large Language Models",
+      "title": "Trainable Parameter Selection and Adapter Merging",
+      "id": "LLM-53",
+      "level": "Beginner",
+      "sectionTitle": "Parameter-Efficient Adaptation and LoRA",
+      "legacyId": "LLM-53"
+    },
+    "LLM-54": {
+      "subject": "Large Language Models",
+      "title": "Human and Synthetic Preference Data",
+      "id": "LLM-54",
+      "level": "Beginner",
+      "sectionTitle": "Preference Learning, RLHF and Alignment",
+      "legacyId": "LLM-54"
+    },
+    "LLM-55": {
+      "subject": "Large Language Models",
+      "title": "Reward Modeling and Ranking Objectives",
+      "id": "LLM-55",
+      "level": "Beginner",
+      "sectionTitle": "Preference Learning, RLHF and Alignment",
+      "legacyId": "LLM-55"
+    },
+    "LLM-56": {
+      "subject": "Large Language Models",
+      "title": "Proximal Policy Optimization for RLHF",
+      "id": "LLM-56",
+      "level": "Beginner",
+      "sectionTitle": "Preference Learning, RLHF and Alignment",
+      "legacyId": "LLM-56"
+    },
+    "LLM-57": {
+      "subject": "Large Language Models",
+      "title": "Direct Preference Optimization (DPO)",
+      "id": "LLM-57",
+      "level": "Beginner",
+      "sectionTitle": "Preference Learning, RLHF and Alignment",
+      "legacyId": "LLM-57"
+    },
+    "LLM-58": {
+      "subject": "Large Language Models",
+      "title": "Alignment Evaluation and Preference Trade-offs",
+      "id": "LLM-58",
+      "level": "Beginner",
+      "sectionTitle": "Preference Learning, RLHF and Alignment",
+      "legacyId": "LLM-58"
+    },
+    "LLM-59": {
+      "subject": "Large Language Models",
+      "title": "Greedy Decoding and Beam Search",
+      "id": "LLM-59",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Inference and Decoding Strategies",
+      "legacyId": "LLM-59"
+    },
+    "LLM-60": {
+      "subject": "Large Language Models",
+      "title": "Temperature and Probability Sampling",
+      "id": "LLM-60",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Inference and Decoding Strategies",
+      "legacyId": "LLM-60"
+    },
+    "LLM-61": {
+      "subject": "Large Language Models",
+      "title": "Top-K and Nucleus Sampling",
+      "id": "LLM-61",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Inference and Decoding Strategies",
+      "legacyId": "LLM-61"
+    },
+    "LLM-62": {
+      "subject": "Large Language Models",
+      "title": "Repetition Controls and Stop Sequences",
+      "id": "LLM-62",
+      "level": "Beginner",
+      "sectionTitle": "Autoregressive Inference and Decoding Strategies",
+      "legacyId": "LLM-62"
+    },
+    "LLM-63": {
+      "subject": "Large Language Models",
+      "title": "Key-Value Caching and Autoregressive Decoding",
+      "id": "LLM-63",
+      "level": "Beginner",
+      "sectionTitle": "KV Caching, Efficient Attention and Long Context",
+      "legacyId": "LLM-63"
+    },
+    "LLM-64": {
+      "subject": "Large Language Models",
+      "title": "Prefix Caching and Reusable Prompt Computation",
+      "id": "LLM-64",
+      "level": "Beginner",
+      "sectionTitle": "KV Caching, Efficient Attention and Long Context",
+      "legacyId": "LLM-64"
+    },
+    "LLM-65": {
+      "subject": "Large Language Models",
+      "title": "FlashAttention and Memory-Efficient Exact Attention",
+      "id": "LLM-65",
+      "level": "Beginner",
+      "sectionTitle": "KV Caching, Efficient Attention and Long Context",
+      "legacyId": "LLM-65"
+    },
+    "LLM-66": {
+      "subject": "Large Language Models",
+      "title": "Sparse Attention Patterns",
+      "id": "LLM-66",
+      "level": "Beginner",
+      "sectionTitle": "KV Caching, Efficient Attention and Long Context",
+      "legacyId": "LLM-66"
+    },
+    "LLM-67": {
+      "subject": "Large Language Models",
+      "title": "Long-Context Modeling and Context Compression",
+      "id": "LLM-67",
+      "level": "Beginner",
+      "sectionTitle": "KV Caching, Efficient Attention and Long Context",
+      "legacyId": "LLM-67"
+    },
+    "LLM-68": {
+      "subject": "Large Language Models",
+      "title": "Quantization and Model Compression",
+      "id": "LLM-68",
+      "level": "Beginner",
+      "sectionTitle": "Quantization, Compression and Model Optimization",
+      "legacyId": "LLM-68"
+    },
+    "LLM-69": {
+      "subject": "Large Language Models",
+      "title": "Speculative Decoding",
+      "id": "LLM-69",
+      "level": "Beginner",
+      "sectionTitle": "Quantization, Compression and Model Optimization",
+      "legacyId": "LLM-69"
+    },
+    "LLM-70": {
+      "subject": "Large Language Models",
+      "title": "Model Compilation and Execution Optimization",
+      "id": "LLM-70",
+      "level": "Beginner",
+      "sectionTitle": "Quantization, Compression and Model Optimization",
+      "legacyId": "LLM-70"
+    },
+    "LLM-71": {
+      "subject": "Large Language Models",
+      "title": "Instruction Clarity, Context Organization and Role Messages",
+      "id": "LLM-71",
+      "level": "Beginner",
+      "sectionTitle": "Prompting, In-Context Learning and Structured Generation",
+      "legacyId": "LLM-71"
+    },
+    "LLM-72": {
+      "subject": "Large Language Models",
+      "title": "Few-Shot Examples and In-Context Learning",
+      "id": "LLM-72",
+      "level": "Beginner",
+      "sectionTitle": "Prompting, In-Context Learning and Structured Generation",
+      "legacyId": "LLM-72"
+    },
+    "LLM-73": {
+      "subject": "Large Language Models",
+      "title": "Structured Prompting and Output Constraints",
+      "id": "LLM-73",
+      "level": "Beginner",
+      "sectionTitle": "Prompting, In-Context Learning and Structured Generation",
+      "legacyId": "LLM-73"
+    },
+    "LLM-74": {
+      "subject": "Large Language Models",
+      "title": "Prompt Templates, Versioning and Reproducible Tests",
+      "id": "LLM-74",
+      "level": "Beginner",
+      "sectionTitle": "Prompting, In-Context Learning and Structured Generation",
+      "legacyId": "LLM-74"
+    },
+    "LLM-75": {
+      "subject": "Large Language Models",
+      "title": "Task Decomposition and Test-Time Reasoning",
+      "id": "LLM-75",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Test-Time Compute and Verification",
+      "legacyId": "LLM-75"
+    },
+    "LLM-76": {
+      "subject": "Large Language Models",
+      "title": "Self-Consistency and Sampling Multiple Candidate Answers",
+      "id": "LLM-76",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Test-Time Compute and Verification",
+      "legacyId": "LLM-76"
+    },
+    "LLM-77": {
+      "subject": "Large Language Models",
+      "title": "Repeated Refinement and Verification Loops",
+      "id": "LLM-77",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Test-Time Compute and Verification",
+      "legacyId": "LLM-77"
+    },
+    "LLM-78": {
+      "subject": "Large Language Models",
+      "title": "Hallucination Reduction and Confidence-Aware Verification",
+      "id": "LLM-78",
+      "level": "Beginner",
+      "sectionTitle": "Reasoning, Test-Time Compute and Verification",
+      "legacyId": "LLM-78"
+    },
+    "LLM-79": {
+      "subject": "Large Language Models",
+      "title": "Document Ingestion and Chunking Strategies",
+      "id": "LLM-79",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-79"
+    },
+    "LLM-80": {
+      "subject": "Large Language Models",
+      "title": "Embedding Models and Vector Indexes",
+      "id": "LLM-80",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-80"
+    },
+    "LLM-81": {
+      "subject": "Large Language Models",
+      "title": "Hybrid Retrieval and Reranking",
+      "id": "LLM-81",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-81"
+    },
+    "LLM-82": {
+      "subject": "Large Language Models",
+      "title": "Context Assembly for Retrieval-Augmented Generation",
+      "id": "LLM-82",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-82"
+    },
+    "LLM-83": {
+      "subject": "Large Language Models",
+      "title": "Function Schemas and Argument Validation",
+      "id": "LLM-83",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-83"
+    },
+    "LLM-84": {
+      "subject": "Large Language Models",
+      "title": "Tool-Use Prompting and Tool Selection",
+      "id": "LLM-84",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-84"
+    },
+    "LLM-85": {
+      "subject": "Large Language Models",
+      "title": "Execution Control and Human Approval",
+      "id": "LLM-85",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-85"
+    },
+    "LLM-86": {
+      "subject": "Large Language Models",
+      "title": "Result Interpretation, Error Handling and Agent Reliability",
+      "id": "LLM-86",
+      "level": "Beginner",
+      "sectionTitle": "Tool Use, Retrieval and External Knowledge Integration",
+      "legacyId": "LLM-86"
+    },
+    "LLM-87": {
+      "subject": "Large Language Models",
+      "title": "Perplexity and Held-Out Language Modeling Loss",
+      "id": "LLM-87",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-87"
+    },
+    "LLM-88": {
+      "subject": "Large Language Models",
+      "title": "Exact Match and Semantic Similarity",
+      "id": "LLM-88",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-88"
+    },
+    "LLM-89": {
+      "subject": "Large Language Models",
+      "title": "Task Benchmarks and Statistical Significance",
+      "id": "LLM-89",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-89"
+    },
+    "LLM-90": {
+      "subject": "Large Language Models",
+      "title": "Human Evaluation and Pairwise Comparisons",
+      "id": "LLM-90",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-90"
+    },
+    "LLM-91": {
+      "subject": "Large Language Models",
+      "title": "Groundedness and Retrieval Quality",
+      "id": "LLM-91",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-91"
+    },
+    "LLM-92": {
+      "subject": "Large Language Models",
+      "title": "Tool Accuracy, Robustness and Regression Testing",
+      "id": "LLM-92",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-92"
+    },
+    "LLM-93": {
+      "subject": "Large Language Models",
+      "title": "Activation Analysis, Probing and Representation Analysis",
+      "id": "LLM-93",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-93"
+    },
+    "LLM-94": {
+      "subject": "Large Language Models",
+      "title": "Feature Circuits, Mechanistic Interpretability and Attribution",
+      "id": "LLM-94",
+      "level": "Beginner",
+      "sectionTitle": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "legacyId": "LLM-94"
+    },
+    "LLM-95": {
+      "subject": "Large Language Models",
+      "title": "Safety Specifications and Refusal Behavior",
+      "id": "LLM-95",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-95"
+    },
+    "LLM-96": {
+      "subject": "Large Language Models",
+      "title": "Policy Datasets and Adversarial Training",
+      "id": "LLM-96",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-96"
+    },
+    "LLM-97": {
+      "subject": "Large Language Models",
+      "title": "Harmlessness Evaluation, Bias Assessment and Safety Trade-offs",
+      "id": "LLM-97",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-97"
+    },
+    "LLM-98": {
+      "subject": "Large Language Models",
+      "title": "Prompt Injection Awareness and Trust Boundaries",
+      "id": "LLM-98",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-98"
+    },
+    "LLM-99": {
+      "subject": "Large Language Models",
+      "title": "Privacy, Data Retention and Sensitive Information Handling",
+      "id": "LLM-99",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-99"
+    },
+    "LLM-100": {
+      "subject": "Large Language Models",
+      "title": "Governance and Responsible LLM Development",
+      "id": "LLM-100",
+      "level": "Beginner",
+      "sectionTitle": "Safety, Security, Privacy and Responsible LLM Development",
+      "legacyId": "LLM-100"
+    },
+    "LLM-101": {
+      "subject": "Large Language Models",
+      "title": "Model Serving, API Design and Input-Output Validation",
+      "id": "LLM-101",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-101"
+    },
+    "LLM-102": {
+      "subject": "Large Language Models",
+      "title": "Containerization, Version Management and Continual Learning",
+      "id": "LLM-102",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-102"
+    },
+    "LLM-103": {
+      "subject": "Large Language Models",
+      "title": "Autoscaling and Rate Limiting",
+      "id": "LLM-103",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-103"
+    },
+    "LLM-104": {
+      "subject": "Large Language Models",
+      "title": "Continuous Batching, Serving Throughput and Latency",
+      "id": "LLM-104",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-104"
+    },
+    "LLM-105": {
+      "subject": "Large Language Models",
+      "title": "Inference Cost and Resource Optimization",
+      "id": "LLM-105",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-105"
+    },
+    "LLM-106": {
+      "subject": "Large Language Models",
+      "title": "Observability, Fallbacks, Timeouts and Incident Response",
+      "id": "LLM-106",
+      "level": "Beginner",
+      "sectionTitle": "LLM Serving, Monitoring and Cost Optimization",
+      "legacyId": "LLM-106"
+    },
+    "LLM-107": {
+      "subject": "Large Language Models",
+      "title": "End-to-End Tiny Language Model Training Project",
+      "id": "LLM-107",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Large Language Model Projects",
+      "legacyId": "LLM-107"
+    },
+    "LLM-108": {
+      "subject": "Large Language Models",
+      "title": "End-to-End Adaptation, RAG and Tool-Calling Project",
+      "id": "LLM-108",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Large Language Model Projects",
+      "legacyId": "LLM-108"
+    },
+    "LLM-109": {
+      "subject": "Large Language Models",
+      "title": "Multimodal Understanding and Generation Project",
+      "id": "LLM-109",
+      "level": "Beginner",
+      "sectionTitle": "End-to-End Large Language Model Projects",
+      "legacyId": "LLM-109"
     }
   }
 }
