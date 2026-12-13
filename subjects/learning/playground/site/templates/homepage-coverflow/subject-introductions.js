@@ -26,10 +26,6 @@ const subjects={
     "Speech_recognition",
     "Speech and audio AI applies computational models to sound. It covers speech recognition, synthesis, audio classification and the analysis of acoustic signals."
   ],
-  "robotics": [
-    "Robotics",
-    "Robotics combines sensing, computation and mechanical systems to build machines that act in the physical world. It spans perception, planning, control and manipulation."
-  ],
   "expert-systems": [
     "Expert_system",
     "Expert systems encode specialized knowledge and inference rules to assist decision-making. They aim to reproduce aspects of human expertise in a defined domain."
