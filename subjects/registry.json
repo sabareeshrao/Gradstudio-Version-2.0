@@ -82,18 +82,6 @@
       }
     },
     {
-      "id": "SUB-7",
-      "domainId": "DOM-AI",
-      "slug": "robotics",
-      "title": "Robotics",
-      "syllabus": "artificial-intelligence/robotics/syllabus.json",
-      "ideaCardIdRange": {
-        "first": "IC-6076",
-        "last": "IC-6689",
-        "status": "allocated"
-      }
-    },
-    {
       "id": "SUB-8",
       "domainId": "DOM-AI",
       "slug": "expert-systems",
