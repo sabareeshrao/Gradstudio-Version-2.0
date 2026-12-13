@@ -849,6 +849,15 @@
       "allocationStatus": "section-titles-planned"
     },
     {
+      "id": "SUB-93",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "bootstrap",
+      "title": "Bootstrap",
+      "syllabus": "non-artificial-intelligence/bootstrap/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
       "id": "SUB-94",
       "domainId": "DOM-NON-AI",
       "category": "Web and Application Development",
@@ -1161,7 +1170,6 @@
     "subject": [
       "SUB-22",
       "SUB-92",
-      "SUB-93",
       "SUB-96",
       "SUB-97",
       "SUB-98",
