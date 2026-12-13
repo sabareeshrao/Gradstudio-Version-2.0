@@ -230,14 +230,6 @@
       "allocationStatus": "section-titles-planned"
     },
     {
-      "id": "SUB-22",
-      "domainId": "DOM-AI",
-      "slug": "neuro-symbolic-ai",
-      "title": "Neuro-Symbolic AI",
-      "syllabus": "artificial-intelligence/neuro-symbolic-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-23",
       "domainId": "DOM-AI",
       "slug": "embodied-ai",
@@ -857,24 +849,6 @@
       "allocationStatus": "section-titles-planned"
     },
     {
-      "id": "SUB-92",
-      "domainId": "DOM-NON-AI",
-      "category": "Programming Languages",
-      "slug": "dart",
-      "title": "Dart",
-      "syllabus": "non-artificial-intelligence/dart/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-93",
-      "domainId": "DOM-NON-AI",
-      "category": "Web and Application Development",
-      "slug": "bootstrap",
-      "title": "Bootstrap",
-      "syllabus": "non-artificial-intelligence/bootstrap/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-94",
       "domainId": "DOM-NON-AI",
       "category": "Web and Application Development",
@@ -890,33 +864,6 @@
       "slug": "jquery",
       "title": "jQuery",
       "syllabus": "non-artificial-intelligence/jquery/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-96",
-      "domainId": "DOM-NON-AI",
-      "category": "Web and Application Development",
-      "slug": "svg",
-      "title": "SVG",
-      "syllabus": "non-artificial-intelligence/svg/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-97",
-      "domainId": "DOM-NON-AI",
-      "category": "Web and Application Development",
-      "slug": "canvas",
-      "title": "Canvas",
-      "syllabus": "non-artificial-intelligence/canvas/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-98",
-      "domainId": "DOM-NON-AI",
-      "category": "Web and Application Development",
-      "slug": "web-accessibility",
-      "title": "Web Accessibility",
-      "syllabus": "non-artificial-intelligence/web-accessibility/syllabus.json",
       "allocationStatus": "section-titles-planned"
     },
     {
@@ -1118,15 +1065,6 @@
       "allocationStatus": "section-titles-planned"
     },
     {
-      "id": "SUB-121",
-      "domainId": "DOM-NON-AI",
-      "category": "Web and Application Development",
-      "slug": "webassembly",
-      "title": "WebAssembly",
-      "syllabus": "non-artificial-intelligence/webassembly/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-122",
       "domainId": "DOM-NON-AI",
       "category": "Computer Science and Engineering",
@@ -1151,15 +1089,6 @@
       "slug": "blockchain",
       "title": "Blockchain",
       "syllabus": "non-artificial-intelligence/blockchain/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-125",
-      "domainId": "DOM-NON-AI",
-      "category": "Computer Science and Engineering",
-      "slug": "quantum-computing",
-      "title": "Quantum Computing",
-      "syllabus": "non-artificial-intelligence/quantum-computing/syllabus.json",
       "allocationStatus": "section-titles-planned"
     },
     {
@@ -1228,6 +1157,16 @@
   ],
   "reservedIds": {
     "ideaCard": [],
-    "simulation": []
+    "simulation": [],
+    "subject": [
+      "SUB-22",
+      "SUB-92",
+      "SUB-93",
+      "SUB-96",
+      "SUB-97",
+      "SUB-98",
+      "SUB-121",
+      "SUB-125"
+    ]
   }
 }
