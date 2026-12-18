@@ -13,10 +13,10 @@
 #id-5 .tab-list button[aria-selected=true]{color:#232b26;font-weight:700;background:transparent;border-bottom-color:#315a47}
 #id-5 .tab-list button:not([aria-selected=true]):hover{color:#232b26;background:transparent}
 #id-5 .tab-list button:focus-visible{outline:2px solid #31755c;outline-offset:-3px}
-#id-5 .tab-visual{position:relative;width:100%;display:block;height:clamp(548px,49vw,610px);aspect-ratio:auto;min-height:0;overflow:hidden;border:1px solid #dce4dd;border-radius:22px;background:#fff;box-shadow:0 10px 35px #223d2910}
+#id-5 .tab-visual{position:relative;width:100%;display:block;height:clamp(600px,49vw,640px);aspect-ratio:auto;min-height:0;overflow:hidden;border:1px solid #dce4dd;border-radius:22px;background:#fff;box-shadow:0 10px 35px #223d2910}
 #id-5 .tab-panel{display:block;position:absolute;inset:0;box-sizing:border-box;min-width:0;min-height:0;width:100%;height:100%;padding:0;overflow:hidden;color-scheme:light;animation:gs-tab-reveal .25s ease-out}
 #id-5 .tab-panel[hidden]{display:none!important}
-#id-5 .tech-studio{--accent:#c84d26;--tint:#fcf1eb;--accent-line:#e8d0c3;display:flex;flex-direction:column;gap:18px;width:100%;height:100%;min-width:0;min-height:0;padding:clamp(20px,3vw,36px);border:0;margin:0;border-radius:0;background:#fff;color:var(--lab-ink);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9d2cb transparent;font-family:inherit}
+#id-5 .tech-studio{--accent:#c84d26;--tint:#fcf1eb;--accent-line:#e8d0c3;display:flex;flex-direction:column;gap:14px;width:100%;height:100%;min-width:0;min-height:0;padding:clamp(20px,2.65vw,30px);border:0;margin:0;border-radius:0;background:#fff;color:var(--lab-ink);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9d2cb transparent;font-family:inherit}
 #id-5 .tech-1{--accent:#34765c;--tint:#eaf5ee;--accent-line:#c8e0d0}
 #id-5 .tech-3{--accent:#286c91;--tint:#e9f3f8;--accent-line:#c6ddea}
 #id-5 .tech-4{--accent:#6b51a4;--tint:#f2effa;--accent-line:#d9d1ea}
@@ -52,13 +52,13 @@
 #id-5 .torch-workspace{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr)}
 #id-5 .tensor-work{display:flex;min-width:0;flex-direction:column;justify-content:space-between;gap:10px;padding:0 0 0 8px}
 #id-5 .tensor-work .tech-pane-title{border-bottom:1px solid var(--lab-line)}
-#id-5 .tensor-diagram{display:flex;align-items:center;justify-content:center;gap:12px;min-height:145px;padding:12px 0}
-#id-5 .lab-matrix{flex:1;max-width:165px;min-width:0;color:#b34d24}
+#id-5 .tensor-diagram{display:flex;align-items:center;justify-content:center;gap:10px;min-height:125px;padding:9px 0}
+#id-5 .lab-matrix{flex:1;max-width:150px;min-width:0;color:#b34d24}
 #id-5 .matrix-w{color:#785ca8}#id-5 .matrix-y{color:#38765d}
 #id-5 .lab-matrix-label{display:flex;justify-content:space-between;align-items:baseline;padding:0 3px 8px;gap:3px;font:11px ui-monospace,monospace}
 #id-5 .lab-matrix-label strong{font-size:18px}
 #id-5 .lab-matrix-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;border-left:2px solid currentColor;border-right:2px solid currentColor;border-radius:3px;padding:4px}
-#id-5 .lab-matrix-grid span{display:grid;place-items:center;aspect-ratio:1.1;background:#f9e6da;border-radius:4px;font:clamp(12px,1.6vw,20px) ui-monospace,monospace;font-weight:650}
+#id-5 .lab-matrix-grid span{display:grid;place-items:center;aspect-ratio:1.25;background:#f9e6da;border-radius:4px;font:clamp(12px,1.6vw,20px) ui-monospace,monospace;font-weight:650}
 #id-5 .matrix-w .lab-matrix-grid span{background:#eee9fa}#id-5 .matrix-y .lab-matrix-grid span{background:#dfefe4}
 #id-5 .matrix-y .lab-matrix-grid span:first-child{outline:1px solid #49876a}
 #id-5 .tensor-op{font:22px ui-monospace,monospace;color:#89928c;flex:none}
