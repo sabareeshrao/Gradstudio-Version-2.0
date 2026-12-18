@@ -69,6 +69,18 @@ async function serve(request){
  const u=new URL(request.url),rel=u.pathname.slice(prefix.length);
  if(!rel||rel.endsWith('/')){}else if(request.mode==='navigate'&&!rel.split('/').pop().includes('.')){u.pathname+='/';return Response.redirect(u.href,302);}
  const path=(!rel||rel.endsWith('/'))?rel+'index.html':rel;
+ // Version 1 pilot: redirect overview-only navigation for three subjects.
+ // Existing section/chapter/topic deep links continue through the original lesson workspaces.
+ if(request.mode==='navigate'&&request.destination==='document'&&!['section','chapter','topic'].some(key=>u.searchParams.has(key))){
+  const pilotDomains={'machine-learning':'artificial-intelligence','python':'non-artificial-intelligence','kubernetes':'non-artificial-intelligence'};
+  const subjectPath=path.match(/^subjects\/(artificial-intelligence|non-artificial-intelligence)\/([^/]+)\/(?:index|sections)\.html$/);
+  const slug=path==='subjects/learning/workspace/index.html'?u.searchParams.get('subject')||'machine-learning':subjectPath?.[2];
+  if(slug&&Object.prototype.hasOwnProperty.call(pilotDomains,slug)&&(!subjectPath||subjectPath[1]===pilotDomains[slug])){
+   const target=new URL('templates/subject-overview/index.html',site);
+   target.searchParams.set('subject',slug);
+   return Response.redirect(target.href,302);
+  }
+ }
  const local=new URL(path,site);local.search=u.search;
  const shared=new URL(path,original);shared.search=u.search;
  try{
@@ -83,7 +95,7 @@ async function serve(request){
    if(/<head(?:\s[^>]*)?>/i.test(html))html=html.replace(/<head(?:\s[^>]*)?>/i,m=>m+isolateStorage);
    else html=isolateStorage+html;
    // View mode is top-level only; embedded lessons and laptop previews retain their own viewport.
-   if(request.mode==='navigate'&&request.destination==='document'&&!html.includes('id="gs-dev-viewport-mode"')){
+   if(request.mode==='navigate'&&request.destination==='document'&&path!=='templates/subject-overview/index.html'&&!html.includes('id="gs-dev-viewport-mode"')){
     const viewTag='<script id="gs-dev-viewport-mode" src="'+new URL('viewport-mode.js?v=5',scope).href+'"><'+'/script>';
     const viewport=/<meta\b[^>]*\bname\s*=\s*["']viewport["'][^>]*>/i;
     if(viewport.test(html))html=html.replace(viewport,m=>m+viewTag);
