@@ -1,0 +1,30 @@
+/* Only loaded by the homepage's embedded developer replay.
+   The standalone project keeps its original theme and functionality. */
+:root{color-scheme:light;--bg:#fff;--surface:#f6f8fa;--border:#dce3e8;--border-soft:#e6ebee;--fg:#293740;--muted:#697983;--blue:#176ca8;--green:#268056;--red:#b13c38;--gold:#a46a26;--keyword:#ad3750;--string:#22804f;--type:#3266ad;--annotation:#8054a8;--comment:#73828a}
+body[data-palette=vivid]{--keyword:#aa2164;--string:#377f26;--type:#1373a0;--annotation:#986315;--comment:#71828d}
+button:hover:not(:disabled){background:#e6edf2}
+.topbar,.explorer,.explorer-footer{background:#f5f7f9}
+.brand-mark{border-color:#b7c8d3}
+.branch,.top-stats,.speed,.jump label,.only,.terminal-title span:first-child{color:#506470}
+.demo-pill{color:#936229;background:#fbf3df;border-color:#e7d8b6}
+.sidebar-grip,.terminal-resize{background:#dfe7ed}
+.sidebar-grip:hover,.sidebar-grip.dragging,.terminal-resize:hover{background:#91b9d0}
+.search-row input,.speed input,.jump input{background:#fff}
+.filetree,.editor-viewport,.terminal-scroll{scrollbar-color:#c4d1da transparent}
+.tree-node{color:#41545f}.tree-node.active,.palettes button.active{background:#deedf8;color:#155989}
+.tree-node:hover:not(.active){background:#e9eff3}.caret{color:#78909f}.node-icon{color:#5489a8}
+.palettes button{background:white;color:#58717f}
+.view-switch,.wrap-active{background:#e3eff7;color:#236a9a;border-color:#a9c8db}
+.commit-left #commitIcon,.range-labels,.terminal-empty,.term-time,.empty-file{color:#6a7e89}
+.commit-mode{background:#e8f1f8;color:#29628a;border-color:#c7dce9}
+.code-row:hover,.term-row:hover{background:#f1f5f8}
+.code-row.active,.term-row.active{background:#e7f1fa}
+.code-row.added{background:#e9f7ee}.code-row.added.active{background:#d7efdf}
+.code-row.struck{background:#fcecea;color:#9f3535}.code-row.struck.active{background:#f6d4d2}
+.line-num,.line-time{color:#788b98;border-color:#e3e9ed}
+.code-row.active .line-num{color:#225f89}
+.tag,.prompt{color:#2c8a54}
+.terminal-panel{background:#f5f8fa}.terminal-title{background:#eef3f6}
+.shell-output{color:#5d707a}
+#toast{background:#e4f5e8;color:#236b42;border-color:#b5ddc1}
+@media(max-width:790px){.explorer{box-shadow:15px 0 26px #233d4a24}.mobile-veil.visible{background:#2e465a42}}
