@@ -39,9 +39,15 @@ function filter(){
  status.textContent=term?visible+' matching '+(visible===1?'section':'sections')+' · '+chapterMatches+' '+(chapterMatches===1?'chapter':'chapters'):'';
  syncExpand();
 }
+function showCurriculum(){
+ if(matchMedia('(min-width: 701px)').matches){
+  container.scrollTop=0;
+  container.focus({preventScroll:true});
+ }else $('curriculum').scrollIntoView({block:'start'});
+}
 function setAll(open){for(const r of records.filter(r=>!r.details.hidden)){r.details.open=open;if(!searching){if(open)manualOpen.add(r.section.id);else manualOpen.delete(r.section.id);}}syncExpand();}
-search.addEventListener('input',filter);expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
-$('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true);$('curriculum').scrollIntoView({block:'start'});});$('retry').addEventListener('click',()=>location.reload());
+search.addEventListener('input',()=>{filter();container.scrollTop=0;});expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
+$('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true);showCurriculum();});$('retry').addEventListener('click',()=>location.reload());
 async function boot(){
  if(!slug||!/^[a-z0-9-]+$/.test(slug))throw Error('Choose a subject from the GradStudio catalog.');
  const catalog=await getJSON(new URL('catalog.json',location.href));subject=catalog.subjects[slug];if(!subject)throw Error('This subject is not registered in the catalog.');
@@ -63,7 +69,7 @@ async function boot(){
  if(subject.source){$('source-link').href=subject.source;$('source-link').hidden=false;}
  const first=model.sections.find(s=>s.chapters.some(c=>c.available));
  if(first){$('start').href=lessonLink(first,first.chapters.find(c=>c.available));}
- else if(model.state==='syllabus'){$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;$('start').addEventListener('click',e=>{e.preventDefault();search.value='';filter();$('curriculum').scrollIntoView({block:'start'});});$('syllabus').hidden=true;}
+ else if(model.state==='syllabus'){$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;$('start').addEventListener('click',e=>{e.preventDefault();search.value='';filter();showCurriculum();});$('syllabus').hidden=true;}
  else{$('start-label').textContent='Syllabus pending';$('start').querySelector('.play').hidden=true;$('start').removeAttribute('href');$('start').setAttribute('aria-disabled','true');$('syllabus').hidden=true;search.disabled=true;}
  search.value=query.get('q')||'';mount(model);$('loading').hidden=true;$('subject-page').hidden=false;
  window.gsPersonalLibrary?.recordSubject({id:'subject:'+subject.domain+'/'+slug,title:subject.title,href:location.href.split('#')[0],image:cover.src});
