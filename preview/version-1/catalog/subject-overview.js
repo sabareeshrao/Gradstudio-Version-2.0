@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id),modelAPI=window.gsSubjectOverviewModel,search=$('search'),container=$('sections'),expand=$('expand'),status=$('status');
-const siteRoot=new URL('../../../subjects/learning/playground/site/',location.href),assetRoot=new URL('templates/homepage-coverflow/',siteRoot);
+const repoRoot=new URL('../../../',location.href),siteRoot=new URL('subjects/learning/playground/site/',repoRoot),assetRoot=new URL('templates/homepage-coverflow/',siteRoot);
 const query=new URLSearchParams(location.search),slug=query.get('subject');
 if(slug&&/^[a-z0-9-]+$/.test(slug))document.documentElement.dataset.subject=slug;
 let records=[],manualOpen=new Set(),searching=false,model=null,subject=null;
@@ -46,7 +46,7 @@ async function boot(){
  if(!slug||!/^[a-z0-9-]+$/.test(slug))throw Error('Choose a subject from the GradStudio catalog.');
  const catalog=await getJSON(new URL('catalog.json',location.href));subject=catalog.subjects[slug];if(!subject)throw Error('This subject is not registered in the catalog.');
  if(subject.availability==='published'){
-  const [published,canonical]=await Promise.all([getJSON(new URL('published-learning-lessons.json',assetRoot)),subject.canonical?getJSON(new URL('subjects/'+subject.canonical,siteRoot)):Promise.resolve(null)]);
+  const [published,canonical]=await Promise.all([getJSON(new URL('published-learning-lessons.json',assetRoot)),subject.canonical?getJSON(new URL('subjects/'+subject.canonical,repoRoot)):Promise.resolve(null)]);
   model=modelAPI.buildPublished(slug,subject,canonical,published.subjects[slug]);
  }else if(subject.availability==='syllabus'){model=modelAPI.buildPlanned(await getJSON(new URL('curricula/'+slug+'.json',location.href)));}
  else model=modelAPI.pending();
@@ -54,8 +54,8 @@ async function boot(){
  $('category').textContent=subject.category;$('description').textContent=subject.description||'';$('description').hidden=!subject.description;
  const explore=subject.domain==='artificial-intelligence'?'Explore Intelligence':'Explore Engineering',exploreURL=new URL('./?domain='+encodeURIComponent(subject.domain),location.href);
  for(const a of [$('explore-top'),$('explore-crumb')]){a.href=exploreURL.href;a.textContent=explore;}
- const cover=$('cover');cover.alt=subject.title+' subject cover';cover.addEventListener('load',()=>{cover.hidden=false;$('cover-fallback').hidden=true;window.gsSubjectTheme?.apply(cover);});cover.addEventListener('error',()=>{cover.hidden=true;$('cover-fallback').hidden=false;});
- cover.src=new URL(subject.cover,siteRoot).href;
+ const cover=$('cover');cover.alt=subject.title+' subject cover';cover.addEventListener('load',()=>{cover.hidden=false;$('cover-fallback').hidden=true;window.gsSubjectTheme?.apply(cover);});cover.addEventListener('error',()=>{const alt=new URL(subject.cover,siteRoot).href;if(cover.src!==alt){cover.src=alt;return;}cover.hidden=true;$('cover-fallback').hidden=false;});
+ cover.src=new URL(subject.cover,repoRoot).href;
  $('section-count').textContent=model.sections.length.toLocaleString();$('chapter-count').textContent=model.chapters.toLocaleString();
  $('chapter-label').textContent=model.state==='published'?'Chapters':model.state==='pending'?'Chapters uploaded':'Planned chapters';
  $('curriculum-caption').textContent=model.state==='published'?'Explore the published curriculum.':model.state==='syllabus'?'AST syllabus · Lesson content pending.':'Syllabus not yet available.';
